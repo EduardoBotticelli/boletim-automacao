@@ -6,6 +6,24 @@ Publicado em05/04/2024 10h03Atualizado em29/09/2025 12h27
 
 PRÊMIOS E APOSTAS
 
+## [Atuação da SPA/MF subsidia operação contra esquema financeiro ligado a apostas ilegais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/atuacao-da-spa-mf-subsidia-operacao-contra-esquema-financeiro-ligado-a-apostas-ilegais "collective.nitf.content")
+
+Investigação do Ministério Público de São Paulo cumpre mandados de busca e apreensão na capital paulista, em São Bernardo do Campo e em Santa Catarina
+
+tags:
+[INVESTIGAÇÃO](https://www.gov.br/fazenda/@@search?SearchableText=INVESTIGA%C3%87%C3%83O)[APOSTAS ILEGAIS](https://www.gov.br/fazenda/@@search?SearchableText=APOSTAS%20ILEGAIS)
+
+publicado
+
+26/11/2026
+
+14h46
+
+Notícia
+
+
+PRÊMIOS E APOSTAS
+
 ## [SPA estabelece regras para uso da reserva financeira das bets na devolução de valores aos apostadores](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/spa-estabelece-regras-para-uso-da-reserva-financeira-das-bets-na-devolucao-de-valores-aos-apostadores "collective.nitf.content")
 
 O dinheiro deverá ser destinado exclusivamente à restituição dos saldos
@@ -156,24 +174,6 @@ publicado
 13/08/2026
 
 14h06
-
-Notícia
-
-
-PRÊMIOS E APOSTAS
-
-## [SUS oferece teleatendimento a quem enfrenta problemas de saúde mental causados por apostas](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/agosto/sus-oferece-teleatendimento-a-quem-enfrenta-problemas-de-saude-mental-causados-por-apostas "collective.nitf.content")
-
-A oferta faz parte de ações determinadas por meio de um Acordo de Cooperação Técnica, entre os ministérios da Fazenda e da Saúde
-
-tags:
-[SUS](https://www.gov.br/fazenda/@@search?SearchableText=SUS)[SAÚDE MENTAL](https://www.gov.br/fazenda/@@search?SearchableText=SA%C3%9ADE%20MENTAL)[ACORDO DE COOPERAÇÃO TÉCNICA](https://www.gov.br/fazenda/@@search?SearchableText=ACORDO%20DE%20COOPERA%C3%87%C3%83O%20T%C3%89CNICA)[APOSTAS DE QUOTA FIXA](https://www.gov.br/fazenda/@@search?SearchableText=APOSTAS%20DE%20QUOTA%20FIXA)[PLATAFORMA DE AUTOEXCLUSÃO](https://www.gov.br/fazenda/@@search?SearchableText=PLATAFORMA%20DE%20AUTOEXCLUS%C3%83O)
-
-publicado
-
-04/08/2026
-
-19h16
 
 Notícia
 

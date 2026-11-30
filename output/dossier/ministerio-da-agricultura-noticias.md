@@ -2,7 +2,7 @@ Info
 
 # Últimas Notícias
 
-Publicado em08/12/2016 13h38Atualizado em24/11/2026 17h28
+Publicado em08/12/2016 13h38Atualizado em27/11/2026 11h39
 
 [Filtrar](https://www.gov.br/agricultura/pt-br/assuntos/noticias#)
 
@@ -229,6 +229,250 @@ TodasAgricultura e PecuáriaAssistência SocialCiência e TecnologiaComunicaçõ
 TodasAgricultura e PecuáriaAssistência SocialCiência e TecnologiaComunicações e Transparência PúblicaCultura, Artes, História e EsportesDefesa Civil e Defesa NacionalEducação e PesquisaEmpresa, Indústria e ComércioEnergia, Minerais e CombustíveisFinanças, Impostos e Gestão PúblicaInfraestrutura, Trânsito e TransportesJustiça e SegurançaMeio Ambiente e ClimaSaúde e Vigilância SanitáriaTrabalho, Emprego e PrevidênciaViagens e Turismo
 
 LimparAplicar
+
+- PRÊMIO
+
+
+
+## [Consultoria Jurídica do Mapa conquista Selo Consultivo Diamante da AGU](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/consultoria-juridica-do-mapa-conquista-selo-consultivo-diamante-da-agu)
+
+
+
+![Consultoria Jurídica do Mapa conquista Selo Consultivo Diamante da AGU](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/consultoria-juridica-do-mapa-conquista-selo-consultivo-diamante-da-agu/whatsapp-image-2026-11-28-at-13-51-04-1.jpeg/@@images/image/mini)
+
+
+28/11/2026
+    \-
+Reconhecimento destaca a excelência, a eficiência e as boas práticas na atuação de assessoramento jurídico da Pasta
+
+
+![Consultoria Jurídica do Mapa conquista Selo Consultivo Diamante da AGU](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/consultoria-juridica-do-mapa-conquista-selo-consultivo-diamante-da-agu/whatsapp-image-2026-11-28-at-13-51-04-1.jpeg/@@images/image/mini)
+
+- RECONHECIMENTO
+
+
+
+## [Ministro André de Paula é homenageado na 3ª edição do Prêmio Canasplan, na Paraíba](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-e-homenageado-na-3a-edicao-do-premio-canasplan-na-paraiba)
+
+
+
+![Ministro André de Paula é homenageado na 3ª edição do Prêmio Canasplan, na Paraíba](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-e-homenageado-na-3a-edicao-do-premio-canasplan-na-paraiba/11.png/@@images/image/mini)
+
+
+27/11/2026
+    \-
+Premiação reconhece personalidades que contribuem para o fortalecimento do setor sucroenergético brasileiro
+
+
+Tags: [Pernambuco](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Pernambuco) [Paraíba](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Para%C3%ADba)
+
+
+
+![Ministro André de Paula é homenageado na 3ª edição do Prêmio Canasplan, na Paraíba](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-e-homenageado-na-3a-edicao-do-premio-canasplan-na-paraiba/11.png/@@images/image/mini)
+
+- AÇÃO CONJUNTA
+
+
+
+## [Mapa e Indea fiscalizam aviação agrícola e uso de agrotóxicos em seis municípios de Mato Grosso](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-indea-fiscalizam-aviacao-agricola-e-uso-de-agrotoxicos-em-seis-municipios-de-mato-grosso)
+
+
+
+![Mapa e Indea fiscalizam aviação agrícola e uso de agrotóxicos em seis municípios de Mato Grosso](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-indea-fiscalizam-aviacao-agricola-e-uso-de-agrotoxicos-em-seis-municipios-de-mato-grosso/whatsapp-image-2026-11-27-at-11-02-04.jpeg/@@images/image/mini)
+
+
+27/11/2026
+    \-
+Operação realizada no entorno do Território Indígena do Xingu fiscalizou 21 estabelecimentos e resultou em 13 autos de infração e na apreensão de cerca de 1,9 mil litros e 380 quilos de agrotóxicos
+
+
+Tags: [Mato Grosso](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mato%20Grosso)
+
+
+
+![Mapa e Indea fiscalizam aviação agrícola e uso de agrotóxicos em seis municípios de Mato Grosso](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-indea-fiscalizam-aviacao-agricola-e-uso-de-agrotoxicos-em-seis-municipios-de-mato-grosso/whatsapp-image-2026-11-27-at-11-02-04.jpeg/@@images/image/mini)
+
+- PNPIAF
+
+
+
+## [Mapa participa da regulamentação do Programa Nacional de Pesquisa e Inovação para a Agricultura Familiar e a Agroecologia](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-participa-da-regulamentacao-do-programa-nacional-de-pesquisa-e-inovacao-para-a-agricultura-familiar-e-a-agroecologia)
+
+
+
+![Mapa participa da regulamentação do Programa Nacional de Pesquisa e Inovação para a Agricultura Familiar e a Agroecologia](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-participa-da-regulamentacao-do-programa-nacional-de-pesquisa-e-inovacao-para-a-agricultura-familiar-e-a-agroecologia/55677080749_177962352f_k.jpg/@@images/image/mini)
+
+
+27/11/2026
+    \-
+Iniciativa reúne ministérios, Embrapa e instituições de pesquisa para integrar ciência, tecnologia e inovação às demandas da agricultura familiar
+
+
+Tags: [Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+
+
+![Mapa participa da regulamentação do Programa Nacional de Pesquisa e Inovação para a Agricultura Familiar e a Agroecologia](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-participa-da-regulamentacao-do-programa-nacional-de-pesquisa-e-inovacao-para-a-agricultura-familiar-e-a-agroecologia/55677080749_177962352f_k.jpg/@@images/image/mini)
+
+- AVISO DE PAUTA
+
+
+
+## [Mapa e ApexBrasil promovem Encontro Nacional do Agro e dos Adidos Agrícolas 2026 em Brasília](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-apexbrasil-promovem-encontro-nacional-do-agro-e-dos-adidos-agricolas-2026-em-brasilia)
+
+
+
+![Mapa e ApexBrasil promovem Encontro Nacional do Agro e dos Adidos Agrícolas 2026 em Brasília](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-apexbrasil-promovem-encontro-nacional-do-agro-e-dos-adidos-agricolas-2026-em-brasilia/avisodepauta_interno.png/@@images/image/mini)
+
+
+27/11/2026
+    \-
+Evento reúne autoridades, adidos agrícolas e representantes do setor produtivo para alinhar estratégias de comércio exterior e prevê a assinatura de convênios que somam R$ 26,81 milhões
+
+
+Tags: [Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+
+
+![Mapa e ApexBrasil promovem Encontro Nacional do Agro e dos Adidos Agrícolas 2026 em Brasília](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-apexbrasil-promovem-encontro-nacional-do-agro-e-dos-adidos-agricolas-2026-em-brasilia/avisodepauta_interno.png/@@images/image/mini)
+
+- NOTA CONJUNTA MAPA/MRE
+
+
+
+## [Declarações do Presidente da França sobre as carnes brasileiras](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/declaracoes-do-presidente-da-franca-sobre-as-carnes-brasileiras)
+
+
+26/11/2026
+
+
+- COMEMORAÇÃO
+
+
+
+## [Área de Tecnologia da Informação do Mapa completa 50 anos de história com avanços na modernização dos serviços](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/area-de-tecnologia-da-informacao-do-mapa-completa-50-anos-de-historia-com-avancos-na-modernizacao-dos-servicos)
+
+
+
+![Área de Tecnologia da Informação do Mapa completa 50 anos de história com avanços na modernização dos serviços](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/area-de-tecnologia-da-informacao-do-mapa-completa-50-anos-de-historia-com-avancos-na-modernizacao-dos-servicos/1.png/@@images/image/mini)
+
+
+26/11/2026
+    \-
+Criada em 1976, Subsecretaria passou por reestruturação e hoje é responsável pela governança e pela gestão das soluções de Tecnologia da Informação e Comunicação do Ministério
+
+
+Tags: [Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+
+
+![Área de Tecnologia da Informação do Mapa completa 50 anos de história com avanços na modernização dos serviços](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/area-de-tecnologia-da-informacao-do-mapa-completa-50-anos-de-historia-com-avancos-na-modernizacao-dos-servicos/1.png/@@images/image/mini)
+
+- PSR
+
+
+
+## [Workshop do Seguro Rural apresenta resultados e perspectivas para 2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/workshop-do-seguro-rural-apresenta-resultados-e-perspectivas-para-2027)
+
+
+
+![Workshop do Seguro Rural apresenta resultados e perspectivas para 2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/workshop-do-seguro-rural-apresenta-resultados-e-perspectivas-para-2027/whatsapp-image-2026-11-26-at-12-52-58.jpeg/@@images/image/mini)
+
+
+26/11/2026
+    \-
+Encontro reuniu representantes dos setores público e privado para discutir o fortalecimento do seguro rural e os impactos da nova legislação
+
+
+Tags: [Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+
+
+![Workshop do Seguro Rural apresenta resultados e perspectivas para 2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/workshop-do-seguro-rural-apresenta-resultados-e-perspectivas-para-2027/whatsapp-image-2026-11-26-at-12-52-58.jpeg/@@images/image/mini)
+
+- GESTÃO
+
+
+
+## [Mapa lança Plano de Integridade para o biênio 2027-2028](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-lanca-plano-de-integridade-para-o-bienio-2027-2028)
+
+
+
+![Mapa lança Plano de Integridade para o biênio 2027-2028](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-lanca-plano-de-integridade-para-o-bienio-2027-2028/7.png/@@images/image/mini)
+
+
+26/11/2026
+    \-
+Documento reúne 138 medidas voltadas ao fortalecimento da governança, da transparência e da promoção de uma gestão pública ética e eficiente
+
+
+Tags: [Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+
+
+![Mapa lança Plano de Integridade para o biênio 2027-2028](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-lanca-plano-de-integridade-para-o-bienio-2027-2028/7.png/@@images/image/mini)
+
+- AVISO DE PAUTA
+
+
+
+## [Ministro André de Paula participa da 3ª edição do Prêmio Canasplan 2026](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-3a-edicao-do-premio-canasplan-2026)
+
+
+
+![Ministro André de Paula participa da 3ª edição do Prêmio Canasplan 2026](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-3a-edicao-do-premio-canasplan-2026/aviso-de-pauta.png/@@images/image/mini)
+
+
+26/11/2026
+    \-
+Cerimônia será realizada nesta sexta-feira (27), em João Pessoa (PB), e reunirá produtores, profissionais e lideranças do setor sucroenergético
+
+
+![Ministro André de Paula participa da 3ª edição do Prêmio Canasplan 2026](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-3a-edicao-do-premio-canasplan-2026/aviso-de-pauta.png/@@images/image/mini)
+
+- NOTA CONJUNTA MAPA/MRE
+
+
+
+## [Abertura de mercado agropecuário para o Brasil no Irã, na Nicarágua, no Peru e em São Cristóvão e Névis](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-ira-na-nicaragua-no-peru-e-em-sao-cristovao-e-nevis)
+
+
+
+![Abertura de mercado agropecuário para o Brasil no Irã, na Nicarágua, no Peru e em São Cristóvão e Névis](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-ira-na-nicaragua-no-peru-e-em-sao-cristovao-e-nevis/capa-site-1150-x-700-1.png/@@images/image/mini)
+
+
+26/11/2026
+    \-
+Com estes anúncios, o agronegócio brasileiro alcança 733 aberturas de mercado em 102 destinos desde o início de 2023
+
+
+Tags: [Abertura de mercado](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Abertura%20de%20mercado)
+
+
+
+![Abertura de mercado agropecuário para o Brasil no Irã, na Nicarágua, no Peru e em São Cristóvão e Névis](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-ira-na-nicaragua-no-peru-e-em-sao-cristovao-e-nevis/capa-site-1150-x-700-1.png/@@images/image/mini)
+
+- PREMIAÇÃO
+
+
+
+## [Ministro André de Paula lança Prêmio de Reconhecimento Suinocultura 113](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-lanca-premio-de-reconhecimento-suinocultura-113)
+
+
+
+![Ministro André de Paula lança Prêmio de Reconhecimento Suinocultura 113](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-lanca-premio-de-reconhecimento-suinocultura-113/5.png/@@images/image/mini)
+
+
+25/11/2026
+    \-
+Premiação busca reconhecer produtores que adotam boas práticas de saúde e bem-estar animal. Também foi aberta exposição sobre a evolução dessas práticas na suinocultura brasileira
+
+
+Tags: [Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+
+
+![Ministro André de Paula lança Prêmio de Reconhecimento Suinocultura 113](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-lanca-premio-de-reconhecimento-suinocultura-113/5.png/@@images/image/mini)
 
 - RGEN
 
@@ -576,226 +820,6 @@ Cerimônia será realizada na terça-feira (24), na sede do Mapa, em Brasília (
 
 ![Ministro André de Paula lança Plano Nacional de Mulheres do Agro](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-lanca-plano-nacional-de-mulheres-do-agro/aviso-de-pauta.png/@@images/image/mini)
 
-- MISSÃO OFICIAL
-
-
-
-## [Ministro André de Paula se reúne com adidos agrícolas brasileiros que atuam no Sudeste Asiático](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-se-reune-com-adidos-agricolas-brasileiros-que-atuam-no-sudeste-asiatico)
-
-
-
-![Ministro André de Paula se reúne com adidos agrícolas brasileiros que atuam no Sudeste Asiático](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-se-reune-com-adidos-agricolas-brasileiros-que-atuam-no-sudeste-asiatico/capa-site-1150-x-700-1.png/@@images/image/mini)
-
-
-16/11/2026
-    \-
-Encontro nas Filipinas reuniu adidos que atuam em cinco países da região
-
-
-![Ministro André de Paula se reúne com adidos agrícolas brasileiros que atuam no Sudeste Asiático](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-se-reune-com-adidos-agricolas-brasileiros-que-atuam-no-sudeste-asiatico/capa-site-1150-x-700-1.png/@@images/image/mini)
-
-- MISSÃO OFICIAL
-
-
-
-## [Ministro André de Paula trata de medidas sobre carne suína em reunião bilateral com secretário de Agricultura das Filipinas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-trata-de-medidas-sobre-carne-suina-em-reuniao-bilateral-com-secretario-de-agricultura-das-filipinas)
-
-
-
-![Ministro André de Paula trata de medidas sobre carne suína em reunião bilateral com secretário de Agricultura das Filipinas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-trata-de-medidas-sobre-carne-suina-em-reuniao-bilateral-com-secretario-de-agricultura-das-filipinas/capa-site-1150-x-700-1.png/@@images/image/mini)
-
-
-16/11/2026
-    \-
-Encontro abordou os impactos da investigação de salvaguarda sobre as importações de carne suína, questões sanitárias e oportunidades para ampliar o comércio agropecuário entre os dois países
-
-
-![Ministro André de Paula trata de medidas sobre carne suína em reunião bilateral com secretário de Agricultura das Filipinas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-trata-de-medidas-sobre-carne-suina-em-reuniao-bilateral-com-secretario-de-agricultura-das-filipinas/capa-site-1150-x-700-1.png/@@images/image/mini)
-
-- MISSÃO OFICIAL
-
-
-
-## [Ministro André de Paula acompanha presidente Lula na 49ª Cúpula da ASEAN, nas Filipinas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-acompanha-presidente-lula-na-49a-cupula-da-asean-nas-filipinas)
-
-
-
-![Ministro André de Paula acompanha presidente Lula na 49ª Cúpula da ASEAN, nas Filipinas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-acompanha-presidente-lula-na-49a-cupula-da-asean-nas-filipinas/capa-site-1150-x-700-1.png/@@images/image/mini)
-
-
-15/11/2026
-    \-
-A participação do Brasil na cúpula integra a missão presidencial às Filipinas e reforça a aproximação com os países do Sudeste Asiático, parceiros estratégicos do agronegócio brasileiro
-
-
-![Ministro André de Paula acompanha presidente Lula na 49ª Cúpula da ASEAN, nas Filipinas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-acompanha-presidente-lula-na-49a-cupula-da-asean-nas-filipinas/capa-site-1150-x-700-1.png/@@images/image/mini)
-
-- MISSÃO OFICIAL
-
-
-
-## [Ministro André de Paula participa de Fórum Empresarial Brasil-Filipinas e destaca oportunidades para o agronegócio](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-de-forum-empresarial-brasil-filipinas-e-destaca-oportunidades-para-o-agronegocio)
-
-
-
-![Ministro André de Paula participa de Fórum Empresarial Brasil-Filipinas e destaca oportunidades para o agronegócio](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-de-forum-empresarial-brasil-filipinas-e-destaca-oportunidades-para-o-agronegocio/capa-site-1150-x-700-1.png/@@images/image/mini)
-
-
-14/11/2026
-    \-
-Em encontro realizado em Manila, ministro ressaltou o comércio de carne suína e as possibilidades de cooperação entre os dois países
-
-
-![Ministro André de Paula participa de Fórum Empresarial Brasil-Filipinas e destaca oportunidades para o agronegócio](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-de-forum-empresarial-brasil-filipinas-e-destaca-oportunidades-para-o-agronegocio/capa-site-1150-x-700-1.png/@@images/image/mini)
-
-- MISSÃO OFICIAL
-
-
-
-## [Ministro André de Paula e secretário Francisco Tiu Laurel assinam memorando para ampliar cooperação agropecuária entre Brasil e Filipinas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-e-secretario-francisco-tiu-laurel-assinam-memorando-para-ampliar-cooperacao-agropecuaria-entre-brasil-e-filipinas)
-
-
-
-![Ministro André de Paula e secretário Francisco Tiu Laurel assinam memorando para ampliar cooperação agropecuária entre Brasil e Filipinas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-e-secretario-francisco-tiu-laurel-assinam-memorando-para-ampliar-cooperacao-agropecuaria-entre-brasil-e-filipinas/img_1566.jpeg/@@images/image/mini)
-
-
-14/11/2026
-    \-
-Documento foi assinado durante missão presidencial ao país asiático e prevê intercâmbio em áreas como produção agropecuária, defesa sanitária, pesquisa, tecnologia e sustentabilidade
-
-
-![Ministro André de Paula e secretário Francisco Tiu Laurel assinam memorando para ampliar cooperação agropecuária entre Brasil e Filipinas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-e-secretario-francisco-tiu-laurel-assinam-memorando-para-ampliar-cooperacao-agropecuaria-entre-brasil-e-filipinas/img_1566.jpeg/@@images/image/mini)
-
-- MISSÃO OFICIAL
-
-
-
-## [Nas Filipinas, ministro André de Paula discute salvaguarda sobre carne suína com setor produtivo](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/nas-filipinas-ministro-andre-de-paula-discute-salvaguarda-sobre-carne-suina-com-setor-produtivo)
-
-
-
-![Nas Filipinas, ministro André de Paula discute salvaguarda sobre carne suína com setor produtivo](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/nas-filipinas-ministro-andre-de-paula-discute-salvaguarda-sobre-carne-suina-com-setor-produtivo/capa-site-1150-x-700-1.png/@@images/image/mini)
-
-
-14/11/2026
-    \-
-Encontro com representantes da suinocultura brasileira alinhou pontos que serão levados à reunião bilateral com autoridades filipinas na segunda-feira (16)
-
-
-![Nas Filipinas, ministro André de Paula discute salvaguarda sobre carne suína com setor produtivo](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/nas-filipinas-ministro-andre-de-paula-discute-salvaguarda-sobre-carne-suina-com-setor-produtivo/capa-site-1150-x-700-1.png/@@images/image/mini)
-
-- DEFESA AGROPECUÁRIA
-
-
-
-## [Operação conjunta desarticula criatório clandestino de galos no Paraná](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/operacao-conjunta-desarticula-criatorio-clandestino-de-galos-no-parana)
-
-
-
-![Operação conjunta desarticula criatório clandestino de galos no Paraná](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/operacao-conjunta-desarticula-criatorio-clandestino-de-galos-no-parana/operacao-galo-parana.jpeg/@@images/image/mini)
-
-
-13/11/2026
-    \-
-Fiscalização, com participação do Mapa, encontrou mais de 200 aves sem cadastro, apreendeu ovos férteis comercializados irregularmente e identificou maus-tratos
-
-
-![Operação conjunta desarticula criatório clandestino de galos no Paraná](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/operacao-conjunta-desarticula-criatorio-clandestino-de-galos-no-parana/operacao-galo-parana.jpeg/@@images/image/mini)
-
-- BOLETIM
-
-
-
-## [Crédito rural para a agricultura empresarial soma R$ 149,1 bilhões nos quatro primeiros meses da safra 2026/2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-149-1-bilhoes-nos-quatro-primeiros-meses-da-safra-2026-2027)
-
-
-
-![Crédito rural para a agricultura empresarial soma R$ 149,1 bilhões nos quatro primeiros meses da safra 2026/2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-149-1-bilhoes-nos-quatro-primeiros-meses-da-safra-2026-2027/cpr.png/@@images/image/mini)
-
-
-13/11/2026
-    \-
-CPR cresce 0,8% e responde por 47,8% do total concedido; recursos equalizáveis já concedidos somam R$ 28,1 bilhões da programação de R$ 97,6 bilhões
-
-
-![Crédito rural para a agricultura empresarial soma R$ 149,1 bilhões nos quatro primeiros meses da safra 2026/2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-149-1-bilhoes-nos-quatro-primeiros-meses-da-safra-2026-2027/cpr.png/@@images/image/mini)
-
-- EVENTO
-
-
-
-## [Mapa participa da abertura do Fórum Nacional de Recuperação Empresarial e Falências](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-participa-da-abertura-do-forum-nacional-de-recuperacao-empresarial-e-falencias)
-
-
-
-![Mapa participa da abertura do Fórum Nacional de Recuperação Empresarial e Falências](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-participa-da-abertura-do-forum-nacional-de-recuperacao-empresarial-e-falencias/capa-site-2026-11-12t161211-821.png/@@images/image/mini)
-
-
-12/11/2026
-    \-
-O ministro em exercício, Cleber Soares, esteve presente no evento realizado na sede do CNJ, em Brasília (DF), que reuniu magistrados, professores e representantes do agronegócio e do setor financeiro para discutir a recuperação judicial
-
-
-Tags: [Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-
-
-![Mapa participa da abertura do Fórum Nacional de Recuperação Empresarial e Falências](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-participa-da-abertura-do-forum-nacional-de-recuperacao-empresarial-e-falencias/capa-site-2026-11-12t161211-821.png/@@images/image/mini)
-
-- NOVOS SERVIDORES
-
-
-
-## [Ministros André de Paula e Esther Dweck anunciam continuidade do processo de nomeação de 196 aprovados no CNU para o Mapa](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministros-andre-de-paula-e-esther-dweck-anunciam-continuidade-do-processo-de-nomeacao-de-196-aprovados-no-cnu-para-o-mapa)
-
-
-
-![Ministros André de Paula e Esther Dweck anunciam continuidade do processo de nomeação de 196 aprovados no CNU para o Mapa](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministros-andre-de-paula-e-esther-dweck-anunciam-continuidade-do-processo-de-nomeacao-de-196-aprovados-no-cnu-para-o-mapa/5.png/@@images/image/mini)
-
-
-11/11/2026
-    \-
-Nomeação das vagas remanescentes está em tramitação entre o Mapa e o Ministério da Gestão e da Inovação em Serviços Públicos
-
-
-![Ministros André de Paula e Esther Dweck anunciam continuidade do processo de nomeação de 196 aprovados no CNU para o Mapa](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministros-andre-de-paula-e-esther-dweck-anunciam-continuidade-do-processo-de-nomeacao-de-196-aprovados-no-cnu-para-o-mapa/5.png/@@images/image/mini)
-
-- CACAUICULTURA
-
-
-
-## [Ministro André de Paula recebe AIPC e reafirma compromisso com o diálogo técnico para o fortalecimento da cadeia do cacau](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-recebe-aipc-e-reafirma-compromisso-com-o-dialogo-tecnico-para-o-fortalecimento-da-cadeia-do-cacau)
-
-
-
-![Ministro André de Paula recebe AIPC e reafirma compromisso com o diálogo técnico para o fortalecimento da cadeia do cacau](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-recebe-aipc-e-reafirma-compromisso-com-o-dialogo-tecnico-para-o-fortalecimento-da-cadeia-do-cacau/aipc.jpeg/@@images/image/mini)
-
-
-11/11/2026
-    \-
-Reunião abordou os desafios de produção, processamento e abastecimento do setor; Mapa apresentou iniciativas de fomento, pesquisa e planejamento da safra
-
-
-![Ministro André de Paula recebe AIPC e reafirma compromisso com o diálogo técnico para o fortalecimento da cadeia do cacau](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-recebe-aipc-e-reafirma-compromisso-com-o-dialogo-tecnico-para-o-fortalecimento-da-cadeia-do-cacau/aipc.jpeg/@@images/image/mini)
-
-- AVISO DE PAUTA
-
-
-
-## [Ministro André de Paula integra missão presidencial às Filipinas para fortalecer relações comerciais e cooperação agropecuária](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-integra-missao-presidencial-as-filipinas-para-fortalecer-relacoes-comerciais-e-cooperacao-agropecuaria)
-
-
-
-![Ministro André de Paula integra missão presidencial às Filipinas para fortalecer relações comerciais e cooperação agropecuária](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-integra-missao-presidencial-as-filipinas-para-fortalecer-relacoes-comerciais-e-cooperacao-agropecuaria/avisodepauta_interno.png/@@images/image/mini)
-
-
-10/11/2026
-    \-
-Agenda inclui Fórum Empresarial Brasil-Filipinas, com sessão ministerial, participação na Cúpula da ASEAN e reuniões com autoridades do setor agropecuário
-
-
-![Ministro André de Paula integra missão presidencial às Filipinas para fortalecer relações comerciais e cooperação agropecuária](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-integra-missao-presidencial-as-filipinas-para-fortalecer-relacoes-comerciais-e-cooperacao-agropecuaria/avisodepauta_interno.png/@@images/image/mini)
-
 
 - «
 Anterior
@@ -809,7 +833,7 @@ Anterior
 - [7](https://www.gov.br/agricultura/pt-br/assuntos/noticias?b_start:int=180)
 - ...
 
-- [312](https://www.gov.br/agricultura/pt-br/assuntos/noticias?b_start:int=9330)
+- [313](https://www.gov.br/agricultura/pt-br/assuntos/noticias?b_start:int=9360)
 - [Próximo\\
 »](https://www.gov.br/agricultura/pt-br/assuntos/noticias?b_start:int=30)
 

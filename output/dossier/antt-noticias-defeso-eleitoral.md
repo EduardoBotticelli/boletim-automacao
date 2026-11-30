@@ -2,7 +2,7 @@ Info
 
 # Últimas Notícias
 
-Publicado em02/07/2026 14h39Atualizado em25/11/2026 15h58
+Publicado em02/07/2026 14h39Atualizado em27/11/2026 11h15
 
 [Filtrar](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt#)
 
@@ -230,6 +230,186 @@ TodasAgricultura e PecuáriaAssistência SocialCiência e TecnologiaComunicaçõ
 
 LimparAplicar
 
+- INFRAESTRUTURA
+
+
+
+## [Ponte Anita Garibaldi tem previsão de retomada do tráfego em duas faixas por sentido até 15 de dezembro](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/ponte-anita-garibaldi-tem-previsao-de-retomada-do-trafego-em-duas-faixas-por-sentido-ate-15-de-dezembro)
+
+
+
+![Ponte Anita Garibaldi tem previsão de retomada do tráfego em duas faixas por sentido até 15 de dezembro](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/ponte-anita-garibaldi-tem-previsao-de-retomada-do-trafego-em-duas-faixas-por-sentido-ate-15-de-dezembro/whatsapp-image-2026-11-27-at-10-52-50.jpeg/@@images/image/mini)
+
+
+27/11/2026
+    \-
+Sob acompanhamento da ANTT, concessionária avança nas intervenções na estrutura da ponte, na BR-101/SC, para restabelecer a capacidade de tráfego e garantir a segurança dos usuários
+
+
+![Ponte Anita Garibaldi tem previsão de retomada do tráfego em duas faixas por sentido até 15 de dezembro](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/ponte-anita-garibaldi-tem-previsao-de-retomada-do-trafego-em-duas-faixas-por-sentido-ate-15-de-dezembro/whatsapp-image-2026-11-27-at-10-52-50.jpeg/@@images/image/mini)
+
+- CONCESSÕES QUE TRANSFORMAM
+
+
+
+## [Concessão da BR-364 leva novos investimentos, mais segurança e melhorias para quem vive e trabalha em Rondônia](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/concessao-da-br-364-leva-novos-investimentos-mais-seguranca-e-melhorias-para-quem-vive-e-trabalha-em-rondonia)
+
+
+
+![Concessão da BR-364 leva novos investimentos, mais segurança e melhorias para quem vive e trabalha em Rondônia](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/concessao-da-br-364-leva-novos-investimentos-mais-seguranca-e-melhorias-para-quem-vive-e-trabalha-em-rondonia/whatsapp-image-2026-11-27-at-10-2.jpg/@@images/image/mini)
+
+
+27/11/2026
+    \-
+Com R$ 258 milhões em investimentos em infraestrutura, serviços aos motoristas, regularização fundiária e meio ambiente, a concessão regulada pela ANTT transforma um dos principais corredores logísticos da Região Norte.
+
+
+![Concessão da BR-364 leva novos investimentos, mais segurança e melhorias para quem vive e trabalha em Rondônia](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/concessao-da-br-364-leva-novos-investimentos-mais-seguranca-e-melhorias-para-quem-vive-e-trabalha-em-rondonia/whatsapp-image-2026-11-27-at-10-2.jpg/@@images/image/mini)
+
+- INFRAESTRUTURA RODOVIÁRIA
+
+
+
+## [Sob fiscalização da ANTT, rodovias em Goiás recebem 43 ações de melhoria para as viagens de fim de ano](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/sob-fiscalizacao-da-antt-rodovias-em-goias-recebem-43-acoes-de-melhoria-para-as-viagens-de-fim-de-ano)
+
+
+
+![Sob fiscalização da ANTT, rodovias em Goiás recebem 43 ações de melhoria para as viagens de fim de ano](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/sob-fiscalizacao-da-antt-rodovias-em-goias-recebem-43-acoes-de-melhoria-para-as-viagens-de-fim-de-ano/whatsapp-image-2026-11-27-at-10-1.jpg/@@images/image/mini)
+
+
+27/11/2026
+    \-
+Programação da concessionária Rota Verde Goiás inclui recuperação do asfalto, reforço da sinalização e serviços de conservação nas BRs 060 e 452, com foco na segurança e no conforto dos motoristas
+
+
+![Sob fiscalização da ANTT, rodovias em Goiás recebem 43 ações de melhoria para as viagens de fim de ano](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/sob-fiscalizacao-da-antt-rodovias-em-goias-recebem-43-acoes-de-melhoria-para-as-viagens-de-fim-de-ano/whatsapp-image-2026-11-27-at-10-1.jpg/@@images/image/mini)
+
+- TRANSPORTE DE PASSAGEIROS
+
+
+
+## [ANTT mais que dobra número de mercados autorizados na Janela Extraordinária e chega a 2.162 em todo o país](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-mais-que-dobra-numero-de-mercados-autorizados-na-janela-extraordinaria-e-chega-a-2-162-em-todo-o-pais)
+
+
+
+![ANTT mais que dobra número de mercados autorizados na Janela Extraordinária e chega a 2.162 em todo o país](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-mais-que-dobra-numero-de-mercados-autorizados-na-janela-extraordinaria-e-chega-a-2-162-em-todo-o-pais/whatsapp-image-2026-11-27-at-10-37-41.jpeg/@@images/image/mini)
+
+
+27/11/2026
+    \-
+Com a publicação de 20 novas decisões, Agência amplia para 29 o número de transportadoras contempladas e mantém aberta, até 30 de novembro, a etapa de apresentação de lances do processo seletivo
+
+
+![ANTT mais que dobra número de mercados autorizados na Janela Extraordinária e chega a 2.162 em todo o país](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-mais-que-dobra-numero-de-mercados-autorizados-na-janela-extraordinaria-e-chega-a-2-162-em-todo-o-pais/whatsapp-image-2026-11-27-at-10-37-41.jpeg/@@images/image/mini)
+
+- INOVAÇÃO
+
+
+
+## [Pesagem em movimento reduz excesso de peso em caminhões e reforça a segurança nas rodovias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/pesagem-em-movimento-reduz-excesso-de-peso-em-caminhoes-e-reforca-a-seguranca-nas-rodovias)
+
+
+
+![Pesagem em movimento reduz excesso de peso em caminhões e reforça a segurança nas rodovias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/pesagem-em-movimento-reduz-excesso-de-peso-em-caminhoes-e-reforca-a-seguranca-nas-rodovias/portico-rodoviario-e-camiao-em-destaque.png/@@images/image/mini)
+
+
+26/11/2026
+    \-
+Com redução de 50% nos casos de sobrecarga durante os testes, tecnologia foi destaque no encerramento do seminário internacional promovido pela ANTT, com visita técnica à BR-414, em Goiás
+
+
+![Pesagem em movimento reduz excesso de peso em caminhões e reforça a segurança nas rodovias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/pesagem-em-movimento-reduz-excesso-de-peso-em-caminhoes-e-reforca-a-seguranca-nas-rodovias/portico-rodoviario-e-camiao-em-destaque.png/@@images/image/mini)
+
+- FISCALIZAÇÃO E SEGURANÇA VIÁRIA
+
+
+
+## [ANTT registra 34 infrações durante operação de fiscalização do transporte de produtos perigosos em Belo Horizonte](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-registra-34-infracoes-durante-operacao-de-fiscalizacao-do-transporte-de-produtos-perigosos-em-belo-horizonte)
+
+
+
+![ANTT registra 34 infrações durante operação de fiscalização do transporte de produtos perigosos em Belo Horizonte](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-registra-34-infracoes-durante-operacao-de-fiscalizacao-do-transporte-de-produtos-perigosos-em-belo-horizonte/fiscalizacao_antt_alta_resolucao-1-1.jpg/@@images/image/mini)
+
+
+26/11/2026
+    \-
+Operação conjunta no Anel Rodoviário fiscalizou 16 veículos; caminhão que transportava gás de cozinha foi retido por irregularidades que comprometiam a segurança do transporte
+
+
+![ANTT registra 34 infrações durante operação de fiscalização do transporte de produtos perigosos em Belo Horizonte](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-registra-34-infracoes-durante-operacao-de-fiscalizacao-do-transporte-de-produtos-perigosos-em-belo-horizonte/fiscalizacao_antt_alta_resolucao-1-1.jpg/@@images/image/mini)
+
+- SEGURANÇA VIÁRIA
+
+
+
+## [Chuvas na estrada: serviços de drenagem e recuperação do asfalto ajudam a prevenir buracos e aquaplanagem](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/chuvas-na-estrada-servicos-de-drenagem-e-recuperacao-do-asfalto-ajudam-a-prevenir-buracos-e-aquaplanagem)
+
+
+
+![Chuvas na estrada: serviços de drenagem e recuperação do asfalto ajudam a prevenir buracos e aquaplanagem](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/chuvas-na-estrada-servicos-de-drenagem-e-recuperacao-do-asfalto-ajudam-a-prevenir-buracos-e-aquaplanagem/obras_de_asfaltagem_sob_c-c3-a9u_nublado.png/@@images/image/mini)
+
+
+26/11/2026
+    \-
+Sob fiscalização da ANTT, concessionária Way-153 intensifica a manutenção das BRs-153 e 262 para melhorar o escoamento da água, preservar o pavimento e oferecer mais segurança aos motoristas
+
+
+![Chuvas na estrada: serviços de drenagem e recuperação do asfalto ajudam a prevenir buracos e aquaplanagem](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/chuvas-na-estrada-servicos-de-drenagem-e-recuperacao-do-asfalto-ajudam-a-prevenir-buracos-e-aquaplanagem/obras_de_asfaltagem_sob_c-c3-a9u_nublado.png/@@images/image/mini)
+
+- INVESTIMENTOS E CONCESSÕES
+
+
+
+## [ANTT prevê R$ 100 bilhões em investimentos em rodovias e ferrovias nos próximos quatro anos](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-preve-r-100-bilhoes-em-investimentos-em-rodovias-e-ferrovias-nos-proximos-quatro-anos)
+
+
+
+![ANTT prevê R$ 100 bilhões em investimentos em rodovias e ferrovias nos próximos quatro anos](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-preve-r-100-bilhoes-em-investimentos-em-rodovias-e-ferrovias-nos-proximos-quatro-anos/foto-dg-cnn.jpg/@@images/image/mini)
+
+
+26/11/2026
+    \-
+Obras nas serras das Araras e de Petrópolis, na BR-381 e nas rodovias do Paraná, além da expansão da malha ferroviária, estão entre os destaques apresentados pelo Diretor-Geral da Agência durante o CNN Talks Brasil 2030
+
+
+![ANTT prevê R$ 100 bilhões em investimentos em rodovias e ferrovias nos próximos quatro anos](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-preve-r-100-bilhoes-em-investimentos-em-rodovias-e-ferrovias-nos-proximos-quatro-anos/foto-dg-cnn.jpg/@@images/image/mini)
+
+- TECNOLOGIA E FISCALIZAÇÃO
+
+
+
+## [Excesso de 10% no peso dos caminhões pode aumentar em 40% os danos às rodovias; ANTT aposta em fiscalização inteligente](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/excesso-de-10-no-peso-dos-caminhoes-pode-aumentar-em-40-os-danos-as-rodovias-antt-aposta-em-fiscalizacao-inteligente)
+
+
+
+![Excesso de 10% no peso dos caminhões pode aumentar em 40% os danos às rodovias; ANTT aposta em fiscalização inteligente](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/excesso-de-10-no-peso-dos-caminhoes-pode-aumentar-em-40-os-danos-as-rodovias-antt-aposta-em-fiscalizacao-inteligente/sede-antt-2.jpg/@@images/image/mini)
+
+
+26/11/2026
+    \-
+Com previsão de instalação de mais de 50 novas balanças inteligentes nos próximos anos, Agência amplia o uso de tecnologia que permite fiscalizar veículos de carga sem interromper as viagens
+
+
+![Excesso de 10% no peso dos caminhões pode aumentar em 40% os danos às rodovias; ANTT aposta em fiscalização inteligente](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/excesso-de-10-no-peso-dos-caminhoes-pode-aumentar-em-40-os-danos-as-rodovias-antt-aposta-em-fiscalizacao-inteligente/sede-antt-2.jpg/@@images/image/mini)
+
+- SEGURANÇA VIÁRIA
+
+
+
+## [Da assistência médica ao combate às chamas: estrutura operacional reforça a segurança na BR-251](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/da-assistencia-medica-ao-combate-as-chamas-estrutura-operacional-reforca-a-seguranca-na-br-251)
+
+
+
+![Da assistência médica ao combate às chamas: estrutura operacional reforça a segurança na BR-251](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/da-assistencia-medica-ao-combate-as-chamas-estrutura-operacional-reforca-a-seguranca-na-br-251/inc-c3-aandio_na_autoestrada_e_opera-c3-a7-c3-a3o_de_socorro.png/@@images/image/mini)
+
+
+26/11/2026
+    \-
+Caminhão-pipa, equipes de atendimento pré-hospitalar e suporte médico foram mobilizados pela Ecovias das Gerais em uma operação integrada com o Corpo de Bombeiros. Oito ocupantes de um ônibus que pegou fogo saíram ilesos
+
+
+![Da assistência médica ao combate às chamas: estrutura operacional reforça a segurança na BR-251](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/da-assistencia-medica-ao-combate-as-chamas-estrutura-operacional-reforca-a-seguranca-na-br-251/inc-c3-aandio_na_autoestrada_e_opera-c3-a7-c3-a3o_de_socorro.png/@@images/image/mini)
+
 - INOVAÇÃO E TECNOLOGIA
 
 
@@ -237,10 +417,16 @@ LimparAplicar
 ## [Em Goiás, ANTT realiza visita técnica em rodovia com tecnologia que revoluciona a fiscalização de pesagem de caminhões](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/em-goias-antt-realiza-visita-tecnica-em-rodovia-com-tecnologia-que-revoluciona-a-fiscalizacao-de-pesagem-de-caminhoes)
 
 
+
+![Em Goiás, ANTT realiza visita técnica em rodovia com tecnologia que revoluciona a fiscalização de pesagem de caminhões](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/em-goias-antt-realiza-visita-tecnica-em-rodovia-com-tecnologia-que-revoluciona-a-fiscalizacao-de-pesagem-de-caminhoes/889dec84-37ca-4048-b8df-00477ebd9e49.jpeg/@@images/image/mini)
+
+
 25/11/2026
     \-
 Com previsão de instalação de 50 novas balanças inteligentes nos próximos anos, sistema permite identificar o excesso de carga sem interromper as viagens, ampliando a segurança viária e a eficiência logística.
 
+
+![Em Goiás, ANTT realiza visita técnica em rodovia com tecnologia que revoluciona a fiscalização de pesagem de caminhões](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/em-goias-antt-realiza-visita-tecnica-em-rodovia-com-tecnologia-que-revoluciona-a-fiscalizacao-de-pesagem-de-caminhoes/889dec84-37ca-4048-b8df-00477ebd9e49.jpeg/@@images/image/mini)
 
 - INFRAESTRUTURA RODOVIÁRIA
 
@@ -584,186 +770,6 @@ Workshop realizado em Brasília reuniu especialistas, concessionárias e agênci
 
 ![ANTT reúne setor para debater papel dos verificadores independentes e novas tecnologias nas concessões rodoviárias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-reune-setor-para-debater-papel-dos-verificadores-independentes-e-novas-tecnologias-nas-concessoes-rodoviarias/whatsapp_image_2026-11-19_at_11-1.jpg/@@images/image/mini)
 
-- SEGURANÇA VIÁRIA
-
-
-
-## [Feriado à vista: saiba como se preparar para viajar pelas rodovias concedidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/feriado-a-vista-saiba-como-se-preparar-para-viajar-pelas-rodovias-concedidas)
-
-
-
-![Feriado à vista: saiba como se preparar para viajar pelas rodovias concedidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/feriado-a-vista-saiba-como-se-preparar-para-viajar-pelas-rodovias-concedidas/image_-36-1.jpg/@@images/image/mini)
-
-
-19/11/2026
-    \-
-Mapa Interativo da ANTT reúne informações sobre pedágios, obras, bases de atendimento e serviços disponíveis nas rodovias federais concedidas
-
-
-![Feriado à vista: saiba como se preparar para viajar pelas rodovias concedidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/feriado-a-vista-saiba-como-se-preparar-para-viajar-pelas-rodovias-concedidas/image_-36-1.jpg/@@images/image/mini)
-
-- TRANSPORTE FERROVIÁRIO
-
-
-
-## [ANTT projeta nova fase de concessões e expansão da malha ferroviária brasileira](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-projeta-nova-fase-de-concessoes-e-expansao-da-malha-ferroviaria-brasileira)
-
-
-
-![ANTT projeta nova fase de concessões e expansão da malha ferroviária brasileira](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-projeta-nova-fase-de-concessoes-e-expansao-da-malha-ferroviaria-brasileira/entrevista-antf.jpg/@@images/image/mini)
-
-
-18/11/2026
-    \-
-Durante o Brasil nos Trilhos 2026, Diretor-Geral destacou avanços na regulação, novos investimentos e projetos estratégicos para ampliar a infraestrutura e a integração logística do país
-
-
-![ANTT projeta nova fase de concessões e expansão da malha ferroviária brasileira](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-projeta-nova-fase-de-concessoes-e-expansao-da-malha-ferroviaria-brasileira/entrevista-antf.jpg/@@images/image/mini)
-
-- TRANSPORTE FERROVIÁRIO
-
-
-
-## [Ferrovias somam R$ 12 bilhões em obras concluídas e têm previsão de mais R$ 30 bilhões em investimentos até 2032](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/ferrovias-somam-r-12-bilhoes-em-obras-concluidas-e-tem-previsao-de-mais-r-30-bilhoes-em-investimentos-ate-2032)
-
-
-
-![Ferrovias somam R$ 12 bilhões em obras concluídas e têm previsão de mais R$ 30 bilhões em investimentos até 2032](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/ferrovias-somam-r-12-bilhoes-em-obras-concluidas-e-tem-previsao-de-mais-r-30-bilhoes-em-investimentos-ate-2032/2.jpg/@@images/image/mini)
-
-
-18/11/2026
-    \-
-Durante o evento “Brasil nos Trilhos 2026”, o Diretor-Geral da ANTT destacou avanços na infraestrutura, segurança jurídica e modernização regulatória para impulsionar o transporte ferroviário brasileiro
-
-
-![Ferrovias somam R$ 12 bilhões em obras concluídas e têm previsão de mais R$ 30 bilhões em investimentos até 2032](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/ferrovias-somam-r-12-bilhoes-em-obras-concluidas-e-tem-previsao-de-mais-r-30-bilhoes-em-investimentos-ate-2032/2.jpg/@@images/image/mini)
-
-- TRANSPORTE DE PASSAGEIROS
-
-
-
-## [Janela Extraordinária avança com novas autorizações para 1.044 mercados em todo o país](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/janela-extraordinaria-avanca-com-novas-autorizacoes-para-1-044-mercados-em-todo-o-pais)
-
-
-
-![Janela Extraordinária avança com novas autorizações para 1.044 mercados em todo o país](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/janela-extraordinaria-avanca-com-novas-autorizacoes-para-1-044-mercados-em-todo-o-pais/ruy_0081-1.jpg/@@images/image/mini)
-
-
-18/11/2026
-    \-
-ANTT publica decisões que contemplam 22 transportadoras, incluindo 11 novas entrantes, e dá continuidade às análises e ao processo seletivo, com critérios regulamentares aplicados de forma isonômica.
-
-
-![Janela Extraordinária avança com novas autorizações para 1.044 mercados em todo o país](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/janela-extraordinaria-avanca-com-novas-autorizacoes-para-1-044-mercados-em-todo-o-pais/ruy_0081-1.jpg/@@images/image/mini)
-
-- GOVERNANÇA
-
-
-
-## [ANTT reúne corregedorias para fortalecer integridade e segurança nas decisões públicas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-reune-corregedorias-para-fortalecer-integridade-e-seguranca-nas-decisoes-publicas)
-
-
-
-![ANTT reúne corregedorias para fortalecer integridade e segurança nas decisões públicas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-reune-corregedorias-para-fortalecer-integridade-e-seguranca-nas-decisoes-publicas/whatsapp-image-2026-11-17-at-17.jpg/@@images/image/mini)
-
-
-17/11/2026
-    \-
-Seminário debateu os limites da responsabilização funcional, a autonomia técnica dos servidores e a integração entre corregedorias do setor de transportes e infraestrutura
-
-
-![ANTT reúne corregedorias para fortalecer integridade e segurança nas decisões públicas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-reune-corregedorias-para-fortalecer-integridade-e-seguranca-nas-decisoes-publicas/whatsapp-image-2026-11-17-at-17.jpg/@@images/image/mini)
-
-- FISCALIZAÇÃO
-
-
-
-## [ANTT participa de operação contra transporte clandestino de passageiros em Goiânia](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-participa-de-operacao-contra-transporte-clandestino-de-passageiros-em-goiania)
-
-
-
-![ANTT participa de operação contra transporte clandestino de passageiros em Goiânia](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-participa-de-operacao-contra-transporte-clandestino-de-passageiros-em-goiania/whatsapp-image-2026-11-17-at-19.jpg/@@images/image/mini)
-
-
-17/11/2026
-    \-
-Fiscalização integrada resultou na apreensão de três ônibus e na condução de seis pessoas à delegacia; Agência utiliza inteligência, ações em campo e instrumentos regulatórios para combater o serviço irregular e proteger os passageiros
-
-
-![ANTT participa de operação contra transporte clandestino de passageiros em Goiânia](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-participa-de-operacao-contra-transporte-clandestino-de-passageiros-em-goiania/whatsapp-image-2026-11-17-at-19.jpg/@@images/image/mini)
-
-- TRANSPORTE RODOVIÁRIO DE CARGAS
-
-
-
-## [ANTT prepara nova revisão dos pisos mínimos do frete com foco nas diferentes realidades do transporte de cargas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-prepara-nova-revisao-dos-pisos-minimos-do-frete-com-foco-nas-diferentes-realidades-do-transporte-de-cargas)
-
-
-
-![ANTT prepara nova revisão dos pisos mínimos do frete com foco nas diferentes realidades do transporte de cargas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-prepara-nova-revisao-dos-pisos-minimos-do-frete-com-foco-nas-diferentes-realidades-do-transporte-de-cargas/evento-cni-piso.jpg/@@images/image/mini)
-
-
-17/11/2026
-    \-
-Durante evento na CNI, Diretor-Geral Guilherme Theo Sampaio anunciou avanço da revisão regulatória, que terá nova audiência pública e poderá aprimorar regras sobre frete de retorno, tipos de carga e particularidades regionais
-
-
-![ANTT prepara nova revisão dos pisos mínimos do frete com foco nas diferentes realidades do transporte de cargas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-prepara-nova-revisao-dos-pisos-minimos-do-frete-com-foco-nas-diferentes-realidades-do-transporte-de-cargas/evento-cni-piso.jpg/@@images/image/mini)
-
-- INFRAESTRUTURA RODOVIÁRIA
-
-
-
-## [BR-153/SP ganha mais seis quilômetros de pista duplicada com obras fiscalizadas pela ANTT](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/br-153-sp-ganha-mais-seis-quilometros-de-pista-duplicada-com-obras-fiscalizadas-pela-antt)
-
-
-
-![BR-153/SP ganha mais seis quilômetros de pista duplicada com obras fiscalizadas pela ANTT](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/br-153-sp-ganha-mais-seis-quilometros-de-pista-duplicada-com-obras-fiscalizadas-pela-antt/whatsapp_image_2026-11-17_at_11.jpg/@@images/image/mini)
-
-
-17/11/2026
-    \-
-Nova etapa da duplicação entre Icém e São José do Rio Preto integra projeto de R$ 550 milhões para ampliar a segurança e melhorar as condições de tráfego na região
-
-
-![BR-153/SP ganha mais seis quilômetros de pista duplicada com obras fiscalizadas pela ANTT](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/br-153-sp-ganha-mais-seis-quilometros-de-pista-duplicada-com-obras-fiscalizadas-pela-antt/whatsapp_image_2026-11-17_at_11.jpg/@@images/image/mini)
-
-- INTERNACIONAL
-
-
-
-## [ANTT recebe representantes do Instituto Ferro-Portuário de Moçambique para compartilhar experiências em regulação ferroviária](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-recebe-representantes-do-instituto-ferro-portuario-de-mocambique-para-compartilhar-experiencias-em-regulacao-ferroviaria)
-
-
-
-![ANTT recebe representantes do Instituto Ferro-Portuário de Moçambique para compartilhar experiências em regulação ferroviária](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-recebe-representantes-do-instituto-ferro-portuario-de-mocambique-para-compartilhar-experiencias-em-regulacao-ferroviaria/ruy_3261-1.jpg/@@images/image/mini)
-
-
-16/11/2026
-    \-
-Encontro promoveu a troca de conhecimentos técnicos sobre fiscalização, investimentos, segurança e gestão de contratos de concessão ferroviária
-
-
-![ANTT recebe representantes do Instituto Ferro-Portuário de Moçambique para compartilhar experiências em regulação ferroviária](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-recebe-representantes-do-instituto-ferro-portuario-de-mocambique-para-compartilhar-experiencias-em-regulacao-ferroviaria/ruy_3261-1.jpg/@@images/image/mini)
-
-- CONCESSÕES RODOVIÁRIAS
-
-
-
-## [ANTT destaca segurança jurídica e soluções consensuais para fortalecer concessões rodoviárias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-destaca-seguranca-juridica-e-solucoes-consensuais-para-fortalecer-concessoes-rodoviarias)
-
-
-
-![ANTT destaca segurança jurídica e soluções consensuais para fortalecer concessões rodoviárias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-destaca-seguranca-juridica-e-solucoes-consensuais-para-fortalecer-concessoes-rodoviarias/imagem1.jpg/@@images/image/mini)
-
-
-16/11/2026
-    \-
-Durante o 2º Seminário A Jurídica ABCR 2026, diretor-geral Guilherme Theo Sampaio defendeu a previsibilidade regulatória, a gestão de riscos e a modernização dos contratos como caminhos para ampliar investimentos e melhorar os serviços aos usuários
-
-
-![ANTT destaca segurança jurídica e soluções consensuais para fortalecer concessões rodoviárias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-destaca-seguranca-juridica-e-solucoes-consensuais-para-fortalecer-concessoes-rodoviarias/imagem1.jpg/@@images/image/mini)
-
 
 - «
 Anterior
@@ -777,7 +783,7 @@ Anterior
 - [7](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt?b_start:int=180)
 - ...
 
-- [12](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt?b_start:int=330)
+- [13](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt?b_start:int=360)
 - [Próximo\\
 »](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt?b_start:int=30)
 

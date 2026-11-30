@@ -1,6 +1,6 @@
 # Últimas Notícias
 
-Publicado em 15/05/2026 18:05Modificado em 24/11/2026 16:28
+Publicado em 15/05/2026 18:05Modificado em 27/11/2026 14:27
 
 Compartilhe:
 
@@ -16,7 +16,21 @@ Categoria
 
 Categoria
 
-## Resultados da pesquisa: 209
+## Resultados da pesquisa: 210
+
+- ### [Saiba quais empresas foram multadas pelo Coaf no último julgamento](https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/saiba-quais-empresas-foram-multadas-pelo-coaf-por-descumprimento-de-regras-de-prevencao-a-lavagem-de-dinheiro)
+
+
+
+[![Pessoas assistem a uma aula em um audi´torio.](https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/saiba-quais-empresas-foram-multadas-pelo-coaf-por-descumprimento-de-regras-de-prevencao-a-lavagem-de-dinheiro/@@images/image-200-dc867a5a19d9caa6e39a2302283febab.jpeg)](https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/saiba-quais-empresas-foram-multadas-pelo-coaf-por-descumprimento-de-regras-de-prevencao-a-lavagem-de-dinheiro)
+
+27/11/2026 14:27 \- Decisões, publicadas no Diário Oficial desta sexta-feira (27), sancionaram empresas e executivos por falhas no combate à lavagem de dinheiro.
+
+Categoria: Finanças, Impostos e Gestão Pública
+
+
+
+Tags: [Distrito Federal](https://www.gov.br/coaf/search?origem=keyword&SearchableText=Distrito%20Federal)
 
 - ### [Coaf realiza 15ª Reunião com Reguladores dos Setores Não financeiros](https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-realiza-15a-reuniao-com-reguladores-dos-setores-nao-financeiros)
 
@@ -447,20 +461,6 @@ Categoria: Justiça e Segurança
 
 
 Tags: [Conselho de Controle de Atividades Financeiras (Coaf);Agência Nacional de Mineração (ANM); Banco Central do Brasil (BCB) ; Instituto Igarapé; Comunidade Andina;](https://www.gov.br/coaf/search?origem=keyword&SearchableText=Conselho%20de%20Controle%20de%20Atividades%20Financeiras%20(Coaf);Ag%C3%AAncia%20Nacional%20de%20Minera%C3%A7%C3%A3o%20(ANM);%20Banco%20Central%20do%20Brasil%20(BCB)%20;%20Instituto%20Igarap%C3%A9;%20Comunidade%20Andina;)
-
-- ### [Coaf recebe representantes do Parlamento Europeu para reunião sobre cooperação internacional em crimes financeiros](https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-recebe-representantes-do-parlamento-europeu-para-reuniao-sobre-cooperacao-internacional-em-crimes-financeiros)
-
-
-
-[![Encontro entre o presidente do Coaf, Ricardo Saadi (3º à Esq.), e demais representantes do Conselho, com integrantes da delegação europeia, totalizando um grupo de 19 participantes.](https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-recebe-representantes-do-parlamento-europeu-para-reuniao-sobre-cooperacao-internacional-em-crimes-financeiros/@@images/image-200-b7c7a3314a7ff9501f6bdfe27c90e842.jpeg)](https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-recebe-representantes-do-parlamento-europeu-para-reuniao-sobre-cooperacao-internacional-em-crimes-financeiros)
-
-27/05/2026 16:47 \- Encontro abordou transparência de beneficiários finais, intercâmbio de informações, criptoativos, Pix e mecanismos de cooperação entre o Brasil e a União Europeia no enfrentamento à lavagem de dinheiro
-
-Categoria: Comunicações e Transparência Pública
-
-
-
-Tags: [Conselho de Controle de Atividades Financeiras (Coaf); Subcomissão dos Assuntos Fiscais do Parlamento Europeu; cooperação internacional; União Europeia no Brasil; Parlamento Europeu; Pix; VASPs;](https://www.gov.br/coaf/search?origem=keyword&SearchableText=Conselho%20de%20Controle%20de%20Atividades%20Financeiras%20(Coaf);%20Subcomiss%C3%A3o%20dos%20Assuntos%20Fiscais%20do%20Parlamento%20Europeu;%20coopera%C3%A7%C3%A3o%20internacional;%20Uni%C3%A3o%20Europeia%20no%20Brasil;%20Parlamento%20Europeu;%20Pix;%20VASPs;)
 
 
 ## Conteúdo Relacionado

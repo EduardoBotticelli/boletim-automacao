@@ -1,7 +1,0 @@
-- EDITAIS DA SUPERINTENDÊNCIA, DE 24 de novembro de 2026
-  Órgão: Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Superintendência-Geral
-  Tipo: Edital | Página 73 | aberto
-  Radares: regulatorio-oleo-gas (órgão Conselho Administrativo de Defesa Econômica)
-  URL: https://www.in.gov.br/web/dou/-/editais-da-superintendencia-de-24-de-novembro-de-2026-746293128
-  Resumo: EDITAL Nº 897, DE 24 DE NOVEMBRO DE 2026. Nos termos do art. 53, § 2º, da Lei nº 12.529/2011, dá-se publicidade ao Ato de Concentração nº 08700.011391/2026-50. Partes: CBR 245 Empreendimentos Imobiliários Ltda. e Sendas Imob. S.A. Advogados: Eduardo Caminati, Marcio Bueno, André Ferraz e Fernanda Romero. [...]
-  Trecho: EDITAL Nº 898, DE 24 DE NOVEMBRO DE 2026. Nos termos do art. 53, § 2º, da Lei nº 12.529/2011, dá-se publicidade ao Ato de Concentração nº 08700.011398/2026-71. Partes: Companhia de Saneamento Básico do Estado de São Paulo, Lattend Participações Ltda., Attend Ambiental S.A., Galápagos Ambiental e Participações S.A., Wilson Quintella Filho e Gisele Mara de Moraes. Advogados: Luís Nagalli, Rodrigo França Vianna e Regina dos Santos Martins Vieira. Natureza da operação: aquisição de controle. Setor econômico envolvido: gestão de redes de esgoto - tratamento de efluentes industriais (CNAE 3701-1/00). EDITAL Nº 899, DE 24 DE NOVEMBRO DE 2026. Nos termos do art. 53, § 2º, da Lei nº 12.529/2011, dá-se publicidade ao Ato de Concentração nº 08700.011403/2026-46. Partes: Atlântica Hospitais e Participações S.A. e Fleury S.A. [...]

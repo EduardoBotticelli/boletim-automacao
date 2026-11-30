@@ -1,78 +1,46 @@
-id="content">
+## busca-ccee
 
-CCEEBusca
+## CCEEBusca
 
 RESULTADO DA BUSCA - Veja abaixo a lista de itens encontrados com o termo
 
-Busca Avançada
+### Busca Avançada
 
-Notícias
+## Notícias
 
-Comercialização (3)
+Comercialização (0)
 
-Consumo (3)
+Consumo (0)
 
-Distribuição (3)
+Distribuição (0)
 
-Geração (3)
+Geração (0)
 
-Mercado (3)
+Mercado (0)
 
-4 Documentos listados
+0 Documentos listados
 
 Ordenados por
 
-Mais recentes
-
-Mais relevantes
+- Mais recentes
+- Mais relevantes
 
 Resultados por página
 
-10
+- 10
+- 50
+- 100
 
-50
+Nenhum resultado foi encontrado, por favor verifique o termo digitado e refaça a busca
 
-100
 
-NOTICIAS
-
-[CCEE disponibiliza guia para orientar o processo de portabilidade de representação varejista](https://www.ccee.org.br/-/ccee-disponibiliza-guia-para-orientar-o-processo-de-portabilidade-de-representacao-varejista)
-
-Material reúne orientações sobre as etapas, os prazos e as responsabilidades envolvidos na troca de agente varejista
-
-Publicado em: 25/11/2026
-
-NOTICIAS
-
-[Ainda dá tempo: Webinar sobre novo modelo liquidação e garantias financeiras acontece nesta sexta-feira (27). Inscreva-se](https://www.ccee.org.br/-/ainda-da-tempo-webinar-sobre-novo-modelo-liquidacao-e-garantias-financeiras-acontece-nesta-sexta-feira-27-.-inscreva-se)
-
-Encontro online apresentará estudos da CCEE para modernização dos processos e abrirá espaço para diálogo com os agentes do mercado
-
-Publicado em: 25/11/2026
-
-NOTICIAS
-
-[CCEE amplia prazo para inscrições no Ciclo Piloto 2026 do Hub de Inovação](https://www.ccee.org.br/-/ccee-amplia-prazo-para-inscricoes-no-ciclo-piloto-2026-do-hub-de-inovacao)
-
-Startups e empresas de tecnologia têm até 27 de novembro para apresentar projetos voltados à abertura do mercado livre de energia
-
-Publicado em: 24/11/2026
-
-NOTICIAS
-
-[CCEE acelera transformação tecnológica e avança na experiência dos agentes](https://www.ccee.org.br/-/ccee-acelera-transformacao-tecnologica-e-avanca-na-experiencia-dos-agentes)
-
-Terceiro trimestre registra avanços em inteligência artificial, novas ferramentas operacionais e 99,99% de disponibilidade dos sistemas
-
-Publicado em: 24/11/2026
-
-1 de 1
+1 de 1
 
 Loading...
 
-[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=24%2F11%2F2026&dtFim=25%2F11%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
+[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=27%2F11%2F2026&dtFim=30%2F11%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes#)
 
-Menu de Navegação
+## Menu de Navegação
 
 a ccee
 
@@ -97,6 +65,8 @@ documentos
 [Ajuda](https://www.ccee.org.br/ajuda/faq)
 
 Fechar
+
+![CCEE](https://www.ccee.org.br/documents/20121/80354/CCEE_azul_positivo_rgb.png/2edd0967-c209-f5fe-0182-693850f20086?t=1678805129998)
 
 Ao clicar em ‘Aceitar todos os Cookies’, você concorda com o armazenamento de cookies pela CCEE e por parceiros, com o objetivo de melhorar a experiência de navegação no site e a interação do usuário com o conteúdo, ajudando-nos a entender melhor a eficácia das informações oferecidas, de acordo com a [Política de Privacidade da CCEE.](https://www.ccee.org.br/ajuda/politica-de-privacidade) Caso queira desativar os cookies permanentemente, [siga as instruções](https://www.ccee.org.br/web/guest/ajuda/gestao-de-cookies) para o seu navegador.
 

@@ -4,6 +4,136 @@ Info
 
 Publicado em04/06/2013 12h44Atualizado em26/10/2026 08h43
 
+[![CGU-e-MDA-antecipam-conclusão-de-meta-de-melhoria-dos-serviços-do-Governo-do-Brasil-para-a-agricultura-familiar.jpg](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-e-mda-antecipam-conclusao-de-meta-de-melhoria-dos-servicos-do-governo-do-brasil-para-a-agricultura-familiar/cgu-e-mda-antecipam-conclusao-de-meta-de-melhoria-dos-servicos-do-governo-do-brasil-para-a-agricultura-familiar.jpg/@@images/0cbc74e5-b063-4eb0-bd0b-58aadda0e199.jpeg)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-e-mda-antecipam-conclusao-de-meta-de-melhoria-dos-servicos-do-governo-do-brasil-para-a-agricultura-familiar)
+
+GOVERNO ABERTO
+
+## [CGU e MDA antecipam conclusão de meta de melhoria dos serviços do Governo do Brasil para a agricultura familiar](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-e-mda-antecipam-conclusao-de-meta-de-melhoria-dos-servicos-do-governo-do-brasil-para-a-agricultura-familiar "collective.nitf.content")
+
+Compromisso firmado no 6º Plano de Ação Nacional para Governo Aberto foi concluído antecipadamente; trabalho contribuiu para o aprimoramento do Cadastro Nacional da Agricultura Familiar, que facilita o acesso a mais de 20 políticas públicas
+
+tags:
+[Governo Aberto](https://www.gov.br/cgu/@@search?SearchableText=Governo%20Aberto)[Plano de Ação Nacional](https://www.gov.br/cgu/@@search?SearchableText=Plano%20de%20A%C3%A7%C3%A3o%20Nacional)[OGP](https://www.gov.br/cgu/@@search?SearchableText=OGP)[MDA](https://www.gov.br/cgu/@@search?SearchableText=MDA)[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+27/11/2026
+
+10h29
+
+Notícia
+
+
+[![Ministro-destaca-legado-da-CGU-durante encerramento-do Encontro-de-Dirigentes.jpg](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/ministro-destaca-legado-da-cgu-duranteencerramento-doencontro-de-dirigentes/ministro-destaca-legado-da-cgu-duranteencerramento-doencontro-de-dirigentes.jpg/@@images/da669ccb-1acc-4c00-b2b8-79690588fbfb.jpeg)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/ministro-destaca-legado-da-cgu-duranteencerramento-doencontro-de-dirigentes)
+
+Encontro de Dirigentes
+
+## [Ministro destaca legado da CGU durante encerramento do Encontro de Dirigentes](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/ministro-destaca-legado-da-cgu-duranteencerramento-doencontro-de-dirigentes "collective.nitf.content")
+
+Vinicius Marques de Carvalho ressaltou resultados na auditoria, ampliação da presença da CGU nos municípios e atuação em casos de grande repercussão
+
+publicado
+
+27/11/2026
+
+09h39
+
+Notícia
+
+
+[![PL da Carreira de Auditoria Federal de Finanças e Controle é enviado ao Congresso Nacional](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/pl-da-carreira-de-auditoria-federal-de-financas-e-controle-e-enviado-ao-congresso-nacional/15fae652-a072-43b7-b805-8e91e0682dd5.png/@@images/1da94bf3-8bfc-4c01-b7b1-a9efd504289d.jpeg)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/pl-da-carreira-de-auditoria-federal-de-financas-e-controle-e-enviado-ao-congresso-nacional)
+
+PL da Carreira
+
+## [PL da Carreira de Auditoria Federal de Finanças e Controle é enviado ao Congresso Nacional](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/pl-da-carreira-de-auditoria-federal-de-financas-e-controle-e-enviado-ao-congresso-nacional "collective.nitf.content")
+
+Iniciativa busca cumprir o acordo 41/2024, reconhecendo em lei atribuições privativas e prerrogativas da carreira
+
+tags:
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)[PL](https://www.gov.br/cgu/@@search?SearchableText=PL)
+
+publicado
+
+27/11/2026
+
+07h49
+
+Notícia
+
+
+[![WhatsApp Image 2026-11-26 at 1.20.31 PM.jpeg](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-anuncia-novo-secretario-federal-de-controle-interno/whatsapp-image-2026-11-26-at-1-20-31-pm.jpeg/@@images/ec86307e-1644-4c82-a5d5-4744a06bda8e.jpeg)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-anuncia-novo-secretario-federal-de-controle-interno)
+
+NOVA GESTÃO
+
+## [CGU anuncia novo Secretário Federal de Controle Interno](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-anuncia-novo-secretario-federal-de-controle-interno "collective.nitf.content")
+
+publicado
+
+26/11/2026
+
+13h23
+
+Notícia
+
+
+[![Nota de Esclarecimento](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-reforca-compromisso-com-transparencia-e-regularidade-de-processos-de-auditoria/nota-de-esclarecimento/@@images/72d37403-1ab1-46c1-8b36-f54e0d47c336.png)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-reforca-compromisso-com-transparencia-e-regularidade-de-processos-de-auditoria)
+
+NOTA DE ESCLARECIMENTO
+
+## [CGU reforça compromisso com transparência e regularidade de processos de auditoria](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-reforca-compromisso-com-transparencia-e-regularidade-de-processos-de-auditoria "collective.nitf.content")
+
+tags:
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)[Nota de Esclarecimento](https://www.gov.br/cgu/@@search?SearchableText=Nota%20de%20Esclarecimento)
+
+publicado
+
+26/11/2026
+
+11h16
+
+Notícia
+
+
+[![Portal-da-Transparência.png](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/redelairealiza-debate-sobre-transparencia-das-emendas-parlamentares/portal-da-transparencia.png/@@images/87921d0a-05e4-4004-93a7-b35613ee3fbf.png)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/redelairealiza-debate-sobre-transparencia-das-emendas-parlamentares)
+
+PORTAL DA TRANSPARÊNCIA
+
+## [RedeLAI realiza debate sobre transparência das emendas parlamentares](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/redelairealiza-debate-sobre-transparencia-das-emendas-parlamentares "collective.nitf.content")
+
+Evento online e aberto ao público abordará as funcionalidades do Portal da Transparência do Governo Federal para o acompanhamento de emendas parlamentares por estados e municípios e experiências de membros da RedeLAI no tema
+
+tags:
+[RedeLAI](https://www.gov.br/cgu/@@search?SearchableText=RedeLAI)[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)[Transparência](https://www.gov.br/cgu/@@search?SearchableText=Transpar%C3%AAncia)
+
+publicado
+
+26/11/2026
+
+09h03
+
+Notícia
+
+
+[![CGU promove live sobre Taxonomia de Riscos à Integridade](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-promove-live-sobre-taxonomia-de-riscos-a-integridade/carrosel-de-noticias-do-portal-1.jpg/@@images/7dd146bb-d934-483c-8146-9086c8c48200.jpeg)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-promove-live-sobre-taxonomia-de-riscos-a-integridade)
+
+INTEGRIDADE PÚBLICA
+
+## [CGU promove live sobre Taxonomia de Riscos à Integridade](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-promove-live-sobre-taxonomia-de-riscos-a-integridade "collective.nitf.content")
+
+Transmissão vai apresentar instrumento que orienta a identificação, a classificação e a gestão de riscos nos órgãos públicos federais
+
+tags:
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)[Live](https://www.gov.br/cgu/@@search?SearchableText=Live)[Taxonomia de Riscos à Integridade](https://www.gov.br/cgu/@@search?SearchableText=Taxonomia%20de%20Riscos%20%C3%A0%20Integridade)
+
+publicado
+
+25/11/2026
+
+17h13
+
+Notícia
+
+
 [![CGU, PF e MPF realizam operação contra mineração ilegal e lavagem de dinheiro em Minas Gerais](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-pf-e-mpf-realizam-operacao-contra-mineracao-ilegal-e-lavagem-de-dinheiro-em-minas-gerais/whatsapp-image-2026-11-25-at-8-39-01-am.jpeg/@@images/30f644d2-2010-412c-a5b0-8fa50c925cb6.jpeg)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-pf-e-mpf-realizam-operacao-contra-mineracao-ilegal-e-lavagem-de-dinheiro-em-minas-gerais)
 
 INVESTIGAÇÃO
@@ -227,6 +357,9 @@ NOTA DE ESCLARECIMENTO
 
 ## [Governo federal amplia a transparência e atende mais pedidos pela LAI](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/governo-federal-amplia-a-transparencia-e-atende-mais-pedidos-pela-lai "collective.nitf.content")
 
+tags:
+[Nota de Esclarecimento](https://www.gov.br/cgu/@@search?SearchableText=Nota%20de%20Esclarecimento)[CGU](https://www.gov.br/cgu/@@search?SearchableText=%20CGU)
+
 publicado
 
 18/11/2026
@@ -426,146 +559,6 @@ publicado
 13/11/2026
 
 19h09
-
-Notícia
-
-
-[![Revista da CGU incorpora padrões internacionais e fortalece a transparência editorial](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/revista-da-cgu-incorpora-padroes-internacionais-e-fortalece-a-transparencia-editorial/rev2026.png/@@images/bd1dfde2-a4b3-4479-83c7-6d429c89df5e.png)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/revista-da-cgu-incorpora-padroes-internacionais-e-fortalece-a-transparencia-editorial)
-
-PUBLICAÇÃO
-
-## [Revista da CGU incorpora padrões internacionais e fortalece a transparência editorial](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/revista-da-cgu-incorpora-padroes-internacionais-e-fortalece-a-transparencia-editorial "collective.nitf.content")
-
-A adoção desses padrões alinha a publicação às práticas editoriais internacionais, aprimora a rastreabilidade das publicações e assegura maior integração com bases e indexadores
-
-tags:
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)[Revista da CGU](https://www.gov.br/cgu/@@search?SearchableText=Revista%20da%20CGU)
-
-publicado
-
-13/11/2026
-
-18h52
-
-Notícia
-
-
-[![CGCI/CGU participa da 2ª edição do projeto Ilusões de Ética no Ministério de Portos e Aeroportos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-participa-da-2a-edicao-do-projeto-ilusoes-de-etica-no-ministerio-de-portos-e-aeroportos/pro-ddxypdti_pedro-rezende-pan-te.jpeg/@@images/ab26560d-9c9f-414b-9618-0f23e8ef551f.jpeg)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-participa-da-2a-edicao-do-projeto-ilusoes-de-etica-no-ministerio-de-portos-e-aeroportos)
-
-ÉTICA
-
-## [CGU participa da 2ª edição do projeto Ilusões de Ética no Ministério de Portos e Aeroportos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-participa-da-2a-edicao-do-projeto-ilusoes-de-etica-no-ministerio-de-portos-e-aeroportos "collective.nitf.content")
-
-Iniciativa foi realizada em Brasília (DF)
-
-tags:
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)[MPOR](https://www.gov.br/cgu/@@search?SearchableText=MPOR)
-
-publicado
-
-13/11/2026
-
-18h40
-
-Notícia
-
-
-[![CGU destaca importância da integridade nas decisões públicas durante encontro em Alagoas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-destaca-importancia-da-integridade-nas-decisoes-publicas-durante-encontro-em-alagoas/captura-de-tela-2026-11-13-172804.png/@@images/5c5ce92d-9b6a-4efa-b1c9-de352347fc7d.png)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-destaca-importancia-da-integridade-nas-decisoes-publicas-durante-encontro-em-alagoas)
-
-INTEGRIDADE PÚBLICA
-
-## [CGU destaca importância da integridade nas decisões públicas durante encontro em Alagoas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-destaca-importancia-da-integridade-nas-decisoes-publicas-durante-encontro-em-alagoas "collective.nitf.content")
-
-Secretária de Integridade Pública, Patrícia Alvares, participou do II Encontro Técnico de Integridade e Governança, que reuniu representantes de órgãos de controle de 20 estados brasileiros
-
-tags:
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)[Alagoas](https://www.gov.br/cgu/@@search?SearchableText=Alagoas)
-
-publicado
-
-13/11/2026
-
-18h28
-
-Notícia
-
-
-[![CGU destaca papel da integridade pública na construção da confiança e da boa governança durante fórum no Piauí](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-destaca-papel-da-integridade-publica-na-construcao-da-confianca-e-da-boa-governanca-durante-forum-no-piaui/captura-de-tela-2026-11-13-173258.png/@@images/5c4fb5d5-7160-4bd0-b873-f43f3ad9bad4.png)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-destaca-papel-da-integridade-publica-na-construcao-da-confianca-e-da-boa-governanca-durante-forum-no-piaui)
-
-PIAUÍ
-
-## [CGU destaca papel da integridade pública na construção da confiança e da boa governança durante fórum no Piauí](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-destaca-papel-da-integridade-publica-na-construcao-da-confianca-e-da-boa-governanca-durante-forum-no-piaui "collective.nitf.content")
-
-Secretária de Integridade Pública, Patrícia Alvares, participou do 8º Fórum Piauiense de Controle Interno, realizado em Teresina, que reuniu especialistas e gestores públicos para debater governança, transparência e sustentabilidade
-
-tags:
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)[Piauí](https://www.gov.br/cgu/@@search?SearchableText=Piau%C3%AD)
-
-publicado
-
-13/11/2026
-
-18h23
-
-Notícia
-
-
-[![Piauí adere ao Programa Time Brasil para fortalecer a integridade pública](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/piaui-adere-ao-programa-time-brasil-para-fortalecer-a-integridade-publica/captura-de-tela-2026-11-13-172033.png/@@images/a01f43ed-6395-4cbf-bc61-c24113a6c44c.png)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/piaui-adere-ao-programa-time-brasil-para-fortalecer-a-integridade-publica)
-
-Time Brasil
-
-## [Piauí adere ao Programa Time Brasil para fortalecer a integridade pública](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/piaui-adere-ao-programa-time-brasil-para-fortalecer-a-integridade-publica "collective.nitf.content")
-
-Quinto estado a integrar o Programa, Piauí contará com apoio técnico da CGU para aprimorar as práticas de integridade pública na administração estadual
-
-tags:
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
-
-publicado
-
-13/11/2026
-
-18h20
-
-Notícia
-
-
-[![Conexões acadêmicas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-debate-como-as-ciencias-comportamentais-podem-fortalecer-a-integridade-publica/captura-de-tela-2026-11-13-172648.png/@@images/4bae2eae-5f10-4eee-9234-99d491602d25.png)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-debate-como-as-ciencias-comportamentais-podem-fortalecer-a-integridade-publica)
-
-TIME BRASIL
-
-## [CGU debate como as ciências comportamentais podem fortalecer a integridade pública](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-debate-como-as-ciencias-comportamentais-podem-fortalecer-a-integridade-publica "collective.nitf.content")
-
-9ª edição do Conexões Acadêmicas discutiu a influência dos ambientes organizacionais sobre o comportamento dos agentes públicos
-
-tags:
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)[Conexões Acadêmicas](https://www.gov.br/cgu/@@search?SearchableText=Conex%C3%B5es%20Acad%C3%AAmicas)
-
-publicado
-
-13/11/2026
-
-18h15
-
-Notícia
-
-
-[![CGU-e-Ajufe-firmam-parceria-para-aprimorar-a-aplicação-da-Lei-Anticorrupção-no-país.jpg](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-e-ajufe-firmam-parceria-para-aprimorar-a-aplicacao-da-lei-anticorrupcao-no-pais/cgu-e-ajufe-firmam-parceria-para-aprimorar-a-aplicacao-da-lei-anticorrupcao-no-pais.jpg/@@images/c928909b-4987-4ec2-8ec8-c8f824edc7f7.jpeg)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-e-ajufe-firmam-parceria-para-aprimorar-a-aplicacao-da-lei-anticorrupcao-no-pais)
-
-ACORDO DE COOPERAÇÃO
-
-## [CGU e Ajufe firmam parceria para aprimorar a aplicação da Lei Anticorrupção no país](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-e-ajufe-firmam-parceria-para-aprimorar-a-aplicacao-da-lei-anticorrupcao-no-pais "collective.nitf.content")
-
-Com foco na capacitação de juízes federais, acordo atende recomendação da OCDE e amplia a cooperação institucional no combate à corrupção e ao suborno transnacional
-
-tags:
-[ACT](https://www.gov.br/cgu/@@search?SearchableText=ACT)[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)[OCDE](https://www.gov.br/cgu/@@search?SearchableText=OCDE)
-
-publicado
-
-12/11/2026
-
-18h04
 
 Notícia
 

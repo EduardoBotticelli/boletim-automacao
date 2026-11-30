@@ -230,6 +230,188 @@ TodasAgricultura e PecuáriaAssistência SocialCiência e TecnologiaComunicaçõ
 
 LimparAplicar
 
+- MERCADO DE CARBONO
+
+
+
+## [Ministério da Fazenda abrirá consultas públicas sobre regras do mercado regulado de carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/ministerio-da-fazenda-abrira-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono)
+
+
+27/11/2026
+    \-
+Contribuições para as minutas dos decretos do PB-MRV e do PBCE podem ser enviadas até 29 de janeiro de 2027 na plataforma Brasil Participativo
+
+
+Tags: [MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO) [CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA) [SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
+
+- CONCURSO
+
+
+
+## [Receita Federal divulga versões provisórias dos conteúdos programáticos do concurso para auditor fiscal e analista tributário](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-divulga-versoes-provisorias-dos-conteudos-programaticos-do-concurso-para-auditor-fiscal-e-analista-tributario)
+
+
+27/11/2026
+    \-
+Documentos apresentam a atualização dos conteúdos programáticos para os cargos de auditor-fiscal e analista-tributário e têm caráter exclusivamente informativo, podendo sofrer alterações até a publicação do edital de abertura
+
+
+Tags: [CONCURSO PÚBLICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONCURSO%20P%C3%9ABLICO) [AUDITOR FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AUDITOR%20FISCAL) [ANALISTA TRIBUTÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ANALISTA%20TRIBUT%C3%81RIO) [CONTEÚDO PROVISÓRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONTE%C3%9ADO%20PROVIS%C3%93RIO)
+
+- RTN
+
+
+
+## [Governo Central registra superávit primário de R$ 52,3 bilhões em outubro](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro)
+
+
+27/11/2026
+    \-
+Conforme o Tesouro Nacional, resultado superou a mediana das expectativas do Prisma Fiscal do Ministério da Fazenda, que apontava superávit de R$ 43,4 bilhões
+
+
+Tags: [TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL) [GOVERNO CENTRAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GOVERNO%20CENTRAL)
+
+- REFORMA TRIBUTÁRIA
+
+
+
+## [Receita Federal e CGIBS esclarecem sobre emissão de documento fiscal por condomínios](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-sobre-emissao-de-documento-fiscal-por-condominios)
+
+
+27/11/2026
+    \-
+Ela será exigida apenas em situações específicas previstas em lei e será realizada por meio de um processo simplificado
+
+
+Tags: [CONDOMÍNIOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONDOM%C3%8DNIOS) [DOCUMENTOS FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DOCUMENTOS%20FISCAIS) [EMISSÃO SIMPLIFICADA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMISS%C3%83O%20SIMPLIFICADA)
+
+- GUIA DO VIAJANTE
+
+
+
+## [Receita Federal publica quadro de bagagem e de limite de compras para o Guia do Viajante](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-quadro-de-bagagem-e-de-limite-de-compras-para-o-guia-do-viajante)
+
+
+27/11/2026
+    \-
+Atualização do Guia do Viajante traz passo a passo para todas as situações com bagagens, consolida regras para equipamentos de mobilidade e embarcações recreativas, renova a versão em inglês (Traveller's Guide) e anuncia futura Inteligência Artificial
+
+
+Tags: [GUIA DO VIAJANTE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GUIA%20DO%20VIAJANTE) [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
+
+- TÍTULOS PÚBLICOS
+
+
+
+## [Investimentos no Tesouro Direto somam R$ 10,56 bilhões em outubro, aponta balanço divulgado nesta sexta, 27/11](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/investimentos-no-tesouro-direto-somam-r-10-56-bilhoes-em-outubro-aponta-balanco-divulgado-nesta-sexta-feira)
+
+
+27/11/2026
+    \-
+Aplicações de até R$ 1 mil representaram 58,4% das operações de investimento no mês
+
+
+Tags: [TESOURO DIRETO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20DIRETO) [INVESTIMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INVESTIMENTO) [TAXA SELIC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TAXA%20SELIC) [RECOMPRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECOMPRA)
+
+- BRAZIL MACRO MONITOR
+
+
+
+## [Monitor Macroeconômico, editado pela Fazenda, destaca relações econômicas entre Brasil e ASEAN](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/monitor-macroeconomico-editado-pela-fazenda-destaca-relacoes-economicas-entre-brasil-e-asean)
+
+
+26/11/2026
+    \-
+Documento dirigido ao público internacional está em sua 9ª edição e é produzido pela Secretaria de Assuntos Internacionais
+
+
+Tags: [MONITOR MACROECONÔMICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MONITOR%20MACROECON%C3%94MICO) [INTERNACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INTERNACIONAL)
+
+- PRÊMIOS E APOSTAS
+
+
+
+## [Atuação da SPA/MF subsidia operação contra esquema financeiro ligado a apostas ilegais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/atuacao-da-spa-mf-subsidia-operacao-contra-esquema-financeiro-ligado-a-apostas-ilegais)
+
+
+26/11/2026
+    \-
+Investigação do Ministério Público de São Paulo cumpre mandados de busca e apreensão na capital paulista, em São Bernardo do Campo e em Santa Catarina
+
+
+Tags: [INVESTIGAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INVESTIGA%C3%87%C3%83O) [APOSTAS ILEGAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=APOSTAS%20ILEGAIS)
+
+- ECONOMIA CIRCULAR
+
+
+
+## [Consulta pública da Taxonomia Sustentável recebe contribuições sobre economia circular até 18 de dezembro](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/consulta-publica-da-taxonomia-sustentavel-recebe-contribuicoes-sobre-economia-circular-ate-18-de-dezembro)
+
+
+26/11/2026
+    \-
+Sociedade pode comentar critérios e atividades econômicas propostas para promover a circularidade em diferentes setores da economia
+
+
+Tags: [CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA) [BRASIL PARTICIPATIVO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BRASIL%20PARTICIPATIVO) [ATIVIDADES CIRCULARES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATIVIDADES%20CIRCULARES)
+
+- ECONOMIA CIRCULAR
+
+
+
+## [PromEC finaliza mentorias com empresas circulares do Ceará](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/promec-finaliza-mentorias-com-empresas-circulares-do-ceara)
+
+
+26/11/2026
+    \-
+Dez negócios circulares do estado do Ceará concluíram uma jornada de oito meses, com 20 encontros e mais de 40 horas de mentoria
+
+
+Tags: [PROMEC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROMEC) [ECONOMIA CIRCULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ECONOMIA%20CIRCULAR) [FÓRUM NORDESTE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=F%C3%93RUM%20NORDESTE) [DEMO DAY](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DEMO%20DAY)
+
+- REFORMA TRIBUTÁRIA
+
+
+
+## [Receita Federal realiza live sobre o novo Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS) no contexto da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-realiza-live-sobre-o-novo-programa-gerador-do-documento-de-arrecadacao-do-simples-nacional-pgdas-no-contexto-da-reforma-tributaria)
+
+
+25/11/2026
+    \-
+Transmissão ao vivo abordará a implementação do sistema, os impactos para optantes pelo Simples Nacional e as adequações necessárias nos sistemas contábeis e fiscais
+
+
+Tags: [REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA) [PGDAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGDAS) [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL) [SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL)
+
+- AJUDA AO RS
+
+
+
+## [PGFN prorroga vencimentos de dívidas e suspende cobranças em Tupanciretã/RS por calamidade pública](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pgfn-prorroga-vencimentos-de-dividas-e-suspende-cobrancas-em-tupancireta-rs-por-calamidade-publica)
+
+
+25/11/2026
+    \-
+Medidas valem para contribuintes domiciliados no município gaúcho e incluem adiamento de parcelas para 2027 e suspensão de protestos por 90 dias
+
+
+Tags: [PARCELAMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PARCELAMENTO) [PACOTE FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PACOTE%20FISCAL) [CALAMIDADE PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CALAMIDADE%20P%C3%9ABLICA) [VENDAVAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=VENDAVAL)
+
+- COOPERAÇÃO INTERNACIONAL
+
+
+
+## [Receita Federal do Brasil e Receita e Alfândega do Reino Unido, assinam novo acordo de cooperação aduaneira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-do-brasil-e-receita-e-alfandega-do-reino-unido-assinam-novo-acordo-de-cooperacao-aduaneira)
+
+
+25/11/2026
+    \-
+Iniciativa fortalece a parceria estratégica entre os dois países, amplia a troca de informações e reforça o combate a fraudes e ilícitos no comércio internacional
+
+
+Tags: [COOPERAÇÃO ADUANEIRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COOPERA%C3%87%C3%83O%20ADUANEIRA) [OEA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OEA) [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL) [REINO UNIDO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REINO%20UNIDO)
+
 - ARRECADAÇÃO
 
 
@@ -467,188 +649,6 @@ Levantamento foi divulgado na segunda-feira (16/11) pela Secretaria de Política
 
 
 Tags: [PRISMA FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRISMA%20FISCAL) [PROJEÇÕES DO MERCADO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROJE%C3%87%C3%95ES%20DO%20MERCADO) [GOVERNO CENTRAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GOVERNO%20CENTRAL) [PRODUTO INTERNO BRUTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRODUTO%20INTERNO%20BRUTO)
-
-- REFORMA TRIBUTÁRIA
-
-
-
-## [Receita Federal disponibiliza API para emissão do Recolhimento como Adquirente (RAD)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-disponibiliza-api-para-emissao-do-recolhimento-como-adquirente-rad)
-
-
-17/11/2026
-    \-
-A solução viabiliza a automação dos processos relacionados ao RAD, reduzindo etapas operacionais e ampliando a eficiência na apropriação de créditos tributários
-
-
-Tags: [REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA) [RAD](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RAD) [CRÉDITOS TRIBUTÁRIOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CR%C3%89DITOS%20TRIBUT%C3%81RIOS)
-
-- NOTA TÉCNICA
-
-
-
-## [Estudo reúne subsídios para o encerramento humanizado de lixões e a transição para a economia circular](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/estudo-reune-subsidios-para-o-encerramento-humanizado-de-lixoes-e-a-transicao-para-a-economia-circular)
-
-
-17/11/2026
-    \-
-Nota técnica elaborada pelo PromEC analisa desafios da gestão de resíduos sólidos no Brasil, reúne experiências nacionais e internacionais e apresenta recomendações para apoiar políticas públicas e soluções sustentáveis nos territórios
-
-
-Tags: [PROMEC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROMEC) [ECONOMIA CIRCULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ECONOMIA%20CIRCULAR) [ESTUDO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ESTUDO) [NOTA TÉCNICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=NOTA%20T%C3%89CNICA)
-
-- COMBATE AO CONTRABANDO
-
-
-
-## [Operação Fronteira Receita Federal 2026 retira de circulação R$ 581 milhões em mercadorias ilícitas e drogas](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/operacao-fronteira-receita-federal-2026-retira-de-circulacao-r-581-milhoes-em-mercadorias-ilicitas-e-drogas)
-
-
-16/11/2026
-    \-
-Sexta edição registrou recorde de apreensão de mercadorias e mobilizou mais de 600 servidores da Receita Federal e 1.400 agentes de órgãos parceiros
-
-
-Tags: [OPERAÇÃO FRONTEIRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OPERA%C3%87%C3%83O%20FRONTEIRA) [REPRESSÃO ADUANEIRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REPRESS%C3%83O%20ADUANEIRA) [APREENSÕES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=APREENS%C3%95ES) [NÚMEROS RECORDES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=N%C3%9AMEROS%20RECORDES)
-
-- LEVANTAMENTO
-
-
-
-## [Maior concorrência em plataformas digitais pode gerar mais de R$ 15 bilhões por ano em benefícios para consumidores e empresas brasileiras](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/maior-concorrencia-em-plataformas-digitais-pode-gerar-mais-de-r-15-bilhoes-por-ano-em-beneficios-para-consumidores-e-empresas-brasileiras)
-
-
-16/11/2026
-    \-
-Estudo do Ministério da Fazenda sobre o PL nº 4.675/2025 aponta potencial de redução de preços e custos, além de ganhos de produtividade para a economia brasileira
-
-
-Tags: [TECNOLOGIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TECNOLOGIA) [PLATAFORMAS DIGITAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PLATAFORMAS%20DIGITAIS) [CONCORRÊNCIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONCORR%C3%8ANCIA) [ESTUDO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ESTUDO)
-
-- MERCADO DE CARBONO
-
-
-
-## [Fazenda abre consulta pública sobre regras para empresas que vão medir emissões no mercado de carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-abre-consulta-publica-sobre-regras-para-empresas-que-vao-medir-emissoes-no-mercado-de-carbono)
-
-
-16/11/2026
-    \-
-Sociedade e setor produtivo podem contribuir, até 16 de dezembro, sobre minuta que detalha o que cada indústria vai precisar monitorar no Sistema Brasileiro de Comércio de Emissões (SBCE)
-
-
-Tags: [MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO) [CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA) [PLANO DE TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PLANO%20DE%20TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA) [SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
-
-- BALANÇO
-
-
-
-## [Resultados do Governo Lula 3 confirmam equidade de gênero no centro das políticas econômicas](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/resultados-do-governo-lula-3-confirmam-equidade-de-genero-no-centro-das-politicas-economicas)
-
-
-16/11/2026
-    \-
-Seja como gestoras ou beneficiárias de ações federais, as Mulheres voltam a ser prioridade em uma agenda orientada pelo desenvolvimento econômico e pela redução de todas as formas de desigualdade
-
-
-Tags: [EQUIDADE DE GÊNERO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EQUIDADE%20DE%20G%C3%8ANERO) [LEI DA IGUALDADE SALARIAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LEI%20DA%20IGUALDADE%20SALARIAL) [REDUÇÃO DE DESIGUALDADES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REDU%C3%87%C3%83O%20DE%20DESIGUALDADES)
-
-- INCLUSÃO
-
-
-
-## [Tesouro Nacional, Banco do Brasil e Inclusi lançam programa para formar 3 mil agentes públicos em inclusão produtiva](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/tesouro-nacional-banco-do-brasil-e-inclusi-lancam-programa-para-formar-3-mil-agentes-publicos-em-inclusao-produtiva)
-
-
-16/11/2026
-    \-
-A iniciativa oferece formação gratuita e certificada para ampliar a inclusão de pessoas com deficiência na gestão pública
-
-
-Tags: [INCLUSÃO PRODUTIVA PARA AGENTES PÚBLICOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INCLUS%C3%83O%20PRODUTIVA%20PARA%20AGENTES%20P%C3%9ABLICOS) [TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL) [FORMAÇÃO GRATUITA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FORMA%C3%87%C3%83O%20GRATUITA)
-
-- COP31
-
-
-
-## [Fazenda apresenta na COP31 estudo sobre financiamento da Transformação Ecológica nesta terça-feira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-apresenta-na-cop31-estudo-sobre-financiamento-da-transformacao-ecologica-nesta-terca-feira)
-
-
-16/11/2026
-    \-
-Mesa será realizada dia 17/11 no Auditório Belém do Pavilhão Brasil e discutirá fontes de financiamento, mobilização de capitais e reforma de incentivos fiscais prejudiciais ao meio ambiente
-
-
-Tags: [TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA) [INVESTIMENTOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INVESTIMENTOS) [SUBSÍDIOS FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SUBS%C3%8DDIOS%20FISCAIS)
-
-- TECNOLOGIA
-
-
-
-## [Receita Federal publica primeiro código-fonte aberto no GitHub e amplia transparência da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria)
-
-
-16/11/2026
-    \-
-Iniciativa fortalece a transparência, a segurança jurídica e a previsibilidade na implementação dos novos tributos sobre o consumo
-
-
-Tags: [REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA) [CÓDIGO ABERTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=C%C3%93DIGO%20ABERTO) [SERPRO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SERPRO) [RECEITA FEERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEERAL) [CALCULADORA DE TRIBUTOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CALCULADORA%20DE%20TRIBUTOS) [INOVAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INOVA%C3%87%C3%83O)
-
-- ENTES SUBNACIONAIS
-
-
-
-## [Tesouro honra em outubro R$ 445,32 milhões em dívidas garantidas pela União](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/tesouro-honra-em-outubro-r-445-32-milhoes-em-dividas-garantidas-pela-uniao)
-
-
-16/11/2026
-    \-
-Foram honradas dívidas de 3 estados (Rio de Janeiro, Rio Grande do Sul e Rio Grande do Norte) e de 5 municípios (Campo Grande - MS, Guanambi - BA, Ouro Preto - MG, Paranã - TO e Santanópolis - BA)
-
-
-Tags: [DÍVIDAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=D%C3%8DVIDAS) [UNIÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=UNI%C3%83O) [PAGAMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PAGAMENTO) [TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL)
-
-- MERCADO DE CARBONO
-
-
-
-## [Coalizão Aberta para Mercados Regulados de Carbono adota Declaração da COP31](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/coalizao-aberta-para-mercados-regulados-de-carbono-adota-declaracao-da-cop31)
-
-
-16/11/2026
-    \-
-Com ingresso de Indonésia e Coreia do Sul, grupo liderado pelo Brasil e copresidido por China e União Europeia lança grupos de trabalho para colocar regras em prática a partir de 2027
-
-
-Tags: [MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO) [COP31](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COP31) [OCCCM](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OCCCM) [COALIZÃO ABERTA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COALIZ%C3%83O%20ABERTA)
-
-- TRANSPARÊNCIA
-
-
-
-## [Tesouro Nacional esclarece indisponibilidade temporária de sistemas e serviços](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/tesouro-nacional-esclarece-indisponibilidade-temporaria-de-sistemas-e-servicos)
-
-
-13/11/2026
-    \-
-As equipes técnicas trabalham no restabelecimento dos sistemas e serviços temporariamente indisponíveis, com previsão de normalização até a manhã de segunda-feira, 16 de novembro
-
-
-Tags: [TRANSPARÊNCIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSPAR%C3%8ANCIA) [SEGURANÇA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEGURAN%C3%87A) [TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL) [SERVIÇOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SERVI%C3%87OS)
-
-- WOMEN LEADERS IN FINANCE
-
-
-
-## [Articulação da Transição Ecológica e Justiça Social é tema de mesa-redonda da Fazenda na Semana de Inovação 2026](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/articulacao-da-transicao-ecologica-e-justica-social-e-tema-de-mesa-redonda-da-fazenda-na-semana-de-inovacao-2026)
-
-
-13/11/2026
-    \-
-Organizado pela plataforma Women Leaders in Finance (WIF), painel debateu regulação do mercado de carbono, instrumentos de financiamento sustentável e cooperação regional
-
-
-Tags: [WIF](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=WIF) [LIDERANÇAS FEMININAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LIDERAN%C3%87AS%20FEMININAS) [INOVAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INOVA%C3%87%C3%83O) [ENAP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ENAP) [FINANCIAMENTO SUSTENTÁVEL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FINANCIAMENTO%20SUSTENT%C3%81VEL)
 
 
 - «

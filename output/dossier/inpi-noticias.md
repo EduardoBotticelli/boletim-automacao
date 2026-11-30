@@ -4,6 +4,114 @@ Info
 
 Publicado em09/06/2020 20h16Atualizado em09/07/2026 14h04
 
+## [INPI publica novas versões dos Manuais de Desenhos Industriais e de Indicações Geográficas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-publica-atualizacoes-nos-manuais-de-desenhos-industriais-e-indicacoes-geograficas "collective.nitf.content")
+
+tags:
+[Desenhos Industriais](https://www.gov.br/inpi/@@search?SearchableText=Desenhos%20Industriais)[Indicações Geográficas](https://www.gov.br/inpi/@@search?SearchableText=Indica%C3%A7%C3%B5es%20Geogr%C3%A1ficas)
+
+publicado
+
+27/11/2026
+
+15h03
+
+Notícia
+
+
+## [INPI prorroga projeto de gestão de pessoas por 12 meses](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-prorroga-projeto-de-gestao-de-pessoas-por-12-meses "collective.nitf.content")
+
+tags:
+[bolsa de pesquisa](https://www.gov.br/inpi/@@search?SearchableText=bolsa%20de%20pesquisa)[gestão de pessoas](https://www.gov.br/inpi/@@search?SearchableText=gest%C3%A3o%20de%20pessoas)
+
+publicado
+
+27/11/2026
+
+12h36
+
+Notícia
+
+
+## [INPI reorganiza Diretoria de Patentes e amplia o número de divisões de exame técnico](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-reorganiza-diretoria-de-patentes-e-amplia-o-numero-de-divisoes-de-exame-tecnico "collective.nitf.content")
+
+Novo Regimento Interno, em vigor desde 17 de setembro de 2026, detalha a reorganização da Diretoria de Patentes iniciada em dezembro de 2025, com reforço em biotecnologia, biofármacos, telecomunicações e governança
+
+tags:
+[gestão](https://www.gov.br/inpi/@@search?SearchableText=gest%C3%A3o)[patentes](https://www.gov.br/inpi/@@search?SearchableText=patentes)
+
+publicado
+
+27/11/2026
+
+10h00
+
+Notícia
+
+
+[![IMG_6925.JPG](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/em-evento-sobre-integridade-ouvidoria-reconhece-servidores-e-unidades-elogiados-no-fala.br/img_6925.jpg/@@images/793ad4e6-7ca7-4e40-87f1-c4a5076a0929.jpeg)](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/em-evento-sobre-integridade-ouvidoria-reconhece-servidores-e-unidades-elogiados-no-fala.br)
+
+## [Em evento sobre integridade, Ouvidoria reconhece servidores e unidades elogiados no Fala.BR](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/em-evento-sobre-integridade-ouvidoria-reconhece-servidores-e-unidades-elogiados-no-fala.br "collective.nitf.content")
+
+tags:
+[gestão](https://www.gov.br/inpi/@@search?SearchableText=gest%C3%A3o)[integridade](https://www.gov.br/inpi/@@search?SearchableText=integridade)
+
+publicado
+
+26/11/2026
+
+16h54
+
+Notícia
+
+
+[![Prêmio Melhores em Gestão 2026](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-o-primeiro-orgao-federal-a-receber-reconhecimento-no-premio-melhores-em-gestao/premio-melhores-em-gestao-2026/@@images/ab495809-ff3c-42a4-b71a-4820720d51f7.jpeg)](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-o-primeiro-orgao-federal-a-receber-reconhecimento-no-premio-melhores-em-gestao)
+
+## [INPI é o primeiro órgão federal a receber reconhecimento no Prêmio Melhores em Gestão](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-o-primeiro-orgao-federal-a-receber-reconhecimento-no-premio-melhores-em-gestao "collective.nitf.content")
+
+Instituto conquistou a categoria Bronze na premiação promovida pela Fundação Nacional da Qualidade (FNQ)
+
+tags:
+[qualidade](https://www.gov.br/inpi/@@search?SearchableText=qualidade)[gestão](https://www.gov.br/inpi/@@search?SearchableText=gest%C3%A3o)[inovação](https://www.gov.br/inpi/@@search?SearchableText=inova%C3%A7%C3%A3o)
+
+publicado
+
+26/11/2026
+
+13h26
+
+Notícia
+
+
+[![workshop OMPI.jpg](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-ompi-promovem-workshop-regional-sobre-propriedade-intelectual-recursos-geneticos-e-conhecimentos-tradicionais/workshop-ompi.jpg/@@images/79f0c116-9f2d-4595-abc5-7f5ff08a497a.jpeg)](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-ompi-promovem-workshop-regional-sobre-propriedade-intelectual-recursos-geneticos-e-conhecimentos-tradicionais)
+
+## [INPI e OMPI promovem workshop regional sobre propriedade intelectual, recursos genéticos e conhecimentos tradicionais](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-ompi-promovem-workshop-regional-sobre-propriedade-intelectual-recursos-geneticos-e-conhecimentos-tradicionais "collective.nitf.content")
+
+tags:
+[OMPI](https://www.gov.br/inpi/@@search?SearchableText=OMPI)[Propriedade Intelectual](https://www.gov.br/inpi/@@search?SearchableText=Propriedade%20Intelectual)
+
+publicado
+
+26/11/2026
+
+09h32
+
+Notícia
+
+
+## [INPI inicia capacitação de organizações amazônicas para registro de marcas coletivas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-inicia-capacitacao-de-organizacoes-amazonicas-para-registro-de-marcas-coletivas "collective.nitf.content")
+
+tags:
+[Marcas](https://www.gov.br/inpi/@@search?SearchableText=Marcas)[Amazônia](https://www.gov.br/inpi/@@search?SearchableText=Amaz%C3%B4nia)
+
+publicado
+
+26/11/2026
+
+08h58
+
+Notícia
+
+
 [![cws14-cvaldman-aciancio-marcus.jpg](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-participa-da-14a-sessao-do-comite-de-normas-tecnicas-da-ompi/cws14-cvaldman-aciancio-marcus.jpg/@@images/d7194460-5b7f-4553-b463-13dfc12f1565.jpeg)](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-participa-da-14a-sessao-do-comite-de-normas-tecnicas-da-ompi)
 
 ## [INPI participa de discussões sobre normas técnicas em reunião da OMPI](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-participa-da-14a-sessao-do-comite-de-normas-tecnicas-da-ompi "collective.nitf.content")
@@ -34,6 +142,20 @@ publicado
 Notícia
 
 
+## [INPI publica guia rápido para recuperar senha e atualizar cadastro no e-INPI](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-publica-guia-rapido-para-recuperar-senha-e-atualizar-cadastro-no-e-inpi "collective.nitf.content")
+
+tags:
+[guias rápidos](https://www.gov.br/inpi/@@search?SearchableText=guias%20r%C3%A1pidos)
+
+publicado
+
+26/11/2026
+
+15h16
+
+Notícia
+
+
 ## [Dados do IBID e do GII indicam que economias mais complexas inovam mais](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/dados-do-ibid-e-do-gii-indicam-que-economias-mais-complexas-inovam-mais "collective.nitf.content")
 
 tags:
@@ -44,6 +166,36 @@ publicado
 25/11/2026
 
 12h52
+
+Notícia
+
+
+## [INPI, OMPI, CBA e Sebrae promovem evento sobre biodiversidade e propriedade intelectual na Amazônia](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-ompi-promovem-evento-sobre-biodiversidade-e-propriedade-intelectual-na-amazonia "collective.nitf.content")
+
+tags:
+[biodiversidade](https://www.gov.br/inpi/@@search?SearchableText=biodiversidade)[bioeconomia](https://www.gov.br/inpi/@@search?SearchableText=bioeconomia)[Amazônia](https://www.gov.br/inpi/@@search?SearchableText=Amaz%C3%B4nia)
+
+publicado
+
+26/11/2026
+
+12h51
+
+Notícia
+
+
+[![Programação Futuro é agora .png](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/o-futuro-da-propriedade-intelectual-e-agora-evento-debate-inovacao-inteligencia-artificial-e-casos-de-sucesso-em-pi/programacao-futuro-e-agora.png/@@images/ebb4c148-1fa3-4029-bb6f-d0f8e96dcb51.png)](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/o-futuro-da-propriedade-intelectual-e-agora-evento-debate-inovacao-inteligencia-artificial-e-casos-de-sucesso-em-pi)
+
+## [O Futuro da Propriedade Intelectual é Agora: evento debate inovação, inteligência artificial e casos de sucesso em PI](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/o-futuro-da-propriedade-intelectual-e-agora-evento-debate-inovacao-inteligencia-artificial-e-casos-de-sucesso-em-pi "collective.nitf.content")
+
+tags:
+[marcas](https://www.gov.br/inpi/@@search?SearchableText=marcas)[inteligência artificial](https://www.gov.br/inpi/@@search?SearchableText=intelig%C3%AAncia%20artificial)[casos de sucesso](https://www.gov.br/inpi/@@search?SearchableText=casos%20de%20sucesso)
+
+publicado
+
+25/11/2026
+
+17h24
 
 Notícia
 
@@ -294,154 +446,6 @@ publicado
 16/11/2026
 
 11h35
-
-Notícia
-
-
-[![Sessão 5.jpg](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/conferencia-inpi-ompi-encerra-debates-com-foco-no-valor-economico-da-pi-e-no-desenvolvimento-dos-paises/sessao-5.jpg/@@images/02bb0a1f-6a5b-4b7f-99cf-7d7a2ac82343.jpeg)](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/conferencia-inpi-ompi-encerra-debates-com-foco-no-valor-economico-da-pi-e-no-desenvolvimento-dos-paises)
-
-## [Conferência INPI-OMPI encerra debates com foco no valor econômico da PI e no desenvolvimento dos países](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/conferencia-inpi-ompi-encerra-debates-com-foco-no-valor-economico-da-pi-e-no-desenvolvimento-dos-paises "collective.nitf.content")
-
-tags:
-[economia da PI](https://www.gov.br/inpi/@@search?SearchableText=economia%20da%20PI)[inovação](https://www.gov.br/inpi/@@search?SearchableText=inova%C3%A7%C3%A3o)[desenvolvimento](https://www.gov.br/inpi/@@search?SearchableText=desenvolvimento)
-
-publicado
-
-12/11/2026
-
-14h13
-
-Notícia
-
-
-## [INPI e Fiesp promovem encontro em SP sobre melhorias e iniciativas do Instituto](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-fiesp-promovem-encontro-em-sp-sobre-melhorias-e-iniciativas-do-instituto "collective.nitf.content")
-
-tags:
-[gestão](https://www.gov.br/inpi/@@search?SearchableText=gest%C3%A3o)[cooperação](https://www.gov.br/inpi/@@search?SearchableText=coopera%C3%A7%C3%A3o)
-
-publicado
-
-12/11/2026
-
-08h34
-
-Notícia
-
-
-## [INPI ganha destaque na Semana de Inovação 2026 do MGI](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-ganha-destaque-na-semana-de-inovacao-2026-do-mgi "collective.nitf.content")
-
-tags:
-[Inovação](https://www.gov.br/inpi/@@search?SearchableText=Inova%C3%A7%C3%A3o)[Transformação Digital](https://www.gov.br/inpi/@@search?SearchableText=Transforma%C3%A7%C3%A3o%20Digital)
-
-publicado
-
-11/11/2026
-
-16h12
-
-Notícia
-
-
-## [INPI e OMPI promovem webinar sobre proteção internacional de desenhos industriais](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-ompi-promovem-webinar-sobre-protecao-internacional-de-desenhos-industriais "collective.nitf.content")
-
-tags:
-[desenhos industriais](https://www.gov.br/inpi/@@search?SearchableText=desenhos%20industriais)[Sistema de Haia](https://www.gov.br/inpi/@@search?SearchableText=Sistema%20de%20Haia)
-
-publicado
-
-16/11/2026
-
-11h37
-
-Notícia
-
-
-[![Apresentação Kátia.jpg](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-lanca-novas-ferramentas-de-dados-e-valoracao-durante-conferencia-internacional-no-rio/apresentacao-katia.jpg/@@images/14a5a04d-5089-4616-8d66-5809f7b5d3e8.jpeg)](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-lanca-novas-ferramentas-de-dados-e-valoracao-durante-conferencia-internacional-no-rio)
-
-## [Com o novo INPI Data, Instituto lança calculadora do valor de ativos e estudo sobre marcas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-lanca-novas-ferramentas-de-dados-e-valoracao-durante-conferencia-internacional-no-rio "collective.nitf.content")
-
-tags:
-[valoração de ativos de PI](https://www.gov.br/inpi/@@search?SearchableText=valora%C3%A7%C3%A3o%20de%20ativos%20de%20PI)[INPI Data](https://www.gov.br/inpi/@@search?SearchableText=INPI%20Data)[economia da inovação](https://www.gov.br/inpi/@@search?SearchableText=economia%20da%20inova%C3%A7%C3%A3o)
-
-publicado
-
-11/11/2026
-
-15h25
-
-Notícia
-
-
-## [INPI realiza curso sobre valoração da PI para fortalecer a inovação em saúde](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-realiza-curso-sobre-valoracao-da-pi-para-fortalecer-a-inovacao-em-saude "collective.nitf.content")
-
-tags:
-[capacitação](https://www.gov.br/inpi/@@search?SearchableText=capacita%C3%A7%C3%A3o)[inovação em saúde](https://www.gov.br/inpi/@@search?SearchableText=inova%C3%A7%C3%A3o%20em%20sa%C3%BAde)[parcerias](https://www.gov.br/inpi/@@search?SearchableText=parcerias)
-
-publicado
-
-11/11/2026
-
-08h11
-
-Notícia
-
-
-[![Conferência Internacional de Economia da Propriedade Intelectual e da Inovação](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-ompi-reunem-especialistas-para-debater-economia-da-propriedade-intelectual-e-inovacao/conferencia-internacional-de-economia-da-propriedade-intelectual-e-da-inovacao/@@images/2545bc7b-2523-47e3-88b1-5f720f9a0b23.jpeg)](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-ompi-reunem-especialistas-para-debater-economia-da-propriedade-intelectual-e-inovacao)
-
-## [INPI e OMPI reúnem especialistas para debater economia da propriedade intelectual e inovação](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-ompi-reunem-especialistas-para-debater-economia-da-propriedade-intelectual-e-inovacao "collective.nitf.content")
-
-tags:
-[propriedade industrial](https://www.gov.br/inpi/@@search?SearchableText=propriedade%20industrial)[inovação](https://www.gov.br/inpi/@@search?SearchableText=inova%C3%A7%C3%A3o)[IBID](https://www.gov.br/inpi/@@search?SearchableText=IBID)[INPI](https://www.gov.br/inpi/@@search?SearchableText=INPI)[OMPI](https://www.gov.br/inpi/@@search?SearchableText=OMPI)
-
-publicado
-
-10/11/2026
-
-18h08
-
-Notícia
-
-
-## [INPI convoca candidatos habilitados para avaliação oral da seleção de bolsistas em Linguística](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-lista-de-candidatos-habilitados-para-avaliacao-oral-da-selecao-de-bolsistas-em-linguistica "collective.nitf.content")
-
-tags:
-[Bolsistas](https://www.gov.br/inpi/@@search?SearchableText=Bolsistas)[Linguística](https://www.gov.br/inpi/@@search?SearchableText=Lingu%C3%ADstica)
-
-publicado
-
-10/11/2026
-
-09h24
-
-Notícia
-
-
-[![Encontro OMPI](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/brasil-recebe-pela-primeira-vez-encontro-anual-da-rede-global-de-economistas-chefes-de-pi/encontro-ompi/@@images/7772d80a-bdb1-4040-8b97-4365f03965f0.jpeg)](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/brasil-recebe-pela-primeira-vez-encontro-anual-da-rede-global-de-economistas-chefes-de-pi)
-
-## [Brasil recebe pela primeira vez encontro anual da Rede Global de Economistas-Chefes de PI](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/brasil-recebe-pela-primeira-vez-encontro-anual-da-rede-global-de-economistas-chefes-de-pi "collective.nitf.content")
-
-tags:
-[propriedade industrial](https://www.gov.br/inpi/@@search?SearchableText=propriedade%20industrial)[IBID](https://www.gov.br/inpi/@@search?SearchableText=IBID)
-
-publicado
-
-09/11/2026
-
-16h43
-
-Notícia
-
-
-## [INPI reabre prazo para contribuições sobre registro de jogos eletrônicos](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-reabre-prazo-para-contribuicoes-sobre-registro-de-jogos-eletronicos "collective.nitf.content")
-
-tags:
-[jogos eletrônicos](https://www.gov.br/inpi/@@search?SearchableText=jogos%20eletr%C3%B4nicos)[tomada pública de subsídios](https://www.gov.br/inpi/@@search?SearchableText=tomada%20p%C3%BAblica%20de%20subs%C3%ADdios)
-
-publicado
-
-09/11/2026
-
-14h47
 
 Notícia
 
@@ -2928,7 +2932,7 @@ Você pode desabilitá-los alterando as configurações do seu navegador.
 
 Gerenciar cookiesRejeitar cookiesAceitar cookies
 
-Fale Agora [Refazer a busca](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/#)
+Fale Agora [Refazer a busca](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias#)
 
 Ajude a melhorar o gov.br
 

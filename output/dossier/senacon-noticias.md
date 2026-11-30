@@ -4,6 +4,126 @@ Info
 
 Publicado em06/01/2023 16h56Atualizado em23/11/2023 14h37
 
+[![banco.jpeg](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-aplica-multa-de-r-14-6-milhoes-ao-brb-por-infracoes-ao-codigo-de-defesa-do-consumidor/banco.jpeg/@@images/011c4820-e42d-4785-a77e-d326867a31a2.jpeg)](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-aplica-multa-de-r-14-6-milhoes-ao-brb-por-infracoes-ao-codigo-de-defesa-do-consumidor)
+
+CONSUMIDOR
+
+## [Senacon aplica multa de R$ 14,6 milhões ao BRB por infrações ao Código de Defesa do Consumidor](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-aplica-multa-de-r-14-6-milhoes-ao-brb-por-infracoes-ao-codigo-de-defesa-do-consumidor "collective.nitf.content")
+
+Decisão considera natureza e gravidade das condutas, dano coletivo e impacto sobre consumidores idosos
+
+tags:
+[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)[BRB](https://www.gov.br/mj/@@search?SearchableText=BRB)[BANCO](https://www.gov.br/mj/@@search?SearchableText=BANCO)[MULTA](https://www.gov.br/mj/@@search?SearchableText=MULTA)
+
+publicado
+
+27/11/2026
+
+16h06
+
+Notícia
+
+
+[![ms (2).jpeg](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-amplia-dialogo-com-orgaos-de-defesa-do-consumidor-em-mato-grosso-do-sul/ms-2.jpeg/@@images/00cc916e-8d3d-4def-8f06-7ed8d5e1cc52.jpeg)](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-amplia-dialogo-com-orgaos-de-defesa-do-consumidor-em-mato-grosso-do-sul)
+
+CONSUMIDOR
+
+## [Senacon amplia diálogo com órgãos de defesa do consumidor em Mato Grosso do Sul](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-amplia-dialogo-com-orgaos-de-defesa-do-consumidor-em-mato-grosso-do-sul "collective.nitf.content")
+
+Agenda reuniu representantes de Procons, Defensoria Pública e órgãos do Sistema Nacional de Defesa do Consumidor para discutir energia elétrica, serviços bancários e superendividamento
+
+tags:
+[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)[PROCONS](https://www.gov.br/mj/@@search?SearchableText=PROCONS)[SUPERENDIVIDAMENTO](https://www.gov.br/mj/@@search?SearchableText=SUPERENDIVIDAMENTO)
+
+publicado
+
+27/11/2026
+
+14h00
+
+Notícia
+
+
+[![MT (2).jpeg](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-participa-do-19o-encontro-estadual-de-procons-em-mato-grosso/mt-2.jpeg/@@images/af320f6a-fe1f-4e52-9d84-61138e483b0a.jpeg)](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-participa-do-19o-encontro-estadual-de-procons-em-mato-grosso)
+
+CONSUMIDOR
+
+## [Senacon participa do 19º Encontro Estadual de Procons em Mato Grosso](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-participa-do-19o-encontro-estadual-de-procons-em-mato-grosso "collective.nitf.content")
+
+Programação reuniu agentes públicos para discutir desafios e estratégias de defesa do consumidor
+
+tags:
+[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)[PROCONS](https://www.gov.br/mj/@@search?SearchableText=PROCONS)[DEFESA DO CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=DEFESA%20DO%20CONSUMIDOR)
+
+publicado
+
+27/11/2026
+
+18h06
+
+Notícia
+
+
+[![capa (14).jpeg](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-determina-que-google-amplie-informacoes-sobre-anuncios-pagos/capa-14.jpeg/@@images/1427e059-044b-4db0-8d04-563bc97915c3.jpeg)](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-determina-que-google-amplie-informacoes-sobre-anuncios-pagos)
+
+CONSUMIDOR
+
+## [Senacon determina que Google amplie informações sobre anúncios pagos](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-determina-que-google-amplie-informacoes-sobre-anuncios-pagos "collective.nitf.content")
+
+Medida cautelar estabelece prazo de dez dias para que empresa disponibilize dados como período de veiculação, alcance e endereço dos anúncios; multa diária por descumprimento é de R$ 200 mil
+
+tags:
+[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)[PUBLICIDADE](https://www.gov.br/mj/@@search?SearchableText=PUBLICIDADE)[ANÚNCIOS DIGITAIS](https://www.gov.br/mj/@@search?SearchableText=AN%C3%9ANCIOS%20DIGITAIS)[TRANSPARÊNCIA](https://www.gov.br/mj/@@search?SearchableText=TRANSPAR%C3%8ANCIA)
+
+publicado
+
+26/11/2026
+
+10h23
+
+Notícia
+
+
+[![WhatsApp Image 2026-11-25 at 18.21.01.jpeg](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-solicita-a-anatel-bloqueio-de-acesso-a-plataforma-stubhub-no-brasil/whatsapp-image-2026-11-25-at-18-21-01.jpeg/@@images/7a4f30aa-d09b-4080-af3e-38dc1ebbdf38.jpeg)](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-solicita-a-anatel-bloqueio-de-acesso-a-plataforma-stubhub-no-brasil)
+
+CONSUMIDOR
+
+## [Senacon solicita à Anatel bloqueio de acesso à plataforma StubHub no Brasil](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-solicita-a-anatel-bloqueio-de-acesso-a-plataforma-stubhub-no-brasil "collective.nitf.content")
+
+Pedido foi encaminhado após averiguação preliminar identificar oferta de serviços a consumidores brasileiros sem que nenhuma empresa assuma a responsabilidade pela operação da plataforma no País
+
+tags:
+[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)[ANATEL](https://www.gov.br/mj/@@search?SearchableText=ANATEL)
+
+publicado
+
+25/11/2026
+
+18h34
+
+Notícia
+
+
+[![WhatsApp Image 2026-11-25 at 18.21.01.jpeg](https://www.gov.br/mj/pt-br/senacon-solicita-a-anatel-bloqueio-de-acesso-a-plataforma-stubhub-no-brasil/whatsapp-image-2026-11-25-at-18-21-01.jpeg/@@images/6ea4da74-f608-4b8c-9536-cd8935457c36.jpeg)](https://www.gov.br/mj/pt-br/senacon-solicita-a-anatel-bloqueio-de-acesso-a-plataforma-stubhub-no-brasil)
+
+CONSUMIDOR
+
+## [Senacon solicita à Anatel bloqueio de acesso à plataforma StubHub no Brasil](https://www.gov.br/mj/pt-br/senacon-solicita-a-anatel-bloqueio-de-acesso-a-plataforma-stubhub-no-brasil "collective.nitf.content")
+
+Pedido foi encaminhado após averiguação preliminar identificar oferta de serviços a consumidores brasileiros sem que nenhuma empresa assuma a responsabilidade pela operação da plataforma no País
+
+tags:
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)[STUBHUB](https://www.gov.br/mj/@@search?SearchableText=STUBHUB)
+
+publicado
+
+25/11/2026
+
+18h29
+
+Notícia
+
+
 [![cartilha black friday.jpeg](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-lanca-cartilha-com-orientacoes-para-compras-seguras-na-black-friday/cartilha-black-friday.jpeg/@@images/bbb6497f-f59d-4621-af23-c37959d5134f.jpeg)](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-lanca-cartilha-com-orientacoes-para-compras-seguras-na-black-friday)
 
 CONSUMIDOR
@@ -476,120 +596,6 @@ publicado
 Notícia
 
 
-CONSUMIDOR
-
-## [Senacon participa de seminário na Paraíba sobre os 36 anos do Código de Defesa do Consumidor](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-participa-de-seminario-na-paraiba-sobre-os-36-anos-do-codigo-de-defesa-do-consumidor "collective.nitf.content")
-
-Evento em Campina Grande reúne especialistas para discutir apostas, novas tecnologias e os desafios das relações de consumo
-
-tags:
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)[PROCON](https://www.gov.br/mj/@@search?SearchableText=PROCON)[CDC](https://www.gov.br/mj/@@search?SearchableText=CDC)
-
-publicado
-
-23/09/2026
-
-17h48
-
-Notícia
-
-
-[![Reunião Senacon.jpeg](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-reune-procons-de-todo-o-pais-para-fiscalizar-margens-de-combustiveis/reuniao-senacon.jpeg/@@images/d7b140c2-c9b0-42d0-af6f-a00339149dcb.jpeg)](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-reune-procons-de-todo-o-pais-para-fiscalizar-margens-de-combustiveis)
-
-CONSUMIDOR
-
-## [Senacon reúne Procons de todo o País para fiscalizar margens de combustíveis](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-reune-procons-de-todo-o-pais-para-fiscalizar-margens-de-combustiveis "collective.nitf.content")
-
-Mais de 100 representantes participam de reunião emergencial; Operação Carga Pesada apura possíveis aumentos abusivos nas margens de lucro
-
-tags:
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)[COMBUSTÍVEIS](https://www.gov.br/mj/@@search?SearchableText=COMBUST%C3%8DVEIS)[PROCON](https://www.gov.br/mj/@@search?SearchableText=PROCON)[OPERAÇÃO CARGA PESADA](https://www.gov.br/mj/@@search?SearchableText=OPERA%C3%87%C3%83O%20CARGA%20PESADA)
-
-publicado
-
-23/09/2026
-
-09h25
-
-Notícia
-
-
-[![medium-shot-futuristic-romantic-couple.jpg](https://www.gov.br/mj/pt-br/assuntos/noticias/sedigi-identifica-riscos-de-201ccompanheiros-de-ia-para-criancas-e-adolescentes/medium-shot-futuristic-romantic-couple.jpg/@@images/12d93943-af2c-45fd-9ba2-93e56fbc2f11.jpeg)](https://www.gov.br/mj/pt-br/assuntos/noticias/sedigi-identifica-riscos-de-201ccompanheiros-de-ia-para-criancas-e-adolescentes)
-
-DIREITOS DIGITAIS
-
-## [Sedigi identifica riscos de “companheiros de IA" para crianças e adolescentes](https://www.gov.br/mj/pt-br/assuntos/noticias/sedigi-identifica-riscos-de-201ccompanheiros-de-ia-para-criancas-e-adolescentes "collective.nitf.content")
-
-Nota técnica mapeia apego excessivo, exposição a conteúdo sexualizado e uso indevido de dados entre os principais riscos
-
-tags:
-[ECA DIGITAL](https://www.gov.br/mj/@@search?SearchableText=ECA%20DIGITAL)[ANPD](https://www.gov.br/mj/@@search?SearchableText=ANPD)[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)[IA COMPANIONS](https://www.gov.br/mj/@@search?SearchableText=IA%20COMPANIONS)
-
-publicado
-
-22/09/2026
-
-16h21
-
-Notícia
-
-
-CONSUMIDOR
-
-## [Mutirão de negociação de dívidas mobiliza capital e municípios do Rio de Janeiro](https://www.gov.br/mj/pt-br/assuntos/noticias/mutirao-de-negociacao-de-dividas-mobiliza-capital-e-municipios-do-rio-de-janeiro "collective.nitf.content")
-
-Senacon participa da ação, que reúne mais de 40 empresas e instituições e oferece renegociação de débitos e orientação financeira
-
-tags:
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)[ENDIVIDAMENTO](https://www.gov.br/mj/@@search?SearchableText=ENDIVIDAMENTO)
-
-publicado
-
-22/09/2026
-
-13h33
-
-Notícia
-
-
-[![Wellington e Victor 2.jpeg](https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-anuncia-tres-portarias-para-reforcar-protecao-de-brasileiros-no-ambiente-digital/wellington-e-victor-2.jpeg/@@images/66546e67-6d0f-4783-af4b-35eaa1e936ae.jpeg)](https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-anuncia-tres-portarias-para-reforcar-protecao-de-brasileiros-no-ambiente-digital)
-
-INSTITUCIONAL
-
-## [MJSP anuncia três atos para reforçar proteção de brasileiros no ambiente digital](https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-anuncia-tres-portarias-para-reforcar-protecao-de-brasileiros-no-ambiente-digital "collective.nitf.content")
-
-Medidas da Sedigi miram fraudes online, IA companions e crimes contra crianças e adolescentes
-
-tags:
-[SEDIGI](https://www.gov.br/mj/@@search?SearchableText=SEDIGI)[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)[ECA DIGITAL](https://www.gov.br/mj/@@search?SearchableText=ECA%20DIGITAL)
-
-publicado
-
-21/09/2026
-
-21h01
-
-Notícia
-
-
-CONSUMIDOR
-
-## [Senacon instaura 70 processos contra postos por suspeita de aumento abusivo de combustíveis](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-instaura-70-processos-contra-postos-por-suspeita-de-aumento-abusivo-de-combustiveis-1 "collective.nitf.content")
-
-Estabelecimentos fiscalizadas no Rio de Janeiro, Espírito Santo, São Paulo e Paraná poderão ser multados em até R$ 14 milhões; identificadas margens de lucro acima de 70%
-
-tags:
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)[CDC](https://www.gov.br/mj/@@search?SearchableText=CDC)[ANP](https://www.gov.br/mj/@@search?SearchableText=ANP)[COMBUSTÍVEIS](https://www.gov.br/mj/@@search?SearchableText=COMBUST%C3%8DVEIS)
-
-publicado
-
-21/09/2026
-
-17h26
-
-Notícia
-
-
 - «
 Anterior
 
@@ -602,7 +608,7 @@ Anterior
 - [7](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/noticias-senacon?b_start:int=180)
 - ...
 
-- [31](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/noticias-senacon?b_start:int=900)
+- [32](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/noticias-senacon?b_start:int=930)
 - [Próximo\\
 »](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/noticias-senacon?b_start:int=30)
 

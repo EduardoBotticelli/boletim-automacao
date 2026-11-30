@@ -6,6 +6,78 @@ Info
 
 Publicado em10/11/2015 18h39Atualizado em31/07/2025 16h08
 
+[![Operação garimpo MA 1.jpg](https://www.gov.br/anm/pt-br/assuntos/noticias/acao-contra-garimpo-ilegal-no-maranhao-teve-mais-de-um-ano-de-planejamento/operacao-garimpo-ma-1.jpg/@@images/9b7955c8-f46c-4617-8cb1-c74336d0afc1.jpeg)](https://www.gov.br/anm/pt-br/assuntos/noticias/acao-contra-garimpo-ilegal-no-maranhao-teve-mais-de-um-ano-de-planejamento)
+
+## [Ação contra garimpo ilegal no Maranhão teve mais de um ano de planejamento](https://www.gov.br/anm/pt-br/assuntos/noticias/acao-contra-garimpo-ilegal-no-maranhao-teve-mais-de-um-ano-de-planejamento "collective.nitf.content")
+
+Operação conjunta de ANM, Ibama e Polícia Federal resulta em prisões e inutiliza equipamentos usados na extração clandestina de ouro em Centro Guilherme (MA)
+
+tags:
+[Noticias\_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)[Mineração](https://www.gov.br/anm/@@search?SearchableText=Minera%C3%A7%C3%A3o)[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Ag%C3%AAncia%20Nacional%20de%20Minera%C3%A7%C3%A3o)[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)[Fiscalização](https://www.gov.br/anm/@@search?SearchableText=Fiscaliza%C3%A7%C3%A3o)
+
+publicado
+
+27/11/2026
+
+16h39
+
+Notícia
+
+
+[![Relatório Sumário Mineral sobre Rochas-1.png](https://www.gov.br/anm/pt-br/assuntos/noticias/sumario-mineral-2026-reune-dados-sobre-23-substancias-e-traca-panorama-da-mineracao-brasileira-em-2025/relatorio-sumario-mineral-sobre-rochas-1.png/@@images/d25f51ed-4fcf-4929-aa82-5a246200f26b.png)](https://www.gov.br/anm/pt-br/assuntos/noticias/sumario-mineral-2026-reune-dados-sobre-23-substancias-e-traca-panorama-da-mineracao-brasileira-em-2025)
+
+## [Sumário Mineral 2026 reúne dados sobre 23 substâncias e traça panorama da mineração brasileira em 2025](https://www.gov.br/anm/pt-br/assuntos/noticias/sumario-mineral-2026-reune-dados-sobre-23-substancias-e-traca-panorama-da-mineracao-brasileira-em-2025 "collective.nitf.content")
+
+Publicação da ANM, agora também em inglês, apresenta indicadores de produção, reservas, investimentos, comércio exterior e arrecadação da CFEM
+
+tags:
+[Noticias\_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)[Mineração](https://www.gov.br/anm/@@search?SearchableText=Minera%C3%A7%C3%A3o)[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Ag%C3%AAncia%20Nacional%20de%20Minera%C3%A7%C3%A3o)[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+27/11/2026
+
+16h06
+
+Notícia
+
+
+[![Relatório Mineral no Escritório.png](https://www.gov.br/anm/pt-br/assuntos/noticias/novo-informe-mineral-aponta-crescimento-da-producao-e-das-exportacoes-brasileiras-no-segundo-trimestre-de-2026/relatorio-mineral-no-escritorio.png/@@images/f2a17792-00ec-4147-9b2e-e146fa90be57.png)](https://www.gov.br/anm/pt-br/assuntos/noticias/novo-informe-mineral-aponta-crescimento-da-producao-e-das-exportacoes-brasileiras-no-segundo-trimestre-de-2026)
+
+## [Novo Informe Mineral aponta crescimento da produção e das exportações brasileiras no segundo trimestre de 2026](https://www.gov.br/anm/pt-br/assuntos/noticias/novo-informe-mineral-aponta-crescimento-da-producao-e-das-exportacoes-brasileiras-no-segundo-trimestre-de-2026 "collective.nitf.content")
+
+Publicação reúne indicadores econômicos da mineração, com dados sobre geração de empregos e comércio exterior
+
+tags:
+[Noticias\_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)[Mineração](https://www.gov.br/anm/@@search?SearchableText=Minera%C3%A7%C3%A3o)[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Ag%C3%AAncia%20Nacional%20de%20Minera%C3%A7%C3%A3o)[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+27/11/2026
+
+15h33
+
+Notícia
+
+
+[![IMG_8119.jpg](https://www.gov.br/anm/pt-br/assuntos/noticias/brasil-e-corea-do-sul-realizam-primeira-reuniao-tecnica-e-abordam-minerais-criticos-e-parcerias/img_8119.jpg/@@images/701fbe45-8c7e-4ab7-aca8-162dd0717f43.jpeg)](https://www.gov.br/anm/pt-br/assuntos/noticias/brasil-e-corea-do-sul-realizam-primeira-reuniao-tecnica-e-abordam-minerais-criticos-e-parcerias)
+
+## [Brasil e Coreia do Sul realizam primeira reunião técnica e abordam minerais críticos e parcerias](https://www.gov.br/anm/pt-br/assuntos/noticias/brasil-e-corea-do-sul-realizam-primeira-reuniao-tecnica-e-abordam-minerais-criticos-e-parcerias "collective.nitf.content")
+
+Encontro entre a ANM e a KOMIR ocorre após a assinatura do memorando de entendimento em julho e busca estreitar intercâmbio entre países no setor mineral
+
+tags:
+[Noticias\_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)[Mineração](https://www.gov.br/anm/@@search?SearchableText=Minera%C3%A7%C3%A3o)[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Ag%C3%AAncia%20Nacional%20de%20Minera%C3%A7%C3%A3o)[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+26/11/2026
+
+14h44
+
+Notícia
+
+
 [![55208575032_196e88927f_h.jpg](https://www.gov.br/anm/pt-br/assuntos/noticias/sistema-de-gestao-de-seguranca-de-barragens-sigbm-esta-temporariamente-indisponivel-para-adequacoes-de-seguranca/55208575032_196e88927f_h.jpg/@@images/a209de30-62f9-4c5b-a184-900b0b59e0be.jpeg)](https://www.gov.br/anm/pt-br/assuntos/noticias/sistema-de-gestao-de-seguranca-de-barragens-sigbm-esta-temporariamente-indisponivel-para-adequacoes-de-seguranca)
 
 ## [Sistema de Gestão de Segurança de Barragens (SIGBM) está temporariamente indisponível para adequações de segurança](https://www.gov.br/anm/pt-br/assuntos/noticias/sistema-de-gestao-de-seguranca-de-barragens-sigbm-esta-temporariamente-indisponivel-para-adequacoes-de-seguranca "collective.nitf.content")
@@ -468,78 +540,6 @@ publicado
 24/10/2026
 
 19h52
-
-Notícia
-
-
-[![87e6cac1-9887-49ff-8c85-0cf4e563b2b4.jpeg](https://www.gov.br/anm/pt-br/assuntos/noticias/adiada-divulgacao-das-decisoes-aos-recursos-da-lista-de-municipios-afetados/87e6cac1-9887-49ff-8c85-0cf4e563b2b4.jpeg/@@images/50054a9c-c1c8-4433-bc6a-61ebfa9452c7.jpeg)](https://www.gov.br/anm/pt-br/assuntos/noticias/adiada-divulgacao-das-decisoes-aos-recursos-da-lista-de-municipios-afetados)
-
-## [Adiada divulgação das decisões aos recursos da lista de municípios afetados](https://www.gov.br/anm/pt-br/assuntos/noticias/adiada-divulgacao-das-decisoes-aos-recursos-da-lista-de-municipios-afetados "collective.nitf.content")
-
-Decisão foi motivada por indisponibilidade do sistema SEI, causada pelas falhas globais na linguagem PHP; prazos para recurso em 2ª instância serão preservados
-
-tags:
-[Noticias\_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)[Mineração](https://www.gov.br/anm/@@search?SearchableText=Minera%C3%A7%C3%A3o)[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Ag%C3%AAncia%20Nacional%20de%20Minera%C3%A7%C3%A3o)[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-23/10/2026
-
-10h55
-
-Notícia
-
-
-[![WhatsApp Image 2026-10-22 at 13.24.09.jpeg](https://www.gov.br/anm/pt-br/assuntos/noticias/preparacao-para-super-el-nino-mobiliza-setor-mineral-para-prevenir-riscos-climaticos/whatsapp-image-2026-10-22-at-13-24-09.jpeg/@@images/28d5163f-18e4-42c8-9c16-778f521f34b0.jpeg)](https://www.gov.br/anm/pt-br/assuntos/noticias/preparacao-para-super-el-nino-mobiliza-setor-mineral-para-prevenir-riscos-climaticos)
-
-## [Preparação para Super El Niño mobiliza setor mineral para prevenir riscos climáticos](https://www.gov.br/anm/pt-br/assuntos/noticias/preparacao-para-super-el-nino-mobiliza-setor-mineral-para-prevenir-riscos-climaticos "collective.nitf.content")
-
-Evento em Belo Horizonte reuniu órgãos públicos e empresas para discutir monitoramento, segurança de estruturas e integração de planos de emergência
-
-tags:
-[Noticias\_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)[Mineração](https://www.gov.br/anm/@@search?SearchableText=Minera%C3%A7%C3%A3o)[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Ag%C3%AAncia%20Nacional%20de%20Minera%C3%A7%C3%A3o)[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)[Minas Gerais](https://www.gov.br/anm/@@search?SearchableText=Minas%20Gerais)
-
-publicado
-
-22/10/2026
-
-13h45
-
-Notícia
-
-
-[![APPDI Rio Doce.jpg](https://www.gov.br/anm/pt-br/assuntos/noticias/agencia-formaliza-pacto-para-receber-r-10-milhoes-do-acordo-de-mariana/appdi-rio-doce.jpg/@@images/6640050e-c782-46f3-aaf8-60be5b6173f7.jpeg)](https://www.gov.br/anm/pt-br/assuntos/noticias/agencia-formaliza-pacto-para-receber-r-10-milhoes-do-acordo-de-mariana)
-
-## [Agência formaliza pacto para receber R$10 milhões do Acordo de Mariana](https://www.gov.br/anm/pt-br/assuntos/noticias/agencia-formaliza-pacto-para-receber-r-10-milhoes-do-acordo-de-mariana "collective.nitf.content")
-
-Primeiro compromisso relativo à reparação do desastre irá resultar em plano de transformação digital e fortalecer capacidade de fiscalização e monitoramento
-
-tags:
-[Noticias\_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)[Mineração](https://www.gov.br/anm/@@search?SearchableText=Minera%C3%A7%C3%A3o)[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Ag%C3%AAncia%20Nacional%20de%20Minera%C3%A7%C3%A3o)[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)[Minas Gerais](https://www.gov.br/anm/@@search?SearchableText=Minas%20Gerais)
-
-publicado
-
-21/10/2026
-
-15h53
-
-Notícia
-
-
-[![WhatsApp Image 2026-10-21 at 15.35.32.jpeg](https://www.gov.br/anm/pt-br/assuntos/noticias/regulacao-forte-da-previsibilidade-ao-investimento-em-minerais-criticos/whatsapp-image-2026-10-21-at-15-35-32.jpeg/@@images/09cb5d6b-8363-4b61-8bd9-6d05b33d8b95.jpeg)](https://www.gov.br/anm/pt-br/assuntos/noticias/regulacao-forte-da-previsibilidade-ao-investimento-em-minerais-criticos)
-
-## [Regulação forte dá previsibilidade ao investimento em minerais críticos](https://www.gov.br/anm/pt-br/assuntos/noticias/regulacao-forte-da-previsibilidade-ao-investimento-em-minerais-criticos "collective.nitf.content")
-
-Mauro Sousa defende capacidade institucional da ANM e clareza sobre competências na aplicação da nova política, em encontro com o mercado financeiro
-
-tags:
-[Noticias\_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)[Mineração](https://www.gov.br/anm/@@search?SearchableText=Minera%C3%A7%C3%A3o)[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Ag%C3%AAncia%20Nacional%20de%20Minera%C3%A7%C3%A3o)[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)[Minerais Críticos e Estratégicos](https://www.gov.br/anm/@@search?SearchableText=Minerais%20Cr%C3%ADticos%20e%20Estrat%C3%A9gicos)[São Paulo](https://www.gov.br/anm/@@search?SearchableText=S%C3%A3o%20Paulo)
-
-publicado
-
-21/10/2026
-
-15h46
 
 Notícia
 

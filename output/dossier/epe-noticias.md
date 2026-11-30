@@ -64,6 +64,62 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[O futuro do hidrogênio pode passar pelos gasodutos de hoje?](https://www.epe.gov.br/pt/imprensa/noticias/o-futuro-do-hidrogenio-pode-passar-pelos-gasodutos-de-hoje-)
+
+27/11/2026 -
+O desenvolvimento de um mercado de hidrogênio de baixa emissão de carbono traz uma questão que vai além da produção: como fazer com que essa molécula chegue aos consumidores de maneira segura e competitiva?
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
+
+[PDE 2036 prevê R$ 127 bilhões em investimentos na transmissão de energia e ampliação da rede elétrica até 2036](https://www.epe.gov.br/pt/imprensa/noticias/pde-2036-preve-r-127-bilhoes-em-investimentos-na-transmissao-de-energia-e-ampliacao-da-rede-eletrica-ate-2036)
+
+27/11/2026 -
+O MME e a EPE publicaram o Caderno de Transmissão de Energia Elétrica do PDE 2036. A publicação apresenta estudos de planejamento para diferentes regiões do País e analisa soluções para atender às transformações do sistema elétrico, como o crescimento das fontes renováveis, a conexão de novas cargas e a necessidade de ampliar a segurança e a resiliência da rede.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[Um Quarto do Século XXI: EPE publica versão comemorativa do Balanço Energético Nacional](https://www.epe.gov.br/pt/imprensa/noticias/um-quarto-do-seculo-xxi-epe-publica-versao-comemorativa-do-balanco-energetico-nacional)
+
+27/11/2026 -
+A Empresa de Pesquisa Energética (EPE) publica no dia 27 de novembro de 2026 uma versão especial do Balanço Energético Nacional (BEN)​, contemplando as estatísticas energéticas de 2001 a 2025: “Um Quarto do Século XXI: 25 Anos de Estatísticas Energéticas no Brasil". Esta publicação histórica aborda a produção primária, a transformação e o consumo final de energia no Brasil, além das emissões e dos movimentos de transição energética, refletindo mudanças sociais e políticas públicas implementadas ao longo do período.
+
+[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[Projeto EPE nas Escolas leva informações sobre o planejamento energético para escolas públicas](https://www.epe.gov.br/pt/imprensa/noticias/projeto-epe-nas-escolas-leva-informacoes-sobre-o-planejamento-energetico-para-escolas-publicas)
+
+26/11/2026 -
+Embaixadores da Empresa de Pesquisa Energética (EPE) estiveram na terça-feira, 24 de novembro, na Escola Municipal Orsina da Fonseca, na Tijuca, e no Colégio Estadual México, em Botafogo, com o projeto EPE nas Escolas. Com linguagem simples e exemplos do cotidiano, o projeto ajuda a transformar a curiosidade sobre energia em aprendizado e a ampliar o acesso da sociedade a informações de qualidade sobre temas de energia e a atuação da empresa.​
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
+
+[Na COP31, EPE apresenta estudos, ferramenta interativa e avanços regulatórios sobre armazenamento hidráulico, biodiversidade e captura de carbono](https://www.epe.gov.br/pt/imprensa/noticias/na-cop31-epe-apresenta-estudos-ferramenta-interativa-e-avancos-regulatorios-sobre-armazenamento-hidraulico-biodiversidade-e-captura-de-carbono)
+
+26/11/2026 -
+Entre 9 e 20 de novembro, a Empresa de Pesquisa Energética (EPE) esteve na 31ª Conferência das Partes da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (COP31), que reuniu líderes de quase 200 países em Antália, na Turquia, para debates sobre o enfrentamento à mudança do clima.
+
+[EPE prestigia lançamento do livro “10 Anos da Lei das Estatais”](https://www.epe.gov.br/pt/imprensa/noticias/epe-prestigia-lancamento-do-livro-10-anos-da-lei-das-estatais-)
+
+26/11/2026 -
+A Empresa de Pesquisa Energética (EPE) marcou presença, em 24 de novembro, no lançamento do livro 10 Anos da Lei das Estatais, iniciativa da Companhia Energética de Minas Gerais (Cemig) e da Ordem dos Advogados do Brasil de Minas Gerais (OAB-MG), realizada na Biblioteca do Supremo Tribunal Federal (STF), em Brasília (DF).
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+
+[EPE destaca o papel estratégico da geração hidrelétrica no futuro do setor elétrico brasileiro em evento da Abragel](https://www.epe.gov.br/pt/imprensa/noticias/epe-destaca-o-papel-estrategico-da-geracao-hidreletrica-no-futuro-do-setor-eletrico-brasileiro-em-evento-da-abragel)
+
+25/11/2026 -
+A Empresa de Pesquisa Energética (EPE) participou, nesta quarta-feira, 25, do painel “Desafios para o Setor Elétrico e Hidrelétrico após a Lei nº 15.269/2025", promovido pela Associação Brasileira de Geração de Energia Limpa (Abragel). Durante sua participação, o Diretor de Estudos de Energia Elétrica da EPE, Reinaldo Garcia, destacou as transformações pelas quais passa o setor elétrico brasileiro e a necessidade de evolução do planejamento da expansão.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+
 [EPE participa de seminário sobre acesso ao cozimento limpo e combate à pobreza energética](https://www.epe.gov.br/pt/imprensa/noticias/epe-participa-de-seminario-sobre-acesso-ao-cozimento-limpo-e-combate-a-pobreza-energetica)
 
 25/11/2026 -
@@ -89,66 +145,6 @@ A EPE publica o factsheet “Efeitos do El Niño sobre o Sistema Interligado Nac
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
 [Meio Ambiente](https://www.epe.gov.br/pt/imprensa/noticias/area-8)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[EPE participa de evento sobre criptografia pós-quântica](https://www.epe.gov.br/pt/imprensa/noticias/epe-participa-de-evento-sobre-criptografia-pos-quantica)
-
-24/11/2026 -
-Em 18 de novembro, a Empresa de Pesquisa Energética (EPE) participou do evento “Criptografia Pós-Quântica: Recomendações para a Transição Segura", realizado pela Agência Brasileira de Inteligência (Abin), por meio do Centro de Pesquisa e Desenvolvimento para a Segurança das Comunicações (Cepesc), em Brasília.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-
-[EPE divulga Fact Sheet sobre os impactos da abertura do mercado livre para a baixa tensão](https://www.epe.gov.br/pt/imprensa/noticias/epe-divulga-fact-sheet-sobre-os-impactos-da-abertura-do-mercado-livre-para-a-baixa-tensao)
-
-23/11/2026 -
-A publicação apresenta uma reflexão sobre as transformações em curso no setor elétrico e os desafios para o planejamento de longo prazo em um ambiente de maior descentralização das decisões de investimento.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[EPE participa do 22º Congresso Brasileiro de Eficiência Energética](https://www.epe.gov.br/pt/imprensa/noticias/epe-participa-do-22-congresso-brasileiro-de-eficiencia-energetica)
-
-19/11/2026 -
-Durante o evento, a Superintendente de Estudos Econômicos e Energéticos da EPE, Carla Achão, participou dos painéis “O papel do Brasil no novo cenário da eficiência energética mundial" e “Mapa do caminho para as metas da eficiência energética de médio e longo prazo", contribuindo para as discussões sobre o papel da eficiência energética na transição energética.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-
-[EPE publica Caderno “Como os Tributos Influenciam os Preços dos Combustíveis”](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-caderno-como-os-tributos-influenciam-os-precos-dos-combustiveis-)
-
-18/11/2026 -
-A Empresa de Pesquisa Energética (EPE) publica o Caderno “Como os Tributos Influenciam os Preços dos Combustíveis | Panorama histórico: janeiro 2002 a setembro 2026", que apresenta uma visão objetiva sobre o histórico da tributação incidente sobre os combustíveis no Brasil. O caderno possui caráter inédito ao consolidar, de forma sistemática e comparável, séries históricas da tributação federal e estadual ao longo de mais de duas décadas.​
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[Oferta potencial de gás natural nacional crescerá mais de 80% nos próximos dez anos, aponta PDE 2036](https://www.epe.gov.br/pt/imprensa/noticias/oferta-potencial-de-gas-natural-nacional-crescera-mais-de-80-nos-proximos-dez-anos-aponta-pde-2036)
-
-17/11/2026 -
-O MME e a EPE publicaram, nesta terça-feira (17/11), o Caderno de Gás Natural do PDE 2036. A publicação apresenta um panorama da infraestrutura existente e projetada, as perspectivas de evolução da oferta nacional e das importações, os balanços de gás natural e as projeções de demanda dos diferentes segmentos consumidores.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[LRCAP Armazenamento 2026: habilitações técnicas](https://www.epe.gov.br/pt/imprensa/noticias/lrcap-armazenamento-2026-habilitacoes-tecnicas)
-
-17/11/2026 -
-Em atenção ao cronograma do Edital do Leilão, que prevê a entrega dos documentos de habilitação dos proponentes na CCEE até 18/11/2026, a EPE esclarece que emitirá as habilitações técnicas até o dia 17/11/2026.
-
-[Leilões](https://www.epe.gov.br/pt/imprensa/noticias/area-2)
-
-[EPE, CCEE e ONS lançam portal do Novo Modelo computacional do setor elétrico brasileiro](https://www.epe.gov.br/pt/imprensa/noticias/epe-ccee-e-ons-lancam-portal-do-novo-modelo-computacional-do-setor-eletrico-brasileiro)
-
-16/11/2026 -
-A Empresa de Pesquisa Energética (EPE), a Câmara de Comercialização de Energia Elétrica (CCEE) e o Operador Nacional do Sistema Elétrico (ONS) lançam um portal conjunto para ampliar a comunicação com os agentes do mercado e a sociedade sobre o desenvolvimento do Novo Modelo computacional do Setor Elétrico Brasileiro.
-
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
 
 «

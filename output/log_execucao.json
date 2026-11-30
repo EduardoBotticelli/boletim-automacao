@@ -1,31 +1,36 @@
 {
-  "data_execucao": "2026-11-25",
-  "executado_em": "2026-11-25T16:01:22.653447-03:00",
+  "data_execucao": "2026-11-30",
+  "executado_em": "2026-11-30T11:02:13.126153-03:00",
   "janela": {
-    "inicio": "2026-11-24T00:00",
-    "fim": "2026-11-25T16:01"
+    "inicio": "2026-11-27T00:00",
+    "fim": "2026-11-30T11:02"
   },
   "creditos_firecrawl": {
-    "coleta": 32,
-    "dou": 22,
-    "total": 54,
-    "saldo_restante": 946,
+    "coleta": 33,
+    "dou": 4,
+    "total": 37,
+    "saldo_restante": 968,
     "creditos_do_plano": 1000,
     "periodo": {
-      "inicio": "2026-10-26T22:02:22.279Z",
-      "fim": "2026-11-26T22:02:22.279Z"
+      "inicio": "2026-11-26T22:02:22.279Z",
+      "fim": "2026-12-26T22:02:22.279Z"
     }
   },
   "creditos_firecrawl_estimados": {
-    "coletas": 28,
-    "coletas_sem_firecrawl": 6,
+    "coletas": 29,
+    "coletas_sem_firecrawl": 5,
     "buscas": 2,
     "creditos_por_busca": 2,
-    "dou": 22,
-    "total": 54,
-    "quedas_para_firecrawl": 25
+    "dou": 4,
+    "total": 37,
+    "quedas_para_firecrawl": 26
   },
   "fontes_com_queda_para_firecrawl": [
+    {
+      "fonte": "CCEE | Noticias",
+      "metodo": "html",
+      "motivo": "zero publicações listadas (na execução anterior: 4)"
+    },
     {
       "fonte": "Receita Federal | Normas",
       "metodo": "receita",
@@ -168,7 +173,7 @@
         "CVM | Notícias"
       ],
       "executada": true,
-      "resultados": 10,
+      "resultados": 0,
       "erro": ""
     },
     {
@@ -186,7 +191,7 @@
     "lotes": [
       {
         "lote": 1,
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.5-flash",
         "fontes": [
           "Planalto | Resenha Diaria",
           "Banco Central | Normas",
@@ -195,11 +200,11 @@
           "Receita Federal | Normas",
           "Ministério da Fazenda | Notícias"
         ],
-        "espera_por_sobrecarga_s": 30
+        "espera_por_sobrecarga_s": 50
       },
       {
         "lote": 2,
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.5-flash-lite",
         "fontes": [
           "ANPD | Notícias",
           "CVM | Notícias",
@@ -208,11 +213,11 @@
           "ANP | Notícias",
           "ANP | Consultas e Audiências Públicas"
         ],
-        "espera_por_sobrecarga_s": 0
+        "espera_por_sobrecarga_s": 20
       },
       {
         "lote": 3,
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.5-flash-lite",
         "fontes": [
           "ANP | Consultas Prévias",
           "ANP | Pautas e Atas da Diretoria Colegiada",
@@ -225,7 +230,7 @@
       },
       {
         "lote": 4,
-        "modelo": "gemini-3.5-flash",
+        "modelo": "gemini-3.5-flash-lite",
         "fontes": [
           "Ministério do Meio Ambiente | Notícias",
           "Ministério da Agricultura | Notícias",
@@ -234,18 +239,18 @@
           "SENACON | Notícias",
           "COAF | Notícias"
         ],
-        "espera_por_sobrecarga_s": 20
+        "espera_por_sobrecarga_s": 0
       },
       {
         "lote": 5,
-        "modelo": "gemini-3.5-flash",
+        "modelo": "gemini-3.5-flash-lite",
         "fontes": [
           "ANM | Notícias",
           "EPE | Notícias",
           "ANTAQ | Notícias",
           "CNPE | Comunicações",
-          "Kollemata | Decretos",
-          "ANATEL | Notícias"
+          "ANATEL | Notícias",
+          "SUSEP | Notícias"
         ],
         "espera_por_sobrecarga_s": 0
       },
@@ -253,15 +258,14 @@
         "lote": 6,
         "modelo": "falhou",
         "fontes": [
-          "SUSEP | Notícias",
           "ANTT | Notícias - Defeso Eleitoral"
         ],
         "espera_por_sobrecarga_s": 30
       }
     ],
     "lotes_fora_do_preferido": 6,
-    "espera_por_sobrecarga_s": 80,
-    "aviso": "6 de 6 lote(s) não usaram gemini-3.7-flash: lote 1 em gemini-3.6-flash; lote 2 em gemini-3.6-flash; lote 3 em gemini-3.6-flash; lote 4 em gemini-3.5-flash; lote 5 em gemini-3.5-flash; lote 6 em nenhum modelo"
+    "espera_por_sobrecarga_s": 100,
+    "aviso": "6 de 6 lote(s) não usaram gemini-3.7-flash: lote 1 em gemini-3.5-flash; lote 2 em gemini-3.5-flash-lite; lote 3 em gemini-3.5-flash-lite; lote 4 em gemini-3.5-flash-lite; lote 5 em gemini-3.5-flash-lite; lote 6 em nenhum modelo"
   },
   "fontes_processadas": [
     {
@@ -279,8 +283,8 @@
     {
       "fonte": "Banco Central | Normas",
       "status": "ok",
-      "tamanho_chars": 5746,
-      "publicacoes_localizadas": 20,
+      "tamanho_chars": 6038,
+      "publicacoes_localizadas": 21,
       "busca_complementar_executada": false,
       "chars_busca_complementar": 0,
       "conteudo_truncado": false,
@@ -290,59 +294,48 @@
       "motivo_queda": "",
       "creditos_firecrawl": 0,
       "requisicoes_diretas": 2,
-      "publicacoes_listadas": 20,
-      "publicacoes_na_janela": 20,
-      "publicacoes_enviadas": 20
+      "publicacoes_listadas": 21,
+      "publicacoes_na_janela": 21,
+      "publicacoes_enviadas": 21
     },
     {
+      "metodo": "html",
+      "metodo_usado": "firecrawl",
+      "queda_firecrawl": true,
+      "motivo_queda": "zero publicações listadas (na execução anterior: 4)",
+      "creditos_firecrawl": 1,
+      "requisicoes_diretas": 2,
       "fonte": "CCEE | Noticias",
       "status": "ok",
-      "tamanho_chars": 1632,
-      "publicacoes_localizadas": 4,
+      "tamanho_chars": 1516,
+      "publicacoes_localizadas": 0,
       "busca_complementar_executada": false,
       "chars_busca_complementar": 0,
       "conteudo_truncado": false,
-      "metodo": "html",
-      "metodo_usado": "html",
-      "queda_firecrawl": false,
-      "motivo_queda": "",
-      "creditos_firecrawl": 0,
-      "requisicoes_diretas": 2,
-      "publicacoes_listadas": 4,
-      "publicacoes_na_janela": 4,
-      "publicacoes_enviadas": 4
+      "pagina_inteira": false
     },
     {
+      "fonte": "Destaques do D.O.U.",
+      "status": "erro_tecnico",
+      "tamanho_chars": 126,
+      "erro": "Conteúdo insuficiente (126 caracteres).",
       "metodo": "firecrawl",
       "metodo_usado": "firecrawl",
       "queda_firecrawl": false,
       "motivo_queda": "",
       "creditos_firecrawl": 1,
-      "requisicoes_diretas": 0,
-      "fonte": "Destaques do D.O.U.",
-      "status": "ok",
-      "tamanho_chars": 15253,
-      "publicacoes_localizadas": 0,
-      "busca_complementar_executada": false,
-      "chars_busca_complementar": 0,
-      "conteudo_truncado": false,
-      "pagina_inteira": false
+      "requisicoes_diretas": 0
     },
     {
+      "fonte": "Receita Federal | Normas",
+      "status": "erro",
+      "erro": "Internal Server Error: Failed to scrape. All scraping engines failed to retrieve content from this URL. Engines tried: [index, fire-engine;chrome-cdp, fire-engine(retry);chrome-cdp]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automa",
       "metodo": "receita",
       "metodo_usado": "firecrawl",
       "queda_firecrawl": true,
       "motivo_queda": "zero publicações listadas e sem histórico da fonte",
       "creditos_firecrawl": 1,
-      "requisicoes_diretas": 2,
-      "fonte": "Receita Federal | Normas",
-      "status": "ok",
-      "tamanho_chars": 4337,
-      "publicacoes_localizadas": 0,
-      "busca_complementar_executada": false,
-      "chars_busca_complementar": 0,
-      "conteudo_truncado": false,
-      "pagina_inteira": false
+      "requisicoes_diretas": 2
     },
     {
       "metodo": "html",
@@ -369,11 +362,11 @@
       "requisicoes_diretas": 0,
       "fonte": "ANPD | Notícias",
       "status": "ok",
-      "tamanho_chars": 30000,
+      "tamanho_chars": 1765,
       "publicacoes_localizadas": 0,
       "busca_complementar_executada": false,
       "chars_busca_complementar": 0,
-      "conteudo_truncado": true,
+      "conteudo_truncado": false,
       "pagina_inteira": false
     },
     {
@@ -385,10 +378,10 @@
       "requisicoes_diretas": 0,
       "fonte": "CVM | Notícias",
       "status": "ok",
-      "tamanho_chars": 5864,
-      "publicacoes_localizadas": 10,
+      "tamanho_chars": 1507,
+      "publicacoes_localizadas": 0,
       "busca_complementar_executada": true,
-      "chars_busca_complementar": 4355,
+      "chars_busca_complementar": 0,
       "conteudo_truncado": false,
       "pagina_inteira": false,
       "escopo_busca": "www.gov.br/cvm/pt-br"
@@ -402,7 +395,7 @@
       "requisicoes_diretas": 0,
       "fonte": "B3 | Ofícios e Comunicados",
       "status": "ok",
-      "tamanho_chars": 1202,
+      "tamanho_chars": 1204,
       "publicacoes_localizadas": 0,
       "busca_complementar_executada": false,
       "chars_busca_complementar": 0,
@@ -514,7 +507,7 @@
       "requisicoes_diretas": 0,
       "fonte": "ONS | Notícias",
       "status": "ok",
-      "tamanho_chars": 2409,
+      "tamanho_chars": 5198,
       "publicacoes_localizadas": 0,
       "busca_complementar_executada": false,
       "chars_busca_complementar": 0,
@@ -546,7 +539,7 @@
       "requisicoes_diretas": 0,
       "fonte": "Secretaria de Prêmios e Apostas | Notícias",
       "status": "ok",
-      "tamanho_chars": 27725,
+      "tamanho_chars": 27419,
       "publicacoes_localizadas": 0,
       "busca_complementar_executada": false,
       "chars_busca_complementar": 0,
@@ -577,7 +570,7 @@
       "tamanho_chars": 30000,
       "publicacoes_localizadas": 10,
       "busca_complementar_executada": true,
-      "chars_busca_complementar": 3961,
+      "chars_busca_complementar": 3803,
       "conteudo_truncado": true,
       "pagina_inteira": false,
       "escopo_busca": "www.gov.br/agricultura/pt-br"
@@ -665,8 +658,8 @@
     {
       "fonte": "EPE | Notícias",
       "status": "ok",
-      "tamanho_chars": 2279,
-      "publicacoes_localizadas": 4,
+      "tamanho_chars": 1695,
+      "publicacoes_localizadas": 3,
       "busca_complementar_executada": false,
       "chars_busca_complementar": 0,
       "conteudo_truncado": false,
@@ -677,8 +670,8 @@
       "creditos_firecrawl": 0,
       "requisicoes_diretas": 2,
       "publicacoes_listadas": 10,
-      "publicacoes_na_janela": 4,
-      "publicacoes_enviadas": 4
+      "publicacoes_na_janela": 3,
+      "publicacoes_enviadas": 3
     },
     {
       "metodo": "html",
@@ -715,20 +708,19 @@
     {
       "fonte": "Kollemata | Decretos",
       "status": "ok",
-      "tamanho_chars": 2051,
-      "publicacoes_localizadas": 5,
+      "sem_publicacao_na_janela": true,
+      "tamanho_chars": 0,
+      "publicacoes_localizadas": 0,
       "busca_complementar_executada": false,
-      "chars_busca_complementar": 0,
-      "conteudo_truncado": false,
       "metodo": "wordpress",
       "metodo_usado": "wordpress",
       "queda_firecrawl": false,
       "motivo_queda": "",
       "creditos_firecrawl": 0,
       "requisicoes_diretas": 3,
-      "publicacoes_listadas": 15,
-      "publicacoes_na_janela": 5,
-      "publicacoes_enviadas": 5
+      "publicacoes_listadas": 10,
+      "publicacoes_na_janela": 0,
+      "publicacoes_enviadas": 0
     },
     {
       "metodo": "volto",
@@ -755,7 +747,7 @@
       "requisicoes_diretas": 0,
       "fonte": "SUSEP | Notícias",
       "status": "ok",
-      "tamanho_chars": 28171,
+      "tamanho_chars": 1393,
       "publicacoes_localizadas": 0,
       "busca_complementar_executada": false,
       "chars_busca_complementar": 0,
@@ -780,25 +772,19 @@
     },
     {
       "fonte": "Diário Oficial da União | Seção 1",
-      "status": "ok",
-      "tamanho_chars": 0,
-      "publicacoes_listadas": 358,
-      "publicacoes_localizadas": 62,
-      "dou_atos_abertos": 19,
+      "status": "erro",
+      "erro": "Leitura do jornal do DOU falhou: FalhaDou: a leitura do jornal não trouxe o JSON dos atos",
       "metodo": "dou",
       "metodo_usado": "dou",
       "queda_firecrawl": false,
       "motivo_queda": "",
-      "creditos_firecrawl": 20,
+      "creditos_firecrawl": 2,
       "requisicoes_diretas": 0
     },
     {
       "fonte": "Diário Oficial da União | Seção 3",
-      "status": "ok",
-      "tamanho_chars": 0,
-      "publicacoes_listadas": 1948,
-      "publicacoes_localizadas": 1,
-      "dou_atos_abertos": 1,
+      "status": "erro",
+      "erro": "Leitura do jornal do DOU falhou: FalhaDou: a leitura do jornal não trouxe o JSON dos atos",
       "metodo": "dou",
       "metodo_usado": "dou",
       "queda_firecrawl": false,
@@ -821,7 +807,7 @@
       "tentativa": 1,
       "status": "erro",
       "tipo_erro": "sobrecarga",
-      "duracao_s": 4,
+      "duracao_s": 3,
       "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "espera_antes_da_proxima_s": 30,
       "lote": 1
@@ -838,8 +824,37 @@
     {
       "modelo": "gemini-3.6-flash",
       "tentativa": 1,
+      "status": "erro",
+      "tipo_erro": "sobrecarga",
+      "duracao_s": 17,
+      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "espera_antes_da_proxima_s": 10,
+      "lote": 1
+    },
+    {
+      "modelo": "gemini-3.6-flash",
+      "tentativa": 2,
+      "status": "erro",
+      "tipo_erro": "sobrecarga",
+      "duracao_s": 144,
+      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "lote": 1
+    },
+    {
+      "modelo": "gemini-3.5-flash",
+      "tentativa": 1,
+      "status": "erro",
+      "tipo_erro": "sobrecarga",
+      "duracao_s": 3,
+      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "espera_antes_da_proxima_s": 10,
+      "lote": 1
+    },
+    {
+      "modelo": "gemini-3.5-flash",
+      "tentativa": 2,
       "status": "sucesso",
-      "duracao_s": 85,
+      "duracao_s": 141,
       "lote": 1
     },
     {
@@ -853,10 +868,39 @@
       "lote": 2
     },
     {
-      "modelo": "gemini-3.6-flash",
+      "modelo": "gemini-3.5-flash",
       "tentativa": 1,
+      "status": "erro",
+      "tipo_erro": "sobrecarga",
+      "duracao_s": 3,
+      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "espera_antes_da_proxima_s": 10,
+      "lote": 2
+    },
+    {
+      "modelo": "gemini-3.5-flash",
+      "tentativa": 2,
+      "status": "erro",
+      "tipo_erro": "tempo",
+      "duracao_s": 179,
+      "erro": "504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+      "lote": 2
+    },
+    {
+      "modelo": "gemini-3.5-flash-lite",
+      "tentativa": 1,
+      "status": "erro",
+      "tipo_erro": "sobrecarga",
+      "duracao_s": 2,
+      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "espera_antes_da_proxima_s": 10,
+      "lote": 2
+    },
+    {
+      "modelo": "gemini-3.5-flash-lite",
+      "tentativa": 2,
       "status": "sucesso",
-      "duracao_s": 53,
+      "duracao_s": 3,
       "lote": 2
     },
     {
@@ -864,27 +908,99 @@
       "tentativa": 1,
       "status": "erro",
       "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
+      "duracao_s": 6,
       "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "sondagem": true,
       "lote": 3
     },
     {
-      "modelo": "gemini-3.6-flash",
+      "modelo": "gemini-3.5-flash-lite",
       "tentativa": 1,
       "status": "sucesso",
-      "duracao_s": 34,
+      "duracao_s": 6,
       "lote": 3
     },
     {
       "modelo": "gemini-3.7-flash",
       "tentativa": 1,
+      "status": "erro",
+      "tipo_erro": "sobrecarga",
+      "duracao_s": 1,
+      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "sondagem": true,
+      "lote": 4
+    },
+    {
+      "modelo": "gemini-3.5-flash-lite",
+      "tentativa": 1,
+      "status": "sucesso",
+      "duracao_s": 10,
+      "lote": 4
+    },
+    {
+      "modelo": "gemini-3.7-flash",
+      "tentativa": 1,
+      "status": "erro",
+      "tipo_erro": "sobrecarga",
+      "duracao_s": 0,
+      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "sondagem": true,
+      "lote": 5
+    },
+    {
+      "modelo": "gemini-3.5-flash-lite",
+      "tentativa": 1,
+      "status": "sucesso",
+      "duracao_s": 3,
+      "lote": 5
+    },
+    {
+      "modelo": "gemini-3.7-flash",
+      "tentativa": 1,
+      "status": "erro",
+      "tipo_erro": "sobrecarga",
+      "duracao_s": 0,
+      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "sondagem": true,
+      "lote": 6
+    },
+    {
+      "modelo": "gemini-3.5-flash-lite",
+      "tentativa": 1,
+      "status": "erro",
+      "tipo_erro": "sobrecarga",
+      "duracao_s": 11,
+      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "espera_antes_da_proxima_s": 10,
+      "lote": 6
+    },
+    {
+      "modelo": "gemini-3.5-flash-lite",
+      "tentativa": 2,
       "status": "erro",
       "tipo_erro": "sobrecarga",
       "duracao_s": 2,
       "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-      "sondagem": true,
-      "lote": 4
+      "lote": 6
+    },
+    {
+      "modelo": "gemini-2.5-flash",
+      "tentativa": 1,
+      "status": "erro",
+      "tipo_erro": "outro",
+      "duracao_s": 0,
+      "erro": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "espera_antes_da_proxima_s": 10,
+      "lote": 6
+    },
+    {
+      "modelo": "gemini-2.5-flash",
+      "tentativa": 2,
+      "status": "erro",
+      "tipo_erro": "outro",
+      "duracao_s": 0,
+      "erro": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "lote": 6
     },
     {
       "modelo": "gemini-3.6-flash",
@@ -894,59 +1010,15 @@
       "duracao_s": 1,
       "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "espera_antes_da_proxima_s": 10,
-      "lote": 4
+      "lote": 6
     },
     {
       "modelo": "gemini-3.6-flash",
       "tentativa": 2,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-      "lote": 4
-    },
-    {
-      "modelo": "gemini-3.5-flash",
-      "tentativa": 1,
       "status": "erro",
       "tipo_erro": "sobrecarga",
       "duracao_s": 4,
       "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-      "espera_antes_da_proxima_s": 10,
-      "lote": 4
-    },
-    {
-      "modelo": "gemini-3.5-flash",
-      "tentativa": 2,
-      "status": "sucesso",
-      "duracao_s": 68,
-      "lote": 4
-    },
-    {
-      "modelo": "gemini-3.7-flash",
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-      "sondagem": true,
-      "lote": 5
-    },
-    {
-      "modelo": "gemini-3.5-flash",
-      "tentativa": 1,
-      "status": "sucesso",
-      "duracao_s": 48,
-      "lote": 5
-    },
-    {
-      "modelo": "gemini-3.7-flash",
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-      "sondagem": true,
       "lote": 6
     },
     {
@@ -954,7 +1026,7 @@
       "tentativa": 1,
       "status": "erro",
       "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
+      "duracao_s": 9,
       "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "espera_antes_da_proxima_s": 10,
       "lote": 6
@@ -964,64 +1036,7 @@
       "tentativa": 2,
       "status": "erro",
       "tipo_erro": "sobrecarga",
-      "duracao_s": 44,
-      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-      "lote": 6
-    },
-    {
-      "modelo": "gemini-3.5-flash-lite",
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-      "espera_antes_da_proxima_s": 10,
-      "lote": 6
-    },
-    {
-      "modelo": "gemini-3.5-flash-lite",
-      "tentativa": 2,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-      "lote": 6
-    },
-    {
-      "modelo": "gemini-2.5-flash",
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "outro",
-      "duracao_s": 0,
-      "erro": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
-      "espera_antes_da_proxima_s": 10,
-      "lote": 6
-    },
-    {
-      "modelo": "gemini-2.5-flash",
-      "tentativa": 2,
-      "status": "erro",
-      "tipo_erro": "outro",
-      "duracao_s": 0,
-      "erro": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
-      "lote": 6
-    },
-    {
-      "modelo": "gemini-3.6-flash",
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-      "espera_antes_da_proxima_s": 10,
-      "lote": 6
-    },
-    {
-      "modelo": "gemini-3.6-flash",
-      "tentativa": 2,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
+      "duracao_s": 5,
       "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "lote": 6
     }
@@ -1037,7 +1052,7 @@
         "Receita Federal | Normas",
         "Ministério da Fazenda | Notícias"
       ],
-      "modelo": "gemini-3.6-flash",
+      "modelo": "gemini-3.5-flash",
       "situacao": "classificado",
       "tentativas": [
         {
@@ -1045,7 +1060,7 @@
           "tentativa": 1,
           "status": "erro",
           "tipo_erro": "sobrecarga",
-          "duracao_s": 4,
+          "duracao_s": 3,
           "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
           "espera_antes_da_proxima_s": 30
         },
@@ -1060,12 +1075,38 @@
         {
           "modelo": "gemini-3.6-flash",
           "tentativa": 1,
+          "status": "erro",
+          "tipo_erro": "sobrecarga",
+          "duracao_s": 17,
+          "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+          "espera_antes_da_proxima_s": 10
+        },
+        {
+          "modelo": "gemini-3.6-flash",
+          "tentativa": 2,
+          "status": "erro",
+          "tipo_erro": "sobrecarga",
+          "duracao_s": 144,
+          "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.5-flash",
+          "tentativa": 1,
+          "status": "erro",
+          "tipo_erro": "sobrecarga",
+          "duracao_s": 3,
+          "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+          "espera_antes_da_proxima_s": 10
+        },
+        {
+          "modelo": "gemini-3.5-flash",
+          "tentativa": 2,
           "status": "sucesso",
-          "duracao_s": 85
+          "duracao_s": 141
         }
       ],
-      "espera_por_sobrecarga_s": 30,
-      "duracao_s": 120
+      "espera_por_sobrecarga_s": 50,
+      "duracao_s": 360
     },
     {
       "lote": 2,
@@ -1077,7 +1118,7 @@
         "ANP | Notícias",
         "ANP | Consultas e Audiências Públicas"
       ],
-      "modelo": "gemini-3.6-flash",
+      "modelo": "gemini-3.5-flash-lite",
       "situacao": "classificado",
       "tentativas": [
         {
@@ -1090,14 +1131,40 @@
           "sondagem": true
         },
         {
-          "modelo": "gemini-3.6-flash",
+          "modelo": "gemini-3.5-flash",
           "tentativa": 1,
+          "status": "erro",
+          "tipo_erro": "sobrecarga",
+          "duracao_s": 3,
+          "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+          "espera_antes_da_proxima_s": 10
+        },
+        {
+          "modelo": "gemini-3.5-flash",
+          "tentativa": 2,
+          "status": "erro",
+          "tipo_erro": "tempo",
+          "duracao_s": 179,
+          "erro": "504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+        },
+        {
+          "modelo": "gemini-3.5-flash-lite",
+          "tentativa": 1,
+          "status": "erro",
+          "tipo_erro": "sobrecarga",
+          "duracao_s": 2,
+          "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+          "espera_antes_da_proxima_s": 10
+        },
+        {
+          "modelo": "gemini-3.5-flash-lite",
+          "tentativa": 2,
           "status": "sucesso",
-          "duracao_s": 53
+          "duracao_s": 3
         }
       ],
-      "espera_por_sobrecarga_s": 0,
-      "duracao_s": 54
+      "espera_por_sobrecarga_s": 20,
+      "duracao_s": 209
     },
     {
       "lote": 3,
@@ -1109,7 +1176,7 @@
         "ANEEL | Últimas Notícias",
         "Secretaria de Prêmios e Apostas | Notícias"
       ],
-      "modelo": "gemini-3.6-flash",
+      "modelo": "gemini-3.5-flash-lite",
       "situacao": "classificado",
       "tentativas": [
         {
@@ -1117,19 +1184,19 @@
           "tentativa": 1,
           "status": "erro",
           "tipo_erro": "sobrecarga",
-          "duracao_s": 1,
+          "duracao_s": 6,
           "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
           "sondagem": true
         },
         {
-          "modelo": "gemini-3.6-flash",
+          "modelo": "gemini-3.5-flash-lite",
           "tentativa": 1,
           "status": "sucesso",
-          "duracao_s": 34
+          "duracao_s": 6
         }
       ],
       "espera_por_sobrecarga_s": 0,
-      "duracao_s": 35
+      "duracao_s": 12
     },
     {
       "lote": 4,
@@ -1141,7 +1208,7 @@
         "SENACON | Notícias",
         "COAF | Notícias"
       ],
-      "modelo": "gemini-3.5-flash",
+      "modelo": "gemini-3.5-flash-lite",
       "situacao": "classificado",
       "tentativas": [
         {
@@ -1149,45 +1216,19 @@
           "tentativa": 1,
           "status": "erro",
           "tipo_erro": "sobrecarga",
-          "duracao_s": 2,
+          "duracao_s": 1,
           "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
           "sondagem": true
         },
         {
-          "modelo": "gemini-3.6-flash",
+          "modelo": "gemini-3.5-flash-lite",
           "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 1,
-          "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-          "espera_antes_da_proxima_s": 10
-        },
-        {
-          "modelo": "gemini-3.6-flash",
-          "tentativa": 2,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 1,
-          "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-        },
-        {
-          "modelo": "gemini-3.5-flash",
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 4,
-          "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-          "espera_antes_da_proxima_s": 10
-        },
-        {
-          "modelo": "gemini-3.5-flash",
-          "tentativa": 2,
           "status": "sucesso",
-          "duracao_s": 68
+          "duracao_s": 10
         }
       ],
-      "espera_por_sobrecarga_s": 20,
-      "duracao_s": 96
+      "espera_por_sobrecarga_s": 0,
+      "duracao_s": 11
     },
     {
       "lote": 5,
@@ -1196,10 +1237,10 @@
         "EPE | Notícias",
         "ANTAQ | Notícias",
         "CNPE | Comunicações",
-        "Kollemata | Decretos",
-        "ANATEL | Notícias"
+        "ANATEL | Notícias",
+        "SUSEP | Notícias"
       ],
-      "modelo": "gemini-3.5-flash",
+      "modelo": "gemini-3.5-flash-lite",
       "situacao": "classificado",
       "tentativas": [
         {
@@ -1207,24 +1248,23 @@
           "tentativa": 1,
           "status": "erro",
           "tipo_erro": "sobrecarga",
-          "duracao_s": 1,
+          "duracao_s": 0,
           "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
           "sondagem": true
         },
         {
-          "modelo": "gemini-3.5-flash",
+          "modelo": "gemini-3.5-flash-lite",
           "tentativa": 1,
           "status": "sucesso",
-          "duracao_s": 48
+          "duracao_s": 3
         }
       ],
       "espera_por_sobrecarga_s": 0,
-      "duracao_s": 49
+      "duracao_s": 3
     },
     {
       "lote": 6,
       "fontes": [
-        "SUSEP | Notícias",
         "ANTT | Notícias - Defeso Eleitoral"
       ],
       "modelo": "",
@@ -1235,33 +1275,16 @@
           "tentativa": 1,
           "status": "erro",
           "tipo_erro": "sobrecarga",
-          "duracao_s": 1,
+          "duracao_s": 0,
           "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
           "sondagem": true
         },
         {
-          "modelo": "gemini-3.5-flash",
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 1,
-          "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-          "espera_antes_da_proxima_s": 10
-        },
-        {
-          "modelo": "gemini-3.5-flash",
-          "tentativa": 2,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 44,
-          "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-        },
-        {
           "modelo": "gemini-3.5-flash-lite",
           "tentativa": 1,
           "status": "erro",
           "tipo_erro": "sobrecarga",
-          "duracao_s": 1,
+          "duracao_s": 11,
           "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
           "espera_antes_da_proxima_s": 10
         },
@@ -1270,7 +1293,7 @@
           "tentativa": 2,
           "status": "erro",
           "tipo_erro": "sobrecarga",
-          "duracao_s": 1,
+          "duracao_s": 2,
           "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
         },
         {
@@ -1304,30 +1327,42 @@
           "tentativa": 2,
           "status": "erro",
           "tipo_erro": "sobrecarga",
-          "duracao_s": 1,
+          "duracao_s": 4,
+          "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.5-flash",
+          "tentativa": 1,
+          "status": "erro",
+          "tipo_erro": "sobrecarga",
+          "duracao_s": 9,
+          "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+          "espera_antes_da_proxima_s": 10
+        },
+        {
+          "modelo": "gemini-3.5-flash",
+          "tentativa": 2,
+          "status": "erro",
+          "tipo_erro": "sobrecarga",
+          "duracao_s": 5,
           "erro": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
         }
       ],
       "espera_por_sobrecarga_s": 30,
-      "duracao_s": 89
+      "duracao_s": 73
     }
   ],
   "etapa_ia": {
     "situacao": "parcial",
     "prazo_s": 900,
-    "duracao_s": 544,
+    "duracao_s": 769,
     "tempo_limite_por_chamada_s": 180,
     "lotes": 6,
     "lotes_classificados": 5,
     "lotes_fora_do_prazo": 0,
     "lotes_que_falharam": 1,
-    "chamadas_sem_resposta": 0,
+    "chamadas_sem_resposta": 1,
     "fontes_nao_classificadas": {
-      "SUSEP | Notícias": {
-        "situacao": "falhou",
-        "lote": 6,
-        "publicacoes_seguem_pelas_regras": false
-      },
       "ANTT | Notícias - Defeso Eleitoral": {
         "situacao": "falhou",
         "lote": 6,
@@ -1336,61 +1371,37 @@
     }
   },
   "dou": {
-    "edicao": "2026-11-25",
-    "creditos_firecrawl": 22,
+    "edicao": "2026-11-30",
+    "creditos_firecrawl": 4,
     "limite_atos_abertos": 20,
-    "atos_abertos": 20,
-    "atos_nao_abertos": 43,
+    "atos_abertos": 0,
+    "atos_nao_abertos": 0,
     "por_secao": {
       "Diário Oficial da União | Seção 1": {
-        "status": "ok",
-        "erro": "",
+        "status": "erro",
+        "erro": "Leitura do jornal do DOU falhou: FalhaDou: a leitura do jornal não trouxe o JSON dos atos",
         "aviso": "",
-        "atos_na_edicao": 358,
-        "excluidos_antes_do_filtro": {
-          "unidade local da Receita Federal (só órgãos centrais, como na fonte Receita Federal | Normas)": 20
-        },
-        "no_filtro": 62,
-        "abertos": 19,
-        "creditos_firecrawl": 20
+        "atos_na_edicao": 0,
+        "excluidos_antes_do_filtro": {},
+        "no_filtro": 0,
+        "abertos": 0,
+        "creditos_firecrawl": 2
       },
       "Diário Oficial da União | Seção 3": {
-        "status": "ok",
-        "erro": "",
+        "status": "erro",
+        "erro": "Leitura do jornal do DOU falhou: FalhaDou: a leitura do jornal não trouxe o JSON dos atos",
         "aviso": "",
-        "atos_na_edicao": 1948,
-        "excluidos_antes_do_filtro": {
-          "unidade local da Receita Federal (só órgãos centrais, como na fonte Receita Federal | Normas)": 8
-        },
-        "no_filtro": 1,
-        "abertos": 1,
+        "atos_na_edicao": 0,
+        "excluidos_antes_do_filtro": {},
+        "no_filtro": 0,
+        "abertos": 0,
         "creditos_firecrawl": 2
       }
     },
-    "por_radar": {
-      "regulatorio-oleo-gas": 52,
-      "imobiliario-infraestrutura": 6,
-      "mercado-capitais-fundos": 2,
-      "direito-tributario": 5,
-      "trabalhista-empresarial": 4,
-      "societario-ma": 1
-    },
-    "noticias_por_radar": {
-      "regulatorio-oleo-gas": 19,
-      "imobiliario-infraestrutura": 6,
-      "mercado-capitais-fundos": 2,
-      "direito-tributario": 5,
-      "trabalhista-empresarial": 4,
-      "societario-ma": 1
-    },
-    "grupos": {
-      "lote": 3,
-      "serie": 1
-    },
-    "nao_abertos_por_motivo": {
-      "agrupado": 33,
-      "teto de 20 atos abertos por execução": 10
-    }
+    "por_radar": {},
+    "noticias_por_radar": {},
+    "grupos": {},
+    "nao_abertos_por_motivo": {}
   },
   "publicacoes_nao_devolvidas_pela_ia": {
     "ao_portal": 0,
@@ -1418,14 +1429,14 @@
   "resultado": {
     "status": "sucesso",
     "etapa_ia": "parcial",
-    "modelo_gemini_utilizado": "gemini-3.6-flash, gemini-3.5-flash",
-    "itens_aceitos": 114,
+    "modelo_gemini_utilizado": "gemini-3.5-flash, gemini-3.5-flash-lite",
+    "itens_aceitos": 51,
     "fontes_ativas": 34,
     "fontes_suspensas": 1,
     "fontes_inativas": 0,
-    "fontes_sem_resultado": 6,
-    "fontes_sem_publicacao_hoje": 6,
-    "fontes_com_erro_tecnico": 4,
+    "fontes_sem_resultado": 9,
+    "fontes_sem_publicacao_hoje": 5,
+    "fontes_com_erro_tecnico": 7,
     "itens_por_boletim": {
       "trabalhista-empresarial": {
         "nome": "Radar Trabalhista Empresarial",
@@ -1433,7 +1444,7 @@
           "Amber",
           "Pink"
         ],
-        "total": 5
+        "total": 1
       },
       "direito-tributario": {
         "nome": "Radar Tributário",
@@ -1441,7 +1452,7 @@
           "Tributário Consultivo",
           "Tributário Contencioso"
         ],
-        "total": 24
+        "total": 5
       },
       "societario-ma": {
         "nome": "Radar Societário, Fusões e Aquisições",
@@ -1466,7 +1477,7 @@
           "Regulatório",
           "Óleo & Gás Blue"
         ],
-        "total": 22
+        "total": 5
       },
       "imobiliario-infraestrutura": {
         "nome": "Radar Negócios Imobiliários e Infraestrutura",
@@ -1474,7 +1485,7 @@
           "Imobiliário",
           "Infraestrutura"
         ],
-        "total": 14
+        "total": 7
       },
       "ambiental-esg": {
         "nome": "Radar Ambiental e ESG",
@@ -1488,7 +1499,7 @@
         "clusters": [
           "Propriedade Intelectual"
         ],
-        "total": 10
+        "total": 2
       },
       "contencioso-civel": {
         "nome": "Radar Solução de Conflitos",
@@ -1499,47 +1510,75 @@
         "total": 3
       }
     },
-    "filtro1_bloqueios": {
-      "regulatorio-oleo-gas": 5,
-      "propriedade-intelectual": 5,
-      "imobiliario-infraestrutura": 2,
-      "ambiental-esg": 1,
-      "trabalhista-empresarial": 1,
-      "contencioso-civel": 1
-    },
+    "filtro1_bloqueios": {},
     "auditoria": {
-      "total_itens": 114,
-      "itens_com_alguma_rejeicao": 74,
-      "itens_com_bloqueio_f1": 14,
+      "total_itens": 51,
+      "itens_com_alguma_rejeicao": 22,
+      "itens_com_bloqueio_f1": 0,
       "rejeicoes_por_boletim": {
-        "direito-tributario": 19,
-        "contencioso-civel": 12,
-        "societario-ma": 19,
-        "trabalhista-empresarial": 7,
-        "regulatorio-oleo-gas": 15,
-        "mercado-capitais-fundos": 6,
-        "propriedade-intelectual": 10,
-        "ambiental-esg": 8,
-        "imobiliario-infraestrutura": 9
+        "regulatorio-oleo-gas": 4,
+        "societario-ma": 4,
+        "direito-tributario": 2,
+        "ambiental-esg": 4,
+        "imobiliario-infraestrutura": 2,
+        "mercado-capitais-fundos": 3,
+        "contencioso-civel": 2,
+        "trabalhista-empresarial": 1
       },
       "resgates_por_escassez": [
         {
           "boletim": "trabalhista-empresarial",
-          "fonte": "Ministério da Fazenda | Notícias",
-          "titulo": "Receita Federal avança na contratação da FGV para organização do concurso da Carreira Tributária e Aduaneira",
-          "motivo_da_recusa": "Concurso público para servidores públicos federais não se enquadra no Radar Trabalhista Empresarial."
+          "fonte": "CGU | Notícias",
+          "titulo": "PL da Carreira de Auditoria Federal de Finanças e Controle é enviado ao Congresso Nacional",
+          "motivo_da_recusa": "O projeto de lei refere-se a servidores públicos e carreiras de Estado, e não à CLT ou relações de trabalho do setor privado."
         },
         {
-          "boletim": "societario-ma",
-          "fonte": "Banco Central | Normas",
-          "titulo": "Comunicado N° 46.358",
-          "motivo_da_recusa": "Não aborda reorganização societária ou governança corporativa."
+          "boletim": "direito-tributario",
+          "fonte": "Ministério da Fazenda | Notícias",
+          "titulo": "Ministério da Fazenda abrirá consultas públicas sobre regras do mercado regulado de carbono",
+          "motivo_da_recusa": "Embora expedida pelo Ministério da Fazenda, a matéria trata precipuamente da regulação do mercado de créditos e emissões de carbono, sem foco em legislação tributária stricto sensu."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Ministério da Fazenda | Notícias",
+          "titulo": "Receita Federal divulga versões provisórias dos conteúdos programáticos do concurso para auditor fiscal e analista tributário",
+          "motivo_da_recusa": "Trata-se de certame público administrativo interno, sem implicações normativas fiscais ou operacionais para empresas."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Ministério da Fazenda | Notícias",
+          "titulo": "Governo Central registra superávit primário de R$ 52,3 bilhões em outubro",
+          "motivo_da_recusa": "Informa dados estatísticos de resultado fiscal, sem alteração na cobrança ou regulamentação de tributos."
+        },
+        {
+          "boletim": "regulatorio-oleo-gas",
+          "fonte": "MME | Notícias",
+          "titulo": "Brasil bate três recordes consecutivos de demanda de energia elétrica e chega a 108,2 GW",
+          "motivo_da_recusa": "O conteúdo refere-se ao setor elétrico e demanda de energia, e não à cadeia de óleo e gás."
+        },
+        {
+          "boletim": "ambiental-esg",
+          "fonte": "MME | Notícias",
+          "titulo": "MME apresenta avanços do Gás do Povo e destaca combate à pobreza energética em seminário",
+          "motivo_da_recusa": "Trata de política pública energética e social, sem focar nos aspectos específicos de regulação ambiental ou métricas ESG."
+        },
+        {
+          "boletim": "ambiental-esg",
+          "fonte": "ONS | Notícias",
+          "titulo": "ONS indica como média a probabilidade de acionamento do Plano de Gestão de Excedentes de Energia em 29 de novembro de 2026",
+          "motivo_da_recusa": "A notícia aborda a gestão técnica e operacional de excedentes de energia elétrica, sem focar em regulação ambiental ou sustentabilidade."
         },
         {
           "boletim": "contencioso-civel",
-          "fonte": "Destaques do D.O.U.",
-          "titulo": "PORTARIA GSI/PR Nº 35, DE 24 DE NOVEMBRO DE 2026",
-          "motivo_da_recusa": "Sem conteúdo litigioso ou processual."
+          "fonte": "SENACON | Notícias",
+          "titulo": "Senacon amplia diálogo com órgãos de defesa do consumidor em Mato Grosso do Sul",
+          "motivo_da_recusa": "Trata de reuniões institucionais de alinhamento com Procons e não de contencioso judicial, arbitragem ou processo em curso."
+        },
+        {
+          "boletim": "contencioso-civel",
+          "fonte": "SENACON | Notícias",
+          "titulo": "Senacon participa do 19º Encontro Estadual de Procons em Mato Grosso",
+          "motivo_da_recusa": "Trata de participação em evento técnico e não de litígios ou decisões contenciosas."
         }
       ],
       "cascata_gemini": {
@@ -1547,7 +1586,7 @@
         "lotes": [
           {
             "lote": 1,
-            "modelo": "gemini-3.6-flash",
+            "modelo": "gemini-3.5-flash",
             "fontes": [
               "Planalto | Resenha Diaria",
               "Banco Central | Normas",
@@ -1556,11 +1595,11 @@
               "Receita Federal | Normas",
               "Ministério da Fazenda | Notícias"
             ],
-            "espera_por_sobrecarga_s": 30
+            "espera_por_sobrecarga_s": 50
           },
           {
             "lote": 2,
-            "modelo": "gemini-3.6-flash",
+            "modelo": "gemini-3.5-flash-lite",
             "fontes": [
               "ANPD | Notícias",
               "CVM | Notícias",
@@ -1569,11 +1608,11 @@
               "ANP | Notícias",
               "ANP | Consultas e Audiências Públicas"
             ],
-            "espera_por_sobrecarga_s": 0
+            "espera_por_sobrecarga_s": 20
           },
           {
             "lote": 3,
-            "modelo": "gemini-3.6-flash",
+            "modelo": "gemini-3.5-flash-lite",
             "fontes": [
               "ANP | Consultas Prévias",
               "ANP | Pautas e Atas da Diretoria Colegiada",
@@ -1586,7 +1625,7 @@
           },
           {
             "lote": 4,
-            "modelo": "gemini-3.5-flash",
+            "modelo": "gemini-3.5-flash-lite",
             "fontes": [
               "Ministério do Meio Ambiente | Notícias",
               "Ministério da Agricultura | Notícias",
@@ -1595,18 +1634,18 @@
               "SENACON | Notícias",
               "COAF | Notícias"
             ],
-            "espera_por_sobrecarga_s": 20
+            "espera_por_sobrecarga_s": 0
           },
           {
             "lote": 5,
-            "modelo": "gemini-3.5-flash",
+            "modelo": "gemini-3.5-flash-lite",
             "fontes": [
               "ANM | Notícias",
               "EPE | Notícias",
               "ANTAQ | Notícias",
               "CNPE | Comunicações",
-              "Kollemata | Decretos",
-              "ANATEL | Notícias"
+              "ANATEL | Notícias",
+              "SUSEP | Notícias"
             ],
             "espera_por_sobrecarga_s": 0
           },
@@ -1614,15 +1653,14 @@
             "lote": 6,
             "modelo": "falhou",
             "fontes": [
-              "SUSEP | Notícias",
               "ANTT | Notícias - Defeso Eleitoral"
             ],
             "espera_por_sobrecarga_s": 30
           }
         ],
         "lotes_fora_do_preferido": 6,
-        "espera_por_sobrecarga_s": 80,
-        "aviso": "6 de 6 lote(s) não usaram gemini-3.7-flash: lote 1 em gemini-3.6-flash; lote 2 em gemini-3.6-flash; lote 3 em gemini-3.6-flash; lote 4 em gemini-3.5-flash; lote 5 em gemini-3.5-flash; lote 6 em nenhum modelo"
+        "espera_por_sobrecarga_s": 100,
+        "aviso": "6 de 6 lote(s) não usaram gemini-3.7-flash: lote 1 em gemini-3.5-flash; lote 2 em gemini-3.5-flash-lite; lote 3 em gemini-3.5-flash-lite; lote 4 em gemini-3.5-flash-lite; lote 5 em gemini-3.5-flash-lite; lote 6 em nenhum modelo"
       },
       "nao_classificadas_pela_ia": 0,
       "sugestoes_sem_ia": {
@@ -1636,115 +1674,86 @@
       },
       "top_palavras_chave_detectadas": [
         {
-          "palavra": "receita federal",
-          "ocorrencias": 17
-        },
-        {
-          "palavra": "bcb",
-          "ocorrencias": 12
-        },
-        {
           "palavra": "banco central",
-          "ocorrencias": 8
+          "ocorrencias": 15
         },
         {
-          "palavra": "instituição financeira",
-          "ocorrencias": 8
-        },
-        {
-          "palavra": "swap",
-          "ocorrencias": 7
+          "palavra": "bacen",
+          "ocorrencias": 6
         },
         {
           "palavra": "energia",
-          "ocorrencias": 7
-        },
-        {
-          "palavra": "exportação",
           "ocorrencias": 6
         },
         {
-          "palavra": "inpi",
-          "ocorrencias": 6
+          "palavra": "mercado interbancário",
+          "ocorrencias": 5
         },
         {
-          "palavra": "propriedade industrial",
-          "ocorrencias": 6
+          "palavra": "selic",
+          "ocorrencias": 5
         },
         {
-          "palavra": "tecnologia",
+          "palavra": "leilão de câmbio",
           "ocorrencias": 4
         },
         {
-          "palavra": "ipi",
+          "palavra": "cargos de administração",
           "ocorrencias": 4
         },
         {
-          "palavra": "sustentabilidade",
+          "palavra": "swap",
           "ocorrencias": 4
         },
         {
-          "palavra": "valores mobiliários",
+          "palavra": "cgu",
           "ocorrencias": 3
         },
         {
-          "palavra": "importação",
+          "palavra": "senacon",
           "ocorrencias": 3
         },
         {
-          "palavra": "petróleo",
-          "ocorrencias": 3
+          "palavra": "instituição de pagamento",
+          "ocorrencias": 2
         },
         {
-          "palavra": "obrigação tributária",
-          "ocorrencias": 3
+          "palavra": "instituições autorizadas",
+          "ocorrencias": 2
         },
         {
-          "palavra": "fiscalização",
-          "ocorrencias": 3
+          "palavra": "governança",
+          "ocorrencias": 2
         },
         {
-          "palavra": "marcas",
-          "ocorrencias": 3
+          "palavra": "órgãos estatutários",
+          "ocorrencias": 2
         },
         {
-          "palavra": "icms",
-          "ocorrencias": 3
+          "palavra": "sociedades autorizadas",
+          "ocorrencias": 2
         },
         {
-          "palavra": "oferta pública",
+          "palavra": "taxa básica financeira",
+          "ocorrencias": 2
+        },
+        {
+          "palavra": "tbf",
+          "ocorrencias": 2
+        },
+        {
+          "palavra": "taxa referencial",
+          "ocorrencias": 2
+        },
+        {
+          "palavra": "tr",
+          "ocorrencias": 2
+        },
+        {
+          "palavra": "instituições financeiras",
           "ocorrencias": 2
         }
       ]
     }
-  },
-  "filtro1_bloqueios_detalhe": {
-    "regulatorio-oleo-gas": [
-      "CCEE disponibiliza guia para orientar o processo de portabilidade de representação varejista",
-      "Ato Declaratório Executivo ALF/RJO Nº 60",
-      "Ato Declaratório Executivo Decex/RJO Nº 225",
-      "Ato Declaratório Executivo IRF/SSO Nº 6",
-      "Mapa e MPA assinam portaria que atualiza regras para produtos de peixe congelado"
-    ],
-    "propriedade-intelectual": [
-      "CCEE amplia prazo para inscrições no Ciclo Piloto 2026 do Hub de Inovação",
-      "CCEE acelera transformação tecnológica e avança na experiência dos agentes",
-      "CGU e ANPD lançam Guia de Transparência e Proteção de Dados Pessoais",
-      "CGU recomenda medidas para ampliar a segurança e a transparência no uso de inteligência artificial no Governo Federal",
-      "EPE participa de evento sobre criptografia pós-quântica"
-    ],
-    "imobiliario-infraestrutura": [
-      "Solução de Consulta Disit/SRRF08 Nº 8024",
-      "CGU, PF e MPF realizam operação contra mineração ilegal e lavagem de dinheiro em Minas Gerais"
-    ],
-    "ambiental-esg": [
-      "CGU, PF e MPF realizam operação contra mineração ilegal e lavagem de dinheiro em Minas Gerais"
-    ],
-    "trabalhista-empresarial": [
-      "Mapa lança Plano Nacional de Mulheres do Agro para fortalecer participação feminina no setor"
-    ],
-    "contencioso-civel": [
-      "Corregedoria Nacional divulga calendário de inspeções para o primeiro semestre de 2027"
-    ]
   }
 }

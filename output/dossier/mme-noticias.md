@@ -230,6 +230,114 @@ TodasAgricultura e PecuáriaAssistência SocialCiência e TecnologiaComunicaçõ
 
 LimparAplicar
 
+- Energia, Minerais e Combustíveis
+
+
+
+## [MME apresenta avanços do Gás do Povo e destaca combate à pobreza energética em seminário](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-apresenta-avancos-do-gas-do-povo-e-destaca-combate-a-pobreza-energetica-em-seminario)
+
+
+27/11/2026
+    \-
+Durante o encontro, Ministério celebrou os resultados do programa, que já beneficia 15 milhões de famílias e soma quase 36 milhões de recargas gratuitas de gás de cozinha em todo o país
+
+
+- ENERGIA ELÉTRICA
+
+
+
+## [Brasil bate três recordes consecutivos de demanda de energia elétrica e chega a 108,2 GW](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/brasil-bate-tres-recordes-consecutivos-de-demanda-de-energia-eletrica-e-chega-a-108-2-gw)
+
+
+27/11/2026
+    \-
+Atuação integrada das diferentes fontes de geração garantiu o pleno abastecimento diante do aumento do consumo provocado pelas altas temperaturas
+
+
+- PDE 2036
+
+
+
+## [PDE projeta R$ 127 bilhões em investimentos na transmissão de energia e ampliação da rede elétrica até 2036](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/pde-projeta-r-127-bilhoes-em-investimentos-na-transmissao-de-energia-e-ampliacao-da-rede-eletrica-ate-2036)
+
+
+27/11/2026
+    \-
+Publicação prevê 31,9 mil km em novas linhas e acréscimo de 99,6 mil MVA na transformação, além de interligações regionais e novas tecnologias
+
+
+- 6º PAR Procel
+
+
+
+## [MME apresenta 6º Plano Anual de Aplicação de Recursos do Procel, com previsão de investimentos de R$ 279,3 milhões para a eficiência energética](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-apresenta-6o-plano-anual-de-aplicacao-de-recursos-do-procel-com-previsao-de-investimentos-de-r-279-3-milhoes-para-a-eficiencia-energetica)
+
+
+
+![MME apresenta 6º Plano Anual de Aplicação de Recursos do Procel, com previsão de investimentos de R$ 279,3 milhões para a eficiência energética](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-apresenta-6o-plano-anual-de-aplicacao-de-recursos-do-procel-com-previsao-de-investimentos-de-r-279-3-milhoes-para-a-eficiencia-energetica/capa-materia-site.png/@@images/image/mini)
+
+
+26/11/2026
+    \-
+Plano para o ciclo 2026-2027 estruturou 16 projetos que contemplam iniciativas de conservação de energia, modernização da infraestrutura e transição energética
+
+
+![MME apresenta 6º Plano Anual de Aplicação de Recursos do Procel, com previsão de investimentos de R$ 279,3 milhões para a eficiência energética](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-apresenta-6o-plano-anual-de-aplicacao-de-recursos-do-procel-com-previsao-de-investimentos-de-r-279-3-milhoes-para-a-eficiencia-energetica/capa-materia-site.png/@@images/image/mini)
+
+- Energia, Minerais e Combustíveis
+
+
+
+## [MME apresenta Política Nacional de Minerais Críticos e Estratégicos em reunião da OLACDE](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-apresenta-politica-nacional-de-minerais-criticos-e-estrategicos-em-reuniao-da-olacde)
+
+
+26/11/2026
+    \-
+Encontro reuniu representantes de países da América Latina e Caribe para compartilhar experiências e discutir iniciativas para o setor mineral.
+
+
+- Abastecimento
+
+
+
+## [MME reforça que não há risco de desabastecimento de etanol anidro durante a entressafra](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-reforca-que-nao-ha-risco-de-desabastecimento-de-etanol-anidro-durante-a-entressafra)
+
+
+26/11/2026
+    \-
+Reunião de Monitoramento do Abastecimento de Etanol, realizada nesta quarta-feira (25/11), confirma cenário favorável para atender à demanda nacional de etanol
+
+
+- ENERGIA ELÉTRICA
+
+
+
+## [MME debate ampliação da liberdade de escolha dos consumidores de energia elétrica](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-debate-ampliacao-da-liberdade-de-escolha-dos-consumidores-de-energia-eletrica)
+
+
+25/11/2026
+    \-
+Encontro discutiu medidas para ampliar a autonomia na contratação de eletricidade e promover a modicidade tarifária
+
+
+- ENERGIA ELÉTRICA
+
+
+
+## [MME defende modernização do mercado de energia para impulsionar investimentos](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-defende-modernizacao-do-mercado-de-energia-para-impulsionar-investimentos)
+
+
+
+![MME defende modernização do mercado de energia para impulsionar investimentos](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-defende-modernizacao-do-mercado-de-energia-para-impulsionar-investimentos/1.jpeg/@@images/image/mini)
+
+
+25/11/2026
+    \-
+Durante o Encontro Abragel 2026, foram discutidos os avanços da Lei nº 15.269/2025 para fortalecer a segurança do abastecimento e promover a modicidade tarifária
+
+
+![MME defende modernização do mercado de energia para impulsionar investimentos](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-defende-modernizacao-do-mercado-de-energia-para-impulsionar-investimentos/1.jpeg/@@images/image/mini)
+
 - Consulta Pública
 
 
@@ -559,114 +667,6 @@ Ministério apresentou o programa Energias da Amazônia e as atualizações do L
 
 
 ![Políticas para levar energia segura e limpa à Amazônia são destaque de painel do MME na COP31](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/politicas-para-levar-energia-segura-e-limpa-a-amazonia-sao-destaque-de-painel-do-mme-na-cop31/design-sem-nome-58.png/@@images/image/mini)
-
-- Energia elétrica
-
-
-
-## [MME promove webinar sobre as diretrizes do Leilão dos Sistemas Isolados de 2027](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-promove-webinar-sobre-as-diretrizes-do-leilao-dos-sistemas-isolados-de-2027)
-
-
-11/11/2026
-    \-
-Consulta pública recebe contribuições até 17 de novembro; minuta de diretrizes traz novas regras de contratação e fortalece o Programa Energias da Amazônia
-
-
-- COP31
-
-
-
-## [Brasil compartilha experiência em planejamento energético e fortalece cooperação internacional na COP31](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/brasil-compartilha-experiencia-em-planejamento-energetico-e-fortalece-cooperacao-internacional-na-cop31)
-
-
-
-![Brasil compartilha experiência em planejamento energético e fortalece cooperação internacional na COP31](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/brasil-compartilha-experiencia-em-planejamento-energetico-e-fortalece-cooperacao-internacional-na-cop31/design-sem-nome-57.png/@@images/image/mini)
-
-
-11/11/2026
-    \-
-Ministério de Minas e Energia apresentou no Pavilhão do Brasil como o país integra geração, transmissão e governança para orientar investimentos no setor elétrico
-
-
-![Brasil compartilha experiência em planejamento energético e fortalece cooperação internacional na COP31](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/brasil-compartilha-experiencia-em-planejamento-energetico-e-fortalece-cooperacao-internacional-na-cop31/design-sem-nome-57.png/@@images/image/mini)
-
-- Energia elétrica
-
-
-
-## [Luz para Todos completa 23 anos com 18 milhões de brasileiros beneficiados](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/luz-para-todos-completa-23-anos-com-18-milhoes-de-brasileiros-beneficiados)
-
-
-
-![Luz para Todos completa 23 anos com 18 milhões de brasileiros beneficiados](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/luz-para-todos-completa-23-anos-com-18-milhoes-de-brasileiros-beneficiados/luz-para-todos-no-para.png/@@images/image/mini)
-
-
-11/11/2026
-    \-
-Desde 2003, programa levou eletricidade a aproximadamente 3,8 milhões de famílias, com R$ 31 bilhões em investimentos; nesta gestão, foram destinados R$ 6,6 bilhões à ampliação do atendimento
-
-
-![Luz para Todos completa 23 anos com 18 milhões de brasileiros beneficiados](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/luz-para-todos-completa-23-anos-com-18-milhoes-de-brasileiros-beneficiados/luz-para-todos-no-para.png/@@images/image/mini)
-
-- COP31
-
-
-
-## [MME destaca papel da transmissão e da previsibilidade regulatória para atrair investimentos na transição energética na COP31](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-destaca-papel-da-transmissao-e-da-previsibilidade-regulatoria-para-atrair-investimentos-na-transicao-energetica-na-cop31)
-
-
-10/11/2026
-    \-
-Em painel sobre financiamento da eletrificação, Ministério apresentou os resultados dos leilões de transmissão e apontou planejamento e novas tecnologias como desafios para a expansão da rede
-
-
-- COP31
-
-
-
-## [MME acompanha debate global sobre eletrificação na COP31](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-acompanha-debate-global-sobre-eletrificacao-na-cop31)
-
-
-10/11/2026
-    \-
-Reunião ministerial abordou iniciativa para elevar a participação da eletricidade no consumo mundial de energia a 35% até 2035
-
-
-- COP31
-
-
-
-## [Na COP31, MME destaca potencial da eletrificação para ampliar o uso de energia limpa no Brasil](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/na-cop31-mme-destaca-potencial-da-eletrificacao-para-ampliar-o-uso-de-energia-limpa-no-brasil)
-
-
-10/11/2026
-    \-
-Evento do Fórum Econômico Mundial discutiu investimentos e infraestrutura necessários para a transformação dos sistemas energéticos
-
-
-- PDE 2036
-
-
-
-## [Meio Ambiente, sociedade e energia ganham destaque no planejamento energético até 2036](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/meio-ambiente-sociedade-e-energia-ganham-destaque-no-planejamento-energetico-ate-2036)
-
-
-10/11/2026
-    \-
-Publicações do Plano Decenal de Expansão de Energia 2036 (PDE 2036) discutem os principais aspectos socioambientais da expansão de energia do País.
-
-
-- CONSULTA PÚBLICA
-
-
-
-## [MME abre consulta pública sobre novo Manual de Operacionalização do Luz para Todos](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-abre-consulta-publica-sobre-novo-manual-de-operacionalizacao-do-luz-para-todos)
-
-
-10/11/2026
-    \-
-Proposta atualiza as regras do programa e detalha prioridades de atendimento e o uso da energia elétrica para promover atividades produtivas
-
 
 
 - «
