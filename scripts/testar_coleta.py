@@ -901,6 +901,124 @@ def teste_pagina_do_ano_da_anp_so_le_o_que_esta_dentro_do_ano():
     assert all(p["enviar"] for p in coleta["publicacoes"])
 
 
+def teste_coleta_email_usa_itens_ficticios_sem_url_de_fonte_ou_firecrawl():
+    fontes = [
+        {"fonte": "Portal da Reforma Tributária", "categoria": "Tributário", "url": "", "coleta": "email"},
+        {"fonte": "Kollemata | E-mails", "categoria": "Registros e Cartórios", "url": "", "coleta": "email"},
+    ]
+    entrada = {
+        "atualizado_em": "2026-09-30T10:00:00-03:00",
+        "itens": [
+            {
+                "fonte": "Portal da Reforma Tributária",
+                "titulo": "ITEM FICTÍCIO: atualização tributária recebida por e-mail",
+                "url": "https://exemplo.invalid/reforma-1",
+                "data": "2026-09-30",
+                "descricao": "Resumo fictício; a data é a chegada do e-mail.",
+            },
+            {
+                "fonte": "Portal da Reforma Tributária",
+                "titulo": "ITEM FICTÍCIO: notícia fora da janela",
+                "url": "https://exemplo.invalid/reforma-antiga",
+                "data": "2026-09-28",
+                "descricao": "Resumo fictício.",
+            },
+            {
+                "fonte": "Kollemata | E-mails",
+                "titulo": "ITEM FICTÍCIO: notícia imobiliária recebida por e-mail",
+                "url": "https://exemplo.invalid/kollemata-1",
+                "data": "2026-09-29",
+                "descricao": "Resumo fictício.",
+            },
+            {
+                "fonte": "Fonte que não existe",
+                "titulo": "ITEM FICTÍCIO: não deve ser associado",
+                "url": "https://exemplo.invalid/ignorado",
+                "data": "2026-09-30",
+                "descricao": "Resumo fictício.",
+            },
+        ],
+    }
+
+    with tempfile.TemporaryDirectory() as pasta:
+        caminho = Path(pasta) / "itens.json"
+        caminho.write_text(json.dumps(entrada), encoding="utf-8")
+        anterior = cd.EMAIL_ITEMS_PATH
+        cd.EMAIL_ITEMS_PATH = caminho
+        try:
+            fc = FirecrawlFalso({}, {})
+            material, buscas = gb.coletar(
+                fc, fontes, INICIO, FIM, pausa=0, cliente=ClienteHttpFalso({}),
+                historico={fonte["fonte"]: 5 for fonte in fontes}, coletor=cd.coletar,
+            )
+            dossier, processadas = gb.montar_dossier(material)
+        finally:
+            cd.EMAIL_ITEMS_PATH = anterior
+
+    assert not fc.coletas and not fc.buscas, "fonte de e-mail não deve ir ao Firecrawl"
+    assert not buscas
+    assert all(item["metodo_usado"] == "email" and item["url"] == "" for item in material)
+    publicacoes = [p for item in material for p in item["publicacoes"]]
+    assert all(p["hora"] == "" and p["descricao"] for p in publicacoes)
+    assert [item["fonte"] for item in dossier] == [fonte["fonte"] for fonte in fontes]
+    por_fonte = {item["fonte"]: item["conteudo"] for item in dossier}
+    assert "atualização tributária recebida" in por_fonte["Portal da Reforma Tributária"]
+    assert "fora da janela" not in por_fonte["Portal da Reforma Tributária"]
+    assert "notícia imobiliária recebida" in por_fonte["Kollemata | E-mails"]
+    portal = next(item for item in processadas if item["fonte"] == "Portal da Reforma Tributária")
+    assert portal["publicacoes_listadas"] == 2 and portal["publicacoes_enviadas"] == 1
+
+
+def teste_entrada_email_ausente_ou_invalida_registra_motivo_sem_firecrawl():
+    fonte = {"fonte": "Portal da Reforma Tributária", "categoria": "Tributário", "url": "", "coleta": "email"}
+    for conteudo in (None, '{"atualizado_em": "2026-09-30T10:00:00-03:00", "itens": "inválido"}'):
+        with tempfile.TemporaryDirectory() as pasta:
+            caminho = Path(pasta) / "itens.json"
+            if conteudo is not None:
+                caminho.write_text(conteudo, encoding="utf-8")
+            anterior = cd.EMAIL_ITEMS_PATH
+            cd.EMAIL_ITEMS_PATH = caminho
+            try:
+                fc = FirecrawlFalso({}, {})
+                material, _ = gb.coletar(
+                    fc, [fonte], INICIO, FIM, pausa=0, cliente=ClienteHttpFalso({}),
+                    historico={fonte["fonte"]: 5}, coletor=cd.coletar,
+                )
+                _, processadas = gb.montar_dossier(material)
+            finally:
+                cd.EMAIL_ITEMS_PATH = anterior
+
+        registro = material[0]
+        assert not fc.coletas, "entrada ausente/inválida não deve tentar Firecrawl com URL vazia"
+        assert registro["estruturado"] and registro["metodo_usado"] == "email"
+        assert registro["publicacoes"] == [] and registro["aviso_coleta"]
+        assert processadas[0]["sem_publicacao_na_janela"]
+        assert processadas[0]["aviso_coleta"] == registro["aviso_coleta"]
+
+
+def teste_entrada_email_vazia_nao_dispara_fallback_historico():
+    fonte = {"fonte": "Portal da Reforma Tributária", "categoria": "Tributário", "url": "", "coleta": "email"}
+    entrada = {"atualizado_em": "2026-09-30T10:00:00-03:00", "itens": []}
+    with tempfile.TemporaryDirectory() as pasta:
+        caminho = Path(pasta) / "itens.json"
+        caminho.write_text(json.dumps(entrada), encoding="utf-8")
+        anterior = cd.EMAIL_ITEMS_PATH
+        cd.EMAIL_ITEMS_PATH = caminho
+        try:
+            fc = FirecrawlFalso({}, {})
+            material, _ = gb.coletar(
+                fc, [fonte], INICIO, FIM, pausa=0, cliente=ClienteHttpFalso({}),
+                historico={fonte["fonte"]: 5}, coletor=cd.coletar,
+            )
+            _, processadas = gb.montar_dossier(material)
+        finally:
+            cd.EMAIL_ITEMS_PATH = anterior
+
+    assert not fc.coletas, "uma caixa de entrada vazia não deve tentar Firecrawl"
+    assert material[0]["metodo_usado"] == "email" and material[0]["publicacoes"] == []
+    assert processadas[0]["sem_publicacao_na_janela"]
+
+
 def teste_metodo_desconhecido_e_falha():
     try:
         cd.coletar(ClienteHttpFalso({}), {"fonte": "X", "url": "x", "coleta": "firecrawl"}, INICIO, FIM)
@@ -1018,6 +1136,23 @@ def teste_coleta_do_fontes_json_e_valida():
     fontes = json.loads((BASE / "fontes.json").read_text(encoding="utf-8"))
     for fonte in fontes:
         assert fonte.get("coleta", "firecrawl") in set(cd.METODOS) | {"firecrawl", "dou"}, fonte
+    email = {f["fonte"]: f for f in fontes if f.get("coleta") == "email"}
+    assert set(email) == {
+        "RC Ambiental", "Latin Lawyer", "Agência iNFRA", "iNFRA Energia",
+        "IRIB", "Kollemata | E-mails", "Tributário.com", "Portal da Reforma Tributária",
+    }
+    assert all(f["url"] == "" for f in email.values())
+    assert {nome: gb.MAPA[nome] for nome in email} == {
+        "RC Ambiental": ["ambiental-esg"],
+        "Latin Lawyer": ["societario-ma", "mercado-capitais-fundos", "imobiliario-infraestrutura"],
+        "Agência iNFRA": ["regulatorio-oleo-gas", "imobiliario-infraestrutura"],
+        "iNFRA Energia": ["regulatorio-oleo-gas", "imobiliario-infraestrutura"],
+        "IRIB": ["imobiliario-infraestrutura"],
+        "Kollemata | E-mails": ["imobiliario-infraestrutura"],
+        "Tributário.com": ["direito-tributario"],
+        "Portal da Reforma Tributária": ["direito-tributario"],
+    }
+    assert gb.EMAIL["regulatorio-oleo-gas"] == ["Agência Eixos"]
     com_busca = sorted(f["fonte"] for f in fontes if f.get("busca"))
     assert com_busca == ["CVM | Notícias", "Ministério da Agricultura | Notícias"], com_busca
     coaf = next(f for f in fontes if f["fonte"].startswith("COAF"))
@@ -1510,6 +1645,9 @@ TESTES = [
     teste_bc_sem_normativo_na_janela_confere_se_a_api_responde,
     teste_listagem_tira_menu_sem_data_e_respeita_o_padrao_de_link,
     teste_pagina_do_ano_da_anp_so_le_o_que_esta_dentro_do_ano,
+    teste_coleta_email_usa_itens_ficticios_sem_url_de_fonte_ou_firecrawl,
+    teste_entrada_email_ausente_ou_invalida_registra_motivo_sem_firecrawl,
+    teste_entrada_email_vazia_nao_dispara_fallback_historico,
     teste_metodo_desconhecido_e_falha,
     teste_bloqueio_e_falha_sem_nova_tentativa,
     teste_fonte_gratuita_nao_gasta_firecrawl_e_a_que_falha_cai_para_ele,
