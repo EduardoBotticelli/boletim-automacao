@@ -57,9 +57,9 @@ CLUSTERS = {
     "contencioso-civel": ["Contencioso Carbon", "Contencioso Gold"],
 }
 EMAIL = {
-    "trabalhista-empresarial": [], "direito-tributario": ["Tributário.com"], "societario-ma": ["Latin Lawyer"],
-    "mercado-capitais-fundos": ["Latin Lawyer"], "regulatorio-oleo-gas": ["Agência iNFRA", "iNFRA Energia", "Agência Eixos"],
-    "imobiliario-infraestrutura": ["Agência iNFRA", "iNFRA Energia", "IRIB", "Latin Lawyer"], "ambiental-esg": ["RC Ambiental"],
+    "trabalhista-empresarial": [], "direito-tributario": [], "societario-ma": [],
+    "mercado-capitais-fundos": [], "regulatorio-oleo-gas": ["Agência Eixos"],
+    "imobiliario-infraestrutura": [], "ambiental-esg": [],
     "propriedade-intelectual": [], "contencioso-civel": [],
 }
 MAPA = {
@@ -82,6 +82,14 @@ MAPA = {
     "ANATEL | Noticias": ["regulatorio-oleo-gas", "imobiliario-infraestrutura"],
     "SUSEP | Noticias": ["mercado-capitais-fundos", "regulatorio-oleo-gas", "imobiliario-infraestrutura", "ambiental-esg"],
     "ANTT | Noticias - Defeso Eleitoral": ["regulatorio-oleo-gas", "imobiliario-infraestrutura", "ambiental-esg"],
+    "RC Ambiental": ["ambiental-esg"],
+    "Latin Lawyer": ["societario-ma", "mercado-capitais-fundos", "imobiliario-infraestrutura"],
+    "Agência iNFRA": ["regulatorio-oleo-gas", "imobiliario-infraestrutura"],
+    "iNFRA Energia": ["regulatorio-oleo-gas", "imobiliario-infraestrutura"],
+    "IRIB": ["imobiliario-infraestrutura"],
+    "Kollemata | E-mails": ["imobiliario-infraestrutura"],
+    "Tributário.com": ["direito-tributario"],
+    "Portal da Reforma Tributária": ["direito-tributario"],
 }
 # As secoes do DOU entram no Filtro 1 com os Radares que o filtro do dou.json
 # atende (palavras-chave e orgaos), para a matriz e o filtro nunca divergirem.
@@ -356,8 +364,8 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
     traz as publicacoes ja separadas, com titulo, data, link e descricao. Se o
     metodo falhar, a fonte cai para o Firecrawl naquele dia e o motivo fica
     registrado. Conta como falha tambem a fonte que listou zero publicacoes
-    quando na execucao anterior listava alguma ('historico'): leitor quebrado
-    costuma aparecer assim, com HTTP 200 e nada dentro.
+    quando na execucao anterior listava alguma ('historico'), exceto fontes
+    de e-mail, que podem legitimamente ter a caixa de entrada vazia.
 
     A busca complementar so roda nas fontes com "busca": true, e uma vez por
     escopo, repartida entre as fontes que o dividem. O que a busca acha nunca
@@ -405,7 +413,7 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                 resultado = coletor(cliente, fonte, inicio, hoje)
                 registro["requisicoes_diretas"] = resultado.get("requisicoes", 0)
                 anterior = historico.get(nome)
-                if resultado["listadas"] == 0 and anterior != 0:
+                if metodo != "email" and resultado["listadas"] == 0 and anterior != 0:
                     raise coleta_direta.FalhaColeta(
                         "zero publicações listadas" + (f" (na execução anterior: {anterior})" if anterior else " e sem histórico da fonte")
                     )
@@ -421,9 +429,13 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                 )
             except Exception as erro:
                 motivo = erro_resumo(erro, 240)
-                registro.update(queda_firecrawl=True, motivo_queda=motivo)
-                print(f"::warning title=Queda para o Firecrawl::{nome}: {motivo}")
-        if not registro["estruturado"]:
+                if metodo == "email":
+                    registro.update(status="erro", erro=motivo, aviso_coleta=motivo, metodo_usado=metodo)
+                    print(f"::warning title=Coleta de {nome}::{motivo}")
+                else:
+                    registro.update(queda_firecrawl=True, motivo_queda=motivo)
+                    print(f"::warning title=Queda para o Firecrawl::{nome}: {motivo}")
+        if not registro["estruturado"] and metodo != "email":
             registro["metodo_usado"] = "firecrawl"
             registro["creditos_firecrawl"] = 1
             esperar_firecrawl()

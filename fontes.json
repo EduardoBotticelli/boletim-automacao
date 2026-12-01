@@ -30,5 +30,13 @@
  {"fonte":"Kollemata | Decretos","categoria":"Registros e Cartórios","url":"https://sinoreg-es.org.br/decretos/","ativo":true,"coleta":"wordpress"},
  {"fonte":"ANATEL | Notícias","categoria":"Regulatório e Setorial","url":"https://www.gov.br/anatel/pt-br/assuntos/noticias","ativo":true,"tipo_coleta":"indice_documentos","coleta":"volto"},
  {"fonte":"SUSEP | Notícias","categoria":"Financeiro e Mercado de Capitais","url":"https://www.gov.br/susep/pt-br/central-de-conteudos/noticias","ativo":true,"coleta":"volto"},
- {"fonte":"ANTT | Notícias - Defeso Eleitoral","categoria":"Regulatório e Setorial","url":"https://www.gov.br/antt/pt-br/assuntos/noticias-defeso-eleitoral","ativo":true,"coleta":"html"}
+ {"fonte":"ANTT | Notícias - Defeso Eleitoral","categoria":"Regulatório e Setorial","url":"https://www.gov.br/antt/pt-br/assuntos/noticias-defeso-eleitoral","ativo":true,"coleta":"html"},
+ {"fonte":"RC Ambiental","categoria":"Regulatório e Setorial","url":"","ativo":true,"coleta":"email"},
+ {"fonte":"Latin Lawyer","categoria":"Financeiro e Mercado de Capitais","url":"","ativo":true,"coleta":"email"},
+ {"fonte":"Agência iNFRA","categoria":"Energia e Recursos","url":"","ativo":true,"coleta":"email"},
+ {"fonte":"iNFRA Energia","categoria":"Energia e Recursos","url":"","ativo":true,"coleta":"email"},
+ {"fonte":"IRIB","categoria":"Registros e Cartórios","url":"","ativo":true,"coleta":"email"},
+ {"fonte":"Kollemata | E-mails","categoria":"Registros e Cartórios","url":"","ativo":true,"coleta":"email"},
+ {"fonte":"Tributário.com","categoria":"Tributário","url":"","ativo":true,"coleta":"email"},
+ {"fonte":"Portal da Reforma Tributária","categoria":"Tributário","url":"","ativo":true,"coleta":"email"}
 ]

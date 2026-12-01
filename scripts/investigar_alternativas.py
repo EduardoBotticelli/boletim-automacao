@@ -985,7 +985,7 @@ def main():
     if args.fonte:
         alvos = [sem_acento(a).lower() for a in args.fonte]
         fontes = [f for f in fontes if any(a in sem_acento(f["fonte"]).lower() for a in alvos)]
-    fontes = [f for f in fontes if f["_estado"] != "inativa"]
+    fontes = [f for f in fontes if f["_estado"] != "inativa" and f.get("coleta") != "email"]
 
     print(f"Janela: {inicio.isoformat()} a {hoje.isoformat()} | {len(fontes)} fonte(s) | User-Agent: {agente}")
     limite = time.monotonic() + TETO_MINUTOS * 60

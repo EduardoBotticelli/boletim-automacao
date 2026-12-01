@@ -15,11 +15,14 @@ Cada fonte declara no fontes.json como e coletada ("coleta"):
   b3         ofícios e comunicados da B3
   anp_ano    pagina do ano corrente das consultas e pautas da ANP
   wordpress  listagem mais a API do WordPress (Sinoreg-ES / Kollemata)
+  email      itens no arquivo entrada/emails/itens.json
   firecrawl  a coleta de antes, para quem nao tem alternativa gratuita
 
-Qualquer falha levanta FalhaColeta, e quem chama cai para o Firecrawl naquela
-fonte, registrando o motivo. Nunca se tenta contornar bloqueio: 401, 403, 429,
-pagina de desafio ou robots.txt que proibe viram FalhaColeta, e so.
+Falhas nos leitores de páginas levantam FalhaColeta, e quem chama cai para o
+Firecrawl naquela fonte, registrando o motivo. Entradas de e-mail ausentes ou
+inválidas retornam aviso sem tentar o Firecrawl. Nunca se tenta contornar
+bloqueio: 401, 403, 429, pagina de desafio ou robots.txt que proibe viram
+FalhaColeta, e so.
 
 Respeito ao site: identificacao no User-Agent, robots.txt lido em cada host e
 INTERVALO_HOST segundos entre requisicoes ao mesmo host.
@@ -42,6 +45,7 @@ import xml.etree.ElementTree as ET
 import zlib
 from collections import Counter
 from html.parser import HTMLParser
+from pathlib import Path
 from urllib.parse import parse_qs, urljoin, urlparse
 from zoneinfo import ZoneInfo
 
@@ -54,6 +58,7 @@ USER_AGENT = (
 INTERVALO_HOST = 3.0
 TIMEOUT = 30
 LIMITE_BYTES = 6_000_000
+EMAIL_ITEMS_PATH = Path(__file__).resolve().parent.parent / "entrada" / "emails" / "itens.json"
 
 
 # ---------------------------------------------------------------------------
@@ -1032,17 +1037,6 @@ def wordpress(cliente, fonte, inicio, fim):
     }
 
 
-METODOS = {
-    "html": listagem_html,
-    "volto": api_volto,
-    "api_bcb": api_bcb,
-    "receita": tabela_receita,
-    "b3": listagem_b3,
-    "anp_ano": pagina_do_ano,
-    "wordpress": wordpress,
-}
-
-
 TITULO_UTILITARIO = re.compile(r"^(link para )?(copiar|compartilh|imprimir|ir para|voltar|acessibilidade)", re.I)
 
 
@@ -1068,6 +1062,80 @@ def marcar_envio(publicacoes, inicio, fim, futuras=False):
         publicacao["na_janela"] = bool(data) and inicio.isoformat() <= data[:10] <= fim.isoformat()
         publicacao["enviar"] = publicacao["na_janela"] or not data or (futuras and data[:10] > fim.isoformat())
     return publicacoes
+
+
+def coleta_email(cliente, fonte, inicio, fim):
+    """Lê do arquivo compartilhado os itens da fonte e aplica a janela usual."""
+    try:
+        dados = json.loads(EMAIL_ITEMS_PATH.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {
+            "publicacoes": [], "listadas": 0, "texto": "",
+            "aviso": "Arquivo de entrada não encontrado: entrada/emails/itens.json",
+        }
+    except (OSError, UnicodeError, json.JSONDecodeError) as erro:
+        return {
+            "publicacoes": [], "listadas": 0, "texto": "",
+            "aviso": f"Arquivo de entrada de e-mails inválido: {erro}",
+        }
+
+    def entrada_invalida(motivo):
+        return {
+            "publicacoes": [], "listadas": 0, "texto": "",
+            "aviso": f"Arquivo de entrada de e-mails inválido: {motivo}",
+        }
+
+    if not isinstance(dados, dict) or not isinstance(dados.get("itens"), list):
+        return entrada_invalida("esperado um objeto JSON com uma lista 'itens'.")
+    atualizado_em = dados.get("atualizado_em")
+    if not isinstance(atualizado_em, str):
+        return entrada_invalida("'atualizado_em' deve ser uma data ISO 8601.")
+    try:
+        datetime.datetime.fromisoformat(atualizado_em)
+    except ValueError:
+        return entrada_invalida("'atualizado_em' deve ser uma data ISO 8601.")
+
+    itens = dados["itens"]
+    for posicao, item in enumerate(itens, 1):
+        if not isinstance(item, dict):
+            return entrada_invalida(f"item {posicao} não é um objeto.")
+        if any(not isinstance(item.get(campo), str) for campo in ("fonte", "titulo", "url", "data", "descricao")):
+            return entrada_invalida(f"item {posicao} não contém campos textuais fonte, titulo, url, data e descricao.")
+        if not item["fonte"].strip() or not item["titulo"].strip() or not item["url"].strip():
+            return entrada_invalida(f"item {posicao} precisa de fonte, título e URL.")
+        # "data" é quando o e-mail chegou (AAAA-MM-DD), não a data do ato.
+        try:
+            data = datetime.date.fromisoformat(item["data"])
+        except ValueError:
+            return entrada_invalida(f"data inválida no item {posicao}; use AAAA-MM-DD.")
+        if data.isoformat() != item["data"]:
+            return entrada_invalida(f"data inválida no item {posicao}; use AAAA-MM-DD.")
+
+    nome = fonte["fonte"]
+    publicacoes = [
+        {
+            "titulo": item["titulo"],
+            "url": item["url"],
+            "data": item["data"],
+            "hora": "",
+            "descricao": item["descricao"],
+        }
+        for item in itens
+        if item["fonte"] == nome
+    ]
+    return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": ""}
+
+
+METODOS = {
+    "email": coleta_email,
+    "html": listagem_html,
+    "volto": api_volto,
+    "api_bcb": api_bcb,
+    "receita": tabela_receita,
+    "b3": listagem_b3,
+    "anp_ano": pagina_do_ano,
+    "wordpress": wordpress,
+}
 
 
 def coletar(cliente, fonte, inicio, fim):

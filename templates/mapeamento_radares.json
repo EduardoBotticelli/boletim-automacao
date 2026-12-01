@@ -55,6 +55,10 @@
     "Portal Reforma Tributária": {
       "_motivo": "Mesma fonte, nomes iguais; alias mantido por clareza.",
       "direito-tributario": "PortalReformaTributaria"
+    },
+    "Portal da Reforma Tributária": {
+      "_motivo": "O sumário inclui 'da', mas a âncora do template é PortalReformaTributaria.",
+      "direito-tributario": "PortalReformaTributaria"
     }
   },
   "_secao_padrao_leia_me": [

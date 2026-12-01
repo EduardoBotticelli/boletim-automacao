@@ -1180,6 +1180,68 @@ def teste_fonte_nova_publica_na_propria_secao():
     assert 'href="#ANTAQ"' in html, "a ANTAQ não entrou no sumário"
 
 
+def teste_fontes_de_email_chegam_as_secoes_corretas():
+    boletim = boletim_exemplo()
+    itens = [
+        {
+            "fonte": "Portal da Reforma Tributária",
+            "categoria": "Tributário",
+            "titulo": "ITEM FICTÍCIO: aviso tributário recebido por e-mail",
+            "data_publicacao": "2026-09-30",
+            "resumo": "Resumo fictício.",
+            "motivo_filtragem": "Teste offline.",
+            "palavras_chave_detectadas": [],
+            "boletins_confirmados": ["direito-tributario"],
+            "boletins_rejeitados": [],
+            "url": "https://exemplo.invalid/portal-reforma",
+            "boletins": ["direito-tributario"],
+        },
+        {
+            "fonte": "Kollemata | E-mails",
+            "categoria": "Registros e Cartórios",
+            "titulo": "ITEM FICTÍCIO: notícia imobiliária recebida por e-mail",
+            "data_publicacao": "2026-09-30",
+            "resumo": "Resumo fictício.",
+            "motivo_filtragem": "Teste offline.",
+            "palavras_chave_detectadas": [],
+            "boletins_confirmados": ["imobiliario-infraestrutura"],
+            "boletins_rejeitados": [],
+            "url": "https://exemplo.invalid/kollemata",
+            "boletins": ["imobiliario-infraestrutura"],
+        },
+    ]
+    boletim["itens"].extend(itens)
+    decisoes = payload(
+        [
+            decisao(
+                "CVM orienta sobre a Resolução 244",
+                "https://www.gov.br/cvm/noticia-244",
+                "CVM | Notícias",
+                "rejeitado",
+                [],
+            ),
+            decisao(
+                "RESOLUÇÃO CPPI Nº 367",
+                "https://www.in.gov.br/dou/resolucao-cppi-367",
+                "Destaques do D.O.U.",
+                "rejeitado",
+                [],
+            ),
+            *[
+                decisao(item["titulo"], item["url"], item["fonte"], "aprovado", item["boletins"])
+                for item in itens
+            ],
+        ]
+    )
+
+    resultado = executar(boletim, decisoes)
+    assert resultado.codigo == 0, f"esperava sucesso, saída:\n{resultado.saida}"
+    assert "aviso tributário recebido" in resultado.emails["direito-tributario"]
+    assert 'href="#PortalReformaTributaria"' in resultado.emails["direito-tributario"]
+    assert "notícia imobiliária recebida" in resultado.emails["imobiliario-infraestrutura"]
+    assert 'href="#Kollemata"' in resultado.emails["imobiliario-infraestrutura"]
+
+
 def teste_mecanismo_de_alias_continua_disponivel():
     """
     O alias continua funcionando para casos futuros, mesmo sem nenhuma fonte
@@ -1972,6 +2034,7 @@ TESTES = [
     teste_faixa_generica_vazia_sai_do_sumario,
     teste_espacamento_entre_noticias_vale_em_todas_as_secoes,
     teste_fonte_nova_publica_na_propria_secao,
+    teste_fontes_de_email_chegam_as_secoes_corretas,
     teste_mecanismo_de_alias_continua_disponivel,
     teste_ancora_do_voltar_ao_sumario_existe,
     teste_todas_as_fontes_do_filtro1_tem_destino,
