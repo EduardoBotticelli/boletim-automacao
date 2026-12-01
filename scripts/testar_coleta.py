@@ -11,8 +11,8 @@ paginas e sintetico. O que estes testes protegem:
 - um lote que falha nao derruba os outros, e as fontes dele nao somem;
 - o resgate por escassez respeita o Filtro 1, o piso e a exclusao
   institucional, e identifica o item para a curadoria;
-- o 503 espera e repete no mesmo modelo, o 429 desce na hora e a mensagem
-  dele fica inteira no log;
+- a escolha do modelo usa configuração, alias e catálogo sem rede real;
+- 429/503 repetem com espera crescente e os logs não incluem mensagens da API;
 - a chamada que trava desce para o proximo modelo no tempo-limite, e o que
   nao cabe no prazo da etapa da IA segue pelas regras sem IA;
 - a busca complementar e paga uma vez por escopo e cada publicacao entra uma
@@ -56,6 +56,7 @@ sys.modules["google"].genai = sys.modules["google.genai"]
 sys.modules["google.genai"].types = sys.modules["google.genai.types"]
 
 import gerar_boletim as gb  # noqa: E402
+import gemini_cascata  # noqa: E402
 
 
 # ---------------------------------------------------------------------------
@@ -159,7 +160,7 @@ def teste_lotes_cobrem_todas_as_fontes():
             for d in dossier
             if f'"{d["fonte"]}"' in prompt
         ]
-        return {"itens": itens}, "gemini-3.7-flash", [{"status": "sucesso"}]
+        return {"itens": itens}, MODELOS_TESTE[0], [{"status": "sucesso"}]
 
     original, gb.gemini = gb.gemini, falso_gemini
     original_intervalo, gb.INTERVALO_LOTES = gb.INTERVALO_LOTES, 0
@@ -174,7 +175,7 @@ def teste_lotes_cobrem_todas_as_fontes():
     assert len(registro) == esperado
     assert not falharam
     assert len(unido["itens"]) == len(dossier), unido["itens"]
-    assert set(modelos) == {"gemini-3.7-flash"}
+    assert set(modelos) == {MODELOS_TESTE[0]}
 
     vistos = {i["fonte"] for i in unido["itens"]}
     assert vistos == {d["fonte"] for d in dossier}, "alguma fonte ficou sem classificacao"
@@ -191,7 +192,7 @@ def teste_lote_que_falha_nao_derruba_os_outros():
             for d in dossier
             if f'"{d["fonte"]}"' in prompt
         ]
-        return {"itens": itens}, "gemini-3.6-flash", [{"status": "sucesso"}]
+        return {"itens": itens}, MODELOS_TESTE[1], [{"status": "sucesso"}]
 
     original, gb.gemini = gb.gemini, falso_gemini
     original_intervalo, gb.INTERVALO_LOTES = gb.INTERVALO_LOTES, 0
@@ -407,13 +408,34 @@ class ErroFalso(Exception):
         self.code = codigo
 
 
+MODELOS_TESTE = (
+    "gemini-flash-latest",
+    "gemini-9.0-flash",
+    "gemini-8.0-flash",
+    "gemini-7.0-flash",
+    "gemini-6.0-flash",
+)
+
+
 class ClienteFalso:
     """Cada modelo devolve, na ordem, o que o roteiro manda; o ultimo passo se repete."""
 
-    def __init__(self, roteiro):
+    def __init__(self, roteiro, catalogo=None, versoes_resposta=None):
         self.roteiro = {modelo: list(passos) for modelo, passos in roteiro.items()}
         self.chamadas = []
         self.models = self
+        self.catalogo = catalogo if catalogo is not None else MODELOS_TESTE[1:]
+        self.consultas_catalogo = 0
+        self.versoes_resposta = versoes_resposta or {}
+
+    def list(self):
+        self.consultas_catalogo += 1
+        return [
+            types.SimpleNamespace(name=f"models/{item}", supported_actions=["generateContent"])
+            if isinstance(item, str)
+            else types.SimpleNamespace(**item)
+            for item in self.catalogo
+        ]
 
     def generate_content(self, model, contents, config):
         self.chamadas.append(model)
@@ -421,7 +443,10 @@ class ClienteFalso:
         passo = passos.pop(0) if len(passos) > 1 else passos[0]
         if isinstance(passo, Exception):
             raise passo
-        return types.SimpleNamespace(text=json.dumps(passo))
+        return types.SimpleNamespace(
+            text=json.dumps(passo),
+            model_version=self.versoes_resposta.get(model),
+        )
 
 
 def com_esperas_registradas(funcao):
@@ -434,7 +459,7 @@ def com_esperas_registradas(funcao):
 
 
 def teste_503_espera_e_repete_no_mesmo_modelo():
-    primeiro = gb.MODELOS[0]
+    primeiro = MODELOS_TESTE[0]
     cliente = ClienteFalso({primeiro: [ErroFalso(503, "UNAVAILABLE"), {"itens": []}]})
     orcamento = {"espera": 0}
 
@@ -443,12 +468,12 @@ def teste_503_espera_e_repete_no_mesmo_modelo():
     assert modelo == primeiro, f"desceu para {modelo}"
     assert esperas == [30], esperas
     assert orcamento["espera"] == 30, orcamento
-    assert "modelo_que_respondeu" not in orcamento, orcamento
+    assert orcamento["modelo_que_respondeu"] == primeiro, orcamento
     assert [t.get("tipo_erro") for t in logs if t["status"] == "erro"] == ["sobrecarga"]
 
 
 def teste_503_persistente_desce_so_depois_das_esperas():
-    primeiro, segundo = gb.MODELOS[0], gb.MODELOS[1]
+    primeiro, segundo = MODELOS_TESTE[0], MODELOS_TESTE[1]
     cliente = ClienteFalso({primeiro: [ErroFalso(503, "UNAVAILABLE")], segundo: [{"itens": []}]})
 
     (dados, modelo, logs), esperas = com_esperas_registradas(lambda: gb.gemini(cliente, "P", {"espera": 0}))
@@ -458,41 +483,36 @@ def teste_503_persistente_desce_so_depois_das_esperas():
     assert cliente.chamadas.count(primeiro) == len(gb.ESPERAS_SOBRECARGA) + 1
 
 
-def teste_429_desce_na_hora_e_guarda_a_mensagem_inteira():
-    primeiro, segundo = gb.MODELOS[0], gb.MODELOS[1]
-    mensagem = (
-        "RESOURCE_EXHAUSTED. Quota exceeded for metric: "
-        "generate_content_free_tier_input_token_count, limit: 250000 " + "detalhe " * 120
-    )
-    cliente = ClienteFalso({primeiro: [ErroFalso(429, mensagem)], segundo: [{"itens": []}]})
+def teste_429_retrocede_com_espera_e_sucesso_no_mesmo_modelo():
+    primeiro = MODELOS_TESTE[0]
+    cliente = ClienteFalso({primeiro: [ErroFalso(429, "RESOURCE_EXHAUSTED"), {"itens": []}]})
 
     (dados, modelo, logs), esperas = com_esperas_registradas(lambda: gb.gemini(cliente, "P", {"espera": 0}))
 
-    assert modelo == segundo
-    assert esperas == [], f"nao devia esperar no 429: {esperas}"
-    assert cliente.chamadas.count(primeiro) == 1
+    assert modelo == primeiro
+    assert esperas == [30], esperas
+    assert cliente.chamadas == [primeiro, primeiro]
     assert logs[0]["tipo_erro"] == "cota"
-    assert len(logs[0]["erro"]) > 400, "a mensagem do 429 foi cortada"
-    assert "input_token_count" in logs[0]["erro"]
+    assert "modelo" not in logs[0] and "erro" not in logs[0], logs[0]
 
 
 def teste_teto_de_espera_faz_a_cascata_descer_sem_esperar():
-    primeiro, segundo = gb.MODELOS[0], gb.MODELOS[1]
+    primeiro, segundo = MODELOS_TESTE[0], MODELOS_TESTE[1]
     cliente = ClienteFalso({
         primeiro: [ErroFalso(503, "UNAVAILABLE")],
-        segundo: [ErroFalso(503, "UNAVAILABLE"), {"itens": []}],
+        segundo: [{"itens": []}],
     })
     orcamento = {"espera": gb.TETO_ESPERA_SOBRECARGA - 10}
 
     (dados, modelo, logs), esperas = com_esperas_registradas(lambda: gb.gemini(cliente, "P", orcamento))
 
     assert modelo == segundo
-    assert esperas == [10], "os 30 s do primeiro passariam do teto; os 10 s do segundo cabem"
-    assert orcamento["espera"] == gb.TETO_ESPERA_SOBRECARGA, "a espera dos outros modelos tambem conta no teto"
+    assert esperas == [], "a espera crescente excederia o teto compartilhado"
+    assert orcamento["espera"] == gb.TETO_ESPERA_SOBRECARGA - 10
 
 
 def teste_teto_esgotado_nao_espera_em_modelo_nenhum():
-    primeiro, segundo, terceiro = gb.MODELOS[:3]
+    primeiro, segundo, terceiro = MODELOS_TESTE[:3]
     cliente = ClienteFalso({
         primeiro: [ErroFalso(503, "UNAVAILABLE")],
         segundo: [ErroFalso(503, "UNAVAILABLE")],
@@ -508,9 +528,7 @@ def teste_teto_esgotado_nao_espera_em_modelo_nenhum():
 
 
 def teste_lotes_seguintes_vao_direto_ao_modelo_que_respondeu():
-    # A execucao #82: o 3.7-flash e o 3.6-flash deram 503 em todas as
-    # tentativas, e quem respondeu foi o 3.5-flash.
-    primeiro, segundo, terceiro = gb.MODELOS[:3]
+    primeiro, segundo, terceiro = MODELOS_TESTE[:3]
     cliente = ClienteFalso({primeiro: [ErroFalso(503, "UNAVAILABLE")], segundo: [ErroFalso(503, "UNAVAILABLE")], terceiro: [{"itens": []}]})
     dossier = dossier_falso(14)
     saida = io.StringIO()
@@ -519,42 +537,39 @@ def teste_lotes_seguintes_vao_direto_ao_modelo_que_respondeu():
         (unido, modelos, registro, falharam), esperas = com_esperas_registradas(lambda: gb.classificar(cliente, "P", "\nC\n", dossier))
 
     assert modelos == [terceiro] * 3 and falharam == [], (modelos, falharam)
-    assert cliente.chamadas == [primeiro, primeiro, segundo, segundo, terceiro, primeiro, terceiro, primeiro, terceiro], cliente.chamadas
-    assert esperas == [30, 10, gb.INTERVALO_LOTES, gb.INTERVALO_LOTES], esperas
-    assert [r["espera_por_sobrecarga_s"] for r in registro] == [40, 0, 0], registro
-    sondagens = [t for r in registro[1:] for t in r["tentativas"] if t.get("sondagem")]
-    assert [t["modelo"] for t in sondagens] == [primeiro, primeiro], "o primeiro modelo ainda e tentado uma vez por lote"
-    assert f"passa a {terceiro}, que já respondeu nesta execução" in saida.getvalue(), saida.getvalue()
+    assert cliente.chamadas == [primeiro] * 4 + [segundo, terceiro, primeiro, terceiro, primeiro, terceiro], cliente.chamadas
+    assert esperas == [30, 60, 90, gb.INTERVALO_LOTES, gb.INTERVALO_LOTES], esperas
+    assert [r["espera_por_sobrecarga_s"] for r in registro] == [180, 0, 0], registro
+    assert "nova tentativa" in saida.getvalue(), saida.getvalue()
 
 
 def teste_primeiro_modelo_que_volta_desfaz_a_fixacao():
-    primeiro = gb.MODELOS[0]
+    primeiro = MODELOS_TESTE[0]
     cliente = ClienteFalso({primeiro: [{"itens": []}]})
-    orcamento = {"espera": 0, "modelo_que_respondeu": gb.MODELOS[2]}
+    orcamento = {"espera": 0, "modelo_que_respondeu": MODELOS_TESTE[2]}
 
     (dados, modelo, logs), esperas = com_esperas_registradas(lambda: gb.gemini(cliente, "P", orcamento))
 
     assert modelo == primeiro and cliente.chamadas == [primeiro], cliente.chamadas
-    assert logs == [{"modelo": primeiro, "tentativa": 1, "status": "sucesso", "duracao_s": 0, "sondagem": True}], logs
-    assert "modelo_que_respondeu" not in orcamento, "o lote seguinte volta a cascata inteira"
-    assert gb.ordem_da_cascata(orcamento) == (gb.MODELOS, None)
+    assert logs == [{"modelo": primeiro, "tentativa": 1, "status": "sucesso", "duracao_s": 0}], logs
+    assert orcamento["modelo_que_respondeu"] == primeiro
 
 
 def teste_modelo_fixado_que_falha_desce_e_tenta_por_ultimo_os_que_pulou():
-    m = gb.MODELOS
+    m = MODELOS_TESTE
     cota = ErroFalso(429, "RESOURCE_EXHAUSTED")
     cliente = ClienteFalso({m[0]: [ErroFalso(503, "UNAVAILABLE")], m[2]: [cota], m[3]: [cota], m[4]: [cota], m[1]: [{"itens": []}]})
     orcamento = {"espera": 0, "modelo_que_respondeu": m[2]}
 
     (dados, modelo, logs), esperas = com_esperas_registradas(lambda: gb.gemini(cliente, "P", orcamento))
 
-    assert cliente.chamadas == [m[0], m[2], m[3], m[4], m[1]], cliente.chamadas
-    assert esperas == [], f"o primeiro modelo, com outro fixado, nao espera: {esperas}"
+    assert cliente.chamadas == [m[0]] * 4 + [m[2], m[3], m[4], m[1]], cliente.chamadas
+    assert esperas == [30, 60, 90], esperas
     assert modelo == m[1] and orcamento["modelo_que_respondeu"] == m[1], orcamento
 
 
 def teste_resposta_invalida_repete_uma_vez_e_desce():
-    primeiro, segundo = gb.MODELOS[0], gb.MODELOS[1]
+    primeiro, segundo = MODELOS_TESTE[0], MODELOS_TESTE[1]
     cliente = ClienteFalso({primeiro: [{"sem": "itens"}], segundo: [{"itens": [{"titulo": "x"}]}]})
 
     (dados, modelo, logs), esperas = com_esperas_registradas(lambda: gb.gemini(cliente, "P", {"espera": 0}))
@@ -564,16 +579,127 @@ def teste_resposta_invalida_repete_uma_vez_e_desce():
     assert [t["tipo_erro"] for t in logs if t["status"] == "erro"] == ["outro", "outro"]
 
 
+def teste_modelo_de_variavel_e_prioritario_sem_consultar_catalogo():
+    modelo = MODELOS_TESTE[1]
+    cliente = ClienteFalso({modelo: [{"itens": []}]})
+    anterior = os.environ.get("GEMINI_MODEL")
+    os.environ["GEMINI_MODEL"] = modelo
+    try:
+        (dados, usado, logs), _ = com_esperas_registradas(
+            lambda: gb.gemini(cliente, "P", {"espera": 0})
+        )
+    finally:
+        if anterior is None:
+            os.environ.pop("GEMINI_MODEL", None)
+        else:
+            os.environ["GEMINI_MODEL"] = anterior
+
+    assert usado == modelo and dados == {"itens": []}
+    assert cliente.chamadas == [modelo] and cliente.consultas_catalogo == 0
+    assert logs[0]["modelo"] == modelo
+
+
+def teste_alias_funciona_sem_consultar_catalogo():
+    cliente = ClienteFalso({MODELOS_TESTE[0]: [{"itens": []}]})
+    anterior = os.environ.pop("GEMINI_MODEL", None)
+    try:
+        (dados, usado, _), _ = com_esperas_registradas(
+            lambda: gb.gemini(cliente, "P", {"espera": 0})
+        )
+    finally:
+        if anterior is not None:
+            os.environ["GEMINI_MODEL"] = anterior
+
+    assert usado == MODELOS_TESTE[0] and dados == {"itens": []}
+    assert cliente.chamadas == [MODELOS_TESTE[0]]
+    assert cliente.consultas_catalogo == 0
+
+
+def teste_alias_indisponivel_escolhe_flash_estavel_mais_recente():
+    cliente = ClienteFalso(
+        {MODELOS_TESTE[0]: [ErroFalso(404, "NOT_FOUND")], MODELOS_TESTE[1]: [{"itens": []}]},
+        catalogo=[
+            MODELOS_TESTE[3],
+            MODELOS_TESTE[1],
+            "gemini-10.0-flash-preview",
+            "gemini-12.0-flash-lite",
+            "gemini-11.0-flash-image",
+            "gemini-13.0-pro",
+        ],
+    )
+    anterior = os.environ.pop("GEMINI_MODEL", None)
+    try:
+        (dados, usado, logs), esperas = com_esperas_registradas(
+            lambda: gb.gemini(cliente, "P", {"espera": 0})
+        )
+    finally:
+        if anterior is not None:
+            os.environ["GEMINI_MODEL"] = anterior
+
+    assert dados == {"itens": []} and usado == MODELOS_TESTE[1]
+    assert cliente.chamadas == [MODELOS_TESTE[0], MODELOS_TESTE[1]]
+    assert cliente.consultas_catalogo == 1
+    assert esperas == [], f"modelo inexistente deve avançar sem espera: {esperas}"
+    assert all("modelo" not in item for item in logs if item["status"] == "erro")
+
+
+def teste_nome_canonico_retornado_pela_api_e_o_registrado():
+    alias = MODELOS_TESTE[0]
+    real = MODELOS_TESTE[1]
+    cliente = ClienteFalso(
+        {alias: [{"itens": []}]},
+        versoes_resposta={alias: f"models/{real}"},
+    )
+    anterior = os.environ.pop("GEMINI_MODEL", None)
+    try:
+        (_, usado, logs), _ = com_esperas_registradas(
+            lambda: gb.gemini(cliente, "P", {"espera": 0})
+        )
+    finally:
+        if anterior is not None:
+            os.environ["GEMINI_MODEL"] = anterior
+
+    assert usado == real and logs[0]["modelo"] == real
+
+
+def teste_catalogo_sem_modelo_compativel_tem_erro_claro():
+    cliente = ClienteFalso(
+        {MODELOS_TESTE[0]: [ErroFalso(404, "NOT_FOUND")]},
+        catalogo=[
+            "gemini-10.0-flash-preview",
+            "gemini-12.0-flash-lite",
+            "gemini-11.0-flash-audio",
+        ],
+    )
+    anterior = os.environ.pop("GEMINI_MODEL", None)
+    try:
+        try:
+            gemini_cascata.generate_with_fallback(
+                cliente,
+                "P",
+                {},
+                lambda response: response.text,
+            )
+        except gemini_cascata.NoAvailableGeminiModel as error:
+            assert "Nenhum modelo Flash estável disponível" in str(error)
+        else:
+            raise AssertionError("deveria informar que nenhum modelo está disponível")
+    finally:
+        if anterior is not None:
+            os.environ["GEMINI_MODEL"] = anterior
+
+
 def teste_resumo_da_cascata_aponta_a_queda():
     lotes = [
-        {"lote": 1, "fontes": ["A"], "modelo": gb.MODELOS[0], "espera_por_sobrecarga_s": 90},
-        {"lote": 2, "fontes": ["B"], "modelo": gb.MODELOS[3], "espera_por_sobrecarga_s": 210},
+        {"lote": 1, "fontes": ["A"], "modelo": MODELOS_TESTE[0], "espera_por_sobrecarga_s": 90},
+        {"lote": 2, "fontes": ["B"], "modelo": MODELOS_TESTE[3], "espera_por_sobrecarga_s": 210},
         {"lote": 3, "fontes": ["C"], "modelo": "", "espera_por_sobrecarga_s": 0},
     ]
     resumo = gb.resumo_cascata(lotes)
-    assert resumo["lotes_fora_do_preferido"] == 2
+    assert resumo["modelos_utilizados"] == [MODELOS_TESTE[0], MODELOS_TESTE[3]]
+    assert resumo["lotes_sem_modelo"] == 1
     assert resumo["espera_por_sobrecarga_s"] == 300
-    assert "lote 2" in resumo["aviso"] and "lote 3" in resumo["aviso"]
+    assert "1 lote(s) sem modelo" in resumo["aviso"]
     assert resumo["lotes"][2]["modelo"] == "falhou"
     assert gb.resumo_cascata(lotes[:1])["aviso"] == ""
 
@@ -1170,7 +1296,7 @@ def teste_publicacao_que_a_ia_nao_devolve_vai_ao_portal_sem_radar():
         ],
     }, {"fonte": "Pelo Firecrawl", "estruturado": False, "publicacoes": []}]
     itens = [{"fonte": "Receita", "titulo": "Outro título", "url": "https://x.gov.br/devolvida"}]
-    novos, registro = gb.publicacoes_nao_devolvidas(material, itens, "gemini-3.5-flash-lite")
+    novos, registro = gb.publicacoes_nao_devolvidas(material, itens, "test-flash-lite")
     assert sorted(i["url"] for i in novos) == ["https://x.gov.br/omitida", "https://x.gov.br/sem-data"], novos
     assert all(i["boletins_confirmados"] == [] and i["nao_classificada_pela_ia"] for i in novos)
     assert novos[0]["motivo_filtragem"].startswith("[Não classificada pela IA]") and "flash-lite" in novos[0]["motivo_filtragem"]
@@ -1327,7 +1453,7 @@ def teste_distribuir_poe_o_radar_sugerido_em_boletins():
         {"fonte": "Unico | Noticias", "titulo": "Inscrições para o curso", "resumo": "", "boletins": [], "nao_classificada_pela_ia": True, "exclusao_editorial_automatica": "x"},
         {"fonte": "Unico | Noticias", "titulo": "Classificada pela IA", "boletins": ["b"]},
     ]
-    resumo = ss.distribuir(itens, _sugestor(), "gemini-3.5-flash-lite", {"b": "Radar B"})
+    resumo = ss.distribuir(itens, _sugestor(), "test-flash-lite", {"b": "Radar B"})
     assert resumo["itens"] == 3 and resumo["com_radar_sugerido"] == 1 and resumo["sem_radar"] == 2
     assert resumo["por_metodo"] == {"matriz": 1, "palavras_chave": 0, "perfil_da_fonte": 0} and resumo["por_radar"] == {"b": 1}
     assert resumo["por_fonte"]["Unico | Noticias"]["matriz"] == 1
@@ -1466,7 +1592,7 @@ class ClienteQueTrava(ClienteFalso):
 
 
 def teste_chamada_que_trava_desce_para_o_proximo_modelo():
-    primeiro, segundo = gb.MODELOS[0], gb.MODELOS[1]
+    primeiro, segundo = MODELOS_TESTE[0], MODELOS_TESTE[1]
     cliente = ClienteQueTrava({segundo: [{"itens": [{"titulo": "x"}]}]}, travados=[primeiro])
     original = gb.TEMPO_CHAMADA, gb.MINIMO_CHAMADA
     gb.TEMPO_CHAMADA, gb.MINIMO_CHAMADA = 0.3, 0.1
@@ -1482,7 +1608,7 @@ def teste_chamada_que_trava_desce_para_o_proximo_modelo():
     assert duracao < 3, f"esperou {duracao:.1f} s pela chamada travada"
     assert esperas == [], f"chamada travada nao se repete: {esperas}"
     assert cliente.chamadas.count(primeiro) == 1
-    assert logs[0]["tipo_erro"] == "tempo" and "Sem resposta" in logs[0]["erro"], logs[0]
+    assert logs[0]["tipo_erro"] == "tempo", logs[0]
     assert all("duracao_s" in t for t in logs)
 
 
@@ -1515,7 +1641,7 @@ def teste_cliente_do_gemini_sai_com_tempo_limite():
 
 
 def teste_prazo_curto_corta_a_espera_por_sobrecarga():
-    primeiro, segundo = gb.MODELOS[0], gb.MODELOS[1]
+    primeiro, segundo = MODELOS_TESTE[0], MODELOS_TESTE[1]
     cliente = ClienteFalso({primeiro: [ErroFalso(503, "UNAVAILABLE")], segundo: [{"itens": []}]})
     relogio = Relogio()
     orcamento = {"espera": 0, "limite": relogio.agora + 50}
@@ -1547,7 +1673,7 @@ def teste_prazo_esgotado_manda_os_lotes_seguintes_para_as_regras():
         chamadas.append(prompt)
         relogio.agora += 990  # o primeiro lote consome quase todo o prazo
         itens = [{"fonte": d["fonte"], "titulo": "x", "boletins_confirmados": []} for d in dossier if f'"{d["fonte"]}"' in prompt]
-        return {"itens": itens}, gb.MODELOS[0], [{"status": "sucesso"}]
+        return {"itens": itens}, MODELOS_TESTE[0], [{"status": "sucesso"}]
 
     original = gb.gemini
     gb.gemini = falso_gemini
@@ -1565,12 +1691,12 @@ def teste_prazo_esgotado_manda_os_lotes_seguintes_para_as_regras():
     assert esperas == [], f"sem prazo para o proximo lote, nao espera o intervalo: {esperas}"
     cascata = gb.resumo_cascata(registro)
     assert [l["modelo"] for l in cascata["lotes"]][1:] == ["fora do prazo", "fora do prazo"]
-    assert "lote 2 fora do prazo" in cascata["aviso"]
+    assert cascata["lotes_sem_modelo"] == 2
 
 
 def teste_etapa_da_ia_diz_o_que_seguiu_pelas_regras():
     registro = [
-        {"lote": 1, "fontes": ["A", "B"], "modelo": gb.MODELOS[0], "situacao": "classificado", "tentativas": [{"status": "erro", "tipo_erro": "tempo"}, {"status": "sucesso"}]},
+        {"lote": 1, "fontes": ["A", "B"], "modelo": MODELOS_TESTE[0], "situacao": "classificado", "tentativas": [{"status": "erro", "tipo_erro": "tempo"}, {"status": "sucesso"}]},
         {"lote": 2, "fontes": ["Receita", "Pagina"], "modelo": "", "situacao": "falhou", "tentativas": []},
         {"lote": 3, "fontes": ["BC"], "modelo": "", "situacao": "fora_do_prazo", "tentativas": []},
     ]
@@ -1594,6 +1720,7 @@ def teste_etapa_da_ia_diz_o_que_seguiu_pelas_regras():
 def teste_log_do_workflow_mostra_o_andamento():
     texto = (BASE / ".github" / "workflows" / "boletim.yml").read_text(encoding="utf-8")
     assert 'PYTHONUNBUFFERED: "1"' in texto, "sem isso o log do passo so aparece no fim"
+    assert texto.count("GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}") == 3
 
 
 TESTES = [
@@ -1614,13 +1741,18 @@ TESTES = [
     teste_piso_zero_desliga_o_resgate,
     teste_503_espera_e_repete_no_mesmo_modelo,
     teste_503_persistente_desce_so_depois_das_esperas,
-    teste_429_desce_na_hora_e_guarda_a_mensagem_inteira,
+    teste_429_retrocede_com_espera_e_sucesso_no_mesmo_modelo,
     teste_teto_de_espera_faz_a_cascata_descer_sem_esperar,
     teste_teto_esgotado_nao_espera_em_modelo_nenhum,
     teste_lotes_seguintes_vao_direto_ao_modelo_que_respondeu,
     teste_primeiro_modelo_que_volta_desfaz_a_fixacao,
     teste_modelo_fixado_que_falha_desce_e_tenta_por_ultimo_os_que_pulou,
     teste_resposta_invalida_repete_uma_vez_e_desce,
+    teste_modelo_de_variavel_e_prioritario_sem_consultar_catalogo,
+    teste_alias_funciona_sem_consultar_catalogo,
+    teste_alias_indisponivel_escolhe_flash_estavel_mais_recente,
+    teste_nome_canonico_retornado_pela_api_e_o_registrado,
+    teste_catalogo_sem_modelo_compativel_tem_erro_claro,
     teste_resumo_da_cascata_aponta_a_queda,
     teste_chamada_que_trava_desce_para_o_proximo_modelo,
     teste_tempo_esgotado_e_reconhecido_em_toda_forma,
@@ -1676,17 +1808,22 @@ TESTES = [
 
 def main():
     falhas = 0
-    for teste in TESTES:
-        try:
-            teste()
-        except AssertionError as erro:
-            falhas += 1
-            print(f"FALHOU  {teste.__name__}: {erro}")
-        except Exception as erro:  # pragma: no cover
-            falhas += 1
-            print(f"ERRO    {teste.__name__}: {erro!r}")
-        else:
-            print(f"ok      {teste.__name__}")
+    modelo_ambiente = os.environ.pop("GEMINI_MODEL", None)
+    try:
+        for teste in TESTES:
+            try:
+                teste()
+            except AssertionError as erro:
+                falhas += 1
+                print(f"FALHOU  {teste.__name__}: {erro}")
+            except Exception as erro:  # pragma: no cover
+                falhas += 1
+                print(f"ERRO    {teste.__name__}: {erro!r}")
+            else:
+                print(f"ok      {teste.__name__}")
+    finally:
+        if modelo_ambiente is not None:
+            os.environ["GEMINI_MODEL"] = modelo_ambiente
 
     print("-" * 60)
     if falhas:

@@ -179,6 +179,7 @@ jobs:
         env:
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: |
           python scripts/gerar_boletim.py
           python scripts/gerar_html.py
@@ -197,6 +198,7 @@ jobs:
         if: ${{ inputs.etapa == 'reprocessar' }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: |
           python scripts/gerar_boletim.py --reprocessar
           python scripts/gerar_html.py
@@ -208,6 +210,7 @@ jobs:
         env:
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           DOU_DATA: ${{ inputs.dou_data }}
         run: python scripts/testar_dou_regulatorio.py
       - uses: actions/upload-artifact@v4
