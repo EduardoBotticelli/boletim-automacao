@@ -1,4 +1,327 @@
 {
-  "atualizado_em": "2026-12-01T10:00:00-03:00",
-  "itens": []
+  "atualizado_em": "2026-12-01T18:10:16-03:00",
+  "itens": [
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria SNPDC nº 4.042, de 18 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiQ3VSVkhYRkZoZ3RBaUUyR0pmNmtKbGxKY1M4IiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULVNOUERDLTQwNDItMjAyNlxcXC8wMWEyMDhiMi01NmY3LTc4NzEtODhhMy1jMjQ5MzJjZjI0YmQ_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiMjg2MjU0YzhhZjBlNWQ5OGE0YmM2MDUzM2U2ZTc4MjNiMjY3ZGRjOFwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjU2MDg6MGY5NDM3NDMyMmQxNjExMmUwYjI4NmMwMmExMjc4NzlhY2Y0YWRkMzkyMjIyMmZhOWZlZmY0YzIxNGZkY2E4NjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Ato governamental que oficializa condições emergenciais em regiões apontadas em registros de incidentes."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria SNPDC nº 4.045, de 18 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiMVdaOVlZX3BfX3VYZjlLUlo3dllsQlVVbzg0IiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULVNOUERDLTQwNDUtMjAyNlxcXC8wMWEyMDhiNy0zZDFjLTdiYTItYTc5MS02Mjk0MmY3OGNkYTA_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiZWE4YjI3ODkzOGM4YmU2MzI1MmZhZDBiMjMwNzMyMWRkMDIxN2Y0OFwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmM3Mjg6YTY1MmMyYTY3ZGMyN2FiZTM2NjZlMDBlMjVhYTE0YzllYTM4OTRiMTNlNjlkZTBjYjQ3MWUyODk4MzNkM2IzOTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Determinação que atesta cenário de emergência em zonas delimitadas mediante dados consolidados de desastres."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria ICMBio nº 5.165, de 10 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiQ2tvb2VCRUw3Tjc5YzNsNTJDYTVQbGM3amRJIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULUlDTUJJTy01MTY1LTIwMjZcXFwvMDFhMjA4ZDAtY2Y0ZC03MzYzLWJkZTItYzc2YWE0MTc3NmFjP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcImRmOWY0ZjQzYjMwYWYxZWYwZGEwNWU4YjYzZjZiMzY2NTYyMTRlOWJcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmZkZjA6MGFkZGYzNGMxNDg5MzY2YmU1NTZiMWQ5MThjOWViNjIzM2M2Y2YxOTUzYzZkZjUyZDg2Zjg1YTJmY2FhYmRlYTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Instrumento que promove alterações na formação do conselho de suporte de unidade preservada situada no território alagoano."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Instrução Normativa SESAN/MDS nº 87, de 18 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiUHE3aXd2Rjh1T1ZDdEdEMmczeEM2WEFuTjVVIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9JTi1TRVNBTi1NRFMtODctMjAyNlxcXC8wMWEyMGUwNS03ZDFhLTdhYzMtYmQzNy1lMTBlZDBjYWRhZmY_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiMTA0MjM2MWVkM2NlMzMwOGFiZWVjMTFlOTZhMDAwNjViNDllMWYyNFwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjQwNDY6YTg1MzkwN2QxZmMxOTQwNjhkZTQ0ZWI1OWUxMWJjZDQ4NmUzYmE1NzQ2MGExZGUxZWJkMTdjMDc3YTVhODNiNTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Renovação de especificações técnicas para tecnologia voltada à captação de recursos hídricos em âmbito social."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Instrução Normativa SEGES/MGI nº 494, de 18 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiTzlycHpwZ3ZkM254TjdqYm03cEY2ZjI0LTBrIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9JTi1TRUdFUy1NR0ktNDk0LTIwMjZcXFwvMDFhMjBlOTYtYzIyNC03NzczLWI2NTktZTUwZTgyZTNiYTYwP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcImJkMGFmYjllMDg0MjY5MGZjY2ZjYWVhYzE3Y2Q0ZTZmYjQ5Y2MxNzJcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmI1OGM6OGQxYTFkZjdlNDAzOGNkZDZhY2Q4M2VlYjJjMWVkNzIwMWRmY2JkOTRjNGI4MTljZDQ2NDMzZjU2NmJkNDJkMjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Instituição de nova ferramenta de logística e suprimentos para órgãos públicos federais, alterando diretrizes anteriores."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Instrução Normativa ICMBio nº 26, de 18 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiRFBkMUd2R1VfM191UmNyaTNUVHN5cy14X0VvIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9JTi1JQ01CSU8tMjYtMjAyNlxcXC8wMWEyMGVjZC1kNDAxLTczNjMtYTM4YS02MGQ3OTNiNjU3ZDM_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiZDA1NGU3YjFlNjZiNDRmZWU2NGU5OGZiOWVjNGMwODhmNjM2YzllOFwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjMyN2U6NzhlY2IzNzJlNWU1Njk0NmZiOGIxOTE4MTY0M2VlMTMwZDViOTZhNDc5MzYyMzc0NDYwYmI1M2Q3OTQ1N2QzMTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Definição de ritos operacionais voltados à conservação e manejo de espécies nativas em risco de extinção."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria Interministerial MPA/MMA nº 77, de 18 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiN3BQNzQzNTlSLUJ6Q0J1SUczQWdsVEJBZVdzIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULUlOVEVSLU1QQS1NTUEtNzctMjAyNlxcXC8wMWEyMGVkYy1iY2E3LTdiZTAtOTBjYS1lYmUzNGY0NTBkMmQ_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiZTZkYmQ2NTUzMDc5NDRlNzVlMmNlMjM5YTUzYTFhNDA0NDc2ZTZlN1wiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmMyZGQ6MGFjMTYwMmI3OGY2NmFmOGFlYTZkYjU1MjcyZWMwY2NjMWRiNWE0YWE3ZmUwYmI5ZWNhZjJkMmExY2FhYTgwYzpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Prorrogação excepcional de prazos para trâmites de requerimentos pesqueiros e ambientais conjutos."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria SNPDC nº 4.071, de 23 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiV0JCbTBEN3VtcXFwdGhQTlN5OGFhb0pRbDB3IiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULVNOUERDLTQwNzEtMjAyNlxcXC8wMWEyMGVlYS02NDBjLTc2MTMtYjQ2Mi0yNjkyZWE5M2VlMDc_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiN2E0YWYwMjI3NWRkOWNhZjc4ZDIzNmE5ZGE3NzMxNTk3NWEwNTcyN1wiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmU0MTA6ZmU2MTk4MzAyMmE3ZWU4OTExOWJjYjNhZTAzNGMyM2E0NDFmNWJhODM2ZTU2YzFlNWIwMDFjYWE5ODhiZTA4ZTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Ato que homologa situação de anormalidade em territórios citados em relatórios de desastres."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria SDA/MAPA nº 1.712, de 23 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoia2tzVFJMR2VIRjFReVpRYXAyaGRjNEh2cnJzIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULVNEQS1NQVBBLTE3MTItMjAyNlxcXC8wMWEyMGYwZi00ODA1LTc1YjAtOTIxNi1iMGI4OTU4MGE1NmU_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiNzEyNzYyYTYzOWZmYzM4ODkyODViZmM1MTMzZDQyNzEyYmY3MDg1YlwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjBlODA6MzllZmY5Y2YzN2Q1ZTA0OTZkOTY2MDgyZjZkOGI5YzY5ZDQzM2I4NjE2ZWYxZjJlZGE3NmE1NmZiOTRjY2Q0MTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Norma técnica que fixa padrões de identidade e qualidade para pescados e filés congelados e conservados."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria SE/MAPA nº 77, de 23 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiVmtwSXk1TDVyVHZQdmpHdTNoSGg3Y0wyZ2EwIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULVNFLU1BUEEtNzctMjAyNlxcXC8wMWEyMTMxNi1jMjA4LTdiYzItOWEzMC04ODVjNTI2NzUzZDk_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiN2NhY2VmMTVkNDI3YWZmMjQwOGNmNjgwMWU1NzVjOGM4NjRkYzdhN1wiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjFiYjI6NDNiMmZmODg2ODNkY2U4Y2JiNmE5YWQ4ZmNlNjBmZmIxYmQ2YmZmY2ZkOTI0MDMxYTZkY2E3MjRmOWM1YjAzNTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Estabelecimento de diretrizes para atendimento a demandas judiciais que requeiram buscas e consolidação de dados comerciais."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria GM/MMA nº 1.835, de 24 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiV1lOMzlwcDhNWElxNVY0WGRKN2xlQlN1c1ZRIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULUdNLU1NQS0xODM1LTIwMjZcXFwvMDFhMjEzMzEtMmE4MS03NDAxLWEwMDAtZWRkOGU2NTJhNWUwP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcImM5NDdiNDI2MzI0ZmQ3ODFhMTIxNWZhNGI4Yzg4NDkxZDhiMmJmNDRcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmIxYjc6YjJkMTI5OGM1NmFlZWNhM2Y4OTEyMjgzY2NiOTAyNmI2Yzk4MDA0ZjdlYjk4ODgzY2VhMTUwNzg4MWNiYTJmMDpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Validação de plano de recuperação e liberação de estudos e pesca voltados à espécie peroá."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria GM/MMA nº 1.836, de 24 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiMEpHbTBGVUVPN19BU3ZBTGkxTF9RLUROdFhRIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULUdNLU1NQS0xODM2LTIwMjZcXFwvMDFhMjEzM2UtMTY4MS03YzAwLWI2MDAtOTRjMTY4ODMyMWEwP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcImJkMTIzN2I2ZmI4Y2IxMDcwYWMxN2MyNTFiYzNkZDkwM2Y0ODFmYjdcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3Ojc1ZTI6NTEzYzgzZWZmMGRhYzRlMDY3MWQ4ZmJkYTViODM0N2QxZGJkYjNkNjZiYmM2MTc4NTE2OGMwNTJkYTU3NTFkOTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Estabelecimento de plano recuperativo que autoriza o manejo de espécies de peixes específicas e determina proteção total a outra."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria GM/MMA nº 1.837, de 24 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiMkl2QjBicmNfSFZNejRKMGF2dFZLSUd3WXZVIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULUdNLU1NQS0xODM3LTIwMjZcXFwvMDFhMjEzNWEtZDJiNi03MjAzLWI1MDAtMTVmNDBhMjgyMGE4P2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcIjMyODY2NDcyMDA3ZGZmZjFhNTc5NGY0Mzg4MjY1MmE0MGFhNTllOTJcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjY1YjQ6ODdhYTMxMmMzMjM0YmY2YzNlYjhiNDE0OWU3YzhlYzdjYzZlYmVjZGUzZjhlMzEwYTk3MmFkNmRiMDVlNmFjNjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Norma que valida plano de recuperação e libera a exploração regulada de variadas espécies marinhas de interesse comercial."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Resolução CONAMA nº 519, de 17 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoibk1PT005cHR2cFRqb1gyVFRkWEFTeldZMjZZIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9SRVNMLUNPTkFNQS01MTktMjAyNlxcXC8wMWEyMTNjMi0yMTkwLTdjMTAtYTFmNS02NTY3ZDAzNTIzZTg_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiZmM5NTllMzcxMjlhNTE3MGNkNTM5MGUxNDgzZjkxYWE5MTZlZGZmNFwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjJkZmI6N2ZkNjZhNjlhYjg5MzI2YjI1YmYyOTg1ZDg3ODhlYTY5OWM2NGU1M2NmN2I2MmY0NzEzMjQ3YjRlMmUzYWQ2YjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Criação de registro oficial voltado ao gerenciamento de dados ambientais sobre equipamentos de mineração."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria ICMBio nº 5.265, de 17 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiYjRDdEZvVmpVNzlrTzlZeE9tbnVzdElub000IiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULUlDTUJJTy01MjY1LTIwMjZcXFwvMDFhMjEzY2QtMWFkOC03MjYwLWJhOWQtZjA3ZDQ2ZjRlNTM2P2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcIjE5NjkxZGEwNmJjODdlNGRjNzIyMzM3YzIwMjYzOTcxZDJlMGMzMGJcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjJhN2Y6ODUzN2RkNDgzYmMzN2I1MTFlYzRiZGExYjMxMDViOTNjN2I0ZjQ1ZjUzYzQ4YTdhYjMzOWU3ZDdmNDgwYjMzMDpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Aprovação de relação contendo áreas protegidas prioritárias para revisão bienal de planos de manejo."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria ICMBio nº 5.287, de 18 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiVEE1ZWRwTzJZQTlXdXhkZkg5Q2s4M0RtcUdFIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULUlDTUJJTy01Mjg3LTIwMjZcXFwvMDFhMjEzZGMtMzY3Yy03ODMxLWIxZjktZmIyOWJkZjk3ZTA3P2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcImQwNDU2ZmVmYmJhMDdkZmUyMjhlOTc5YzE1MmExNWI2OWEzYzRhZjhcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjEyYjg6Y2EyMzJiNTNmMDI1Y2E0ZTFlZmMxZDY1ODA4ZTgwZjM2YzU3Y2I5MzZmYjEzMWZkNThhYzA5ZGZiZTdkZWI3MzpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Definição de parâmetros para estabelecer prioridades na elaboração de planejamentos de conservação em âmbito federal."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Resolução CD/INCRA nº 84, de 23 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiMDJRZzhDTEc3SWdweGxNSUkyU1JneEx1T0FFIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9SRVNMLUNELUlOQ1JBLTg0LTIwMjZcXFwvMDFhMjE0MjctYTEyOC03MjQxLWFiOGYtYTNjMjgzOGM4ODI4P2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcIjE0NmYzMTAxOTZlYTZiMTlmZWI4NzI0NzBhZjRlZmNlYzgzNmMwMDVcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmI5ZWE6YmYyNDE5OWIyODM5YjdhNjdlNzA2MWRlMDU1MGIzZTYxZDJkYzA1ZDhmODI5MjJmODM4ZjhiMDExYzA5NzU0NjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Aprovação do novo regimento e da reorganização de cargos comissionados e funções executivas no âmbito do Incra."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria MDS nº 1.227, de 24 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiY3JVMmxFbFB1eDAxYllQV0ZxZi1WQ1RxR2VRIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULU1EUy0xMjI3LTIwMjZcXFwvMDFhMjE4NzgtNDQ0MC03NmEyLWEwY2EtODcwMzZlOWRhZTg0P2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcImNiMThhYzVlNTlkZjljMDQyMmNiZDVmYzZkNDFhYTk0ZjI0NjQzYzhcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmRjOGM6OGJlMGZlNTY3Njg0MGYxN2Q3YTdkN2ZiZGIzMTAwOTQyYjY0M2VkZWVlYTNiMzVkZjY2YjQ5NGViNzFjMDA0YTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Criação de comissão consultiva voltada a tecnologias sociais aplicadas em programa específico de cisternas."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria Normativa AGU nº 244, de 24 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiTW9Db2VrQ19CU3RhMVl1VlFNVm9KR2ljcmtvIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULU5PUk0tQUdVLTI0NC0yMDI2XFxcLzAxYTIxODgyLTQ5MTAtN2JkMC1iZTkzLTBjZGU5NjNkYjNiMD9hbGxySWQ9MDFhMjA4YzQtZmM3ZC03MzcyLWI0ZjUtYTZiNjdiYzZjOTI3XCIsXCJpZFwiOlwiNjAxNmJhMDMyNDY1NDAyODgyNzhmNWUwNjVjZTk0YzZcIixcInVybF9pZHNcIjpbXCI3MmRjNjQzMmU4OTU4NjVlMTk2YTM4NjVjYWYzZWYwYzgzOGFhYTlhXCJdLFwibXNnX3RzXCI6MTc5NjA0NTQxMH0ifQ___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmMyOWI6MGYxMTVlMDBiOTEyNzg3OGNiMDEyOGIyZGJkMWU0ZmRmNGZiYzliYTgxZjg2NTg3MjEyNGNhNDNmYjNlMWE3MTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Constituição de grupo de trabalho para acompanhar a estruturação de centros culturais e de memória da advocacia pública."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria GM/MS nº 12.563, de 25 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoibFd6ZmV0a2Z6RFQ2TDk3RnVPdGJaakFOaW9rIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULUdNLU1TLTEyNTYzLTIwMjZcXFwvMDFhMjE5MTYtNTgxYS03NGMxLTlmYjEtYjJlMDRhYmJiMWQxP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcImM1OTIzNmJlODZkMDA2MGJmNTQ1NWVkMDk3Nzc1NDFhNjk5YTQ5MmNcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjFiZjQ6YjFhYjQ3NDU2NWM2ZWVlZmFkYmQyYzQ5NzdiNGUwOTliZjVhYzQ4NTQ0OTEzNGQ3ZTNmMGMwMGZlYWFiYWNkYjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Modificações em normas de consolidação para reorganizar centros de inteligência e vigilância em saúde no SUS."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Resolução CAU/BR nº 277, de 23 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiWEdfS2hiakFSX0JxY2tUX0lueTZzRUxtVjNJIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9SRVNMLUNBVS1CUi0yNzctMjAyNlxcXC8wMWEyMTkyMi1hYjkzLTc2OTAtYjIyOC0wNmNkNmQwMjhkYjg_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiMDdhMmU2ZDYwNjQ1ODBjYzBlN2VjOTM2ZWQ5OTVjMGE1MGEwYmMyZVwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjY3YTA6ZjYzODEyODU0Nzg5NzViNGIxMDVlYmM3NGFhYTg0NjhlNWJmOTJmZTQ3NTI3NTg3OGZkNzRlYzMyNjlkYjBjZjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Alteração em resoluções anteriores sobre cadastros profissionais nos conselhos regionais de arquitetura."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria MAPA nº 981, de 25 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiMk1zb191ZDZjelpld1J3bWptbV9ZTXpWaG1BIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULU1BUEEtOTgxLTIwMjZcXFwvMDFhMjFkNmMtZWZiMS03ODEyLTgyYWQtNzFmZDBmZTdhZjMwP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcIjAzYTE4ZDY1NzNmZGQzMGYyMjAwOTJjYTY2ODZiZjViYTExNzM5OThcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjRmN2Q6NTU5MzgzY2E1OGY2ZjBhYzk1N2EyZGJiZGE4NGFkOGQ2NGI0OTZjMDQxYmU0MmNiNWRlNDUzOThmNTZmYmNlZDpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Instituição de programa nacional voltado à conservação de recursos genéticos agrícolas e criação de comitê de apoio."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Instrução Normativa SESAN/MDS nº 88, de 25 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiWHFTMWlxU0NxX05LYVNFRzlmT1F0SU1JeVYwIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9JTi1TRVNBTi1NRFMtODgtMjAyNlxcXC8wMWEyMWQ4MS0yY2U0LTcyYzMtYWRlOS05MGY5ODU3ZjE3NDg_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiNGY4ZWRjMzg2NjcwNTFjZjc4OTYwZjUxM2E4NDcwNzM1ZTZmZTUzZFwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmQxNjc6ZWI1ZDIzZTIwZTExN2U5NTE0M2ZjY2U3ZjgyNDY0NWI0ODE4NDBmZDUyYmMzOWQxNDUwNzYzN2MyNTE2Njk5MjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Atualização de parâmetros construtivos para modelo de cisterna em programas públicos de acesso à água."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria ICMBio nº 5.239, de 16 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiVVVnRGNIb0ZIR3MzWFNka2hDa04xS2ZyQl93IiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULUlDTUJJTy01MjM5LTIwMjZcXFwvMDFhMjFkYjMtMjQzMS03ZjYyLThjMTktYzc3MjZkMDViNzAxP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcImMyZDc2NWJhYzcyYzZhOGU0Y2M3ODBmODdkY2NjMjgyZWQyNzFhYWRcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3Ojc5ODY6OGQ2OWUxMmViNDBkNGNhODEwYmY1ODM4MjUwZTg3OWZiMmFiODczYTE3ZGU2MmM3YTNkODgwYTdiYWJjZTU3NzpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Prorrogação de prazos em apurações administrativas decorrente de instabilidades em sistemas eletrônicos do órgão ambiental."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria GM/MS nº 12.554, de 25 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiT0lsaUZlc2hoTW43eDlxVzE5SFRGeHZhTUtNIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULUdNLU1TLTEyNTU0LTIwMjZcXFwvMDFhMjFlMTItYWI0NS03MjgxLTliYzQtNTUzZDRkNzBiN2VkP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcIjk1ZjczZGMwMDI5ZTlhYzQ4ODFkNTYwZTM1YTcyOWNlZDAzNWJlYjFcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmZhYjQ6ZWM1YmEzOGI3YWYzNTQwNmNiODA5MDZhYmUxOGNmNDYwMzM1NmZkNTA1MTY1YmViYWE3NTE4ZjVjOGQ0YjA0NzpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Modificação de diretrizes sobre participação e controle social no subsistema voltado à saúde indígena."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria GM/MS nº 12.555, de 25 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiWGNoVklNcUZaQmlucVZpSW5PSlc0LVhOVWNBIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULUdNLU1TLTEyNTU1LTIwMjZcXFwvMDFhMjFlNDEtMjIzNy03MTcwLTkyZTUtN2JhODFkNTVhODdjP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcIjMwZDkyMWE3ZjNlNDRkZjhjOGI2OTI2ZTU5NWM5ZWE2NGQ3MTU3OGZcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjE5Y2I6OGVlZTA1Y2FkMDNmYTg0NGJiYTg4NGUzNWRjYTY0Yzk5ZGM4NDU4ODA4MWViODYzYTM0YjlhOGZmOTdjY2NjOTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Atualizações nas normativas que regem a política de atenção à saúde voltada aos povos originários."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Decreto nº 13.175, de 26 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiU0taa3R0WnVHOG56VGZHbzFaeHljYzlxX3JZIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9ERUMtMTMxNzUtMjAyNlxcXC8wMWEyMWU2NS0zMGUxLTdjOTEtODI2Ni04NTA1MjZkODg4N2E_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiMjEyZWZjZTI1NDI1YThiY2EyZWU3NGM3YzU2YzkxYmI3MmZlMDJkY1wiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjFmMWI6MTQyNDRiMDc2MDRjYTc4Zjk2MWE4MTZhMDE0NTE4ZGEyZDNhYzgyMWUyOWQwOTJiNDU3NTM3NTNkYjVhYmJmNDpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Regulamentação voltada ao descarte sustentável e recondicionamento de materiais eletrônicos e inclusão digital."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria SDA/MAPA nº 1.711, de 26 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiNWVXVWpta2NUMDFlRk5ob0NweTZvTnR6TndjIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULVNEQS1NQVBBLTE3MTEtMjAyNlxcXC8wMWEyMWU2ZS04MjAyLTc2NjMtYTJiNi1lZjVmNGM2YzA0MTE_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiZmE4MjY2ZGQ5ZmRhNTFkMWZlYjgwMjA2YmQ3ZmUyZDY3MTQwYWZmZVwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmE3YmM6NTBmYzdlZGZjOGRhNzljY2Y5M2ZmNjE3MjE4NGJkNmMxMTk3OTc3MzA4MDU2OWY0Zjc2ZWMwMjAyZTM5ODlhZDpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Reconhecimento oficial de condições sanitárias ligadas a doenças de cultivos cítricos em regiões goianas."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria SNPDC nº 4.155, de 26 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiUTVFSjRYaUpxMkZIMmNLUDFMYmZ6ZG1MOWRJIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULVNOUERDLTQxNTUtMjAyNlxcXC8wMWEyMWU4My05YzBlLTc4NTItOTAyYS01Y2QzZmM4ZTkzMGE_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiNTc1NjJjZmYyYzZmZWEzM2U3ODA5ZGM3MDkyMjM2N2EzN2FlN2NmMFwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmNkOTQ6MDljYzJlOGQwNTIwNjUyODQ3MmI1YmUwNTlmZDlhNGY5ZDA4NTczZDJiNDQ5ZjM1ODhlYjYzYTJmNWJhNWQ0MzpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Ato de homologação de situação de emergência em municípios a partir de informações repassadas via formulários."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Instrução Normativa ANVISA nº 478, de 25 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiVTJYbkVFRjdxSDR2SzNoV09EaHJpYV9vYkRRIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9JTi1BTlZJU0EtNDc4LTIwMjZcXFwvMDFhMjFlOWItZjFkZC03MmIwLThkYTQtYTc2YTA0MzFjMmEwP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcIjc4Zjk1NTRkMWRmZjAxMWExZTAyNWQ3NWRiYTljOTM5MDhmNGQxNGNcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjkwZTA6YmY3NjI4OWUxNTBlYTY1MWIwN2EzNzM5MWFkYzNkYjYxNGU3MjUyMTViYzAwYmE0YWVmMDBkZTdmN2U5OTkxMTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Modificação de anexos normativos anteriores vinculados a diretrizes da vigilância sanitária."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Instrução Normativa ANVISA nº 480, de 26 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiZ3kySFNRcHhuYTBnRFpPcFpUWTJxYmE2dmg4IiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9JTi1BTlZJU0EtNDgwLTIwMjZcXFwvMDFhMjFlYzMtNmY5MS03M2YyLWJiMzMtOTgyNjI3MWFlMTU2P2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcIjE0ZDAzMzAwMTYyMjYxNzU1NDU0YTUyNzA1ZTUwNzk3YmRkNGM3N2VcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjcyMzQ6ZDBkYzIwODA1OWQ3YzExZjUyNDVjZjcwYzUyOWZmNDVlODI5YWNkNDc1NTI0NTZkYjY3YmQ1M2U0MDE3YjUwMDpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Estabelecimento de critérios para uso de análises otimizadas com base em autoridades internacionais equivalentes para dossiês farmacêuticos."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Resolução ANVISA/RDC nº 1.048, de 26 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiSFd1MWJWTXlUbHlnTU9VczladXdkZ3VXU21FIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9SRVNMLUFOVklTQS1SREMtMTA0OC0yMDI2XFxcLzAxYTIxZWM4LTQxYzItNzhmMS1hMzZjLThmMDM4YTI3ZDViOD9hbGxySWQ9MDFhMjA4YzQtZmM3ZC03MzcyLWI0ZjUtYTZiNjdiYzZjOTI3XCIsXCJpZFwiOlwiNjAxNmJhMDMyNDY1NDAyODgyNzhmNWUwNjVjZTk0YzZcIixcInVybF9pZHNcIjpbXCJiYTMyYWQ2ZTg0MTRkMDVlMDdmMzhmMmRkODk3NGVkZjg4MjY5M2RkXCJdLFwibXNnX3RzXCI6MTc5NjA0NTQxMH0ifQ___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjhiMzA6M2FjYWI5MGNhNTJlYWMwNmQ4MjU4YzhmYTNhYTY2YTNkNjNiNDEwYWU4ZDQ1ZWVhNDg4YTQyNzIyYzcyYzNhNzpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Revisão de procedimentos administrativos referentes à emissão e cancelamento de autorizações de funcionamento para farmácias."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Instrução Normativa SNDPI nº 1, de 19 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiZHVvdjdxLWdwUWZpcG5FRUtKQm9SUWRFVHhJIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9JTi1TTkRQSS0xLTIwMjZcXFwvMDFhMjBlMWMtMTIwZS03ODMwLWFkN2QtNTY5YzljYmNiZDhkP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcIjgyZTAyNjFiNTAzYmE2MDJmY2ZkMjQ3YzBhY2VhMDEyMjJhZjNjZGJcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjRhYWU6ZDAzMmE4N2NiMDk5NGYyOGJmYTIxM2Y1MDYzZDAzMGZkNTYwZDQ3YzU0NjlkMTg3YTRiMzIzODdiNTU4OGJiMDpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Definição de fluxos e critérios para adesão a programa federal voltado à inclusão da pessoa idosa."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Instrução Normativa SNDPI nº 2, de 02 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoib0hHQjZpZXpZZGhrNDhRZGZSNlREZFlzMUx3IiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9JTi1TTkRQSS0yLTIwMjZcXFwvMDFhMjBlMzMtM2RlMC03ZGIxLWI0YmEtOWQ3MTIwMjY2YjkxP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcIjhiOTRkYmU5ZGI5YWZmNmQ4MDQwNWZiMDliNTZjMTBjMTBhNzU0ZmFcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjExOTA6Y2ZmYzQzN2U1ZmYxODcwZDI5MDcwNzkwZmM2NTMwNDIyMTY5YjkwYjE0ZTBmZjg1ZTNlYWNiODI4YTMzMTAyNjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Regras para implantação de rede nacional focada na defesa de direitos humanos da terceira idade."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Resolução CFP nº 18, de 10 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiWkt2RTF6WEdYTlNXbEU0RUdvZldvQUdBTXJNIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9SRVNMLUNGUC0xOC0yMDI2XFxcLzAxYTIxNDRlLTI0ZGItN2ZlMC05NWY3LWUyNDIwZTM0ZGUyMz9hbGxySWQ9MDFhMjA4YzQtZmM3ZC03MzcyLWI0ZjUtYTZiNjdiYzZjOTI3XCIsXCJpZFwiOlwiNjAxNmJhMDMyNDY1NDAyODgyNzhmNWUwNjVjZTk0YzZcIixcInVybF9pZHNcIjpbXCI2NjM4ZGRiYWRlNDRiODdiZGY2YzYzODQwYjhlZTI0MGQ4ZWVmNGE4XCJdLFwibXNnX3RzXCI6MTc5NjA0NTQxMH0ifQ___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmJlYTE6ZDU2NWJmZGM3ZGI3MjAzMDRkNjYyYmIwM2U2OThjODc4NzgzYWUwZTZjMzY5NjVjZWM4NTA5NmNjYzc3ZjkxMzpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Criação de diretrizes internas nos conselhos de psicologia para combater assédios e discriminações laborais."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Memorando Brasil Colombia S/N, de 17 de abril de 2024",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiQjZoYW5lc3VDVmpuZjRXcEVHcmVqYjJRRWVBIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9NRU1PUkFORE8tQlJBU0lMLUNPTE9NQklBLTIwMjRcXFwvMDFhMjE0NTItMWViOC03MDkyLWExYTQtNWE2MzU3OTllNjczP2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcImJkODJhYTBkODMxYWVhNDg1NmMyZjE4YjFlMWFhNmJhMDZhZGU3NTNcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjVkYmY6M2ViYjg1MjdkOTI5N2Q4NWMwNmRhOWRmNjI5NGY0NzRjNTA1NzUxYzkxOGYzNDM3MmM1YzkxZDBmY2Q3MDNkNjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Acordo internacional de cooperação bilateral voltado ao combate e repressão ao tráfico humano e proteção a vítimas."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Portaria MAPA nº 980, de 24 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiTTRGM3FveGsyclU4Y1ZwR294bW1tWHVBVG5JIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9QT1JULU1BUEEtOTgwLTIwMjZcXFwvMDFhMjE4NTEtZmY5My03YWYyLTg3YjYtMmMzZDQxODE1MTk4P2FsbHJJZD0wMWEyMDhjNC1mYzdkLTczNzItYjRmNS1hNmI2N2JjNmM5MjdcIixcImlkXCI6XCI2MDE2YmEwMzI0NjU0MDI4ODI3OGY1ZTA2NWNlOTRjNlwiLFwidXJsX2lkc1wiOltcImZmNzM5MjdkNTMxNzgwMDlhNTNhOTQwYjBjYWIxNDJiZjQ2ZjM2YWRcIl0sXCJtc2dfdHNcIjoxNzk2MDQ1NDEwfSJ9___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjBhNzg6NzY3Y2MyOWZiMjZiMmMxNzA5ZjQxZDM3Yjk2MmIyMjI4ZTdhZTE5ODg2ZTQ1NDAxMzkwY2U2YmQ5MDllODNjNjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Criação de plano voltado ao incentivo e participação feminina na agropecuária, acompanhado de comitê próprio."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Lei nº 11.370, de 18 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiRkhDenJ0cTIxLVZSNmVoYUJ4OFp0THpHX3hNIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9MRUktUkotMTEzNzAtMjAyNlxcXC8wMWEyMGFlOS1kNWQyLTc2YjAtOGYyNC00ZmQ4NGUxMjhjOTk_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiOTk5NmQwODE5MzM5MzJjYmY3Y2UxZDk4ZWYwNTBhOTczZGQ1YTIzM1wiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmNkMmQ6NGMwNjIxMzczODRhOTZmZDY3YjU1ZTMwMzkxOTZlMzJhNjM5Mjk0ZDI1YWIwMzQ1MTJiNWI4MmY2ZDYyZGI2MTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Concessão de título de patrimônio imaterial e cultural fluminense a tradicional praça de esporte."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Decreto nº 50.566, de 19 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoicEN6VUVlcUpDYVRaWGROZ0VhLXRNcDI5SjFVIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9ERUMtUkotNTA1NjYtMjAyNlxcXC8wMWEyMGYyYi0xY2VkLTdlZDAtODY1NC0zMWIwMGE1ODY4OWY_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiZTRiNDZhMzI3MzJmZmRiNTRmY2ExMTk3ODg2ODA5YTQzMzhiYTE2N1wiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjQ4MTE6Y2JkYjQ1MTdhMThjOWNiNDBjZmY2ZWZiY2M2MmM1ZWE1N2I0ZjFmMTNhNTg5Mzc2MGQ1N2UxMDkxNmE1ZDZlYjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Criação de programa estadual para ampliar monitoramento e cobertura de serviços de esgotamento e água."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Instrução Normativa AGENERSA nº 158, de 06 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiX05oOENWQXZ6a3BmaWZHWWtDYm5ROThUVUhrIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9JTi1BR0VORVJTQS1SSi0xNTgtMjAyNlxcXC8wMWEyMGYzMC1lNmVhLTcwYTEtYWY1Ny1iNDI4YWY4YTZiZWQ_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiNTcxYThjZmI3MGFlMjIxN2NlZTUwZTE2NzAzMTdmNGYzMTVlYjQ0N1wiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjBlYTc6ODdlYWY1ZDI1ZWZmOTRjMzkxYmQ5ZDFkZTI2NGE2ZTQ1NzA2NjQ0MThkZmM4ZmRkY2JiOWE0YzYyNWRhNzMyZDpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Norma sobre alternativas de saneamento e contabilização para alcance de metas de universalização de serviços."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Instrução Normativa AGENERSA nº 160, de 06 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiRGR5WGlvclRLazQwRlAxTnhLV2JJRlp5emZBIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9JTi1BR0VORVJTQS1SSi0xNjAtMjAyNlxcXC8wMWEyMGYzMi1lYzgyLTdjZDAtYTIzNi05ZDNhNTE1MmM2MDY_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiMTMxNmYyYmI4NjM5MjEwYzA1NjQxZWJkNGY1NzFlODY3ZGMzZmU1OFwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmYzYTI6NTAzMmIzYzhjNzNiNDQ0MzY5YzIyNzdiNzU3YzU2NzFmNmMxYWZhN2FhYzczZDUxZDdlMjEyZjk5MmY5YTU2ZTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Estabelecimento de critérios e fórmulas para reajuste em tarifas de serviços públicos de água e esgoto regulados."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Instrução Normativa AGENERSA nº 152, de 06 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiWVFnM0FZaVlOaXNMUW1DVVh3aXRKN3QwYUVRIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9JTi1BR0VSTkVTQS1SSi0xNTItMjAyNlxcXC8wMWEyMGY4My03MjRjLTdmOTItOGUzMi00MTI3MzAwZTFmZmM_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiYjNhN2M0ZjZlYTA3ZDhiNGE5NDA2OTJiOGIxZTYzYTQ3ZTIyYjNlNVwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjgwZDQ6OTdiZjc3MDJiMjg2NjU3ZjJjNGZhZTNmNWY1YjdmNDcwMmYyZDQ5NTFlMjNhMjRmMzE2MjY2ZjNhNmMyMmVjNzpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Normatização de condições para manejo de resíduos urbanos e limpeza pública em municípios sob regulação estadual."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Lei nº 11.376, de 26 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiTGEwcmZyYXRsZGpEaGFQdXRmdHVNaWZoTTVvIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9MRUktUkotMTEzNzYtMjAyNlxcXC8wMWEyMmM4Ni03ZjZmLTcxYzMtOGM4Zi1hMmYwZTgwN2E3YWE_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiZmNiODI2ZjJhOTJiYjk5NDA0MTVhODBjNWM2MDdiNmY0YmEyYTEyZFwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjQzMmU6NDllZWUxMzg5Njk0MDA0ZGYwOWNjYTVjZjUxMDc3Yjc4YWNjMzQ3NzM2MDJkYTI1MDU5ODUzNjAxNzdjYmI0ZTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Atribuição do status de patrimônio cultural imaterial fluminense a tradicional escola de samba."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Resolução CONEMA nº 106, de 17 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiN3U4VXJEcV85ODZnaFdVOTB2V3BjS1BQb3VBIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9SRVNMLUNPTkVNQS1SSi0xMDYtMjAyNlxcXC8wMWEyMmM4Yi0yZmEyLTcwNTItOTVhYi1jMDI1MjUyYWZhMzI_YWxscklkPTAxYTIwOGM0LWZjN2QtNzM3Mi1iNGY1LWE2YjY3YmM2YzkyN1wiLFwiaWRcIjpcIjYwMTZiYTAzMjQ2NTQwMjg4Mjc4ZjVlMDY1Y2U5NGM2XCIsXCJ1cmxfaWRzXCI6W1wiMmI1ZTViY2JiZDBhNGYwYmIwNjM4ZDQ0NjRhZTUyZWVmMDQxZjk1YlwiXSxcIm1zZ190c1wiOjE3OTYwNDU0MTB9In0___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmM4MTI6N2UxYTIxY2RiZGRkMzQwODZjYmE4MzA0YmVjZGNmYTc4ZTc4MDhjMmVlYTJlMmE1OGE4NDJmYjNkNjFiNDg5YjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Modificações em listagens oficiais que protegem espécies endêmicas ameaçadas da flora no Rio de Janeiro."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Deliberação SP-AGUAS nº 34, de 17 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiNC1qaC1pNV9kaU5tdjJybEh2Vml2aThOYk9RIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9ERUxJQi1TUC1BR1VBUy1TUC0zNC0yMDI2XFxcLzAxYTIwZmZlLTQyMzEtN2IwMC05ZGQxLWQ2MWM5NjhjZTkwOD9hbGxySWQ9MDFhMjA4YzQtZmM3ZC03MzcyLWI0ZjUtYTZiNjdiYzZjOTI3XCIsXCJpZFwiOlwiNjAxNmJhMDMyNDY1NDAyODgyNzhmNWUwNjVjZTk0YzZcIixcInVybF9pZHNcIjpbXCJlY2JkNjBiMDY3NGYxOWM2NDlmOTkyZWJhMGMwYzlkNmM1N2ZjZTdiXCJdLFwibXNnX3RzXCI6MTc5NjA0NTQxMH0ifQ___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OmNlZmY6ODAxOWZlNDgyMWE1N2I5OTM3YTQ3MTZjZTljNDkxZGRkNGY2NWJhMGYxYzY4NTNlNWJmMGU5NDBmN2NmMmIyMjpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Fixação de critérios para outorgas preventivas, perfurações de poços e uso de recursos hídricos no estado de São Paulo."
+    },
+    {
+      "fonte": "RC Ambiental",
+      "titulo": "Resolução SAA nº 76, de 24 de novembro de 2026",
+      "url": "https://protect.checkpoint.com/v2/r01/___https://mandrillapp.com/track/click/30958080/www.rcambiental.com.br?p=eyJzIjoiNHIzVzE1S0ZXSlNzY2RjMVNKdHV3T09NOVdRIiwidiI6MiwicCI6IntcInVcIjozMDk1ODA4MCxcInZcIjoyLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5yY2FtYmllbnRhbC5jb20uYnJcXFwvdmVyLWF0b1xcXC9SRVNMLVNBQS1TUC03Ni0yMDI2XFxcLzAxYTIyYzc3LWIzYmMtNzBlMy05NDBkLWE4YjQyMGNkNmQ1ND9hbGxySWQ9MDFhMjA4YzQtZmM3ZC03MzcyLWI0ZjUtYTZiNjdiYzZjOTI3XCIsXCJpZFwiOlwiNjAxNmJhMDMyNDY1NDAyODgyNzhmNWUwNjVjZTk0YzZcIixcInVybF9pZHNcIjpbXCJiNDhkMzdhYWQyOTQyNWE1NzYwMWY4Y2MxNmU0MDZlMTI4YjRmMzc0XCJdLFwibXNnX3RzXCI6MTc5NjA0NTQxMH0ifQ___.YzJ1OmxvYm9kZXJpenpvOmM6bzo0NmM2MmZjOWM1OGNjMjQ5MTg2MTRkNWM2MWQ3OTZlODo3OjZlZTg6YmE0MDc2NTAxM2MyOTkyOTUzMDliNWVkNzVlMTA4MjllOTk4MmZkZTUwNjU3ODk1MTJjYTkzYWNjYTEyZjZkNTpoOlQ6Tg",
+      "data": "2026-11-30",
+      "descricao": "Normatização dos fluxos processuais e instâncias de análise do Cadastro Ambiental Rural junto à secretaria agrícola paulista."
+    }
+  ]
 }
