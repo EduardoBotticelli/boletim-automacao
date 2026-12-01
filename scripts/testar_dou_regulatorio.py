@@ -2,12 +2,13 @@
 
 import json
 import os
-import time
 from pathlib import Path
 
 from firecrawl import Firecrawl
 from google import genai
 from google.genai import types
+
+import gemini_cascata
 
 BASE = Path(__file__).resolve().parent.parent
 OUT = BASE / "output"
@@ -15,16 +16,6 @@ OUT.mkdir(exist_ok=True)
 
 DATA = os.getenv("DOU_DATA", "24-08-2026")
 URL = f"https://www.in.gov.br/leiturajornal?data={DATA}&secao=do1"
-MODELOS = [
-    "gemini-3.7-flash",
-    "gemini-3.6-flash",
-    "gemini-3.5-flash",
-    "gemini-2.5-flash",
-]
-
-
-def resumir_erro(erro, limite=500):
-    return " ".join(str(erro).split())[:limite]
 
 
 def normalizar_resposta(dados):
@@ -60,48 +51,23 @@ def normalizar_resposta(dados):
 
 
 def gerar_com_cascata(cliente, prompt):
-    tentativas = []
+    def ler_resposta(resposta):
+        dados = json.loads(resposta.text or "")
+        return normalizar_resposta(dados)
 
-    for modelo in MODELOS:
-        for tentativa in (1, 2):
-            try:
-                resposta = cliente.models.generate_content(
-                    model=modelo,
-                    contents=prompt,
-                    config=types.GenerateContentConfig(
-                        temperature=0.1,
-                        response_mime_type="application/json",
-                    ),
-                )
-
-                dados = json.loads(resposta.text or "")
-                publicacoes, observacoes, formato = normalizar_resposta(dados)
-
-                tentativas.append(
-                    {
-                        "modelo": modelo,
-                        "tentativa": tentativa,
-                        "status": "sucesso",
-                        "formato_resposta": formato,
-                    }
-                )
-
-                return publicacoes, observacoes, formato, modelo, tentativas
-
-            except Exception as erro:
-                tentativas.append(
-                    {
-                        "modelo": modelo,
-                        "tentativa": tentativa,
-                        "status": "erro",
-                        "erro": resumir_erro(erro),
-                    }
-                )
-
-                if tentativa == 1:
-                    time.sleep(10)
-
-    return None, [], "", "", tentativas
+    resultado, modelo, tentativas = gemini_cascata.generate_with_fallback(
+        cliente,
+        prompt,
+        types.GenerateContentConfig(
+            temperature=0.1,
+            response_mime_type="application/json",
+        ),
+        ler_resposta,
+    )
+    if resultado is None:
+        return None, [], "", "", tentativas
+    publicacoes, observacoes, formato = resultado
+    return publicacoes, observacoes, formato, modelo, tentativas
 
 
 def gerar_html(publicacoes):
@@ -225,10 +191,13 @@ Não invente dados.
     cliente = genai.Client(api_key=gemini_api_key)
 
     try:
-        publicacoes, observacoes, formato, modelo, tentativas = gerar_com_cascata(
-            cliente,
-            prompt,
-        )
+        try:
+            publicacoes, observacoes, formato, modelo, tentativas = gerar_com_cascata(
+                cliente,
+                prompt,
+            )
+        except gemini_cascata.NoAvailableGeminiModel as erro:
+            raise SystemExit(str(erro)) from erro
     finally:
         cliente.close()
 

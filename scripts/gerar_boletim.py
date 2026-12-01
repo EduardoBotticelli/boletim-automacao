@@ -27,6 +27,7 @@ from google.genai import types
 
 import coleta_direta
 import coleta_dou
+import gemini_cascata
 import sugestao_sem_ia
 
 BASE = Path(__file__).resolve().parent.parent
@@ -36,7 +37,6 @@ PROMPT = BASE / "prompt.md"
 BOLETIM = OUT / "boletim.json"
 LOG = OUT / "log_execucao.json"
 
-MODELOS = ["gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"]
 SLUGS = ["trabalhista-empresarial", "direito-tributario", "societario-ma", "mercado-capitais-fundos", "regulatorio-oleo-gas", "imobiliario-infraestrutura", "ambiental-esg", "propriedade-intelectual", "contencioso-civel"]
 NOMES = {
     "trabalhista-empresarial": "Radar Trabalhista Empresarial",
@@ -119,14 +119,9 @@ PISO_RESGATE = 5
 PAUSA_FIRECRAWL = 6.5
 # O Firecrawl cobra 2 creditos a cada 10 resultados de busca pedidos.
 CREDITOS_POR_BUSCA = 2 * math.ceil(BUSCA_LIMITE / 10)
-# O 503 UNAVAILABLE e sobrecarga do lado do Google, temporaria por definicao:
-# o primeiro modelo espera e repete antes de ceder a vez. Ate 05/10 eram tres
-# esperas (30, 60 e 120 s) em cada lote; na execucao #82 o gemini-3.7-flash
-# deu 503 nas 14 tentativas dos quatro lotes e consumiu 16 dos 25 minutos da
-# etapa sem responder nenhum. Agora e uma espera so.
-ESPERAS_SOBRECARGA = (30,)
-# Teto da espera por sobrecarga, somada em todos os modelos e lotes da
-# execucao. Passado o teto, a cascata desce sem esperar.
+# Retentativas em 429/503, compartilhadas entre os modelos e lotes da execução.
+ESPERAS_SOBRECARGA = gemini_cascata.BACKOFF_SECONDS
+# Teto de espera somado entre todos os modelos e lotes da execução.
 TETO_ESPERA_SOBRECARGA = 3 * 60
 # Tempo-limite de cada chamada ao Gemini. Sem ele a biblioteca espera para
 # sempre: em 01/10 a primeira chamada ficou 58 minutos sem resposta e o
@@ -743,9 +738,9 @@ def carregar_dossier(pasta=None):
 def tipo_de_erro(erro):
     """
     'tempo' para a chamada que passou do tempo-limite (repetir pode travar
-    de novo), 'cota' para 429 (acabou a cota: insistir no mesmo modelo nao
-    adianta), 'sobrecarga' para 5xx (o modelo esta cheio agora; costuma
-    passar) e 'outro' para o resto (JSON invalido, resposta sem itens).
+    de novo), 'cota' para 429, 'sobrecarga' para 5xx (o modelo esta cheio
+    agora; costuma passar) e 'outro' para o resto (JSON invalido, resposta
+    sem itens). Cota e sobrecarga usam o mesmo backoff limitado.
     """
     codigo = getattr(erro, "code", None)
     if not isinstance(codigo, int):
@@ -810,109 +805,47 @@ def restante(orcamento):
 ROTULO_ERRO = {"tempo": "sem resposta no tempo-limite", "cota": "cota esgotada (429)", "sobrecarga": "sobrecarga", "outro": "resposta inválida ou erro"}
 
 
-def ordem_da_cascata(orcamento):
-    """
-    Ordem dos modelos para o proximo lote e o modelo fixado, se houver.
-
-    O modelo abaixo do primeiro que respondeu um lote vale para o resto da
-    execucao: nos lotes seguintes, o primeiro ainda e tentado uma vez, sem
-    espera (pode ter voltado), e logo depois vem o que respondeu, os de baixo
-    dele e, por ultimo, os que ele pulou. Assim nenhum modelo deixa de ser
-    tentado antes de o lote falhar.
-    """
-    fixo = orcamento.get("modelo_que_respondeu")
-    if fixo not in MODELOS[1:]:
-        return list(MODELOS), None
-    i = MODELOS.index(fixo)
-    return [MODELOS[0]] + MODELOS[i:] + MODELOS[1:i], fixo
-
-
 def gemini(cliente, prompt, orcamento=None):
-    """
-    Passa um lote pela cascata de modelos. Cada erro tem sua resposta:
-
-    - sobrecarga (503 e outros 5xx): o primeiro modelo espera e repete nos
-      intervalos de ESPERAS_SOBRECARGA; os outros repetem uma vez depois de
-      10 s. Toda espera por sobrecarga conta contra TETO_ESPERA_SOBRECARGA;
-    - cota (429): desce na hora. A mensagem vai inteira para o log, porque e
-      ela que diz se a cota estourada e por minuto ou por dia;
-    - tempo (passou de TEMPO_CHAMADA sem resposta): desce na hora;
-    - outro: repete uma vez depois de 10 s, como sempre.
-
-    Com um modelo fixado ('ordem_da_cascata'), o primeiro modelo tem uma
-    tentativa so, sem espera nem repeticao.
-
-    'orcamento' e compartilhado pelos lotes de uma execucao: soma quanto ja
-    se esperou por sobrecarga, guarda em 'limite' o prazo da etapa da IA
-    (time.monotonic) e em 'modelo_que_respondeu' o modelo fixado. Sem tempo
-    para mais uma chamada antes do prazo, devolve nada e marca 'esgotado'.
-    """
+    """Gera e valida um lote usando a cascata compartilhada de modelos."""
     if orcamento is None:
         orcamento = {"espera": 0}
-    logs = []
-    ordem, fixo = ordem_da_cascata(orcamento)
-    for posicao, modelo in enumerate(ordem):
-        preferido = modelo == MODELOS[0]
-        sondagem = preferido and fixo is not None
-        esperas_sobrecarga = [] if sondagem else list(ESPERAS_SOBRECARGA) if preferido else [10]
-        repeticoes = 0 if sondagem else 1
-        tentativa = 0
-        while True:
-            tentativa += 1
-            limite = min(TEMPO_CHAMADA, restante(orcamento))
-            if limite < MINIMO_CHAMADA:
-                orcamento["esgotado"] = True
-                print("  prazo da etapa da IA esgotado")
-                return None, "", logs
-            config = types.GenerateContentConfig(temperature=0.15, response_mime_type="application/json")
-            comeco = time.monotonic()
-            try:
-                resposta = chamar_com_limite(lambda modelo=modelo, config=config: cliente.models.generate_content(model=modelo, contents=prompt, config=config), limite)
-                dados = json.loads(resposta.text or "")
-                if not isinstance(dados, dict) or not isinstance(dados.get("itens"), list):
-                    raise ValueError("JSON sem itens")
-                duracao = round(time.monotonic() - comeco)
-                logs.append({"modelo": modelo, "tentativa": tentativa, "status": "sucesso", "duracao_s": duracao, **({"sondagem": True} if sondagem else {})})
-                print(f"  {modelo}: respondeu em {duracao} s")
-                if preferido:
-                    orcamento.pop("modelo_que_respondeu", None)
-                else:
-                    orcamento["modelo_que_respondeu"] = modelo
-                return dados, modelo, logs
-            except Exception as erro:
-                duracao = round(time.monotonic() - comeco)
-                tipo = tipo_de_erro(erro)
-                registro = {"modelo": modelo, "tentativa": tentativa, "status": "erro", "tipo_erro": tipo, "duracao_s": duracao, "erro": erro_resumo(erro, 4000 if tipo == "cota" else 400)}
-                if sondagem:
-                    registro["sondagem"] = True
-                logs.append(registro)
-                espera = 0
-                if tipo == "sobrecarga" and esperas_sobrecarga:
-                    if orcamento["espera"] + esperas_sobrecarga[0] <= TETO_ESPERA_SOBRECARGA:
-                        espera = esperas_sobrecarga.pop(0)
-                elif tipo == "outro" and repeticoes:
-                    repeticoes -= 1
-                    espera = 10
-                if espera + MINIMO_CHAMADA > restante(orcamento):
-                    # Esperar e repetir passaria do prazo.
-                    espera = 0
-                if espera and tipo == "sobrecarga":
-                    orcamento["espera"] += espera
-                proximo = ordem[posicao + 1] if posicao + 1 < len(ordem) else ""
-                if espera:
-                    seguinte = f"nova tentativa em {espera} s"
-                elif not proximo:
-                    seguinte = "último modelo da cascata"
-                elif sondagem:
-                    seguinte = f"passa a {proximo}, que já respondeu nesta execução"
-                else:
-                    seguinte = "passa ao próximo modelo"
-                print(f"  {modelo}: {ROTULO_ERRO[tipo]} em {duracao} s; {seguinte}")
-                if not espera:
-                    break
-                registro["espera_antes_da_proxima_s"] = espera
-                time.sleep(espera)
-    return None, "", logs
+
+    def ler_json(resposta):
+        dados = json.loads(resposta.text or "")
+        if not isinstance(dados, dict) or not isinstance(dados.get("itens"), list):
+            raise ValueError("JSON sem itens")
+        return dados
+
+    try:
+        dados, modelo, logs = gemini_cascata.generate_with_fallback(
+            cliente,
+            prompt,
+            types.GenerateContentConfig(temperature=0.15, response_mime_type="application/json"),
+            ler_json,
+            state=orcamento,
+            preferred_model=orcamento.get("modelo_que_respondeu"),
+            deadline=orcamento.get("limite"),
+            max_call_seconds=TEMPO_CHAMADA,
+            min_call_seconds=MINIMO_CHAMADA,
+            max_backoff_seconds=TETO_ESPERA_SOBRECARGA,
+            call_with_timeout=chamar_com_limite,
+            classify_error=tipo_de_erro,
+        )
+    except gemini_cascata.NoAvailableGeminiModel as erro:
+        print(str(erro))
+        return None, "", []
+
+    for tentativa in logs:
+        if tentativa["status"] == "sucesso":
+            print(f"  {tentativa['modelo']}: respondeu em {tentativa['duracao_s']} s")
+        else:
+            espera = tentativa.get("espera_antes_da_proxima_s", 0)
+            proximo = f"nova tentativa em {espera} s" if espera else "passa ao próximo candidato"
+            print(f"  Gemini: {ROTULO_ERRO[tentativa['tipo_erro']]}; {proximo}")
+    if orcamento.get("esgotado"):
+        print("  prazo da etapa da IA esgotado")
+    orcamento["modelo_que_respondeu"] = modelo or orcamento.get("modelo_que_respondeu", "")
+    return dados, modelo, logs
 
 
 def lotes_de(dossier, tamanho):
@@ -962,9 +895,6 @@ def classificar(cliente, base, contexto, dossier, limite=None):
         dados, modelo, tentativas = gemini(cliente, prompt, orcamento)
         situacao = "classificado" if dados is not None else "fora_do_prazo" if orcamento.get("esgotado") else "falhou"
         registro.append({"lote": numero, "fontes": nomes, "modelo": modelo, "situacao": situacao, "tentativas": tentativas, "espera_por_sobrecarga_s": orcamento["espera"] - antes, "duracao_s": round(time.monotonic() - comeco)})
-        if modelo and modelo != MODELOS[0]:
-            print(f"  lote {numero} atendido por {modelo}, nao por {MODELOS[0]}")
-
         if dados is None:
             print(f"  lote {numero} " + ("ficou fora do prazo; segue pelas regras sem IA" if situacao == "fora_do_prazo" else "falhou em todos os modelos"))
             falharam.extend(nomes)
@@ -991,21 +921,18 @@ def classificar(cliente, base, contexto, dossier, limite=None):
 
 
 def resumo_cascata(lotes):
-    """Qual modelo atendeu cada lote, para a queda nunca passar despercebida."""
-    preferido = MODELOS[0]
-    fora = [r for r in lotes if r.get("modelo") != preferido]
+    """Resume apenas os modelos que efetivamente atenderam a um lote."""
+    modelos = list(dict.fromkeys(r["modelo"] for r in lotes if r.get("modelo")))
+    sem_modelo = sum(not r.get("modelo") for r in lotes)
     return {
-        "modelo_preferido": preferido,
+        "modelos_utilizados": modelos,
         "lotes": [
             {"lote": r["lote"], "modelo": r.get("modelo") or ("fora do prazo" if r.get("situacao") == "fora_do_prazo" else "falhou"), "fontes": r.get("fontes", []), "espera_por_sobrecarga_s": r.get("espera_por_sobrecarga_s", 0)}
             for r in lotes
         ],
-        "lotes_fora_do_preferido": len(fora),
+        "lotes_sem_modelo": sem_modelo,
         "espera_por_sobrecarga_s": sum(r.get("espera_por_sobrecarga_s", 0) for r in lotes),
-        "aviso": (
-            f"{len(fora)} de {len(lotes)} lote(s) não usaram {preferido}: "
-            + "; ".join(f"lote {r['lote']} " + (f"em {r['modelo']}" if r.get("modelo") else "fora do prazo" if r.get("situacao") == "fora_do_prazo" else "em nenhum modelo") for r in fora)
-        ) if fora else "",
+        "aviso": f"{sem_modelo} lote(s) sem modelo Gemini utilizado." if sem_modelo else "",
     }
 
 
