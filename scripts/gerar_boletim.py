@@ -408,7 +408,7 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                 resultado = coletor(cliente, fonte, inicio, hoje)
                 registro["requisicoes_diretas"] = resultado.get("requisicoes", 0)
                 anterior = historico.get(nome)
-                if metodo != "email" and resultado["listadas"] == 0 and anterior != 0:
+                if metodo not in ("email", "mme_consultas") and resultado["listadas"] == 0 and anterior != 0:
                     raise coleta_direta.FalhaColeta(
                         "zero publicações listadas" + (f" (na execução anterior: {anterior})" if anterior else " e sem histórico da fonte")
                     )
@@ -424,13 +424,13 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                 )
             except Exception as erro:
                 motivo = erro_resumo(erro, 240)
-                if metodo == "email":
+                if metodo in ("email", "mme_consultas"):
                     registro.update(status="erro", erro=motivo, aviso_coleta=motivo, metodo_usado=metodo)
                     print(f"::warning title=Coleta de {nome}::{motivo}")
                 else:
                     registro.update(queda_firecrawl=True, motivo_queda=motivo)
                     print(f"::warning title=Queda para o Firecrawl::{nome}: {motivo}")
-        if not registro["estruturado"] and metodo != "email":
+        if not registro["estruturado"] and metodo not in ("email", "mme_consultas"):
             registro["metodo_usado"] = "firecrawl"
             registro["creditos_firecrawl"] = 1
             esperar_firecrawl()
@@ -1033,7 +1033,25 @@ def publicacoes_nao_devolvidas(material, itens, modelo):
         for publicacao in fonte.get("publicacoes") or []:
             if not publicacao.get("enviar"):
                 continue
-            if _chave_url(publicacao.get("url")) in urls or _chave_titulo(publicacao.get("titulo")) in titulos:
+            # MME usa uma URL geral para consultas distintas. Identificar por
+            # numero oficial, sem alterar a deduplicacao das outras fontes.
+            if fonte.get("fonte") == "MME | Consultas Públicas":
+                identificador = publicacao.get("id_consulta_mme")
+                if identificador is None:
+                    encontrado = re.search(r"Consulta Pública MME n[ºo°]\s*(\d+)", publicacao.get("titulo", ""), re.I)
+                    identificador = int(encontrado.group(1)) if encontrado else None
+                if identificador is None:
+                    # Sem identificador confiavel, nao relaxar a deduplicacao.
+                    continue
+                mesmo_id = any(
+                    item.get("fonte") == "MME | Consultas Públicas" and (
+                        item.get("id_consulta_mme") == identificador or
+                        bool(re.search(r"Consulta Pública MME n[ºo°]\s*" + str(identificador) + r"\b", item.get("titulo", ""), re.I))
+                    ) for item in itens + novos
+                )
+                if mesmo_id:
+                    continue
+            elif _chave_url(publicacao.get("url")) in urls or _chave_titulo(publicacao.get("titulo")) in titulos:
                 continue
             anotacao = registro.setdefault(fonte["fonte"], {"ao_portal": 0, "so_registradas": 0, "titulos": []})
             anotacao["titulos"].append(publicacao.get("titulo", ""))
@@ -1044,6 +1062,7 @@ def publicacoes_nao_devolvidas(material, itens, modelo):
             novos.append({
                 "fonte": fonte["fonte"], "categoria": fonte.get("categoria", ""), "titulo": publicacao.get("titulo", ""), "url": publicacao.get("url", ""),
                 "data_publicacao": publicacao.get("data", ""), "resumo": publicacao.get("descricao", ""),
+                **({"id_consulta_mme": identificador} if fonte.get("fonte") == "MME | Consultas Públicas" else {}),
                 "boletins_confirmados": [], "boletins_rejeitados": [], "palavras_chave_detectadas": [],
                 "motivo_filtragem": (
                     f"[Não classificada pela IA] A publicação foi coletada da fonte, mas o modelo "
