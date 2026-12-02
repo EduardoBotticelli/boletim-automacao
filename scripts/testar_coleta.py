@@ -570,7 +570,8 @@ def teste_teto_esgotado_nao_espera_em_modelo_nenhum():
 def teste_lotes_seguintes_vao_direto_ao_modelo_que_respondeu():
     """
     Apos um modelo responder, os lotes seguintes priorizam diretamente esse
-    modelo funcional e pulam os modelos ja marcados como indisponiveis.
+    modelo funcional, pulam os modelos ja marcados como indisponiveis e o
+    primeiro lote preserva reserva de orcamento para os lotes seguintes.
     """
     primeiro, segundo, terceiro = MODELOS_TESTE[:3]
     cliente = ClienteFalso({primeiro: [ErroFalso(503, "UNAVAILABLE")], segundo: [ErroFalso(503, "UNAVAILABLE")], terceiro: [{"itens": []}]})
@@ -581,11 +582,12 @@ def teste_lotes_seguintes_vao_direto_ao_modelo_que_respondeu():
         (unido, modelos, registro, falharam), esperas = com_esperas_registradas(lambda: gb.classificar(cliente, "P", "\nC\n", dossier))
 
     assert modelos == [terceiro] * 3 and falharam == [], (modelos, falharam)
-    # Lote 1 tenta primeiro (1+3), segundo (1+3) e acerta no terceiro;
+    # Com 3 lotes e teto global de 180 s, o Lote 1 tem cota de 60 s (15+30 no
+    # primeiro e 15 no segundo), preservando 120 s para os Lotes 2 e 3;
     # Lotes 2 e 3 vao direto ao terceiro sem desperdiçar chamadas no primeiro/segundo.
-    assert cliente.chamadas == [primeiro] * 4 + [segundo] * 4 + [terceiro, terceiro, terceiro], cliente.chamadas
-    assert esperas == list(gb.ESPERAS_SOBRECARGA) * 2 + [gb.INTERVALO_LOTES, gb.INTERVALO_LOTES], esperas
-    assert [r["espera_por_sobrecarga_s"] for r in registro] == [180, 0, 0], registro
+    assert cliente.chamadas == [primeiro] * 3 + [segundo] * 2 + [terceiro, terceiro, terceiro], cliente.chamadas
+    assert esperas == [15, 30, 15, gb.INTERVALO_LOTES, gb.INTERVALO_LOTES], esperas
+    assert [r["espera_por_sobrecarga_s"] for r in registro] == [60, 0, 0], registro
     assert "nova tentativa" in saida.getvalue(), saida.getvalue()
 
 
@@ -718,8 +720,8 @@ def teste_catalogo_sem_modelo_compativel_tem_erro_claro():
         {MODELOS_TESTE[0]: [ErroFalso(404, "NOT_FOUND")]},
         catalogo=[
             "gemini-10.0-flash-preview",
-            "gemini-12.0-flash-lite",
             "gemini-11.0-flash-audio",
+            "gemini-13.0-pro",
         ],
     )
     anterior = os.environ.pop("GEMINI_MODEL", None)
@@ -2272,6 +2274,169 @@ def teste_mme_preserva_id_e_deduplica_na_classificacao_e_recuperacao():
     assert [i["id_consulta_mme"] for i in itens] == [243, 242]
 
 
+def teste_seis_lotes_nao_esgotam_orcamento_no_primeiro_lote():
+    """
+    Em 6 lotes consecutivos, um Lote 1 com falha total nao consome todos os
+    180 s de espera: os lotes seguintes continuam tendo orcamento de backoff
+    para superar picos transitorios (429/503).
+    """
+    m = MODELOS_TESTE
+    lite = gemini_cascata.FALLBACK_LITE_MODEL
+    # No Lote 1 todos falham; a partir da 2a chamada a m[1] (no Lote 2), m[1]
+    # sofre um 429 transitorio que exige espera de 15 s e em seguida responde!
+    roteiro = {
+        m[0]: [ErroFalso(503, "UNAVAILABLE")],
+        m[1]: [
+            ErroFalso(503, "UNAVAILABLE"),
+            ErroFalso(503, "UNAVAILABLE"),
+            ErroFalso(429, "RESOURCE_EXHAUSTED"),
+            {"itens": []},
+        ],
+        m[2]: [ErroFalso(503, "UNAVAILABLE")],
+        m[3]: [ErroFalso(503, "UNAVAILABLE")],
+        m[4]: [ErroFalso(503, "UNAVAILABLE")],
+        lite: [
+            ErroFalso(503, "UNAVAILABLE"),
+            ErroFalso(429, "RESOURCE_EXHAUSTED"),
+            {"itens": [{"fonte": "Fonte 6", "titulo": "ok", "boletins_confirmados": []}]},
+        ],
+    }
+    cliente = ClienteFalso(roteiro, catalogo=[m[1], m[2], m[3], m[4], lite])
+    dossier = dossier_falso(36)  # 6 lotes de 6 fontes
+
+    # Lote 1 gasta apenas sua cota (30 s = 180 // 6) e falha; no Lote 2, m[1]
+    # usa o orcamento preservado (espera 15 s diante do 429) e responde,
+    # classificando todos os Lotes 2 a 6!
+    (unido, modelos, registro, falharam), _ = com_esperas_registradas(
+        lambda: gb.classificar(cliente, "P", "\nC\n", dossier)
+    )
+    assert registro[0]["situacao"] == "falhou"
+    assert registro[0]["espera_por_sobrecarga_s"] == 30, registro[0]
+    assert registro[1]["situacao"] == "classificado", registro[1]
+    assert registro[1]["espera_por_sobrecarga_s"] == 15, registro[1]
+    assert [r["situacao"] for r in registro] == ["falhou"] + ["classificado"] * 5
+    assert modelos == [m[1]] * 5
+    total_espera = sum(r["espera_por_sobrecarga_s"] for r in registro)
+    assert total_espera == 45 <= gb.TETO_ESPERA_SOBRECARGA
+
+
+def teste_seis_lotes_evita_repeticao_de_modelos_404_504_e_persistentes():
+    """
+    Simula 6 lotes consecutivos com erros 404, 429, 503 e 504:
+    - Modelos 404 e 504 sao tentados apenas 1 vez em toda a execucao;
+    - Modelos que falham tambem no ultimo recurso viram 'persistente' e nao
+      sao todos repetidos nos lotes 3 a 6 (apenas 1 sonda por lote).
+    """
+    m = MODELOS_TESTE
+    lite = gemini_cascata.FALLBACK_LITE_MODEL
+    cliente = ClienteFalso(
+        {
+            "gemini-6.5-flash": [ErroFalso(404, "NOT_FOUND")],
+            m[0]: [ErroFalso(503, "UNAVAILABLE")],
+            m[1]: [ErroFalso(504, "DEADLINE_EXCEEDED")],
+            m[2]: [ErroFalso(429, "RESOURCE_EXHAUSTED")],
+            m[3]: [ErroFalso(503, "UNAVAILABLE")],
+            lite: [ErroFalso(503, "UNAVAILABLE")],
+        },
+        catalogo=[m[1], m[2], m[3], "gemini-6.5-flash", lite],
+    )
+    dossier = dossier_falso(36)  # 6 lotes
+    (unido, modelos, registro, falharam), esperas = com_esperas_registradas(
+        lambda: gb.classificar(cliente, "P", "\nC\n", dossier)
+    )
+
+    assert unido is None and len(registro) == 6
+    # 404 e 504 nunca sao repetidos apos o Lote 1.
+    assert cliente.chamadas.count("gemini-6.5-flash") == 1, cliente.chamadas
+    assert cliente.chamadas.count(m[1]) == 1, cliente.chamadas
+    # Alias tambem nao e repetido em deferred/persistente.
+    assert cliente.chamadas.count(m[0]) == 2, cliente.chamadas  # 1 + 1 retry de 15 s no Lote 1
+    # Nos Lotes 3, 4, 5 e 6 (apos m[2], m[3], lite virarem 'persistente' no Lote 2),
+    # apenas 1 sonda por lote e feita em vez de repetir todos os modelos.
+    for indice_lote in (2, 3, 4, 5):
+        assert len(registro[indice_lote]["tentativas"]) == 1, registro[indice_lote]
+    resumo = gb.resumo_cascata(registro)
+    indisp = resumo.get("modelos_indisponiveis") or {}
+    assert indisp.get("gemini-6.5-flash") == "inexistente"
+    assert indisp.get(m[1]) == "tempo"
+    assert indisp.get(lite) == "persistente"
+    assert resumo["espera_por_sobrecarga_s"] <= gb.TETO_ESPERA_SOBRECARGA
+
+
+def teste_fallback_gemini_3_5_flash_lite_em_sobrecarga_dos_flash():
+    """
+    Reproduz o cenario de 02/12/2026 em 6 lotes: GEMINI_MODEL com 404 e todos
+    os modelos Flash padrao em 503, mas gemini-3.5-flash-lite disponivel.
+    Todos os 6 lotes sao classificados pelo Flash-Lite e os Lotes 2..6 vao
+    direto a ele sem tentar novamente os modelos em 503.
+    """
+    m = MODELOS_TESTE
+    lite = gemini_cascata.FALLBACK_LITE_MODEL  # gemini-3.5-flash-lite
+    cliente = ClienteFalso(
+        {
+            "gemini-config-antigo": [ErroFalso(404, "NOT_FOUND")],
+            m[0]: [ErroFalso(503, "UNAVAILABLE")],
+            m[1]: [ErroFalso(503, "UNAVAILABLE")],
+            m[2]: [ErroFalso(503, "UNAVAILABLE")],
+            lite: [{"itens": [{"fonte": "Fonte 0", "titulo": "Classificado pelo Lite", "boletins_confirmados": []}]}],
+        },
+        catalogo=[m[1], m[2], lite],
+    )
+    dossier = dossier_falso(36)  # 6 lotes
+    anterior = os.environ.get("GEMINI_MODEL")
+    os.environ["GEMINI_MODEL"] = "gemini-config-antigo"
+    try:
+        (unido, modelos, registro, falharam), _ = com_esperas_registradas(
+            lambda: gb.classificar(cliente, "P", "\nC\n", dossier)
+        )
+    finally:
+        if anterior is None:
+            os.environ.pop("GEMINI_MODEL", None)
+        else:
+            os.environ["GEMINI_MODEL"] = anterior
+
+    assert falharam == []
+    assert modelos == [lite] * 6
+    assert unido is not None and len(unido["itens"]) == 6
+    # Nos Lotes 2..6, faz exatamente 1 chamada por lote direto ao Flash-Lite!
+    for r in registro[1:]:
+        assert len(r["tentativas"]) == 1 and r["modelo"] == lite, r
+    assert cliente.chamadas.count("gemini-config-antigo") == 1
+    assert sum(r["espera_por_sobrecarga_s"] for r in registro) <= 30
+
+
+def teste_classificar_ignora_fontes_com_erro_coleta_e_preserva_reprocessamento():
+    """
+    Fontes com falha de coleta ('erro_tecnico' no dossier) nao gastam chamadas
+    ao Gemini nem criam lotes fantasmas, preservando o dossier em disco para
+    '--reprocessar'.
+    """
+    dossier_misto = [
+        {"fonte": "Destaques do D.O.U.", "categoria": "Legislação", "url": "https://in.gov.br", "conteudo": "", "erro_tecnico": "URL rejected"},
+        {"fonte": "B3 | Ofícios", "categoria": "Financeiro", "url": "https://b3.com.br", "conteudo": "", "erro_tecnico": "Cloudflare"},
+        {"fonte": "ANP | Notícias", "categoria": "Energia", "url": "https://gov.br/anp", "conteudo": "Noticia valida " * 30},
+    ]
+    cliente = ClienteFalso({
+        MODELOS_TESTE[0]: [{"itens": [{"fonte": "ANP | Notícias", "titulo": "Ato ANP", "boletins_confirmados": []}]}],
+    })
+    (unido, modelos, registro, falharam), _ = com_esperas_registradas(
+        lambda: gb.classificar(cliente, "P", "\nC\n", dossier_misto)
+    )
+    assert len(registro) == 1
+    assert registro[0]["fontes"] == ["ANP | Notícias"]
+    assert falharam == []
+    assert len(cliente.chamadas) == 1
+
+    # Se todas as entradas do dossier tiverem erro_tecnico, nenhuma chamada ao Gemini e feita.
+    so_erros = dossier_misto[:2]
+    cliente_vazio = ClienteFalso({})
+    (unido_vazio, modelos_vazios, reg_vazio, falh_vazio), _ = com_esperas_registradas(
+        lambda: gb.classificar(cliente_vazio, "P", "\nC\n", so_erros)
+    )
+    assert cliente_vazio.chamadas == []
+    assert reg_vazio == [] and falh_vazio == [] and unido_vazio["itens"] == []
+
+
 TESTES = [
     teste_busca_sobrevive_em_pagina_grande,
     teste_sem_busca_o_comportamento_nao_muda,
@@ -2367,6 +2532,10 @@ TESTES = [
     teste_relevancia_editorial_apenas_informativa_nao_altera_selecao,
     teste_mme_coleta_preserva_id_paginacao_e_datas_ausentes,
     teste_mme_preserva_id_e_deduplica_na_classificacao_e_recuperacao,
+    teste_seis_lotes_nao_esgotam_orcamento_no_primeiro_lote,
+    teste_seis_lotes_evita_repeticao_de_modelos_404_504_e_persistentes,
+    teste_fallback_gemini_3_5_flash_lite_em_sobrecarga_dos_flash,
+    teste_classificar_ignora_fontes_com_erro_coleta_e_preserva_reprocessamento,
 ]
 
 
