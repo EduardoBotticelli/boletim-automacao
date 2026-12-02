@@ -1,0 +1,85 @@
+name: Investigar API MME Consultas (sem IA)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  investigar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Inspecionar scripts e candidatos de API
+        shell: bash
+        run: |
+          python - <<'PY'
+          import re
+          import urllib.parse
+          import urllib.request
+          from html.parser import HTMLParser
+
+          BASE = 'https://consultas-publicas.mme.gov.br'
+          MAX_JS = 12
+          MAX_BYTES = 2_000_000
+
+          def get(url):
+              req = urllib.request.Request(url, headers={
+                  'User-Agent': 'Mozilla/5.0 (compatible; RadarCobertura/1.0)',
+                  'Accept': 'text/html,application/javascript,*/*',
+              })
+              with urllib.request.urlopen(req, timeout=20) as r:
+                  data = r.read(MAX_BYTES)
+                  return r.status, r.headers.get('Content-Type', ''), data.decode('utf-8', 'replace')
+
+          class Scripts(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.srcs = []
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'script':
+                      src = dict(attrs).get('src')
+                      if src: self.srcs.append(src)
+
+          try:
+              status, content_type, page = get(BASE + '/home')
+          except Exception as e:
+              print('pagina_erro=', type(e).__name__)
+              raise SystemExit(1)
+          print('pagina_http=', status, 'bytes=', len(page.encode()), 'tipo=', content_type)
+          parser = Scripts()
+          parser.feed(page)
+          scripts = []
+          for src in parser.srcs:
+              url = urllib.parse.urljoin(BASE + '/home', src)
+              if urllib.parse.urlsplit(url).hostname == 'consultas-publicas.mme.gov.br' and url not in scripts:
+                  scripts.append(url)
+          print('scripts_primeira_parte=', len(scripts[:MAX_JS]), 'scripts_total=', len(scripts))
+          candidates = set()
+          patterns = [
+              r'https?://[^\s"\'`<>\\]{8,180}',
+              r'["\'](/(?:api|v1|v2|consultas?|publicacoes?|participacoes?)[^"\']{0,130})["\']',
+          ]
+          for n, url in enumerate(scripts[:MAX_JS], 1):
+              try:
+                  code, typ, text = get(url)
+              except Exception as e:
+                  print('script=', n, 'erro=', type(e).__name__)
+                  continue
+              print('script=', n, 'http=', code, 'chars=', len(text))
+              for pattern in patterns:
+                  for raw in re.findall(pattern, text, flags=re.I):
+                      raw = raw.rstrip('),;')
+                      candidate = urllib.parse.urljoin(BASE, raw)
+                      parsed = urllib.parse.urlsplit(candidate)
+                      if parsed.scheme != 'https' or parsed.hostname != 'consultas-publicas.mme.gov.br':
+                          continue
+                      if any(w in parsed.path.lower() for w in ('api', 'consulta', 'publica', 'participa')):
+                          candidates.add(parsed._replace(query='', fragment='').geturl())
+          print('candidatos_encontrados=', len(candidates))
+          for url in sorted(candidates)[:20]:
+              # No automatic requests to unknown endpoints: inspect first.
+              print('candidato=', url)
+          print('resultado=inspecao_estatica_concluida')
+          PY
