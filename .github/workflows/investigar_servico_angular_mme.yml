@@ -1,0 +1,82 @@
+name: Investigar servico Angular MME (sem IA)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  investigar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Examinar chamadas Angular sem consultar API
+        shell: bash
+        run: |
+          python - <<'PY'
+          import re
+          import urllib.parse
+          import urllib.request
+          from html.parser import HTMLParser
+
+          BASE = 'https://consultas-publicas.mme.gov.br'
+          MARKERS = ('ta_api2', '/consulta-publica/v1')
+          MAX_BYTES = 15_000_000
+
+          def read(url):
+              request = urllib.request.Request(url, headers={
+                  'User-Agent': 'Mozilla/5.0 (compatible; RadarCobertura/1.0)',
+                  'Accept': 'text/html,application/javascript,*/*',
+              })
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  return response.read(MAX_BYTES).decode('utf-8', 'replace')
+
+          class ScriptParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.scripts = []
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'script':
+                      src = dict(attrs).get('src')
+                      if src:
+                          self.scripts.append(src)
+
+          try:
+              page = read(BASE + '/home')
+          except Exception as error:
+              print('erro_pagina=', type(error).__name__)
+              raise SystemExit(1)
+
+          parser = ScriptParser()
+          parser.feed(page)
+          scripts = []
+          for src in parser.scripts:
+              url = urllib.parse.urljoin(BASE + '/home', src)
+              if urllib.parse.urlsplit(url).hostname == 'consultas-publicas.mme.gov.br' and url not in scripts:
+                  scripts.append(url)
+          print('scripts=', len(scripts))
+
+          for index, url in enumerate(scripts, 1):
+              try:
+                  text = read(url)
+              except Exception as error:
+                  print('script=', index, 'erro=', type(error).__name__)
+                  continue
+              print('script=', index, 'caracteres=', len(text))
+              for marker in MARKERS:
+                  matches = list(re.finditer(re.escape(marker), text))
+                  print('marcador=', marker, 'ocorrencias=', len(matches))
+                  for match in matches[:8]:
+                      start = max(0, match.start()-400)
+                      end = min(len(text), match.end()+700)
+                      print('contexto=', repr(text[start:end]))
+              # Search for nearby HTTP client calls in the same bundle.
+              calls = list(re.finditer(r'\.\s*(?:get|post|put|patch|delete)\s*\(', text))
+              print('chamadas_http_sintaticas=', len(calls))
+              for match in calls[:15]:
+                  snippet = text[max(0, match.start()-100):min(len(text), match.end()+240)]
+                  if any(word in snippet.lower() for word in ('consulta', 'api', 'list', 'page', 'filter')):
+                      print('chamada_contexto=', repr(snippet))
+          print('resultado=analise_estatica_sem_chamadas_api')
+          PY
