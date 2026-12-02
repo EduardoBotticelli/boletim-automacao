@@ -1273,6 +1273,48 @@ def _chave_titulo(titulo):
     return " ".join(sem_acento(titulo).lower().split())[:80]
 
 
+def _extrair_id_consulta_mme(registro):
+    """Extrai o identificador inteiro oficial de uma consulta MME, ou None."""
+    if not isinstance(registro, dict):
+        return None
+    valor = registro.get("id_consulta_mme")
+    if isinstance(valor, int) and not isinstance(valor, bool) and valor > 0:
+        return valor
+    if isinstance(valor, str) and valor.strip().isdigit():
+        numero = int(valor.strip())
+        if numero > 0:
+            return numero
+    for campo in ("titulo", "resumo", "descricao"):
+        texto = str(registro.get(campo) or "")
+        encontrado = re.search(r"Consulta P[uú]blica MME n[ºo°]\s*(\d+)\b", texto, re.I)
+        if encontrado:
+            return int(encontrado.group(1))
+    return None
+
+
+def preservar_e_deduplicar_mme(itens):
+    """
+    Garante que todo item de 'MME | Consultas Públicas' preserve o campo
+    inteiro 'id_consulta_mme' (inclusive os devolvidos pela IA) e remove
+    eventuais duplicatas do mesmo ID sem misturar consultas distintas que
+    compartilham a URL do portal.
+    """
+    saida = []
+    ids_mme_vistos = set()
+    for item in itens:
+        if not isinstance(item, dict):
+            continue
+        if item.get("fonte") == "MME | Consultas Públicas":
+            identificador = _extrair_id_consulta_mme(item)
+            if identificador is not None:
+                if identificador in ids_mme_vistos:
+                    continue
+                ids_mme_vistos.add(identificador)
+                item["id_consulta_mme"] = identificador
+        saida.append(item)
+    return saida
+
+
 def publicacoes_nao_devolvidas(material, itens, modelo):
     """
     Publicacoes que a coleta separou e mandou ao Gemini, mas que nao voltaram.
@@ -1303,8 +1345,12 @@ def publicacoes_nao_devolvidas(material, itens, modelo):
             # numero oficial, sem alterar a deduplicacao das outras fontes.
             if fonte.get("fonte") == "MME | Consultas Públicas":
                 identificador = publicacao.get("id_consulta_mme")
+                if isinstance(identificador, bool):
+                    identificador = None
+                elif isinstance(identificador, str) and identificador.strip().isdigit():
+                    identificador = int(identificador.strip())
                 if identificador is None:
-                    encontrado = re.search(r"Consulta Pública MME n[ºo°]\s*(\d+)", publicacao.get("titulo", ""), re.I)
+                    encontrado = re.search(r"Consulta P[uú]blica MME n[ºo°]\s*(\d+)\b", publicacao.get("titulo", ""), re.I)
                     identificador = int(encontrado.group(1)) if encontrado else None
                 if identificador is None:
                     # Sem identificador confiavel, nao relaxar a deduplicacao.
@@ -1312,7 +1358,7 @@ def publicacoes_nao_devolvidas(material, itens, modelo):
                 mesmo_id = any(
                     item.get("fonte") == "MME | Consultas Públicas" and (
                         item.get("id_consulta_mme") == identificador or
-                        bool(re.search(r"Consulta Pública MME n[ºo°]\s*" + str(identificador) + r"\b", item.get("titulo", ""), re.I))
+                        bool(re.search(r"Consulta P[uú]blica MME n[ºo°]\s*" + str(identificador) + r"\b", item.get("titulo", ""), re.I))
                     ) for item in itens + novos
                 )
                 if mesmo_id:
@@ -1672,8 +1718,10 @@ def main():
         except ValueError:
             item["data_publicacao"] = ""
         itens.append(item)
+    itens = preservar_e_deduplicar_mme(itens)
     nao_devolvidas, registro_nao_devolvidas = publicacoes_nao_devolvidas(material, itens, modelo)
     itens.extend(nao_devolvidas)
+    itens = preservar_e_deduplicar_mme(itens)
     # Os atos do DOU entram depois da IA, com os Radares do filtro por orgao;
     # o Filtro 1 e a limpeza do resumo, abaixo, valem para eles como para os outros.
     itens.extend(itens_do_dou(material))

@@ -150,6 +150,7 @@ CAMPOS_STATUS = [
 ]
 
 CAMPOS_IDENTIFICADOR = [
+    "id_consulta_mme",
     "id",
     "item_id",
     "itemId",
@@ -360,6 +361,39 @@ def obter_status(decisao):
     return "indefinido"
 
 
+_RE_ID_MME = re.compile(r"Consulta P[uú]blica MME n[ºo°]\s*(\d+)\b", re.I)
+
+
+def identificador_mme(registro):
+    """
+    Devolve o identificador inteiro oficial de uma consulta MME quando o item
+    ou decisao pertence a 'MME | Consultas Públicas' (ou traz 'id_consulta_mme').
+    """
+    if not isinstance(registro, dict):
+        return None
+    valor = registro.get("id_consulta_mme")
+    if isinstance(valor, int) and not isinstance(valor, bool) and valor > 0:
+        return valor
+    if isinstance(valor, str) and valor.strip().isdigit():
+        numero = int(valor.strip())
+        if numero > 0:
+            return numero
+
+    fonte = normalizar_texto(registro.get("fonte") or registro.get("fonte_original"))
+    url = url_segura(
+        registro.get("url") or registro.get("link") or registro.get("url_original")
+    ).lower()
+    if fonte != "mme | consultas publicas" and "consultas-publicas.mme.gov.br" not in url:
+        return None
+
+    for campo in ("titulo_original", "titulo", "resumo", "descricao"):
+        texto = str(registro.get(campo) or "")
+        achado = _RE_ID_MME.search(texto)
+        if achado:
+            return int(achado.group(1))
+    return None
+
+
 def identificador_explicito(registro):
     for campo in CAMPOS_IDENTIFICADOR:
         valor = texto_limpo(registro.get(campo))
@@ -370,6 +404,11 @@ def identificador_explicito(registro):
 
 def chaves_item(item):
     chaves = set()
+
+    id_mme = identificador_mme(item)
+    if id_mme is not None:
+        chaves.add(f"mme:{id_mme}")
+        return chaves
 
     identificador = identificador_explicito(item)
     if identificador:
@@ -391,6 +430,11 @@ def chaves_item(item):
 
 def chaves_decisao(decisao):
     chaves = set()
+
+    id_mme = identificador_mme(decisao)
+    if id_mme is not None:
+        chaves.add(f"mme:{id_mme}")
+        return chaves
 
     identificador = identificador_explicito(decisao)
     if identificador:
@@ -421,6 +465,18 @@ def chaves_decisao(decisao):
 
 
 def localizar_decisao(item, indice):
+    id_mme = identificador_mme(item)
+    if id_mme is not None:
+        correspondencias = indice.get(f"mme:{id_mme}", [])
+        unicos_mme = []
+        vistos_mme = set()
+        for candidato in correspondencias:
+            marcador = id(candidato)
+            if marcador not in vistos_mme:
+                vistos_mme.add(marcador)
+                unicos_mme.append(candidato)
+        return unicos_mme[0] if len(unicos_mme) == 1 else None
+
     candidatos = []
 
     for chave in chaves_item(item):
@@ -525,6 +581,10 @@ def aplicar_edicoes(item, decisao):
 
     if radares is not None:
         atualizado["boletins"] = radares_normalizados
+
+    id_mme = identificador_mme(item) or identificador_mme(decisao)
+    if id_mme is not None:
+        atualizado["id_consulta_mme"] = id_mme
 
     return atualizado
 
@@ -699,10 +759,14 @@ def remover_duplicados(itens):
     vistos = set()
 
     for item in itens:
-        url = url_segura(item.get("url")).rstrip("/")
-        titulo = normalizar_texto(item.get("titulo"))
-        fonte = normalizar_texto(item.get("fonte"))
-        chave = url or (fonte + "||" + titulo)
+        id_mme = identificador_mme(item)
+        if id_mme is not None:
+            chave = f"mme:{id_mme}"
+        else:
+            url = url_segura(item.get("url")).rstrip("/")
+            titulo = normalizar_texto(item.get("titulo"))
+            fonte = normalizar_texto(item.get("fonte"))
+            chave = url or (fonte + "||" + titulo)
 
         if not chave or chave in vistos:
             continue

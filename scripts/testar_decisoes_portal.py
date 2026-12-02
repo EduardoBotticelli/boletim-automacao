@@ -2008,6 +2008,118 @@ def teste_o_que_fica_fora_do_email_vai_para_o_resumo_com_o_motivo():
         assert "CPPI" not in conteudo and "Resolução 244" not in conteudo, slug
 
 
+def teste_mme_decisoes_nao_misturam_e_geracao_final_preserva_242_e_243():
+    """
+    Caminho completo offline do MME (API simulada -> coleta -> boletim.json ->
+    curadoria simulada -> gerar_boletim_final.py):
+    - Consultas 242 e 243 com mesma URL permanecem distintas;
+    - A mesma consulta (243 duplicada) nao aparece duplicada;
+    - Decisao da 243 sozinha nao casa com a 242;
+    - Arquivos finais preservam ambas as consultas com suas edicoes proprias;
+    - MME permanece suspenso em fontes.json.
+    """
+    import datetime
+    import coleta_direta
+    import gerar_boletim_final as gbf
+
+    # Confirma que MME segue suspenso em fontes.json.
+    fontes = json.loads((BASE_DIR / "fontes.json").read_text(encoding="utf-8"))
+    mme_cfg = next(f for f in fontes if f.get("fonte") == "MME | Consultas Públicas")
+    assert mme_cfg.get("suspenso") is True, "MME deve permanecer suspenso ate aprovacao"
+
+    # 1) API simulada -> coleta_mme_consultas
+    portal = coleta_direta.MME_PORTAL
+    original_post = coleta_direta._mme_post
+    coleta_direta._mme_post = lambda cliente, pagina, tamanho=20: {
+        "content": [
+            {"id": 243, "titulo": "Flexibilidade operativa do SIN", "dtPublicadoDou": "2026-11-27", "area": "SEE", "status": "Aberta", "dtInicio": "2026-11-27", "dtFim": "2026-12-27"},
+            {"id": 242, "titulo": "Revisão do Luz para Todos", "dtPublicadoDou": "2026-11-26", "area": "SEE", "status": "Aberta", "dtInicio": "2026-11-26", "dtFim": "2026-12-26"},
+            {"id": 243, "titulo": "Flexibilidade operativa do SIN", "dtPublicadoDou": "2026-11-27", "area": "SEE", "status": "Aberta"},
+        ],
+        "last": True,
+    }
+    try:
+        coletado = coleta_direta.coleta_mme_consultas(
+            None,
+            mme_cfg,
+            datetime.date(2026, 11, 25),
+            datetime.date(2026, 11, 27),
+        )
+    finally:
+        coleta_direta._mme_post = original_post
+
+    pubs = coletado["publicacoes"]
+    assert [p["id_consulta_mme"] for p in pubs] == [243, 242], pubs
+
+    # 2) Classificacao simulada (boletim.json)
+    itens_mme = [
+        {
+            "fonte": "MME | Consultas Públicas",
+            "categoria": "Energia e Recursos",
+            "id_consulta_mme": p["id_consulta_mme"],
+            "titulo": p["titulo"],
+            "data_publicacao": p["data"],
+            "resumo": p["descricao"],
+            "motivo_filtragem": "Classificacao simulada.",
+            "palavras_chave_detectadas": ["consulta pública"],
+            "boletins_confirmados": ["regulatorio-oleo-gas"],
+            "boletins_rejeitados": [],
+            "url": portal,
+            "boletins": ["regulatorio-oleo-gas"],
+        }
+        for p in pubs
+    ]
+
+    # 3) Isolamento: apenas decisao da 243 NAO pode casar com a 242!
+    decisao_243_sozinha = [
+        {
+            "fonte": "MME | Consultas Públicas",
+            "titulo": itens_mme[0]["titulo"],
+            "url": portal,
+            "id_consulta_mme": 243,
+            "status": "aprovado",
+            "boletins_finais": ["regulatorio-oleo-gas"],
+        }
+    ]
+    aprov_parcial, _, _, sem_dec_parcial, _ = gbf.aplicar_decisoes(itens_mme, decisao_243_sozinha)
+    assert [i["id_consulta_mme"] for i in aprov_parcial] == [243]
+    assert len(sem_dec_parcial) == 1 and "242" in sem_dec_parcial[0]["titulo"]
+
+    # Deduplicacao preserva 243 e 242, mas elimina 243 repetida.
+    dedup = gbf.remover_duplicados([itens_mme[0], dict(itens_mme[0]), itens_mme[1]])
+    assert [i["id_consulta_mme"] for i in dedup] == [243, 242]
+
+    # 4) Geracao final completa com ambas aprovadas (e 243 com titulo editado)
+    boletim = boletim_exemplo()
+    boletim["itens"] = itens_mme
+    decisoes = payload(
+        [
+            {
+                "fonte": "MME | Consultas Públicas",
+                "titulo": itens_mme[0]["titulo"],
+                "titulo_editado": "Consulta Pública MME nº 243 (editada na curadoria)",
+                "url": portal,
+                "status": "aprovado",
+                "boletins_finais": ["regulatorio-oleo-gas"],
+            },
+            {
+                "fonte": "MME | Consultas Públicas",
+                "titulo": itens_mme[1]["titulo"],
+                "url": portal,
+                "status": "aprovado",
+                "boletins_finais": ["regulatorio-oleo-gas"],
+            },
+        ]
+    )
+
+    r = executar(boletim, decisoes)
+    assert r.codigo == 0, f"esperava sucesso, saida:\n{r.saida}"
+    html_reg = r.emails["regulatorio-oleo-gas"]
+    assert html_reg.count("Consulta Pública MME nº 243 (editada na curadoria)") == 1, html_reg
+    assert html_reg.count("Consulta Pública MME nº 242: Revisão do Luz para Todos") == 1, html_reg
+    assert r.resumo["total_aprovados"] == 2, r.resumo
+
+
 TESTES = [
     teste_fluxo_completo,
     teste_atos_dou_do_regulatorio_entram_nas_secoes_cade_mec_mdic,
@@ -2039,6 +2151,7 @@ TESTES = [
     teste_ancora_do_voltar_ao_sumario_existe,
     teste_todas_as_fontes_do_filtro1_tem_destino,
     teste_o_que_fica_fora_do_email_vai_para_o_resumo_com_o_motivo,
+    teste_mme_decisoes_nao_misturam_e_geracao_final_preserva_242_e_243,
 ]
 
 
