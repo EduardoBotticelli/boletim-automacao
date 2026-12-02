@@ -46,7 +46,7 @@ import zlib
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import parse_qs, urljoin, urlparse
+from urllib.parse import parse_qs, urlencode, urljoin, urlparse
 from zoneinfo import ZoneInfo
 
 FUSO = ZoneInfo("America/Sao_Paulo")
@@ -1126,7 +1126,103 @@ def coleta_email(cliente, fonte, inicio, fim):
     return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": ""}
 
 
+
+# ---------------------------------------------------------------------------
+# MME | Consultas Públicas: API pública utilizada pelo portal Angular.
+# A listagem é POST de leitura; não acessa rotas administrativas ou detalhes 403.
+# ---------------------------------------------------------------------------
+MME_API = "https://consultas-publicas.mme.gov.br/consulta-publica/v1/public/listagem-sem-filtros"
+MME_PORTAL = "https://consultas-publicas.mme.gov.br/home"
+
+
+def _mme_post(cliente, pagina, tamanho=20):
+    """POST público com robots.txt, intervalo por host e timeout existentes."""
+    url = MME_API + "?" + urlencode({
+        "pageNumber": pagina, "pageSize": tamanho,
+        "sortBy": "id", "sortDirection": "desc",
+    })
+    regras, info = cliente.regras(url)
+    if not regras.can_fetch(AGENTE, url):
+        raise FalhaColeta("MME: robots.txt não permite a consulta")
+    host = urlparse(url).netloc.lower()
+    cliente._esperar(host, max(INTERVALO_HOST, float(info.get("crawl_delay") or 0)))
+    pedido = urllib.request.Request(url, data=b"{}", method="POST", headers={
+        "User-Agent": cliente.agente,
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "Origin": "https://consultas-publicas.mme.gov.br",
+        "Referer": MME_PORTAL,
+    })
+    cliente.requisicoes += 1
+    try:
+        with cliente.abridor.open(pedido, timeout=TIMEOUT) as resposta:
+            if resposta.status != 200:
+                raise FalhaColeta(f"MME: HTTP {resposta.status}")
+            corpo = resposta.read(LIMITE_BYTES + 1)
+    except urllib.error.HTTPError as erro:
+        raise FalhaColeta(f"MME: HTTP {erro.code}") from None
+    except (OSError, TimeoutError) as erro:
+        raise FalhaColeta(f"MME: falha de rede ({type(erro).__name__})") from None
+    if len(corpo) > LIMITE_BYTES:
+        raise FalhaColeta("MME: resposta excedeu limite de tamanho")
+    try:
+        dados = json.loads(corpo)
+    except (ValueError, UnicodeDecodeError):
+        raise FalhaColeta("MME: resposta não é JSON válido") from None
+    if not isinstance(dados, dict) or not isinstance(dados.get("content"), list):
+        raise FalhaColeta("MME: resposta sem lista content")
+    return dados
+
+
+def coleta_mme_consultas(cliente, fonte, inicio, fim):
+    """Lista consultas recentes; conserva número e data oficiais sem inventar URL individual."""
+    publicacoes, vistos = [], set()
+    total_listadas = 0
+    limite_paginas = 10  # 200 consultas; para ao alcançar datas anteriores à janela.
+    for pagina in range(limite_paginas):
+        dados = _mme_post(cliente, pagina)
+        itens = dados["content"]
+        if not itens:
+            break
+        total_listadas += len(itens)
+        datas_validas = []
+        for item in itens:
+            if not isinstance(item, dict):
+                raise FalhaColeta("MME: consulta com formato inválido")
+            identificador = item.get("id")
+            titulo = " ".join(str(item.get("titulo") or "").split())
+            data = data_de_campo(item.get("dtPublicadoDou"))
+            if data:
+                datas_validas.append(data)
+            if not isinstance(identificador, int) or identificador in vistos or not titulo:
+                continue
+            vistos.add(identificador)
+            area = " ".join(str(item.get("area") or "").split())
+            situacao = " ".join(str(item.get("status") or "").split())
+            inicio_consulta = str(item.get("dtInicio") or "")
+            fim_consulta = str(item.get("dtFim") or "")
+            resumo = (f"Consulta Pública MME nº {identificador}. "
+                      f"Área: {area or 'não informada'}. Situação: {situacao or 'não informada'}. "
+                      f"Contribuições: {inicio_consulta or '?'} a {fim_consulta or '?'}.")
+            publicacoes.append({
+                "titulo": f"Consulta Pública MME nº {identificador}: {titulo}"[:200],
+                "url": MME_PORTAL,  # Link geral validado; detalhes individuais retornaram 403.
+                "data": data.isoformat() if data else "",
+                "hora": "", "descricao": resumo,
+            })
+        if datas_validas and max(datas_validas) < inicio:
+            break
+        if dados.get("last") is True or len(itens) < 20:
+            break
+    else:
+        # Se ainda havia registros na janela, não fingir cobertura completa.
+        if datas_validas and max(datas_validas) >= inicio:
+            raise FalhaColeta("MME: limite de páginas atingido antes do fim da janela")
+    return {"publicacoes": publicacoes, "listadas": total_listadas, "texto": ""}
+
+
 METODOS = {
+    "mme_consultas": coleta_mme_consultas,
     "email": coleta_email,
     "html": listagem_html,
     "volto": api_volto,
