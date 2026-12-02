@@ -1332,49 +1332,92 @@ def _mme_post(cliente, pagina, tamanho=20):
     return dados
 
 
+def _id_consulta_mme(valor):
+    """Normaliza o identificador inteiro oficial da consulta MME, ou None."""
+    if isinstance(valor, bool) or valor is None:
+        return None
+    if isinstance(valor, int):
+        return valor if valor > 0 else None
+    texto = str(valor).strip()
+    if texto.isdigit():
+        numero = int(texto)
+        return numero if numero > 0 else None
+    return None
+
+
 def coleta_mme_consultas(cliente, fonte, inicio, fim):
-    """Lista consultas recentes; conserva número e data oficiais sem inventar URL individual."""
+    """
+    Lista consultas recentes da API pública do MME; conserva o identificador
+    oficial ('id_consulta_mme') e a data oficial sem inventar URL individual.
+    """
     publicacoes, vistos = [], set()
     total_listadas = 0
     limite_paginas = 10  # 200 consultas; para ao alcançar datas anteriores à janela.
+    ultima_datas_validas = []
+    ultima_teve_novos = False
+    ultima_encerrada = False
+
     for pagina in range(limite_paginas):
         dados = _mme_post(cliente, pagina)
         itens = dados["content"]
         if not itens:
+            ultima_encerrada = True
             break
         total_listadas += len(itens)
         datas_validas = []
+        novos_na_pagina = 0
         for item in itens:
             if not isinstance(item, dict):
                 raise FalhaColeta("MME: consulta com formato inválido")
-            identificador = item.get("id")
+            identificador = _id_consulta_mme(item.get("id"))
             titulo = " ".join(str(item.get("titulo") or "").split())
             data = data_de_campo(item.get("dtPublicadoDou"))
             if data:
                 datas_validas.append(data)
-            if not isinstance(identificador, int) or identificador in vistos or not titulo:
+            if identificador is None or identificador in vistos or not titulo:
                 continue
             vistos.add(identificador)
+            novos_na_pagina += 1
             area = " ".join(str(item.get("area") or "").split())
             situacao = " ".join(str(item.get("status") or "").split())
             inicio_consulta = str(item.get("dtInicio") or "")
             fim_consulta = str(item.get("dtFim") or "")
-            resumo = (f"Consulta Pública MME nº {identificador}. "
-                      f"Área: {area or 'não informada'}. Situação: {situacao or 'não informada'}. "
-                      f"Contribuições: {inicio_consulta or '?'} a {fim_consulta or '?'}.")
+            resumo = (
+                f"Consulta Pública MME nº {identificador}. "
+                f"Área: {area or 'não informada'}. Situação: {situacao or 'não informada'}. "
+                f"Contribuições: {inicio_consulta or '?'} a {fim_consulta or '?'}."
+            )
             publicacoes.append({
+                "id_consulta_mme": identificador,
                 "titulo": f"Consulta Pública MME nº {identificador}: {titulo}"[:200],
                 "url": MME_PORTAL,  # Link geral validado; detalhes individuais retornaram 403.
                 "data": data.isoformat() if data else "",
-                "hora": "", "descricao": resumo,
+                "hora": "",
+                "descricao": resumo,
             })
-        if datas_validas and max(datas_validas) < inicio:
+        ultima_datas_validas = datas_validas
+        ultima_teve_novos = novos_na_pagina > 0
+        if novos_na_pagina == 0:
+            ultima_encerrada = True
             break
-        if dados.get("last") is True or len(itens) < 20:
+        if datas_validas and max(datas_validas) < inicio:
+            ultima_encerrada = True
+            break
+        total_paginas = dados.get("totalPages")
+        if (
+            dados.get("last") is True
+            or len(itens) < 20
+            or (isinstance(total_paginas, int) and pagina + 1 >= total_paginas)
+        ):
+            ultima_encerrada = True
             break
     else:
-        # Se ainda havia registros na janela, não fingir cobertura completa.
-        if datas_validas and max(datas_validas) >= inicio:
+        # Se o limite de páginas foi atingido ainda dentro da janela (ou com
+        # páginas novas sem data que não permitem afirmar fim da janela), falha.
+        if not ultima_encerrada and (
+            (ultima_datas_validas and max(ultima_datas_validas) >= inicio)
+            or (not ultima_datas_validas and ultima_teve_novos)
+        ):
             raise FalhaColeta("MME: limite de páginas atingido antes do fim da janela")
     return {"publicacoes": publicacoes, "listadas": total_listadas, "texto": ""}
 

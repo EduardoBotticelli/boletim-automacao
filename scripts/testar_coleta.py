@@ -2128,6 +2128,150 @@ def teste_relevancia_editorial_apenas_informativa_nao_altera_selecao():
     assert "Relevância editorial (informativa)" in html
 
 
+def teste_mme_coleta_preserva_id_paginacao_e_datas_ausentes():
+    """
+    Coleta simulada do MME preserva id_consulta_mme para 243 e 242, deduplica
+    o mesmo ID, aceita dtPublicadoDou ausente, para ao sair da janela e falha
+    se atingir limite de paginas ainda dentro da janela.
+    """
+    import datetime
+    import coleta_direta
+
+    paginas = {
+        0: {
+            "content": [
+                {"id": 243, "titulo": "Flexibilidade operativa do SIN", "dtPublicadoDou": "2026-11-27", "area": "SEE", "status": "Aberta", "dtInicio": "2026-11-27", "dtFim": "2026-12-27"},
+                {"id": 242, "titulo": "Revisão do Luz para Todos", "dtPublicadoDou": None, "area": "SEE", "status": "Aberta", "dtInicio": "2026-11-26", "dtFim": "2026-12-26"},
+                {"id": 243, "titulo": "Flexibilidade operativa do SIN (duplicada)", "dtPublicadoDou": "2026-11-27"},
+            ] + [
+                {"id": 240 - i, "titulo": f"Consulta intermediaria {240 - i}", "dtPublicadoDou": "2026-11-26"}
+                for i in range(17)
+            ],
+            "last": False,
+            "totalPages": 3,
+        },
+        1: {
+            "content": [
+                {"id": 210, "titulo": "Consulta antiga fora da janela", "dtPublicadoDou": "2026-11-01"},
+            ],
+            "last": False,
+            "totalPages": 3,
+        },
+    }
+    chamadas = []
+
+    def falso_post(cliente, pagina, tamanho=20):
+        chamadas.append(pagina)
+        return paginas[pagina]
+
+    original = coleta_direta._mme_post
+    coleta_direta._mme_post = falso_post
+    try:
+        res = coleta_direta.coleta_mme_consultas(
+            None,
+            {"fonte": "MME | Consultas Públicas"},
+            datetime.date(2026, 11, 25),
+            datetime.date(2026, 11, 27),
+        )
+    finally:
+        coleta_direta._mme_post = original
+
+    assert chamadas == [0, 1], chamadas
+    por_id = {p["id_consulta_mme"]: p for p in res["publicacoes"]}
+    assert 243 in por_id and 242 in por_id
+    assert sum(p["id_consulta_mme"] == 243 for p in res["publicacoes"]) == 1
+    assert por_id[243]["data"] == "2026-11-27"
+    assert por_id[242]["data"] == ""
+    assert por_id[243]["url"] == coleta_direta.MME_PORTAL
+    assert por_id[242]["url"] == coleta_direta.MME_PORTAL
+
+    # Paginas repetidas (API ignora pageNumber) devem parar sem loop infinito.
+    chamadas_rep = []
+
+    def falso_post_repetido(cliente, pagina, tamanho=20):
+        chamadas_rep.append(pagina)
+        return {
+            "content": [
+                {"id": 243 - i, "titulo": f"Consulta {243 - i}", "dtPublicadoDou": "2026-11-27"}
+                for i in range(20)
+            ],
+            "last": False,
+        }
+
+    coleta_direta._mme_post = falso_post_repetido
+    try:
+        res_rep = coleta_direta.coleta_mme_consultas(
+            None,
+            {"fonte": "MME | Consultas Públicas"},
+            datetime.date(2026, 11, 25),
+            datetime.date(2026, 11, 27),
+        )
+    finally:
+        coleta_direta._mme_post = original
+    assert chamadas_rep == [0, 1], chamadas_rep
+    assert len(res_rep["publicacoes"]) == 20
+
+    # 10 paginas cheias dentro da janela devem falhar explicitamente.
+    def falso_post_infinito(cliente, pagina, tamanho=20):
+        base_id = 1000 - pagina * 20
+        return {
+            "content": [
+                {"id": base_id - i, "titulo": f"Consulta {base_id - i}", "dtPublicadoDou": "2026-11-27"}
+                for i in range(20)
+            ],
+            "last": False,
+        }
+
+    coleta_direta._mme_post = falso_post_infinito
+    try:
+        try:
+            coleta_direta.coleta_mme_consultas(
+                None,
+                {"fonte": "MME | Consultas Públicas"},
+                datetime.date(2026, 11, 25),
+                datetime.date(2026, 11, 27),
+            )
+            raise AssertionError("deveria falhar ao atingir limite de paginas na janela")
+        except coleta_direta.FalhaColeta as erro:
+            assert "limite de páginas" in str(erro)
+    finally:
+        coleta_direta._mme_post = original
+
+
+def teste_mme_preserva_id_e_deduplica_na_classificacao_e_recuperacao():
+    """
+    Itens MME devolvidos pela IA sem id_consulta_mme recebem o ID extraido do
+    titulo, duplicatas do mesmo ID sao eliminadas e a consulta 242 nao devolvida
+    pela IA e recuperada sem colidir com a 243 na mesma URL.
+    """
+    import coleta_direta
+
+    portal = coleta_direta.MME_PORTAL
+    itens_ia = [
+        {"fonte": "MME | Consultas Públicas", "titulo": "Consulta Pública MME nº 243: Flexibilidade operativa", "url": portal, "boletins": ["regulatorio-oleo-gas"]},
+        {"fonte": "MME | Consultas Públicas", "titulo": "Consulta Pública MME nº 243: Flexibilidade operativa (duplicata)", "url": portal, "boletins": ["regulatorio-oleo-gas"]},
+    ]
+    itens = gb.preservar_e_deduplicar_mme(itens_ia)
+    assert len(itens) == 1
+    assert itens[0]["id_consulta_mme"] == 243
+
+    material = [{
+        "fonte": "MME | Consultas Públicas",
+        "categoria": "Energia e Recursos",
+        "estruturado": True,
+        "dou": False,
+        "publicacoes": [
+            {"id_consulta_mme": 243, "titulo": "Consulta Pública MME nº 243: Flexibilidade operativa", "url": portal, "data": "2026-11-27", "descricao": "Desc 243", "enviar": True, "na_janela": True},
+            {"id_consulta_mme": 242, "titulo": "Consulta Pública MME nº 242: Revisão do Luz para Todos", "url": portal, "data": "", "descricao": "Desc 242", "enviar": True, "na_janela": True},
+        ],
+    }]
+    novos, _ = gb.publicacoes_nao_devolvidas(material, itens, "modelo-falso")
+    assert len(novos) == 1
+    assert novos[0]["id_consulta_mme"] == 242
+    itens = gb.preservar_e_deduplicar_mme(itens + novos)
+    assert [i["id_consulta_mme"] for i in itens] == [243, 242]
+
+
 TESTES = [
     teste_busca_sobrevive_em_pagina_grande,
     teste_sem_busca_o_comportamento_nao_muda,
@@ -2221,6 +2365,8 @@ TESTES = [
     teste_lotes_balanceados_por_volume_de_caracteres,
     teste_separacao_falhas_coleta_e_classificacao,
     teste_relevancia_editorial_apenas_informativa_nao_altera_selecao,
+    teste_mme_coleta_preserva_id_paginacao_e_datas_ausentes,
+    teste_mme_preserva_id_e_deduplica_na_classificacao_e_recuperacao,
 ]
 
 
