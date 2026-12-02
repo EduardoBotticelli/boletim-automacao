@@ -138,9 +138,7 @@
     "url": "https://consultas-publicas.mme.gov.br/home",
     "ativo": true,
     "tipo_coleta": "lista_estruturada",
-    "coleta": "mme_consultas",
-    "suspenso": true,
-    "motivo_suspensao": "Coletor API preparado; aguarda validação de URL individual por consulta para evitar deduplicação pelo link geral."
+    "coleta": "mme_consultas"
   },
   {
     "fonte": "ONS | Notícias",

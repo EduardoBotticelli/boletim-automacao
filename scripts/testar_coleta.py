@@ -1335,7 +1335,7 @@ def teste_coleta_do_fontes_json_e_valida():
     coaf = next(f for f in fontes if f["fonte"].startswith("COAF"))
     assert coaf["suspenso"] and coaf["reativar_em"] == "2026-10-26" and coaf["motivo_suspensao"] == "Defeso eleitoral"
     mme = next(f for f in fontes if f["fonte"] == "MME | Consultas Públicas")
-    assert mme["suspenso"] and "reativar_em" not in mme
+    assert mme["ativo"] is True and not mme.get("suspenso") and mme["coleta"] == "mme_consultas"
 
 
 def teste_publicacao_que_a_ia_nao_devolve_vai_ao_portal_sem_radar():

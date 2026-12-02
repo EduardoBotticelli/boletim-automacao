@@ -2022,10 +2022,11 @@ def teste_mme_decisoes_nao_misturam_e_geracao_final_preserva_242_e_243():
     import coleta_direta
     import gerar_boletim_final as gbf
 
-    # Confirma que MME segue suspenso em fontes.json.
+    # Confirma que MME esta ativo com coleta direta pela API publica (sem Firecrawl).
     fontes = json.loads((BASE_DIR / "fontes.json").read_text(encoding="utf-8"))
     mme_cfg = next(f for f in fontes if f.get("fonte") == "MME | Consultas Públicas")
-    assert mme_cfg.get("suspenso") is True, "MME deve permanecer suspenso ate aprovacao"
+    assert mme_cfg.get("ativo") is True and not mme_cfg.get("suspenso"), mme_cfg
+    assert mme_cfg.get("coleta") == "mme_consultas", mme_cfg
 
     # 1) API simulada -> coleta_mme_consultas
     portal = coleta_direta.MME_PORTAL
