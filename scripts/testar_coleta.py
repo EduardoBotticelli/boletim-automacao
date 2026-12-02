@@ -506,8 +506,8 @@ def teste_503_espera_e_repete_no_mesmo_modelo():
     (dados, modelo, logs), esperas = com_esperas_registradas(lambda: gb.gemini(cliente, "P", orcamento))
 
     assert modelo == primeiro, f"desceu para {modelo}"
-    assert esperas == [30], esperas
-    assert orcamento["espera"] == 30, orcamento
+    assert esperas == [gb.ESPERAS_SOBRECARGA[0]], esperas
+    assert orcamento["espera"] == gb.ESPERAS_SOBRECARGA[0], orcamento
     assert orcamento["modelo_que_respondeu"] == primeiro, orcamento
     assert [t.get("tipo_erro") for t in logs if t["status"] == "erro"] == ["sobrecarga"]
 
@@ -530,7 +530,7 @@ def teste_429_retrocede_com_espera_e_sucesso_no_mesmo_modelo():
     (dados, modelo, logs), esperas = com_esperas_registradas(lambda: gb.gemini(cliente, "P", {"espera": 0}))
 
     assert modelo == primeiro
-    assert esperas == [30], esperas
+    assert esperas == [gb.ESPERAS_SOBRECARGA[0]], esperas
     assert cliente.chamadas == [primeiro, primeiro]
     assert logs[0]["tipo_erro"] == "cota"
     assert "modelo" not in logs[0] and "erro" not in logs[0], logs[0]
@@ -568,6 +568,10 @@ def teste_teto_esgotado_nao_espera_em_modelo_nenhum():
 
 
 def teste_lotes_seguintes_vao_direto_ao_modelo_que_respondeu():
+    """
+    Apos um modelo responder, os lotes seguintes priorizam diretamente esse
+    modelo funcional e pulam os modelos ja marcados como indisponiveis.
+    """
     primeiro, segundo, terceiro = MODELOS_TESTE[:3]
     cliente = ClienteFalso({primeiro: [ErroFalso(503, "UNAVAILABLE")], segundo: [ErroFalso(503, "UNAVAILABLE")], terceiro: [{"itens": []}]})
     dossier = dossier_falso(14)
@@ -577,22 +581,29 @@ def teste_lotes_seguintes_vao_direto_ao_modelo_que_respondeu():
         (unido, modelos, registro, falharam), esperas = com_esperas_registradas(lambda: gb.classificar(cliente, "P", "\nC\n", dossier))
 
     assert modelos == [terceiro] * 3 and falharam == [], (modelos, falharam)
-    assert cliente.chamadas == [primeiro] * 4 + [segundo, terceiro, primeiro, terceiro, primeiro, terceiro], cliente.chamadas
-    assert esperas == [30, 60, 90, gb.INTERVALO_LOTES, gb.INTERVALO_LOTES], esperas
+    # Lote 1 tenta primeiro (1+3), segundo (1+3) e acerta no terceiro;
+    # Lotes 2 e 3 vao direto ao terceiro sem desperdiçar chamadas no primeiro/segundo.
+    assert cliente.chamadas == [primeiro] * 4 + [segundo] * 4 + [terceiro, terceiro, terceiro], cliente.chamadas
+    assert esperas == list(gb.ESPERAS_SOBRECARGA) * 2 + [gb.INTERVALO_LOTES, gb.INTERVALO_LOTES], esperas
     assert [r["espera_por_sobrecarga_s"] for r in registro] == [180, 0, 0], registro
     assert "nova tentativa" in saida.getvalue(), saida.getvalue()
 
 
 def teste_primeiro_modelo_que_volta_desfaz_a_fixacao():
-    primeiro = MODELOS_TESTE[0]
-    cliente = ClienteFalso({primeiro: [{"itens": []}]})
-    orcamento = {"espera": 0, "modelo_que_respondeu": MODELOS_TESTE[2]}
+    """
+    O modelo funcional fixado e tentado primeiro; se ele falhar, a cascata
+    volta ao alias/catalogo e atualiza o modelo fixado.
+    """
+    primeiro, fixado = MODELOS_TESTE[0], MODELOS_TESTE[2]
+    cliente = ClienteFalso({fixado: [ErroFalso(503, "UNAVAILABLE")], primeiro: [{"itens": []}]})
+    orcamento = {"espera": 0, "modelo_que_respondeu": fixado}
 
     (dados, modelo, logs), esperas = com_esperas_registradas(lambda: gb.gemini(cliente, "P", orcamento))
 
-    assert modelo == primeiro and cliente.chamadas == [primeiro], cliente.chamadas
-    assert logs == [{"modelo": primeiro, "tentativa": 1, "status": "sucesso", "duracao_s": 0}], logs
+    assert modelo == primeiro
+    assert cliente.chamadas == [fixado] * 4 + [primeiro], cliente.chamadas
     assert orcamento["modelo_que_respondeu"] == primeiro
+    assert fixado in orcamento["modelos_indisponiveis"]
 
 
 def teste_modelo_fixado_que_falha_desce_e_tenta_por_ultimo_os_que_pulou():
@@ -603,8 +614,8 @@ def teste_modelo_fixado_que_falha_desce_e_tenta_por_ultimo_os_que_pulou():
 
     (dados, modelo, logs), esperas = com_esperas_registradas(lambda: gb.gemini(cliente, "P", orcamento))
 
-    assert cliente.chamadas == [m[0]] * 4 + [m[2], m[3], m[4], m[1]], cliente.chamadas
-    assert esperas == [30, 60, 90], esperas
+    assert cliente.chamadas == [m[2]] * 4 + [m[0]] * 4 + [m[3], m[4], m[1]], cliente.chamadas
+    assert esperas == list(gb.ESPERAS_SOBRECARGA) * 2, esperas
     assert modelo == m[1] and orcamento["modelo_que_respondeu"] == m[1], orcamento
 
 
@@ -1684,12 +1695,12 @@ def teste_prazo_curto_corta_a_espera_por_sobrecarga():
     primeiro, segundo = MODELOS_TESTE[0], MODELOS_TESTE[1]
     cliente = ClienteFalso({primeiro: [ErroFalso(503, "UNAVAILABLE")], segundo: [{"itens": []}]})
     relogio = Relogio()
-    orcamento = {"espera": 0, "limite": relogio.agora + 50}
+    orcamento = {"espera": 0, "limite": relogio.agora + gb.MINIMO_CHAMADA + gb.ESPERAS_SOBRECARGA[0] - 1}
 
     (dados, modelo, logs), esperas = com_esperas_registradas(lambda: com_relogio(lambda: gb.gemini(cliente, "P", orcamento), relogio))
 
     assert modelo == segundo, modelo
-    assert esperas == [], f"esperar 30 s e repetir passaria do prazo: {esperas}"
+    assert esperas == [], f"esperar {gb.ESPERAS_SOBRECARGA[0]} s e repetir passaria do prazo: {esperas}"
     assert orcamento["espera"] == 0 and not orcamento.get("esgotado")
 
 
@@ -1955,6 +1966,168 @@ def teste_relatorio_cobertura_separa_cinco_estados_e_auditoria_html():
         assert rotulo in html_out, rotulo
 
 
+def teste_cascata_pula_modelo_indisponivel_404_e_prioriza_funcional():
+    """
+    Modelos 404/inexistentes nao sao chamados de novo em lotes seguintes e o
+    modelo funcional responde primeiro sem desperdicar backoff.
+    """
+    m = MODELOS_TESTE
+    cliente = ClienteFalso({
+        m[0]: [ErroFalso(404, "MODEL_NOT_FOUND")],
+        m[1]: [ErroFalso(504, "DEADLINE_EXCEEDED")],
+        m[2]: [{"itens": []}],
+    })
+    dossier = dossier_falso(12)
+    (unido, modelos, registro, falharam), esperas = com_esperas_registradas(
+        lambda: gb.classificar(cliente, "P", "\nC\n", dossier)
+    )
+    assert modelos == [m[2], m[2]] and falharam == []
+    # Lote 1: m[0] (404), m[1] (504), m[2] (ok). Lote 2: direto em m[2].
+    assert cliente.chamadas == [m[0], m[1], m[2], m[2]], cliente.chamadas
+    assert esperas == [gb.INTERVALO_LOTES], esperas
+
+
+def teste_cascata_ultimo_recurso_tenta_modelo_transitorio_se_todos_falharem():
+    """
+    Se todos os modelos ativos falharem, modelos com erro transitorio anterior
+    sao tentados uma vez como ultimo recurso (sem backoff) e reabilitados se
+    responderem; modelos 404 continuam excluidos.
+    """
+    m = MODELOS_TESTE
+    cliente = ClienteFalso({
+        m[0]: [ErroFalso(404, "NOT_FOUND")],
+        m[1]: [{"itens": []}],
+        m[2]: [ErroFalso(429, "RESOURCE_EXHAUSTED")],
+        m[3]: [ErroFalso(429, "RESOURCE_EXHAUSTED")],
+        m[4]: [ErroFalso(429, "RESOURCE_EXHAUSTED")],
+    })
+    orcamento = {
+        "espera": gb.TETO_ESPERA_SOBRECARGA,
+        "modelos_indisponiveis": {m[0]: "inexistente", m[1]: "sobrecarga"},
+    }
+    (dados, modelo, _), esperas = com_esperas_registradas(
+        lambda: gb.gemini(cliente, "P", orcamento)
+    )
+    # m[0] (404) nunca e chamado; m[2..4] falham; m[1] responde como ultimo recurso.
+    assert m[0] not in cliente.chamadas
+    assert modelo == m[1]
+    assert m[1] not in orcamento["modelos_indisponiveis"]
+    assert esperas == []
+
+
+def teste_lotes_balanceados_por_volume_de_caracteres():
+    """
+    Fontes grandes e pequenas sao balanceadas por caracteres respeitando
+    MAX_CHARS_LOTE e LOTE_FONTES, sem perder nenhuma fonte.
+    """
+    dossier = [
+        {"fonte": f"Grande {i}", "conteudo": "x" * 22_000} for i in range(3)
+    ] + [
+        {"fonte": f"Pequena {i}", "conteudo": "y" * 2_000} for i in range(6)
+    ]
+    lotes = gb.lotes_de(dossier, gb.LOTE_FONTES, max_chars=45_000)
+    assert len(lotes) >= 2
+    assert all(len(lote) <= gb.LOTE_FONTES for lote in lotes)
+    for lote in lotes:
+        chars = sum(gb._tamanho_item_dossier(x) for x in lote)
+        assert chars <= 45_000, f"lote excedeu teto: {chars}"
+    todas = [x["fonte"] for lote in lotes for x in lote]
+    assert sorted(todas) == sorted(x["fonte"] for x in dossier)
+
+
+def teste_separacao_falhas_coleta_e_classificacao():
+    """
+    Fontes coletadas normalmente cujo lote Gemini falhou vao para
+    fontes_com_falha_classificacao e NAO para fontes_com_erro_tecnico.
+    """
+    processadas = [
+        {"fonte": "MMA | Notícias", "status": "erro_conteudo_origem", "erro": "Conteúdo restrito"},
+        {"fonte": "ANEEL | Últimas Notícias", "status": "ok"},
+        {"fonte": "CVM | Notícias", "status": "ok"},
+    ]
+    etapa_ia = {
+        "fontes_nao_classificadas": {
+            "ANEEL | Últimas Notícias": {"situacao": "fora_do_prazo", "lote": 4, "publicacoes_seguem_pelas_regras": True},
+            "CVM | Notícias": {"situacao": "falhou", "lote": 5, "publicacoes_seguem_pelas_regras": False},
+        }
+    }
+    erros_coleta, falhas_ia = gb.separar_falhas_coleta_e_classificacao(
+        processadas, etapa_ia, ["MMA | Notícias", "ANEEL | Últimas Notícias", "CVM | Notícias"]
+    )
+    assert [e["fonte"] for e in erros_coleta] == ["MMA | Notícias"]
+    assert [f["fonte"] for f in falhas_ia] == ["ANEEL | Últimas Notícias", "CVM | Notícias"]
+    assert falhas_ia[0]["situacao"] == "fora_do_prazo"
+    assert falhas_ia[1]["situacao"] == "falhou"
+
+
+def teste_relevancia_editorial_apenas_informativa_nao_altera_selecao():
+    """
+    A classificacao de relevancia e natureza e apenas informativa: nunca
+    exclui noticias nem altera 'boletins' ou 'boletins_rejeitados', mesmo
+    quando marcada como 'baixa'.
+    """
+    import gerar_auditoria_html
+
+    item_ia_baixa = {
+        "fonte": "ANEEL | Últimas Notícias",
+        "titulo": "Nota informativa setorial",
+        "resumo": "Comunicado sobre cronograma.",
+        "boletins": ["regulatorio-oleo-gas"],
+        "boletins_rejeitados": [{"boletim": "ambiental-esg", "motivo": "Indireto."}],
+        "relevancia_editorial": "baixa",
+        "natureza_ato": "noticia_setorial",
+        "motivo_relevancia": "Sem alteracao normativa.",
+    }
+    item_heuristica_norma = {
+        "fonte": "ANP | Notícias",
+        "titulo": "ANP publica Resolução nº 999 sobre biocombustíveis",
+        "resumo": "Nova norma regula comercializacao.",
+        "boletins": ["regulatorio-oleo-gas"],
+        "boletins_rejeitados": [],
+    }
+    item_heuristica_cp = {
+        "fonte": "CVM | Notícias",
+        "titulo": "CVM abre consulta pública sobre fundos de investimento",
+        "resumo": "Prazo de 30 dias para manifestacoes.",
+        "boletins": ["mercado-capitais-fundos"],
+        "boletins_rejeitados": [],
+    }
+
+    itens = [item_ia_baixa, item_heuristica_norma, item_heuristica_cp]
+    for it in itens:
+        gb.classificar_relevancia_informativa(it)
+
+    # Nenhuma selecao de Radar foi alterada e nenhum item foi excluido.
+    assert item_ia_baixa["boletins"] == ["regulatorio-oleo-gas"]
+    assert item_ia_baixa["boletins_rejeitados"] == [{"boletim": "ambiental-esg", "motivo": "Indireto."}]
+    assert item_ia_baixa["relevancia_editorial"] == "baixa"
+    assert item_ia_baixa["relevancia_origem"] == "ia"
+
+    assert item_heuristica_norma["relevancia_editorial"] == "alta"
+    assert item_heuristica_norma["natureza_ato"] == "norma_ou_regulacao"
+    assert item_heuristica_norma["relevancia_origem"] == "heuristica"
+
+    assert item_heuristica_cp["relevancia_editorial"] == "alta"
+    assert item_heuristica_cp["natureza_ato"] == "consulta_ou_audiencia_publica"
+
+    resumo = gb.resumo_relevancia_editorial(itens)
+    assert resumo["relevancia"] == {"alta": 2, "media": 0, "baixa": 1}
+
+    boletim = {
+        "data_execucao": "2026-04-14",
+        "janela_aplicada": {"inicio": "2026-04-13", "fim": "2026-04-14"},
+        "itens": itens,
+        "fontes_com_erro_tecnico": [{"fonte": "MMA | Notícias", "motivo": "Erro HTTP"}],
+        "fontes_com_falha_classificacao": [{"fonte": "ANEEL | Últimas Notícias", "situacao": "fora_do_prazo", "motivo": "Prazo IA"}],
+        "boletins_config": {"boletins_disponiveis": gb.SLUGS, "nomes_radares": gb.NOMES},
+        "auditoria": {"relevancia_editorial_distribuicao": resumo},
+    }
+    html = gerar_auditoria_html.renderizar_auditoria(boletim, {})
+    assert "Erros técnicos de coleta" in html
+    assert "Falhas de classificação (IA)" in html
+    assert "Relevância editorial (informativa)" in html
+
+
 TESTES = [
     teste_busca_sobrevive_em_pagina_grande,
     teste_sem_busca_o_comportamento_nao_muda,
@@ -2043,6 +2216,11 @@ TESTES = [
     teste_anp_ano_usa_url_do_ano_no_fallback_e_apara_menu_govbr,
     teste_receita_aceita_linhas_sem_href_e_fallback_filtra_orgaos,
     teste_relatorio_cobertura_separa_cinco_estados_e_auditoria_html,
+    teste_cascata_pula_modelo_indisponivel_404_e_prioriza_funcional,
+    teste_cascata_ultimo_recurso_tenta_modelo_transitorio_se_todos_falharem,
+    teste_lotes_balanceados_por_volume_de_caracteres,
+    teste_separacao_falhas_coleta_e_classificacao,
+    teste_relevancia_editorial_apenas_informativa_nao_altera_selecao,
 ]
 
 
