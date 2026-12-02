@@ -8,8 +8,6 @@
 
 [Serviços mais acessados do govbr](https://www.gov.br/mma/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//www.gov.br/mma/pt-br/assuntos/noticias/ultimas-noticias#) [Serviços em destaque do govbr](https://www.gov.br/mma/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//www.gov.br/mma/pt-br/assuntos/noticias/ultimas-noticias#)
 
-Serviços recomendados para você
-
 Serviços mais acessados do govbr
 
 [1Assinatura Eletrônica](https://www.gov.br/pt-br/servicos/assinatura-eletronica?origem=maisacessado_inst) [2Obter passaporte e outros documentos de viagem](https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro?origem=maisacessado_inst) [3Consultar Meu Imposto de Renda](https://www.gov.br/pt-br/servicos/consultar-meu-imposto-de-renda?origem=maisacessado_inst) [4Consultar dados do Cadastro Único](https://www.gov.br/pt-br/servicos/consultar-dados-do-cadastro-unico-cadunico?origem=maisacessado_inst) [5Emitir DAS do MEI](https://www.gov.br/pt-br/servicos/emitir-das-para-pagamento-de-tributos-do-mei?origem=maisacessado_inst) [6Consultar CPF](https://www.gov.br/pt-br/servicos/consultar-cadastro-de-pessoas-fisicas?origem=maisacessado_inst)

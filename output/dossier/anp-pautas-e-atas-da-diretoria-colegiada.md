@@ -103,7 +103,7 @@ Termos mais buscados
     - [Estudos e Notas Técnicas](https://www.gov.br/anp/pt-br/assuntos/movimentacao-estocagem-e-comercializacao-de-gas-natural/estudos-e-notas-tecnicas)
     - [Transporte de Gás Natural](https://www.gov.br/anp/pt-br/assuntos/movimentacao-estocagem-e-comercializacao-de-gas-natural/transporte-de-gas-natural)
     - [Autorização de instalações de abastecimento veicular com GNV e GNLV](https://www.gov.br/anp/pt-br/assuntos/movimentacao-estocagem-e-comercializacao-de-gas-natural/autorizacao-de-instalacoes-de-abastecimento-veicular-com-gnv-e-gnlv-1)
-  - [Preços e Defesa da Concorrência](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia)    - [Preços](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos)
+  - [Preços e Defesa da Concorrência](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia)    - [Arquivos Preços](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/arquivos-precos)
     - [Defesa da Concorrência](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/defesa-da-concorrencia)
     - [Estudos Econômicos](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/estudos-economicos)
     - [Subvenção ao diesel ,GLP e etanol - 2026](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/subvencao-2026)
@@ -111,6 +111,7 @@ Termos mais buscados
     - [Histórico da liberação dos preços de combustíveis no mercado brasileiro](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/historico-da-liberacao-dos-precos-de-combustiveis-no-mercado-brasileiro)
     - [Instruções para envio de dados de comercialização](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/instrucoes-para-envio-de-dados-de-comercializacao)
     - [Painel Dinâmico Transparência na Distribuição](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/transparencia-na-distribuicao)
+    - [Plataforma Integrada de Supervisão e Transparência do Abastecimento de Combustíveis (PISTA)](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/plataforma-integrada-de-supervisao-e-transparencia-do-abastecimento-de-combustiveis-pista)
   - [Produção de derivados de petróleo e processamento de gás natural](https://www.gov.br/anp/pt-br/assuntos/producao-de-derivados-de-petroleo-e-processamento-de-gas-natural)    - [Formulador de combustível](https://www.gov.br/anp/pt-br/assuntos/producao-de-derivados-de-petroleo-e-processamento-de-gas-natural/formulador-de-combustivel)
     - [Processamento de Gás Natural](https://www.gov.br/anp/pt-br/assuntos/producao-de-derivados-de-petroleo-e-processamento-de-gas-natural/processamento-de-gas-natural)
     - [Produção por centrais de matérias-primas petroquímicas (CPQ)](https://www.gov.br/anp/pt-br/assuntos/producao-de-derivados-de-petroleo-e-processamento-de-gas-natural/producao-por-centrais-de-materias-primas-petroquimicas-cpq)
@@ -433,5 +434,4 @@ Termos mais buscados
     - [Consultas e Audiências Públicas](https://www.gov.br/anp/pt-br/rodadas-anp/oferta-permanente/consultas-e-audiencias-publicas)
     - [Resolução de procedimentos licitatórios do regime de concessão – Consulta e Audiência Públicas nº 01/2015 - Resolução nº 18/2015 (revogada pela Resolução ANP nº 969/2024)](https://www.gov.br/anp/pt-br/rodadas-anp/oferta-permanente/resolucao-de-procedimentos-licitatorios-do-regime-de-concessao-2013-consulta-e-audiencia-publicas-no-01-2015-resolucao-no-18-2015-revogada-pela-resolucao-anp-no-969-2024)
     - [Resolução de procedimentos licitatórios do regime de partilha da produção – Consulta e Audiência Públicas nº 16/2013 – Resolução nº 24/2013 (revogada pela Resolução ANP nº 969/2024)](https://www.gov.br/anp/pt-br/rodadas-anp/oferta-permanente/resolucao-de-procedimentos-licitatorios-do-regime-de-partilha-da-producao-2013-consulta-e-audiencia-publicas-no-16-2013-2013-resolucao-no-24-2013-revogada-pela-resolucao-anp-no-969-2024)
-    - [Seminários e Workshops da Oferta Permanente](https://www.gov.br/anp/pt-br/rodadas-anp/oferta-permanente/seminarios-da-oferta-permanente)
-  - [Atividades em Andamento](https://www.gov.br/anp/pt-br/rodadas-anp/atividades-andamento)    - [6º Ciclo da Oferta Permanente de Concessão](https://www.gov.br/anp/pt-br/rodadas-anp/oferta-permanente/opc/6o-ciclo-da-oferta-perm
+    - [Seminários e Workshops da Oferta Permanente](https://www.gov.br/anp/pt-br/rodadas-anp/o

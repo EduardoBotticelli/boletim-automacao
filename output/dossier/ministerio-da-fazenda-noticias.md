@@ -1,10 +1,6 @@
-Info
+id="content-core">
 
-# Últimas Notícias
-
-Publicado em01/01/2016 11h22Atualizado em25/11/2026 14h59
-
-[Filtrar](https://www.gov.br/fazenda/pt-br/assuntos/noticias#)
+[Filtrar](https://www.gov.br/fazenda/pt-br/assuntos/noticias)
 
 Pesquisar Notícias
 
@@ -12,3137 +8,624 @@ Período
 
 De
 
-Novembro2026
-
-Dom
-
-Seg
-
-Ter
-
-Qua
-
-Qui
-
-Sex
-
-Sab
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-14
-
-15
-
-16
-
-17
-
-18
-
-19
-
-20
-
-21
-
-22
-
-23
-
-24
-
-25
-
-26
-
-27
-
-28
-
-29
-
-30
-
-✕
-
-Jan
-
-Fev
-
-Mar
-
-Abr
-
-Mai
-
-Jun
-
-Jul
-
-Ago
-
-Set
-
-Out
-
-Nov
-
-Dez
-
-Submit
-
 Ate
-
-Novembro2026
-
-Dom
-
-Seg
-
-Ter
-
-Qua
-
-Qui
-
-Sex
-
-Sab
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-14
-
-15
-
-16
-
-17
-
-18
-
-19
-
-20
-
-21
-
-22
-
-23
-
-24
-
-25
-
-26
-
-27
-
-28
-
-29
-
-30
-
-✕
-
-Jan
-
-Fev
-
-Mar
-
-Abr
-
-Mai
-
-Jun
-
-Jul
-
-Ago
-
-Set
-
-Out
-
-Nov
-
-Dez
-
-Submit
 
 Categoria
 
-TodasAgricultura e PecuáriaAssistência SocialCiência e TecnologiaComunicações e Transparência PúblicaCultura, Artes, História e EsportesDefesa Civil e Defesa NacionalEducação e PesquisaEmpresa, Indústria e ComércioEnergia, Minerais e CombustíveisFinanças, Impostos e Gestão PúblicaInfraestrutura, Trânsito e TransportesJustiça e SegurançaMeio Ambiente e ClimaSaúde e Vigilância SanitáriaTrabalho, Emprego e PrevidênciaViagens e TurismoTodas
+Todas
 
-TodasAgricultura e PecuáriaAssistência SocialCiência e TecnologiaComunicações e Transparência PúblicaCultura, Artes, História e EsportesDefesa Civil e Defesa NacionalEducação e PesquisaEmpresa, Indústria e ComércioEnergia, Minerais e CombustíveisFinanças, Impostos e Gestão PúblicaInfraestrutura, Trânsito e TransportesJustiça e SegurançaMeio Ambiente e ClimaSaúde e Vigilância SanitáriaTrabalho, Emprego e PrevidênciaViagens e Turismo
+Agricultura e Pecuária
 
-LimparAplicar
+Assistência Social
 
-- MERCADO DE CARBONO
+Ciência e Tecnologia
 
+Comunicações e Transparência Pública
 
+Cultura, Artes, História e Esportes
 
-## [Ministério da Fazenda abrirá consultas públicas sobre regras do mercado regulado de carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/ministerio-da-fazenda-abrira-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono)
+Defesa Civil e Defesa Nacional
 
+Educação e Pesquisa
+
+Empresa, Indústria e Comércio
+
+Energia, Minerais e Combustíveis
+
+Finanças, Impostos e Gestão Pública
+
+Infraestrutura, Trânsito e Transportes
+
+Justiça e Segurança
+
+Meio Ambiente e Clima
+
+Saúde e Vigilância Sanitária
+
+Trabalho, Emprego e Previdência
+
+Viagens e Turismo
+
+Limpar
+Aplicar
+
+REFORMA TRIBUTÁRIA
+
+[Receita abre consulta pública sobre produtos da Zona Franca e alíquotas do IPI a partir de 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-abre-consulta-publica-sobre-produtos-da-zona-franca-e-aliquotas-do-ipi-a-partir-de-2027)
+
+01/12/2026
+
+-
+As contribuições podem ser enviadas a partir desta terça-feira. 1º/12, até a quarta-feira da próxima semana, 9/12
+
+Tags:
+
+[ZONA FRANCA DE MANAUS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ZONA%20FRANCA%20DE%20MANAUS)
+
+[LISTAS PRELIMINARES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LISTAS%20PRELIMINARES)
+
+[COBRANÇA DE IPI](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COBRAN%C3%87A%20DE%20IPI)
+
+REFORMA TRIBUTÁRIA
+
+[Receita Federal disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf)
+
+01/12/2026
+
+-
+As equipes de atendimento, cadastro e demais áreas da Receita Federal deverão orientar os usuários sobre as novas funcionalidades
+
+Tags:
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+[PFAE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PFAE)
+
+[PRPF](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRPF)
+
+[CNPJ](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CNPJ)
+
+MERCADO DE CARBONO
+
+[Mercado regulado de carbono do Brasil ganha projeção na COP31](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mercado-regulado-de-carbono-do-brasil-ganha-projecao-na-cop31)
+
+01/12/2026
+
+-
+Resultados da implementação do Sistema Brasileiro de Comércio de Emissões (SBCE) e presidência brasileira da Coalizão Aberta para Mercados Regulados de Carbono concentram atuação da delegação da SEMC na Turquia
+
+Tags:
+
+[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
+
+[COP 31](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COP%2031)
+
+[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
+
+DEBATES
+
+[PGFN apresenta em seminário iniciativas para promover equidade de gênero e raça](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-apresenta-em-seminario-iniciativas-para-promover-equidade-de-genero-e-raca)
+
+01/12/2026
+
+-
+Anelize Almeida, procuradora-geral, participou do V Congresso Internacional de Tributação e Gênero
+
+Tags:
+
+[V CONITEG](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=V%20CONITEG)
+
+[GÊNERO E RAÇA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=G%C3%8ANERO%20E%20RA%C3%87A)
+
+[TRANSAÇÃO TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSA%C3%87%C3%83O%20TRIBUT%C3%81RIA)
+
+CONTAS PÚBLICAS
+
+[Dívida Pública Federal totaliza R$ 9,5 trilhões em outubro de 2026, mostra relatório do Tesouro Nacional](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/divida-publica-federal-totaliza-r-9-5-trilhoes-em-outubro-de-2026-mostra-relatorio-do-tesouro-nacional)
+
+30/11/2026
+
+-
+Valor representa alta nominal de 1,25% em relação a setembro
+
+Tags:
+
+[DÍVIDA PÚBLICA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=D%C3%8DVIDA%20P%C3%9ABLICA%20FEDERAL)
+
+[DPMFI](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DPMFI)
+
+[TESOURO DIRETO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20DIRETO)
+
+[EMISSÕES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMISS%C3%95ES)
+
+[ESTOQUE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ESTOQUE)
+
+ATENDIMENTO
+
+[PGFN retoma atendimento em unidade de Maceió (AL)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pgfn-retoma-atendimento-em-unidade-de-maceio-al-1)
+
+30/11/2026
+
+-
+Prédio estava fechado após incêndio ocorrido no domingo (22/11)
+
+Tags:
+
+[ATENDIMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATENDIMENTO)
+
+[INCÊNDIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INC%C3%8ANDIO)
+
+[PGFN](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGFN%20)
+
+CIDADANIA FISCAL
+
+[Receita Federal participa de painel em evento do grupo de trabalho sobre educação fiscal do Confaz](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-de-painel-em-evento-do-grupo-de-trabalho-sobre-educacao-fiscal-do-confaz)
+
+30/11/2026
+
+-
+Participação em painel comemorativo dos 30 anos do Programa Nacional de Educação Fiscal (PNEF) reforçou o compromisso da Receita Federal com o fortalecimento da educação fiscal e da cidadania no Brasil
+
+Tags:
+
+[CIDADANIA FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CIDADANIA%20FISCAL)
+
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
+
+[CONFAZ](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONFAZ)
+
+[GT66](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GT66)
+
+CIDADANIA FISCAL
+
+[Receita Federal participa do Encontro Regional de Cidadania Fiscal 2026 em Bogotá, na Colômbia](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-do-encontro-regional-de-cidadania-fiscal-2026-em-bogota-na-colombia)
+
+30/11/2026
+
+-
+Metodologias ativas e integração entre a extensão universitária e a educação básica foram destaques da contribuição brasileira durante o encontro
+
+Tags:
+
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
+
+[CIDADANIA FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CIDADANIA%20FISCAL)
+
+[REDE DE EDUCAÇÃO FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REDE%20DE%20EDUCA%C3%87%C3%83O%20FISCAL)
+
+REFORMA TRIBUTÁRIA
+
+[Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria-1)
+
+30/11/2026
+
+-
+Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida
+
+TRIBUTAÇÃO
+
+[Receita abre consulta pública sobre regulamentação da tributação de altas rendas e de lucros e dividendos](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-abre-consulta-publica-sobre-regulamentacao-da-tributacao-de-altas-rendas-e-de-lucros-e-dividendos)
+
+30/11/2026
+
+-
+As contribuições poderão ser enviadas até 9 de dezembro, quarta-feira da semana que vem
+
+Tags:
+
+[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
+
+[IMPOSTO DE RENDA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IMPOSTO%20DE%20RENDA)
+
+[LUCROS E DIVIDENDOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LUCROS%20E%20DIVIDENDOS)
+
+[ALTAS RENDAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ALTAS%20RENDAS)
+
+AVISO DE PAUTA
+
+[Fazenda formaliza parcerias e detalha infraestrutura do mercado regulado de carbono em São Paulo](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-formaliza-parcerias-e-detalha-infraestrutura-do-mercado-regulado-de-carbono-em-sao-paulo)
+
+30/11/2026
+
+-
+Evento na sexta-feira (4/12) marca assinatura de cooperação com B3, CVM e CDSC e apresenta avanços do desenvolvimento do Registro Central do SBCE com o Serpro; haverá coletiva de imprensa ao final
+
+Tags:
+
+[AVISO DE PAUTA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AVISO%20DE%20PAUTA)
+
+[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
+
+[COOPERAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COOPERA%C3%87%C3%83O)
+
+[B3](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=B3)
+
+[CVM](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CVM)
+
+[CDSC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CDSC)
+
+MERCADO DE CARBONO
+
+[Ministério da Fazenda abrirá consultas públicas sobre regras do mercado regulado de carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/ministerio-da-fazenda-abrira-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono)
 
 27/11/2026
-    \-
+
+-
 Contribuições para as minutas dos decretos do PB-MRV e do PBCE podem ser enviadas até 29 de janeiro de 2027 na plataforma Brasil Participativo
 
+Tags:
 
-Tags: [MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO) [CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA) [SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
+[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
 
-- CONCURSO
+[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
 
+[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
 
+CONCURSO
 
-## [Receita Federal divulga versões provisórias dos conteúdos programáticos do concurso para auditor fiscal e analista tributário](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-divulga-versoes-provisorias-dos-conteudos-programaticos-do-concurso-para-auditor-fiscal-e-analista-tributario)
-
+[Receita Federal divulga versões provisórias dos conteúdos programáticos do concurso para auditor fiscal e analista tributário](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-divulga-versoes-provisorias-dos-conteudos-programaticos-do-concurso-para-auditor-fiscal-e-analista-tributario)
 
 27/11/2026
-    \-
+
+-
 Documentos apresentam a atualização dos conteúdos programáticos para os cargos de auditor-fiscal e analista-tributário e têm caráter exclusivamente informativo, podendo sofrer alterações até a publicação do edital de abertura
 
+Tags:
 
-Tags: [CONCURSO PÚBLICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONCURSO%20P%C3%9ABLICO) [AUDITOR FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AUDITOR%20FISCAL) [ANALISTA TRIBUTÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ANALISTA%20TRIBUT%C3%81RIO) [CONTEÚDO PROVISÓRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONTE%C3%9ADO%20PROVIS%C3%93RIO)
+[CONCURSO PÚBLICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONCURSO%20P%C3%9ABLICO)
 
-- RTN
+[AUDITOR FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AUDITOR%20FISCAL)
 
+[ANALISTA TRIBUTÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ANALISTA%20TRIBUT%C3%81RIO)
 
+[CONTEÚDO PROVISÓRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONTE%C3%9ADO%20PROVIS%C3%93RIO)
 
-## [Governo Central registra superávit primário de R$ 52,3 bilhões em outubro](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro)
+RTN
 
+[Governo Central registra superávit primário de R$ 52,3 bilhões em outubro](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro)
 
 27/11/2026
-    \-
+
+-
 Conforme o Tesouro Nacional, resultado superou a mediana das expectativas do Prisma Fiscal do Ministério da Fazenda, que apontava superávit de R$ 43,4 bilhões
 
+Tags:
 
-Tags: [TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL) [GOVERNO CENTRAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GOVERNO%20CENTRAL)
+[TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL)
 
-- REFORMA TRIBUTÁRIA
+[GOVERNO CENTRAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GOVERNO%20CENTRAL)
 
+REFORMA TRIBUTÁRIA
 
-
-## [Receita Federal e CGIBS esclarecem sobre emissão de documento fiscal por condomínios](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-sobre-emissao-de-documento-fiscal-por-condominios)
-
+[Receita Federal e CGIBS esclarecem sobre emissão de documento fiscal por condomínios](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-sobre-emissao-de-documento-fiscal-por-condominios)
 
 27/11/2026
-    \-
+
+-
 Ela será exigida apenas em situações específicas previstas em lei e será realizada por meio de um processo simplificado
 
+Tags:
 
-Tags: [CONDOMÍNIOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONDOM%C3%8DNIOS) [DOCUMENTOS FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DOCUMENTOS%20FISCAIS) [EMISSÃO SIMPLIFICADA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMISS%C3%83O%20SIMPLIFICADA)
+[CONDOMÍNIOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONDOM%C3%8DNIOS)
 
-- GUIA DO VIAJANTE
+[DOCUMENTOS FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DOCUMENTOS%20FISCAIS)
 
+[EMISSÃO SIMPLIFICADA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMISS%C3%83O%20SIMPLIFICADA)
 
+GUIA DO VIAJANTE
 
-## [Receita Federal publica quadro de bagagem e de limite de compras para o Guia do Viajante](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-quadro-de-bagagem-e-de-limite-de-compras-para-o-guia-do-viajante)
-
+[Receita Federal publica quadro de bagagem e de limite de compras para o Guia do Viajante](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-quadro-de-bagagem-e-de-limite-de-compras-para-o-guia-do-viajante)
 
 27/11/2026
-    \-
+
+-
 Atualização do Guia do Viajante traz passo a passo para todas as situações com bagagens, consolida regras para equipamentos de mobilidade e embarcações recreativas, renova a versão em inglês (Traveller's Guide) e anuncia futura Inteligência Artificial
 
+Tags:
 
-Tags: [GUIA DO VIAJANTE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GUIA%20DO%20VIAJANTE) [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
+[GUIA DO VIAJANTE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GUIA%20DO%20VIAJANTE)
 
-- TÍTULOS PÚBLICOS
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
 
+TÍTULOS PÚBLICOS
 
-
-## [Investimentos no Tesouro Direto somam R$ 10,56 bilhões em outubro, aponta balanço divulgado nesta sexta, 27/11](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/investimentos-no-tesouro-direto-somam-r-10-56-bilhoes-em-outubro-aponta-balanco-divulgado-nesta-sexta-feira)
-
+[Investimentos no Tesouro Direto somam R$ 10,56 bilhões em outubro, aponta balanço divulgado nesta sexta, 27/11](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/investimentos-no-tesouro-direto-somam-r-10-56-bilhoes-em-outubro-aponta-balanco-divulgado-nesta-sexta-feira)
 
 27/11/2026
-    \-
+
+-
 Aplicações de até R$ 1 mil representaram 58,4% das operações de investimento no mês
 
+Tags:
 
-Tags: [TESOURO DIRETO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20DIRETO) [INVESTIMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INVESTIMENTO) [TAXA SELIC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TAXA%20SELIC) [RECOMPRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECOMPRA)
+[TESOURO DIRETO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20DIRETO)
 
-- BRAZIL MACRO MONITOR
+[INVESTIMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INVESTIMENTO)
 
+[TAXA SELIC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TAXA%20SELIC)
 
+[RECOMPRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECOMPRA)
 
-## [Monitor Macroeconômico, editado pela Fazenda, destaca relações econômicas entre Brasil e ASEAN](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/monitor-macroeconomico-editado-pela-fazenda-destaca-relacoes-economicas-entre-brasil-e-asean)
+BRAZIL MACRO MONITOR
 
+[Monitor Macroeconômico, editado pela Fazenda, destaca relações econômicas entre Brasil e ASEAN](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/monitor-macroeconomico-editado-pela-fazenda-destaca-relacoes-economicas-entre-brasil-e-asean)
 
 26/11/2026
-    \-
+
+-
 Documento dirigido ao público internacional está em sua 9ª edição e é produzido pela Secretaria de Assuntos Internacionais
 
+Tags:
 
-Tags: [MONITOR MACROECONÔMICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MONITOR%20MACROECON%C3%94MICO) [INTERNACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INTERNACIONAL)
+[MONITOR MACROECONÔMICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MONITOR%20MACROECON%C3%94MICO)
 
-- PRÊMIOS E APOSTAS
+[INTERNACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INTERNACIONAL)
 
+PRÊMIOS E APOSTAS
 
-
-## [Atuação da SPA/MF subsidia operação contra esquema financeiro ligado a apostas ilegais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/atuacao-da-spa-mf-subsidia-operacao-contra-esquema-financeiro-ligado-a-apostas-ilegais)
-
+[Atuação da SPA/MF subsidia operação contra esquema financeiro ligado a apostas ilegais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/atuacao-da-spa-mf-subsidia-operacao-contra-esquema-financeiro-ligado-a-apostas-ilegais)
 
 26/11/2026
-    \-
+
+-
 Investigação do Ministério Público de São Paulo cumpre mandados de busca e apreensão na capital paulista, em São Bernardo do Campo e em Santa Catarina
 
+Tags:
 
-Tags: [INVESTIGAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INVESTIGA%C3%87%C3%83O) [APOSTAS ILEGAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=APOSTAS%20ILEGAIS)
+[INVESTIGAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INVESTIGA%C3%87%C3%83O)
 
-- ECONOMIA CIRCULAR
+[APOSTAS ILEGAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=APOSTAS%20ILEGAIS)
 
+ECONOMIA CIRCULAR
 
-
-## [Consulta pública da Taxonomia Sustentável recebe contribuições sobre economia circular até 18 de dezembro](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/consulta-publica-da-taxonomia-sustentavel-recebe-contribuicoes-sobre-economia-circular-ate-18-de-dezembro)
-
+[Consulta pública da Taxonomia Sustentável recebe contribuições sobre economia circular até 18 de dezembro](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/consulta-publica-da-taxonomia-sustentavel-recebe-contribuicoes-sobre-economia-circular-ate-18-de-dezembro)
 
 26/11/2026
-    \-
+
+-
 Sociedade pode comentar critérios e atividades econômicas propostas para promover a circularidade em diferentes setores da economia
 
+Tags:
 
-Tags: [CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA) [BRASIL PARTICIPATIVO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BRASIL%20PARTICIPATIVO) [ATIVIDADES CIRCULARES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATIVIDADES%20CIRCULARES)
+[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
 
-- ECONOMIA CIRCULAR
+[BRASIL PARTICIPATIVO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BRASIL%20PARTICIPATIVO)
 
+[ATIVIDADES CIRCULARES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATIVIDADES%20CIRCULARES)
 
+ECONOMIA CIRCULAR
 
-## [PromEC finaliza mentorias com empresas circulares do Ceará](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/promec-finaliza-mentorias-com-empresas-circulares-do-ceara)
-
+[PromEC finaliza mentorias com empresas circulares do Ceará](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/promec-finaliza-mentorias-com-empresas-circulares-do-ceara)
 
 26/11/2026
-    \-
+
+-
 Dez negócios circulares do estado do Ceará concluíram uma jornada de oito meses, com 20 encontros e mais de 40 horas de mentoria
 
+Tags:
 
-Tags: [PROMEC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROMEC) [ECONOMIA CIRCULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ECONOMIA%20CIRCULAR) [FÓRUM NORDESTE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=F%C3%93RUM%20NORDESTE) [DEMO DAY](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DEMO%20DAY)
+[PROMEC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROMEC)
 
-- REFORMA TRIBUTÁRIA
+[ECONOMIA CIRCULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ECONOMIA%20CIRCULAR)
 
+[FÓRUM NORDESTE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=F%C3%93RUM%20NORDESTE)
 
+[DEMO DAY](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DEMO%20DAY)
 
-## [Receita Federal realiza live sobre o novo Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS) no contexto da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-realiza-live-sobre-o-novo-programa-gerador-do-documento-de-arrecadacao-do-simples-nacional-pgdas-no-contexto-da-reforma-tributaria)
+REFORMA TRIBUTÁRIA
 
+[Receita Federal realiza live sobre o novo Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS) no contexto da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-realiza-live-sobre-o-novo-programa-gerador-do-documento-de-arrecadacao-do-simples-nacional-pgdas-no-contexto-da-reforma-tributaria)
 
 25/11/2026
-    \-
+
+-
 Transmissão ao vivo abordará a implementação do sistema, os impactos para optantes pelo Simples Nacional e as adequações necessárias nos sistemas contábeis e fiscais
 
+Tags:
 
-Tags: [REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA) [PGDAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGDAS) [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL) [SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL)
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
 
-- AJUDA AO RS
+[PGDAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGDAS)
 
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
 
+[SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL)
 
-## [PGFN prorroga vencimentos de dívidas e suspende cobranças em Tupanciretã/RS por calamidade pública](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pgfn-prorroga-vencimentos-de-dividas-e-suspende-cobrancas-em-tupancireta-rs-por-calamidade-publica)
+AJUDA AO RS
 
+[PGFN prorroga vencimentos de dívidas e suspende cobranças em Tupanciretã/RS por calamidade pública](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pgfn-prorroga-vencimentos-de-dividas-e-suspende-cobrancas-em-tupancireta-rs-por-calamidade-publica)
 
 25/11/2026
-    \-
+
+-
 Medidas valem para contribuintes domiciliados no município gaúcho e incluem adiamento de parcelas para 2027 e suspensão de protestos por 90 dias
 
+Tags:
 
-Tags: [PARCELAMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PARCELAMENTO) [PACOTE FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PACOTE%20FISCAL) [CALAMIDADE PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CALAMIDADE%20P%C3%9ABLICA) [VENDAVAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=VENDAVAL)
+[PARCELAMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PARCELAMENTO)
 
-- COOPERAÇÃO INTERNACIONAL
+[PACOTE FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PACOTE%20FISCAL)
 
+[CALAMIDADE PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CALAMIDADE%20P%C3%9ABLICA)
 
+[VENDAVAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=VENDAVAL)
 
-## [Receita Federal do Brasil e Receita e Alfândega do Reino Unido, assinam novo acordo de cooperação aduaneira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-do-brasil-e-receita-e-alfandega-do-reino-unido-assinam-novo-acordo-de-cooperacao-aduaneira)
+COOPERAÇÃO INTERNACIONAL
 
+[Receita Federal do Brasil e Receita e Alfândega do Reino Unido, assinam novo acordo de cooperação aduaneira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-do-brasil-e-receita-e-alfandega-do-reino-unido-assinam-novo-acordo-de-cooperacao-aduaneira)
 
 25/11/2026
-    \-
+
+-
 Iniciativa fortalece a parceria estratégica entre os dois países, amplia a troca de informações e reforça o combate a fraudes e ilícitos no comércio internacional
 
+Tags:
 
-Tags: [COOPERAÇÃO ADUANEIRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COOPERA%C3%87%C3%83O%20ADUANEIRA) [OEA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OEA) [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL) [REINO UNIDO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REINO%20UNIDO)
+[COOPERAÇÃO ADUANEIRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COOPERA%C3%87%C3%83O%20ADUANEIRA)
 
-- ARRECADAÇÃO
+[OEA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OEA)
 
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
 
+[REINO UNIDO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REINO%20UNIDO)
 
-## [Arrecadação das receitas federais em outubro soma R$ 293,975 bilhões](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/arrecadacao-das-receitas-federais-em-outubro-soma-r-293-975-bilhoes)
+ARRECADAÇÃO
 
+[Arrecadação das receitas federais em outubro soma R$ 293,975 bilhões](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/arrecadacao-das-receitas-federais-em-outubro-soma-r-293-975-bilhoes)
 
 25/11/2026
-    \-
+
+-
 Resultado representa alta nominal de 12,24% e real de 7,28% na comparação com o mesmo mês de 2025
 
+Tags:
 
-Tags: [ARRECADAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ARRECADA%C3%87%C3%83O) [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
+[ARRECADAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ARRECADA%C3%87%C3%83O)
 
-- CONTAS PÚBLICAS
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
 
+CONTAS PÚBLICAS
 
-
-## [Secretaria de Política Econômica projeta crescimento de 1,9% para o PIB em 2026 e de 1,8% em 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/secretaria-de-politica-economica-projeta-crescimento-de-1-9-para-o-pib-em-2026-e-de-1-8-em-2027)
-
+[Secretaria de Política Econômica projeta crescimento de 1,9% para o PIB em 2026 e de 1,8% em 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/secretaria-de-politica-economica-projeta-crescimento-de-1-9-para-o-pib-em-2026-e-de-1-8-em-2027)
 
 24/11/2026
-    \-
+
+-
 Estimativas constam do Boletim MacroFiscal do mês de novembro, divulgado na segunda-feira (23/11)
 
+Tags:
 
-Tags: [BOLETIM MACROFISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BOLETIM%20MACROFISCAL) [PRODUTO INTERNO BRUTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRODUTO%20INTERNO%20BRUTO) [SERVIÇOS E INDÚSTRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SERVI%C3%87OS%20E%20IND%C3%9ASTRIA) [INFLAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INFLA%C3%87%C3%83O)
+[BOLETIM MACROFISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BOLETIM%20MACROFISCAL)
 
-- CONCURSO
+[PRODUTO INTERNO BRUTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRODUTO%20INTERNO%20BRUTO)
 
+[SERVIÇOS E INDÚSTRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SERVI%C3%87OS%20E%20IND%C3%9ASTRIA)
 
+[INFLAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INFLA%C3%87%C3%83O)
 
-## [Receita Federal avança na contratação da FGV para organização do concurso da Carreira Tributária e Aduaneira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-avanca-na-contratacao-da-fgv-para-organizacao-do-concurso-da-carreira-tributaria-e-aduaneira)
+CONCURSO
 
+[Receita Federal avança na contratação da FGV para organização do concurso da Carreira Tributária e Aduaneira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-avanca-na-contratacao-da-fgv-para-organizacao-do-concurso-da-carreira-tributaria-e-aduaneira)
 
 24/11/2026
-    \-
+
+-
 Publicação de ato no Portal Nacional de Contratações Públicas autoriza a contratação direta da Fundação Getúlio Vargas e marca mais uma etapa do processo que antecede a divulgação do edital
 
+Tags:
 
-Tags: [CONCURSO PÚBLICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONCURSO%20P%C3%9ABLICO) [FGV](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FGV) [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL) [ANALISTA TRIBUTÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ANALISTA%20TRIBUT%C3%81RIO) [AUDITOR FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AUDITOR%20FISCAL)
+[CONCURSO PÚBLICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONCURSO%20P%C3%9ABLICO)
 
-- PUBLICAÇÃO
+[FGV](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FGV)
 
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
 
+[ANALISTA TRIBUTÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ANALISTA%20TRIBUT%C3%81RIO)
 
-## [PromEC publica documento técnico em inglês sobre inclusão de gênero na Economia Circular](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/promec-publica-documento-tecnico-em-ingles-sobre-inclusao-de-genero-na-economia-circular)
+[AUDITOR FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AUDITOR%20FISCAL)
 
+PUBLICAÇÃO
+
+[PromEC publica documento técnico em inglês sobre inclusão de gênero na Economia Circular](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/promec-publica-documento-tecnico-em-ingles-sobre-inclusao-de-genero-na-economia-circular)
 
 24/11/2026
-    \-
+
+-
 Publicação foi produzida em razão do Fórum Mundial de Economia Circular, realizado em 2026 na Índia, e com vistas ao mesmo evento que será realizado nos Estados Unidos, em 2027
 
+Tags:
 
-Tags: [ECONOMIA CIRCULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ECONOMIA%20CIRCULAR) [INCLUSÃO DE GÊNERO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INCLUS%C3%83O%20DE%20G%C3%8ANERO) [ÍNDIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=%C3%8DNDIA) [PUBLICAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PUBLICA%C3%87%C3%83O)
+[ECONOMIA CIRCULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ECONOMIA%20CIRCULAR)
 
-- TRIBUTAÇÃO
+[INCLUSÃO DE GÊNERO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INCLUS%C3%83O%20DE%20G%C3%8ANERO)
 
+[ÍNDIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=%C3%8DNDIA)
 
+[PUBLICAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PUBLICA%C3%87%C3%83O)
 
-## [Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria)
+TRIBUTAÇÃO
 
+[Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria)
 
 24/11/2026
-    \-
+
+-
 Mudanças envolvem procedimentos de declaração, apuração de receitas, repartição dos tributos e adaptações necessárias para a transição ao novo modelo tributário
 
+Tags:
 
-Tags: [SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL) [IBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS) [CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS) [REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA) [COMITÊ GESTOR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMIT%C3%8A%20GESTOR)
+[SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL)
 
-- SERVIÇOS
+[IBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS)
 
+[CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
 
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
 
-## [Mensagens atingidas por falha em Caixa Postal da Receita Federal serão reenviadas](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/mensagens-atingidas-por-falha-em-caixa-postal-da-receita-federal-serao-reenviadas)
+[COMITÊ GESTOR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMIT%C3%8A%20GESTOR)
 
+SERVIÇOS
+
+[Mensagens atingidas por falha em Caixa Postal da Receita Federal serão reenviadas](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/mensagens-atingidas-por-falha-em-caixa-postal-da-receita-federal-serao-reenviadas)
 
 24/11/2026
-    \-
+
+-
 Problema foi identificado entre 9 e 11 de novembro; demais comunicações não foram afetadas
 
+Tags:
 
-Tags: [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL) [CAIXA POSTAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CAIXA%20POSTAL)
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
 
-- COOPERAÇÃO
+[CAIXA POSTAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CAIXA%20POSTAL)
 
-
-
-## [Secretaria de Reformas Econômicas e Cade formalizam parceria para fortalecer a defesa da concorrência](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/secretaria-de-reformas-economicas-e-cade-formalizam-parceria-para-fortalecer-a-defesa-da-concorrencia)
-
-
-23/11/2026
-    \-
-Acordo de Cooperação Técnica amplia articulação entre as instituições, com foco no aperfeiçoamento regulatório, na realização de estudos e pesquisas e no intercâmbio de informações e conhecimentos
-
-
-Tags: [ACORDO DE COOPERAÇÃO TÉCNICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ACORDO%20DE%20COOPERA%C3%87%C3%83O%20T%C3%89CNICA) [INTEGRAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INTEGRA%C3%87%C3%83O) [ESTUDOS E PESQUISAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ESTUDOS%20E%20PESQUISAS)
-
-- PRÉDIO INTERDITADO
-
-
-
-## [Unidade da PGFN em Maceió (AL) tem atendimento presencial suspenso por causa de incêndio](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/unidade-da-pgfn-em-maceio-al-tem-atendimento-presencial-suspenso-por-causa-de-incendio)
-
-
-23/11/2026
-    \-
-Ocorrência foi no domingo e área precisou ser isolada
-
-
-Tags: [ATENDIMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATENDIMENTO) [INCÊNDIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INC%C3%8ANDIO) [PGFN](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGFN)
-
-- REFORMA TRIBUTÁRIA
-
-
-
-## [Receita Federal amplia acesso ao ambiente de produção restrita do Piloto da CBS](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-amplia-acesso-ao-ambiente-de-producao-restrita-do-piloto-da-cbs)
-
-
-23/11/2026
-    \-
-Empresas de todo o Brasil poderão acessar o ambiente Piloto e conhecer as funcionalidades desenvolvidas para a Contribuição sobre Bens e Serviços (CBS)
-
-
-Tags: [REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA) [AMBIENTE PILOTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AMBIENTE%20PILOTO) [CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS) [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-- EDUCAÇÃO FINANCEIRA
-
-
-
-## [OLITEF reúne mais de 2 milhões de estudantes em 2026 e abre inscrições para quarta edição](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/olitef-reune-mais-de-2-milhoes-de-estudantes-em-2026-e-abre-inscricoes-para-quarta-edicao)
-
-
-23/11/2026
-    \-
-Terceira edição da olimpíada registrou quase 100 mil alunos medalhistas e contou com participantes de 60% das cidades brasileiras
-
-
-Tags: [EDUCAÇÃO FINANCEIRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EDUCA%C3%87%C3%83O%20FINANCEIRA) [OLITEF](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OLITEF) [TESOURO DIRETO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20DIRETO)
-
-- IRPF 2026
-
-
-
-## [Receita Federal abriu consulta ao lote residual de restituição do Imposto de Renda 2026 nesta segunda-feira (23/11)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-abriu-consulta-ao-lote-residual-de-restituicao-do-imposto-de-renda-2026-nesta-segunda-feira-23-11)
-
-
-23/11/2026
-    \-
-Lote é composto por 223.793 restituições, destinadas a contribuintes prioritários e não prioritários, com valor total de R$ 666.285.077,46. Crédito bancário será realizado ao longo da próxima segunda (30/11)
-
-
-Tags: [RESTITUIÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RESTITUI%C3%87%C3%83O) [IRPF](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IRPF) [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-- TRIBUTAÇÃO
-
-
-
-## [Receita, CGIBS e CFC vão orientar sobre destaque de CBS/IBS em documentos fiscais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-cgibs-e-cfc-vao-orientar-sobre-destaque-de-cbs-ibs-em-documentos-fiscais)
-
-
-19/11/2026
-    \-
-Ação engloba cerca de 25 mil profissionais de contabilidade, que cumprem papel relevante na promoção da conformidade tributária
-
-
-Tags: [REFORMA TRIBUTÁRIA DO CONSUMO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA%20DO%20CONSUMO) [PROFISSIONAIS DA CONTABILIDADE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROFISSIONAIS%20DA%20CONTABILIDADE) [ATO CONJUNTO Nº 4](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATO%20CONJUNTO%20N%C2%BA%204)
-
-- REUNIÃO CONJUNTA
-
-
-
-## [Receita Federal e Comitê Gestor do IBS alinham implementação da Reforma Tributária e reforçam compromisso com a conformidade](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-comite-gestor-do-ibs-alinham-implementacao-da-reforma-tributaria-e-reforcam-compromisso-com-a-conformidade)
-
-
-19/11/2026
-    \-
-Reunião reforçou a atuação conjunta, o programa de conformidade tributária e a oferta de canais de orientação e suporte aos contribuintes
-
-
-Tags: [REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA) [CONFORMIDADE TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONFORMIDADE%20TRIBUT%C3%81RIA) [TRANSPARÊNCIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSPAR%C3%8ANCIA) [IVA DUAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IVA%20DUAL)
-
-- REFORMA TRIBUTÁRIA
-
-
-
-## [Receita Federal divulga quantidade de solicitações de opções pelo Simples Nacional e pelo regime regular do IBS e da CBS](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-divulga-quantidade-de-solicitacoes-de-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs)
-
-
-18/11/2026
-    \-
-Foram registradas pelo menos 657 mil solicitações pelo Simples Nacional e quase 1,1 milhão pelo regime regular do IBS e da CBS
-
-
-Tags: [SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL) [TRIBUTOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRIBUTOS) [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL%20) [REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-- OPERAÇÃO CASH OUT
-
-
-
-## [Receita Federal, Ministério Público e Polícia Federal miram grupo que movimentou R$ 11 bilhões em 2025](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-ministerio-publico-e-policia-federal-miram-grupo-que-movimentou-r-11-bilhoes-em-2025)
-
-
-18/11/2026
-    \-
-Estão sendo cumpridos nesta quarta-feira (18/11) 59 mandados de busca e apreensão contra uma organização criminosa do ramo de apostas
-
-
-Tags: [INVESTIGAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INVESTIGA%C3%87%C3%83O) [ORGANIZAÇÃO CRIMINOSA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ORGANIZA%C3%87%C3%83O%20CRIMINOSA) [LAVAGEM DE DINHEIRO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LAVAGEM%20DE%20DINHEIRO) [SONEGAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SONEGA%C3%87%C3%83O) [SETOR DE APOSTAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SETOR%20DE%20APOSTAS)
-
-- INVESTIGAÇÃO
-
-
-
-## [Receita Federal, MPF e PF deflagram operação Cash Out](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-mpf-e-pf-deflagram-operacao-cash-out)
-
-
-18/11/2026
-    \-
-Investigação aponta que grupo empresarial teria utilizado estruturas nacionais e estrangeiras para exploração de apostas online, realização de operações financeiras internacionais e possível ocultação de receitas.
-
-
-Tags: [INVESTIGAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INVESTIGA%C3%87%C3%83O%20) [APOSTAS DE QUOTA FIXA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=APOSTAS%20DE%20QUOTA%20FIXA) [SONEGAÇÃO FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SONEGA%C3%87%C3%83O%20FISCAL) [EVASÃO DE DIVISAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EVAS%C3%83O%20DE%20DIVISAS)
-
-- CONTAS PÚBLICAS
-
-
-
-## [Prisma Fiscal de novembro projeta déficit de R$ 53,369 bilhões do Governo Central em 2026](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/prisma-fiscal-de-novembro-projeta-deficit-de-r-53-369-bilhoes-do-governo-central-em-2026)
-
-
-17/11/2026
-    \-
-Levantamento foi divulgado na segunda-feira (16/11) pela Secretaria de Política Econômica do Ministério da Fazenda
-
-
-Tags: [PRISMA FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRISMA%20FISCAL) [PROJEÇÕES DO MERCADO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROJE%C3%87%C3%95ES%20DO%20MERCADO) [GOVERNO CENTRAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GOVERNO%20CENTRAL) [PRODUTO INTERNO BRUTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRODUTO%20INTERNO%20BRUTO)
-
-
-- «
+«
 Anterior
 
-- 1
-- [2](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=30)
-- [3](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=60)
-- [4](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=90)
-- [5](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=120)
-- [6](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=150)
-- [7](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=180)
-- ...
+1
 
-- [85](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=2520)
-- [Próximo\\
-»](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=30)
+[2](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=30)
+
+[3](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=60)
+
+[4](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=90)
+
+[5](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=120)
+
+[6](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=150)
+
+[7](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=180)
+
+...
+
+[86](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=2550)
+
+[Próximo »](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=30)
 
 Tags: [Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/@@search?origem=keyword&SearchableText=Minist%C3%A9rio%20da%20Fazenda)
 
-Configurações avançadas de cookies
+Compartilhe:
 
-[Ver Declaração de Cookies](https://www.gov.br/pt-br/termos-de-uso)
+[Compartilhe por Facebook](http://www.facebook.com/sharer.php?u=https://www.gov.br/fazenda/pt-br/assuntos/noticias)
 
-Para melhorar a sua experiência na plataforma e prover serviços personalizados, utilizamos cookies.
+[Compartilhe por Twitter](https://twitter.com/share?text=Not%C3%ADcias&url=https://www.gov.br/fazenda/resolveuid/167bc1c47594e7c2b384d56defdd45ab)
 
-Para melhorar a sua experiência na plataforma e prover serviços personalizados, utilizamos cookies. **Ao aceitar, você terá acesso a todas as funcionalidades do site. Se clicar em "Rejeitar Cookies", os cookies que não forem estritamente necessários serão desativados.** Para escolher quais quer autorizar, clique em "Gerenciar cookies". Saiba mais em nossa [Declaração de Cookies](https://www.gov.br/pt-br/termos-de-uso).
+[Compartilhe por LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://www.gov.br/fazenda/pt-br/assuntos/noticias&title=Not%C3%ADcias)
 
-Cookies estritamente necessários
+[Compartilhe por WhatsApp](https://api.whatsapp.com/send?text=https://www.gov.br/fazenda/pt-br/assuntos/noticias)
 
-Desselecionar toda classe
+[link para Copiar para área de transferência](https://www.gov.br/fazenda/pt-br/assuntos/noticias)
 
-Esses cookies permitem funcionalidades essenciais, tais como segurança, verificação de identidade e gestão de rede. **Esses cookies não podem ser desativados em nossos sistemas.** Embora sejam necessários, você pode bloquear esses cookies diretamente no seu navegador, mas isso pode comprometer sua experiência e prejudicar o funcionamento do site.
+Rejeitar
 
-Cookies
-
-lgpd-cookie-v2
-
-Vencimento
-
-365 dias
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Govbr
-
-Finalidade
-
-Funcional / Preferências
-
-Descrição
-
-Cookie da Barra LGPD v2
-
-Cookies
-
-lgpd\_cookie\_status
-
-Vencimento
-
-110 dias
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Govbr
-
-Finalidade
-
-Funcional / Preferências
-
-Descrição
-
-Cookie da Barra LGPD v2
-
-Cookies
-
-\_\_ac
-
-Vencimento
-
-Sessão
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Plone
-
-Finalidade
-
-Autorização
-
-Descrição
-
-Cookie de autenticação do Plone.
-
-Cookies
-
-\_\_cp
-
-Vencimento
-
-Sessão
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Plone
-
-Finalidade
-
-Funcional
-
-Descrição
-
-Cookie de cópia de conteúdo do Plone.
-
-Cookies
-
-statusmessages
-
-Vencimento
-
-Sessão
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Plone
-
-Finalidade
-
-Funcional
-
-Descrição
-
-Cookie de mensagens do Plone durante gestão de conteúdo.
-
-Cookies
-
-I18N\_LANGUAGE
-
-Vencimento
-
-Sessão
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Plone
-
-Finalidade
-
-Funcional
-
-Descrição
-
-O cookie é utilizado no portal GovBR para redirecionar o usuário para a pasta de idioma correto.
-
-Cookies
-
-contraste
-
-Vencimento
-
-Sessão
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Plone
-
-Finalidade
-
-Funcional
-
-Descrição
-
-O cookie é utilizado para acessibilidade do site.
-
-Cookies
-
-browserupdateorg
-
-Vencimento
-
-Sessão
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Finalidade
-
-Funcional
-
-Descrição
-
-O cookie é utilizado para notificar o usuário sobre navegador antigo ou incompatível.
-
-Cookies
-
-Encrypted-Local-Storage-Key
-
-Vencimento
-
-Sessão
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Finalidade
-
-Funcional
-
-Descrição
-
-Cookies
-
-\_GRECAPTCHA
-
-Vencimento
-
-180 dias
-
-Domínio
-
-google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Funcional
-
-Descrição
-
-O reCAPTCHA Enterprise define um cookie necessário (\_GRECAPTCHA) quando executado para a finalidade de fornecer sua análise de risco.
-
-Cookies
-
-INGRESSCOOKIE
-
-Vencimento
-
-Sessão
-
-Domínio
-
-sso.acesso.gov.br
-
-Empresa
-
-GovBR
-
-Finalidade
-
-Autorização
-
-Descrição
-
-Cookie de autenticação da conta gov.br.
-
-Cookies
-
-Session\_Gov\_Br\_Prod
-
-Vencimento
-
-Sessão
-
-Domínio
-
-sso.acesso.gov.br
-
-Empresa
-
-GovBR
-
-Finalidade
-
-Autorização
-
-Descrição
-
-Cookie de autenticação da conta gov.br.
-
-Cookies
-
-Session\_Gov\_Br\_Teste\_V2
-
-Vencimento
-
-Sessão
-
-Domínio
-
-sso.staging.acesso.gov.br
-
-Empresa
-
-GovBR
-
-Finalidade
-
-Autorização
-
-Descrição
-
-Cookie de autenticação da conta gov.br.
-
-Cookies
-
-Govbr-Tips
-
-Vencimento
-
-Sessão
-
-Domínio
-
-sso.staging.acesso.gov.br
-
-Empresa
-
-GovBR
-
-Finalidade
-
-Autorização
-
-Descrição
-
-Cookie de autenticação da conta gov.br.
-
-Cookies
-
-Session-Attr-OAuth2-Login-Info-1
-
-Vencimento
-
-Sessão
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-GovBR
-
-Finalidade
-
-Autorização
-
-Descrição
-
-Cookie de autenticação da conta gov.br.
-
-Cookies
-
-Session-Attr-OAuth2-Login-Info-2
-
-Vencimento
-
-Sessão
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-GovBR
-
-Finalidade
-
-Autorização
-
-Descrição
-
-Cookie de autenticação da conta gov.br.
-
-Cookies
-
-Session
-
-Vencimento
-
-Sessão
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-GovBR
-
-Finalidade
-
-Autorização
-
-Descrição
-
-Cookie de autenticação da conta gov.br.
-
-Cookies
-
-XSRF-TOKEN
-
-Vencimento
-
-Sessão
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-GovBR
-
-Finalidade
-
-Autorização
-
-Descrição
-
-Cookie de autenticação da conta gov.br.
-
-Cookies de desempenho
-
-Selecionar toda classe
-
-Visam a melhoria do desempenho do site por meio da coleta de dados anonimizados sobre navegação e uso dos recursos disponibilizados. Se você não permitir a coleta desses cookies, esses dados não serão usados para melhoria do site.
-
-Cookies
-
-\_ga
-
-Vencimento
-
-2 anos
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Estatística
-
-Descrição
-
-Objetivo de registrar um número individual de ID cujo propósito é gerar dados estatísticos de visitas ao site.
-
-Cookies
-
-\_ga\_WGZPDK4DH1
-
-Vencimento
-
-2 anos
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Estatística
-
-Descrição
-
-Cookies
-
-\_gid
-
-Vencimento
-
-24 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Estatística
-
-Descrição
-
-Usado para distinguir usuários por Google Analytics
-
-Cookies
-
-\_gat
-
-Vencimento
-
-3 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Estatística
-
-Descrição
-
-Cookies
-
-\_gat\_UA-80181585-36
-
-Vencimento
-
-1 minuto
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Estatística
-
-Descrição
-
-Registrar um ID único, que gera dados estatísticos sobre as visitas no portal.
-
-Cookies
-
-\_gat\_UA-80181585-36
-
-Vencimento
-
-1 minuto
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Estatística
-
-Descrição
-
-Registrar um ID único, que gera dados estatísticos sobre as visitas no portal.
-
-Cookies
-
-\_gat\_UA-175873890-1
-
-Vencimento
-
-1 minuto
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Estatística
-
-Descrição
-
-Usado para limitar solicitações ao Google Analytics e gerenciar o registro da taxa de requisições ao portal.
-
-Cookies
-
-\_gat\_gtag\_UA\_159324627\_1
-
-Vencimento
-
-1 minuto
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Estatística
-
-Descrição
-
-Usado para limitar solicitações ao Google Analytics e gerenciar o registro da taxa de requisições ao portal.
-
-Cookies
-
-\_gaexp
-
-Vencimento
-
-93 dias
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Estatística
-
-Descrição
-
-Determinar a inclusão de um usuário em um experimento e a validade dos experimentos.
-
-Cookies
-
-\_ga\_RC9XQWEST1
-
-Vencimento
-
-2 anos
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_ga\_75G882GE2F
-
-Vencimento
-
-2 anos
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_ga\_MFHNFWQ030
-
-Vencimento
-
-2 anos
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_ga\_P5YYQ0GHHY
-
-Vencimento
-
-2 anos
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_gat\_gtag\_UA\_72693736\_1
-
-Vencimento
-
-24 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_ga\_FLSTNJ2KYE
-
-Vencimento
-
-2 anos
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_ga\_P60XXBXE7Y
-
-Vencimento
-
-2 anos
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_gat\_gtag\_UA\_84622159\_1
-
-Vencimento
-
-24 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_gat\_gtag\_UA\_159336440\_1
-
-Vencimento
-
-24 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_ga\_T7RKYYEY8C
-
-Vencimento
-
-2 anos
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_gat\_gtag\_UA\_176849641\_1
-
-Vencimento
-
-24 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_gat\_gtag\_UA\_102451735\_1
-
-Vencimento
-
-24 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_ga\_NFF7HPE1ZB
-
-Vencimento
-
-2 anos
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_ga\_ZD44L5RVCN
-
-Vencimento
-
-2 anos
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_gat\_gtag\_UA\_170792258\_1
-
-Vencimento
-
-24 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_gat\_gtag\_UA\_180732386\_1
-
-Vencimento
-
-24 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_pk\_id.29.1fff
-
-Vencimento
-
-3 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Piwik
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_pk\_ses.29.1fff
-
-Vencimento
-
-3 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Piwik
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_pk\_id.9.1fff
-
-Vencimento
-
-1 ano
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Matomo
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_pk\_ses.9.1fff
-
-Vencimento
-
-4 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Matomo
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_pk\_id.7.1fff
-
-Vencimento
-
-1 ano
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Matomo
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_pk\_ref.7.1fff
-
-Vencimento
-
-6 meses
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Matomo
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_pk\_ses.7.1fff
-
-Vencimento
-
-6 meses
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Matomo
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_pk\_ref.29.1fff
-
-Vencimento
-
-1 ano
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Matomo
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_pk\_ses.9.19e0
-
-Vencimento
-
-3 horas
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Matomo
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_pk\_id.9.19e0
-
-Vencimento
-
-1 ano
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Matomo
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_pk\_ses.29.19e0
-
-Vencimento
-
-1 ano
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Matomo
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_pk\_id.29.19e0
-
-Vencimento
-
-1 ano
-
-Domínio
-
-www.gov.br
-
-Empresa
-
-Matomo
-
-Finalidade
-
-Descrição
-
-Cookies de terceiros
-
-Selecionar toda classe
-
-O portal gov.br depende dos serviços oferecidos por terceiros que permitem:
-
-- Melhorar as campanhas de informação do governo;
-- Oferecer conteúdo interativo;
-- Melhorar a usabilidade e facilitar o compartilhamento de conteúdo nas redes sociais;
-- Assistir a vídeos e apresentações animadas diretamente no gov.br.
-
-Os cookies de terceiros no portal gov.br são todos cookies de publicidade e multimídia do Google. Esses terceiros coletarão e usarão dados de navegação também para seus próprios fins. O usuário pode desativá-los direto no site da Google.
-
-- Informativo oficial dos cookies de terceiros do Google ( [https://business.safety.google/adscookies](https://business.safety.google/adscookies)).
-- Política do Google ( [https://policies.google.com/technologies/partner-sites?hl-pt-BR](https://policies.google.com/technologies/partner-sites?hl-pt-BR)).
-
-O Google Analytics no portal gov.br tem recursos de relatórios de publicidade ativados, que coleta informações adicionais por cookie da DoubleClick, como atividade da Web e de IDs de publicidade do dispositivo (atividade do aplicativo) ( [https://support.google.com/analytics/answer/2799357](https://support.google.com/analytics/answer/2799357))
-
-O portal gov.br não tem controle sobre quais cookies de terceiros serão ativados. Alguns cookies de terceiros que podem ser encontrados ao acessar o portal:
-
-Domínios: Google, Youtube, DoubleClick.net
-
-Cookies
-
-VISITOR\_INFO1\_LIVE
-
-Vencimento
-
-180 dias
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Incorporar vídeo
-
-Descrição
-
-Cookies
-
-PROD-FRONTEND-CITBOT-ESTRUTURANTES-LEGACY
-
-Vencimento
-
-Domínio
-
-sipec.centralit.com.br
-
-Empresa
-
-Finalidade
-
-Chat Bot
-
-Descrição
-
-Cookies
-
-IP\_JAR
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-ANID
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-APISID
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-CGIC
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-HSID
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-NID
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-OGPC
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-SAPISID
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-SEARCH\_SAMESITE
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-SIDCC
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-SID
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-SNID
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-SSID
-
-Vencimento
-
-Domínio
-
-cse.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Pesquisa
-
-Descrição
-
-Cookies
-
-IDE
-
-Vencimento
-
-24 meses
-
-Domínio
-
-www.doubleclick.net
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-DSID
-
-Vencimento
-
-2 semanas
-
-Domínio
-
-www.doubleclick.net
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Permite analisar dados. coletados pela Doubleclick.net, de comportamento e interesses específicos, como páginas visitadas e interação com anúncios) e dados demográficos (informações sobre idade, sexo biológico e localização geral).
-
-Cookies
-
-NID
-
-Vencimento
-
-6 meses
-
-Domínio
-
-www.google.com
-
-Empresa
-
-Google
-
-Finalidade
-
-Descrição
-
-Cookies
-
-YSC
-
-Vencimento
-
-sessão
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Incorporar vídeo
-
-Descrição
-
-Cookies
-
-PREF
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Incorporar vídeo
-
-Descrição
-
-Cookies
-
-GPS
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Incorporar vídeo
-
-Descrição
-
-Cookies
-
-\_\_Secure-1PAPISID
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_\_Secure-1PSID
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_\_Secure-3PAPISID
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_\_Secure-3PSIDCC
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_\_Secure-3PSID
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-CONSISTENCY
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_\_Secure\_1PAPISID
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_\_Secure\_1PSID
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_\_Secure\_3PAPISID
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_\_Secure\_1PSIDCC
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-\_\_Secure\_1PSID
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-LOGIN\_INFO
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-SID
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-VISITOR\_INFO\_LIVE
-
-Vencimento
-
-Domínio
-
-www.youtube.com
-
-Empresa
-
-Youtube
-
-Finalidade
-
-Descrição
-
-Cookies
-
-sp\_landing
-
-Vencimento
-
-Domínio
-
-open.spotify.com
-
-Empresa
-
-Spotify
-
-Finalidade
-
-Descrição
-
-Cookies
-
-sp\_t
-
-Vencimento
-
-Domínio
-
-open.spotify.com
-
-Empresa
-
-Spotify
-
-Finalidade
-
-Descrição
-
-Cookies
-
-ct0
-
-Vencimento
-
-Domínio
-
-platform.twitter.com
-
-Empresa
-
-Twitter
-
-Finalidade
-
-Descrição
-
-Cookies
-
-gt
-
-Vencimento
-
-Domínio
-
-platform.twitter.com
-
-Empresa
-
-Twitter
-
-Finalidade
-
-Descrição
-
-Cookies
-
-guest\_id\_ads
-
-Vencimento
-
-Domínio
-
-platform.twitter.com
-
-Empresa
-
-Twitter
-
-Finalidade
-
-Descrição
-
-Cookies
-
-guest\_id\_marketing
-
-Vencimento
-
-Domínio
-
-platform.twitter.com
-
-Empresa
-
-Twitter
-
-Finalidade
-
-Descrição
-
-Cookies
-
-guest\_id
-
-Vencimento
-
-Domínio
-
-platform.twitter.com
-
-Empresa
-
-Twitter
-
-Finalidade
-
-Descrição
-
-Cookies
-
-personalization
-
-Vencimento
-
-Domínio
-
-platform.twitter.com
-
-Empresa
-
-Twitter
-
-Finalidade
-
-Descrição
-
-Cookies
-
-PROD-CITBOT-ESTRUTURANTES-SIASG-FRONT
-
-Vencimento
-
-Domínio
-
-siasg.centralit.com.br
-
-Empresa
-
-Sistema Integrado de Administração de Serviços Gerais (SIASG)
-
-Finalidade
-
-Descrição
-
-Assistente virtual do Sistema Integrado de Administração de Serviços Gerais (SIASG)
-
-Cookies
-
-ARRAffinitySameSite
-
-Vencimento
-
-Sessão
-
-Domínio
-
-chatbotatendimento.transportes.gov.br
-
-Empresa
-
-Ouvidoria do Ministério dos Transportes e do Ministério de Portos e Aeroportos
-
-Finalidade
-
-Descrição
-
-ChatBot - Atendente virtual do Ministério dos Transportes e do Ministério de Portos e Aeroportos
-
-Cookies
-
-ARRAffinity
-
-Vencimento
-
-Sessão
-
-Domínio
-
-chatbotatendimento.transportes.gov.br
-
-Empresa
-
-Ouvidoria do Ministério dos Transportes e do Ministério de Portos e Aeroportos
-
-Finalidade
-
-Descrição
-
-ChatBot - Atendente virtual do Ministério dos Transportes e do Ministério de Portos e Aeroportos
-
-Cookies
-
-UserId
-
-Vencimento
-
-Sessão
-
-Domínio
-
-webchat.botframework.com
-
-Empresa
-
-Ouvidoria do Ministério dos Transportes e do Ministério de Portos e Aeroportos
-
-Finalidade
-
-Descrição
-
-ChatBot - Atendente virtual do Ministério dos Transportes e do Ministério de Portos e Aeroportos
-
-Cookies
-
-ci\_session
-
-Vencimento
-
-5 horas
-
-Domínio
-
-servicos.dnit.gov.br
-
-Empresa
-
-DNIT
-
-Finalidade
-
-Descrição
-
-ChatBot - Atendimento virtual do DNIT
-
-Cookies
-
-csrf\_cookie\_name
-
-Vencimento
-
-5 horas
-
-Domínio
-
-servicos.dnit.gov.br
-
-Empresa
-
-DNIT
-
-Finalidade
-
-Descrição
-
-ChatBot - Atendimento virtual do DNIT
-
-Cookies
-
-\_fbp
-
-Vencimento
-
-3 meses
-
-Domínio
-
-.facebook.com
-
-Empresa
-
-Facebook
-
-Finalidade
-
-Descrição
-
-Cookies
-
-fr
-
-Vencimento
-
-3 horas
-
-Domínio
-
-.facebook.com
-
-Empresa
-
-Facebook
-
-Finalidade
-
-Descrição
-
-Cookies
-
-muc\_ads
-
-Vencimento
-
-3 horas
-
-Domínio
-
-.t.co
-
-Empresa
-
-Twitter
-
-Finalidade
-
-Descrição
-
-Cookies
-
-personalization\_id
-
-Vencimento
-
-3 horas
-
-Domínio
-
-.twitter.com
-
-Empresa
-
-Twitter
-
-Finalidade
-
-Descrição
-
-Cookies
-
-AnalyticsSyncHistory
-
-Vencimento
-
-3 horas
-
-Domínio
-
-.linkedin.com
-
-Empresa
-
-Linkedin
-
-Finalidade
-
-Descrição
-
-Cookies
-
-UserMatchHistory
-
-Vencimento
-
-3 horas
-
-Domínio
-
-.linkedin.com
-
-Empresa
-
-Linkedin
-
-Finalidade
-
-Descrição
-
-Cookies
-
-lidc
-
-Vencimento
-
-3 horas
-
-Domínio
-
-.linkedin.com
-
-Empresa
-
-Linkedin
-
-Finalidade
-
-Descrição
-
-Cookies
-
-lang
-
-Vencimento
-
-Sessão
-
-Domínio
-
-.ads.linkedin.com
-
-Empresa
-
-Linkedin
-
-Finalidade
-
-Descrição
-
-Cookies
-
-li\_sugr
-
-Vencimento
-
-3 horas
-
-Domínio
-
-.linkedin.com
-
-Empresa
-
-Linkedin
-
-Finalidade
-
-Descrição
-
-Cookies
-
-bcookie
-
-Vencimento
-
-2 anos
-
-Domínio
-
-.linkedin.com
-
-Empresa
-
-Linkedin
-
-Finalidade
-
-Descrição
-
-Cookies
-
-lang
-
-Vencimento
-
-Sessão
-
-Domínio
-
-.linkedin.com
-
-Empresa
-
-Linkedin
-
-Finalidade
-
-Descrição
-
-Cookies
-
-bscookie
-
-Vencimento
-
-Domínio
-
-.www.linkedin.com
-
-Empresa
-
-Linkedin
-
-Finalidade
-
-Descrição
-
-Cookies
-
-JSESSIONID
-
-Vencimento
-
-Sessão
-
-Domínio
-
-.www.linkedin.com
-
-Empresa
-
-Linkedin
-
-Finalidade
-
-Descrição
-
-* * *
-
-Configuração de cookies no navegador
-
-Você pode desabilitá-los alterando as configurações do seu navegador.
-
-[Chrome](https://support.google.com/chrome/answer/95647?co=GENIE.Platform%3DDesktop&hl=pt-BR)
-
-[Firefox](https://support.mozilla.org/pt-BR/kb/desative-cookies-terceiros-impedir-rastreamento)
-
-[Microsoft Edge](https://support.microsoft.com/pt-br/help/4027947/microsoft-edge-delete-cookies)
-
-[Internet Explorer](https://support.microsoft.com/pt-br/help/17442/windows-internet-explorer-delete-manage-cookies)
-
-* * *
-
-Gerenciar cookiesRejeitar cookiesAceitar cookies
-
-Fale Agora [Refazer a busca](https://www.gov.br/fazenda/pt-br/assuntos/noticias#)
+Fale Agora
+[Refazer a busca](https://www.gov.br/fazenda/pt-br/assuntos/noticias)
 
 Ajude a melhorar o gov.br
 
 Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você.
 
-Agora nãoResponder pesquisa
+Agora não
+Responder pesquisa
 
-![Acessível com VLibras](https://vlibras.gov.br/app/assets/images/vlibras-popup.webp)![](https://vlibras.gov.br/app/assets/images/vlibras-access.svg)
-
-![](https://www.gov.br/fazenda/spinner.gif)
+Não exibir esta mensagem novamente.

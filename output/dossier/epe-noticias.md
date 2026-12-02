@@ -64,6 +64,33 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[Pobreza Energética é tema de encontro promovido pela EPE, MME e Cepal](https://www.epe.gov.br/pt/imprensa/noticias/pobreza-energetica-e-tema-de-encontro-promovido-pela-epe-mme-e-cepal)
+
+01/12/2026 -
+Na segunda-feira, 30 de novembro, representantes de diversos países latino-americanos e caribenhos participaram do I Diálogo Regional de Pobreza Energética, promovido pela EPE, pela Comissão Econômica para a América Latina e Caribe (Cepal) e pelo MME, com o objetivo de discutir políticas públicas sobre o tema e avançar na cooperação regional.
+
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+
+[EPE publica Fact Sheets sobre Mudanças Climáticas e seus Impactos no Setor Elétrico Brasileiro nas versões Inglês e Espanhol](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-fact-sheets-sobre-mudancas-climaticas-e-seus-impactos-no-setor-eletrico-brasileiro-nas-versoes-ingles-e-espanhol)
+
+30/11/2026 -
+A EPE lançou o terceiro fact sheet em inglês e o primeiro em espanhol de sua série dedicada à análise dos impactos das mudanças climáticas no setor elétrico brasileiro. A mais recente publicação, intitulada “Solar Power Generation and Climate Change” e “Generación de Energía Solar y Cambio Climático”
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Meio Ambiente](https://www.epe.gov.br/pt/imprensa/noticias/area-8)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[Resenha Mensal: o consumo nacional de eletricidade cresce pelo sétimo mês consecutivo. As classes residencial e comercial lideraram a alta](https://www.epe.gov.br/pt/imprensa/noticias/resenha-mensal-o-consumo-nacional-de-eletricidade-cresce-pelo-setimo-mes-consecutivo-as-classes-residencial-e-comercial-lideraram-a-alta)
+
+30/11/2026 -
+A mais recente edição da Resenha mostra que o consumo nacional de energia elétrica totalizou 48.998 GWh em outubro de 2026, alta de 2,4% na comparação com o mesmo mês de 2025. Esse foi o sétimo avanço consecutivo do consumo nacional na comparação mensal interanual.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+
 [O futuro do hidrogênio pode passar pelos gasodutos de hoje?](https://www.epe.gov.br/pt/imprensa/noticias/o-futuro-do-hidrogenio-pode-passar-pelos-gasodutos-de-hoje-)
 
 27/11/2026 -
@@ -119,33 +146,6 @@ A Empresa de Pesquisa Energética (EPE) participou, nesta quarta-feira, 25, do p
 
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-
-[EPE participa de seminário sobre acesso ao cozimento limpo e combate à pobreza energética](https://www.epe.gov.br/pt/imprensa/noticias/epe-participa-de-seminario-sobre-acesso-ao-cozimento-limpo-e-combate-a-pobreza-energetica)
-
-25/11/2026 -
-O seminário “Cozinhar é um Direito”, realizado em 19 de novembro, no Rio de Janeiro, reuniu representantes do governo federal, da academia, da sociedade civil e do setor privado para discutir desafios e soluções voltados à ampliação do acesso ao cozimento limpo no Brasil. A Empresa de Pesquisa Energética (EPE) foi representada por Carla Achão, superintendente de Estudos Econômicos e Energéticos; Arnaldo Junior, superintendente-adjunto da área; e pelos analistas de pesquisa energética Mariana Weiss de Abreu e Yuri Vandresen Pinto.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-
-[EPE apresenta nova versão do PDGD com novas bases de dados e análises sobre a geração distribuída](https://www.epe.gov.br/pt/imprensa/noticias/epe-apresenta-nova-versao-do-pdgd-com-novas-bases-de-dados-e-analises-sobre-a-geracao-distribuida)
-
-25/11/2026 -
-A Empresa de Pesquisa Energética (EPE) apresenta a nova versão do Painel de Dados de Micro e Minigeração Distribuída (PDGD). A ferramenta passou por uma atualização que incorpora novas bases de dados e amplia as análises sobre a expansão da MMGD no Brasil, reunindo perspectivas sociais, territoriais, econômicas e técnicas. O painel também passará a ser atualizado com maior frequência, a cada quadrimestre.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-
-[EPE publica factsheet sobre os impactos do El Niño sobre o setor elétrico brasileiro](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-factsheet-sobre-os-impactos-do-el-nino-sobre-o-setor-eletrico-brasileiro)
-
-24/11/2026 -
-A EPE publica o factsheet “Efeitos do El Niño sobre o Sistema Interligado Nacional: bases conceituais e impactos potenciais para o SIN”, estudo que apresenta uma avaliação sistêmica dos potenciais impactos do El Niño sobre o sistema elétrico brasileiro.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Meio Ambiente](https://www.epe.gov.br/pt/imprensa/noticias/area-8)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
 
 «
 
@@ -600,5 +600,7 @@ A EPE publica o factsheet “Efeitos do El Niño sobre o Sistema Interligado Nac
 225
 
 226
+
+227
 
 »
