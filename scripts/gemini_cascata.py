@@ -6,11 +6,12 @@ import time
 
 
 MODEL_ALIAS = "gemini-flash-latest"
+FALLBACK_LITE_MODEL = "gemini-3.5-flash-lite"
 BACKOFF_SECONDS = (15, 30, 45)
 MAX_BACKOFF_SECONDS = 180
 _VERSION = re.compile(r"gemini-(\d+(?:\.\d+)*)-flash")
 _HTTP_CODE = re.compile(r"^\s*(\d{3})\b")
-_EXCLUDED_MODEL_PARTS = ("preview", "experimental", "exp", "lite", "image", "audio")
+_EXCLUDED_MODEL_PARTS = ("preview", "experimental", "exp", "image", "audio")
 
 
 class NoAvailableGeminiModel(RuntimeError):
@@ -35,10 +36,16 @@ def _version_key(name):
     return tuple(int(part) for part in match.group(1).split(".")) if match else ()
 
 
-def _catalog_model_names(client):
+def _catalog_model_buckets(client):
+    """
+    Descobre modelos Flash estaveis com suporte a generateContent, separando:
+    - primaria: modelos 'flash' padrao (maior capacidade de extracao);
+    - fallback: modelos 'flash-lite' estaveis (pool de cota/capacidade distinto).
+    """
     try:
         models = client.models.list()
-        candidates = []
+        flash_candidates = []
+        lite_candidates = []
         for model in models:
             name = _model_name(model)
             lower_name = name.lower()
@@ -51,11 +58,32 @@ def _catalog_model_names(client):
                 or not _version_key(name)
             ):
                 continue
-            candidates.append(name)
+            if "lite" in lower_name:
+                lite_candidates.append(name)
+            else:
+                flash_candidates.append(name)
     except Exception:
         raise RuntimeError("Não foi possível consultar a lista de modelos Gemini.") from None
 
-    return sorted(set(candidates), key=lambda name: (_version_key(name), name), reverse=True)
+    sort_key = lambda name: (_version_key(name), name)
+    flash_sorted = sorted(set(flash_candidates), key=sort_key, reverse=True)
+    lite_sorted = sorted(set(lite_candidates), key=sort_key, reverse=True)
+    return flash_sorted, lite_sorted
+
+
+def _catalog_model_names(client):
+    flash_models, lite_models = _catalog_model_buckets(client)
+    return flash_models + lite_models
+
+
+def _rotate_after_preferred(models, preferred_model):
+    if not preferred_model:
+        return models
+    normalized_pref = str(preferred_model).removeprefix("models/")
+    if normalized_pref in models:
+        idx = models.index(normalized_pref)
+        return models[idx + 1 :] + models[:idx]
+    return models
 
 
 def _model_candidates(client, preferred_model, state):
@@ -64,16 +92,19 @@ def _model_candidates(client, preferred_model, state):
     1. GEMINI_MODEL (se configurado e nao marcado como indisponivel).
     2. preferred_model (modelo funcional ja comprovado em lote anterior, se nao indisponivel).
     3. MODEL_ALIAS (se nao indisponivel).
-    4. Catalogo de modelos Flash estaveis (pulando indisponiveis).
-    5. Ultimo recurso: modelos marcados como indisponiveis por erro transitorio
-       (nao 404), tentados uma unica vez sem gasto de backoff caso todos os
-       demais tenham falhado.
+    4. Modelos Flash padrao estaveis do catalogo (pulando indisponiveis).
+    5. Modelos Flash-Lite estaveis do catalogo + FALLBACK_LITE_MODEL (pulando indisponiveis).
+    6. Ultimo recurso: modelos com erro transitorio (cota/sobrecarga, nunca 404 ou
+       timeout 504), tentados uma vez sem backoff. Modelos que falharem tambem no
+       ultimo recurso viram 'persistente' e deixam de ser repetidos em massa.
     """
     seen = set()
     unavailable = state.get("modelos_indisponiveis") or {}
     deferred = []
+    persistent = []
+    yielded_active = 0
 
-    def emit(name):
+    def emit(name, *, allow_defer=True):
         if not name:
             return ""
         normalized = str(name).removeprefix("models/")
@@ -81,52 +112,74 @@ def _model_candidates(client, preferred_model, state):
             return ""
         seen.add(normalized)
         reason = unavailable.get(normalized)
-        if reason == "inexistente":
+        if reason in ("inexistente", "tempo"):
+            return ""
+        if reason == "persistente":
+            if allow_defer:
+                persistent.append(normalized)
             return ""
         if reason:
-            deferred.append(normalized)
+            if allow_defer:
+                deferred.append(normalized)
             return ""
         return normalized
 
     configured = emit(os.getenv("GEMINI_MODEL", "").strip())
     if configured:
-        yield configured, False
+        yielded_active += 1
+        yield configured, False, True
 
     preferred = emit(preferred_model) if preferred_model else ""
     if preferred:
-        yield preferred, False
+        yielded_active += 1
+        yield preferred, False, True
 
-    alias = emit(MODEL_ALIAS)
+    # O alias aponta para o Flash mais recente do catalogo: nao precisa ir para
+    # deferred separado quando o proprio catalogo ja contem os modelos reais.
+    alias = emit(MODEL_ALIAS, allow_defer=False)
     if alias:
-        yield alias, False
+        yielded_active += 1
+        yield alias, False, True
 
-    if "catalog_models" not in state:
-        state["catalog_models"] = _catalog_model_names(client)
-    catalog = state["catalog_models"]
-    if not catalog:
+    if "catalog_flash_models" not in state or "catalog_lite_models" not in state:
+        flash_models, lite_models = _catalog_model_buckets(client)
+        state["catalog_flash_models"] = flash_models
+        state["catalog_lite_models"] = lite_models
+        state["catalog_models"] = flash_models + lite_models
+    flash_models = state["catalog_flash_models"]
+    lite_models = state["catalog_lite_models"]
+    if not flash_models and not lite_models:
         raise NoAvailableGeminiModel(
             "Nenhum modelo Flash estável disponível com suporte a generateContent."
         )
 
-    if preferred_model:
-        normalized_pref = str(preferred_model).removeprefix("models/")
-        if normalized_pref in catalog:
-            idx = catalog.index(normalized_pref)
-            remaining_models = catalog[idx + 1 :] + catalog[:idx]
-        else:
-            remaining_models = catalog
-    else:
-        remaining_models = catalog
-
-    for model in remaining_models:
+    for model in _rotate_after_preferred(flash_models, preferred_model):
         candidate = emit(model)
         if candidate:
-            yield candidate, False
+            yielded_active += 1
+            yield candidate, False, True
 
-    # Ultimo recurso: se todos os modelos ativos falharam, tenta uma vez
-    # os modelos que sofreram erro transitorio antes de desistir do lote.
-    for model in deferred:
-        yield model, True
+    lite_pool = list(_rotate_after_preferred(lite_models, preferred_model))
+    if FALLBACK_LITE_MODEL and FALLBACK_LITE_MODEL not in lite_pool:
+        lite_pool.append(FALLBACK_LITE_MODEL)
+    for model in lite_pool:
+        candidate = emit(model)
+        if candidate:
+            yielded_active += 1
+            yield candidate, False, True
+
+    # Ultimo recurso: tenta modelos com falha transitoria (429/503).
+    # Se ainda havia modelos ativos neste lote (yielded_active > 0), nao gasta
+    # backoff extra no fim do mesmo lote; se nenhum modelo estava ativo ao
+    # iniciar um novo lote (yielded_active == 0), permite usar a cota de espera
+    # reservada para este lote antes de marcar como 'persistente'.
+    if deferred:
+        for model in deferred:
+            yield model, True, (yielded_active == 0)
+    elif yielded_active == 0 and persistent:
+        # Se todos os modelos ja falharam ate na retomada entre lotes, sonda
+        # apenas 1 candidato (preferindo o fallback leve) sem gastar espera.
+        yield persistent[-1], True, False
 
 
 def _http_code(error):
@@ -177,17 +230,19 @@ def generate_with_fallback(
     max_call_seconds=None,
     min_call_seconds=0,
     max_backoff_seconds=MAX_BACKOFF_SECONDS,
+    max_call_backoff_seconds=None,
     call_with_timeout=None,
     classify_error=None,
 ):
-    """Generate and parse content, falling through stable Flash model candidates."""
+    """Generate and parse content, falling through stable Flash and Flash-Lite candidates."""
     state = state if state is not None else {}
     state.setdefault("espera", 0)
     state.setdefault("modelos_indisponiveis", {})
     classify_error = classify_error or _default_error_type
     attempts = []
+    call_wait = 0
 
-    for model, is_last_resort in _model_candidates(client, preferred_model, state):
+    for model, is_last_resort, allow_backoff in _model_candidates(client, preferred_model, state):
         generic_retries = 0 if is_last_resort else 1
         model_backoff_index = 0
         attempt = 0
@@ -239,10 +294,15 @@ def generate_with_fallback(
 
                 wait = 0
                 retry_delay = 0
-                if not is_last_resort and kind in ("cota", "sobrecarga"):
+                if allow_backoff and kind in ("cota", "sobrecarga"):
                     if model_backoff_index < len(BACKOFF_SECONDS):
                         retry_delay = BACKOFF_SECONDS[model_backoff_index]
-                        if state["espera"] + retry_delay <= max_backoff_seconds:
+                        within_global = state["espera"] + retry_delay <= max_backoff_seconds
+                        within_call = (
+                            max_call_backoff_seconds is None
+                            or call_wait + retry_delay <= max_call_backoff_seconds
+                        )
+                        if within_global and within_call:
                             wait = retry_delay
                 elif kind == "outro" and generic_retries:
                     generic_retries -= 1
@@ -253,11 +313,14 @@ def generate_with_fallback(
                     wait = 0
                 if not wait:
                     if kind in ("cota", "sobrecarga"):
-                        state["modelos_indisponiveis"][model] = kind
+                        state["modelos_indisponiveis"][model] = (
+                            "persistente" if is_last_resort else kind
+                        )
                     break
                 if retry_delay:
                     model_backoff_index += 1
                     state["espera"] += retry_delay
+                    call_wait += retry_delay
 
                 record["espera_antes_da_proxima_s"] = wait
                 time.sleep(wait)

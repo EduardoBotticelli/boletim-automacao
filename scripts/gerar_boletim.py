@@ -880,6 +880,7 @@ def gemini(cliente, prompt, orcamento=None):
             max_call_seconds=TEMPO_CHAMADA,
             min_call_seconds=MINIMO_CHAMADA,
             max_backoff_seconds=TETO_ESPERA_SOBRECARGA,
+            max_call_backoff_seconds=orcamento.get("teto_espera_lote"),
             call_with_timeout=chamar_com_limite,
             classify_error=tipo_de_erro,
         )
@@ -976,7 +977,12 @@ def classificar(cliente, base, contexto, dossier, limite=None):
     """
     itens, sem_publicacao, sem_resultado, com_erro = [], [], [], []
     modelos, registro, falharam = [], [], []
-    lotes = list(lotes_de(dossier, LOTE_FONTES))
+    # Fontes que ja falharam na coleta (erro_tecnico) nao tem conteudo para a IA:
+    # evita gastar lotes e retentativas com paginas de erro vazias.
+    enviaveis = [d for d in dossier if not d.get("erro_tecnico")]
+    if not enviaveis:
+        return {"itens": [], "fontes_sem_publicacao_hoje": [], "fontes_sem_resultado": [], "fontes_com_erro_tecnico": []}, [], [], []
+    lotes = list(lotes_de(enviaveis, LOTE_FONTES))
     total = len(lotes)
     orcamento = {"espera": 0, "limite": limite}
 
@@ -993,11 +999,19 @@ def classificar(cliente, base, contexto, dossier, limite=None):
         folga = restante(orcamento)
         print(f"Lote {numero}/{total} da IA: {len(lote)} fonte(s), {lote_chars} chars" + (f", {duracao_legivel(folga)} até o prazo" if folga != math.inf else ""))
         prompt = base + contexto + lote_json
+        lotes_restantes = total - numero + 1
+        disponivel = max(0, TETO_ESPERA_SOBRECARGA - orcamento["espera"])
+        minimo_retry = ESPERAS_SOBRECARGA[0] if ESPERAS_SOBRECARGA else 15
+        orcamento["teto_espera_lote"] = (
+            disponivel
+            if lotes_restantes <= 1
+            else (max(minimo_retry, disponivel // lotes_restantes) if disponivel >= minimo_retry else 0)
+        )
         antes = orcamento["espera"]
         comeco = time.monotonic()
         dados, modelo, tentativas = gemini(cliente, prompt, orcamento)
         situacao = "classificado" if dados is not None else "fora_do_prazo" if orcamento.get("esgotado") else "falhou"
-        registro.append({"lote": numero, "fontes": nomes, "tamanho_chars": lote_chars, "modelo": modelo, "situacao": situacao, "tentativas": tentativas, "espera_por_sobrecarga_s": orcamento["espera"] - antes, "duracao_s": round(time.monotonic() - comeco)})
+        registro.append({"lote": numero, "fontes": nomes, "tamanho_chars": lote_chars, "modelo": modelo, "situacao": situacao, "tentativas": tentativas, "espera_por_sobrecarga_s": orcamento["espera"] - antes, "duracao_s": round(time.monotonic() - comeco), "modelos_indisponiveis": dict(orcamento.get("modelos_indisponiveis") or {})})
         if dados is None:
             print(f"  lote {numero} " + ("ficou fora do prazo; segue pelas regras sem IA" if situacao == "fora_do_prazo" else "falhou em todos os modelos"))
             falharam.extend(nomes)
@@ -1027,7 +1041,10 @@ def resumo_cascata(lotes):
     """Resume apenas os modelos que efetivamente atenderam a um lote."""
     modelos = list(dict.fromkeys(r["modelo"] for r in lotes if r.get("modelo")))
     sem_modelo = sum(not r.get("modelo") for r in lotes)
-    return {
+    indisponiveis = {}
+    for r in lotes:
+        indisponiveis.update(r.get("modelos_indisponiveis") or {})
+    resumo = {
         "modelos_utilizados": modelos,
         "lotes": [
             {
@@ -1043,6 +1060,9 @@ def resumo_cascata(lotes):
         "espera_por_sobrecarga_s": sum(r.get("espera_por_sobrecarga_s", 0) for r in lotes),
         "aviso": f"{sem_modelo} lote(s) sem modelo Gemini utilizado." if sem_modelo else "",
     }
+    if indisponiveis:
+        resumo["modelos_indisponiveis"] = indisponiveis
+    return resumo
 
 
 RELEVANCIAS_EDITORIAIS = ("alta", "media", "baixa")
