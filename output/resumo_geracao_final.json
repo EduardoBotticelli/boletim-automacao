@@ -1,59 +1,108 @@
 {
   "status": "sucesso",
-  "data_execucao": "2026-11-30T14:31:55.234611+00:00",
-  "data_edicao": "2026-11-30",
-  "total_itens_boletim": 51,
-  "total_decisoes": 51,
-  "total_aprovados": 44,
+  "data_execucao": "2026-12-02T21:16:38.528280+00:00",
+  "data_edicao": "2026-12-02",
+  "total_itens_boletim": 154,
+  "total_decisoes": 154,
+  "total_aprovados": 140,
   "total_itens_manuais": 0,
-  "total_rejeitados": 7,
+  "total_rejeitados": 14,
   "fora_do_email": [
     {
+      "fonte": "Latin Lawyer",
+      "titulo": "Winston Taylor boosts LatAm practice with King & Spalding Miami trio",
+      "url": "https://spgo.latinlawyer.com/f/a/q7KskFkwk4X-6f_KbcUi7w~~/AABA9hA~/kONnmj3gKRGHi1S4UuHHCcrvP85_Jhrp0fNjACspZI58e0M-BhGqLJs6J-PF6Pu1enf1P9orJbsmleIKFX87aIt-zef0U8UXnLsoTs2dkODnKamJgHxXBxk67lZUDHnSkf7xTkMkTCh_bdBsyu6tJQ~~",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Ministério da Agricultura | Notícias",
+      "titulo": "Ministro André de Paula participa da abertura do Encontro Nacional do Agro e dos Adidos Agrícolas 2026",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-abertura-do-encontro-nacional-do-agro-e-dos-adidos-agricolas-2026",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
       "fonte": "CGU | Notícias",
-      "titulo": "CGU e MDA antecipam conclusão de meta de melhoria dos serviços do Governo do Brasil para a agricultura familiar",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-e-mda-antecipam-conclusao-de-meta-de-melhoria-dos-servicos-do-governo-do-brasil-para-a-agricultura-familiar",
+      "titulo": "Municípios de três regiões do Brasil adotam ferramentas da CGU para aprimorar corregedorias",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/municipios-de-tres-regioes-do-brasil-adotam-ferramentas-da-cgu-para-aprimorar-corregedorias",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "CGU | Notícias",
-      "titulo": "Ministro destaca legado da CGU durante encerramento do Encontro de Dirigentes",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/ministro-destaca-legado-da-cgu-duranteencerramento-doencontro-de-dirigentes",
+      "titulo": "CGU lança novo guia técnico para aprimoramento de apurações em processos disciplinares",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-novo-guia-tecnico-para-aprimoramento-de-apuracoes-em-processos-disciplinares",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Consultoria Jurídica do Mapa conquista Selo Consultivo Diamante da AGU",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/consultoria-juridica-do-mapa-conquista-selo-consultivo-diamante-da-agu",
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU e PF apuram suspeitas de fraudes na aplicação de recursos da educação na Paraíba",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-fraudes-na-aplicacao-de-recursos-da-educacao-na-paraiba",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Ministro André de Paula é homenageado na 3ª edição do Prêmio Canasplan, na Paraíba",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-e-homenageado-na-3a-edicao-do-premio-canasplan-na-paraiba",
+      "fonte": "CGU | Notícias",
+      "titulo": "Experiências municipais mostram avanços no Controle Interno com apoio do Time Brasil",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-municipais-mostram-avancos-no-controle-interno-com-apoio-do-time-brasil",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Mapa participa da regulamentação do Programa Nacional de Pesquisa e Inovação para a Agricultura Familiar e a Agroecologia",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-participa-da-regulamentacao-do-programa-nacional-de-pesquisa-e-inovacao-para-a-agricultura-familiar-e-a-agroecologia",
+      "fonte": "CGU | Notícias",
+      "titulo": "Dia Internacional Contra a Corrupção: CGU reúne autoridades para discutir integridade e transparência",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/dia-internacional-contra-a-corrupcao-cgu-reune-autoridades-para-discutir-integridade-e-transparencia",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Mapa e ApexBrasil promovem Encontro Nacional do Agro e dos Adidos Agrícolas 2026 em Brasília",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-apexbrasil-promovem-encontro-nacional-do-agro-e-dos-adidos-agricolas-2026-em-brasilia",
+      "fonte": "CGU | Notícias",
+      "titulo": "Municípios de quatro regiões do país fortalecem códigos de conduta e comissões de ética com Programa Time Brasil",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/municipios-de-quatro-regioes-do-pais-fortalecem-codigos-de-conduta-e-comissoes-de-etica-com-programa-time-brasil",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "ANATEL | Notícias",
+      "titulo": "Anatel promove encontro institucional sobre proteção digital no dia 16/12 em parceria com Instituto Teckids",
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-promove-encontro-institucional-sobre-protecao-digital-no-dia-16-12-em-parceria-com-instituto-teckids",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "ANVISA | Notícias",
+      "titulo": "Instabilidade no AVA Visa",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/instabilidade-no-ava-visa",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "ANVISA | Notícias",
+      "titulo": "Webinar vai apresentar resultados dos Encontros Regionais do SNVS",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/webinar-vai-apresentar-resultados-dos-encontros-regionais-do-snvs",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "INPI | Notícias",
-      "titulo": "INPI prorroga projeto de gestão de pessoas por 12 meses",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-prorroga-projeto-de-gestao-de-pessoas-por-12-meses",
+      "titulo": "INPI divulga resultado provisório da seleção de bolsista de Linguística",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-resultado-provisorio-da-selecao-de-bolsista-de-linguistica",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "ANM | Notícias",
+      "titulo": "Atualização do SEI para a versão 5.0 suspende serviços digitais neste fim de semana",
+      "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/atualizacao-do-sei-para-a-versao-5-0-suspende-servicos-digitais-neste-fim-de-semana",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Kollemata | Decretos",
+      "titulo": "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos",
+      "url": "https://sinoreg-es.org.br/stj-noticias-aborda-efeitos-de-decisao-do-stf-sobre-separacao-obrigatoria-de-bens-para-maiores-de-70-anos/",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     }
@@ -271,7 +320,7 @@
       "previa": "email_trabalhista-empresarial.html",
       "total_itens": 1,
       "secoes_publicadas": [
-        "CGU"
+        "MinisterioDaFazenda"
       ]
     },
     {
@@ -280,9 +329,11 @@
       "template": "Template_Radar Tributário.msg",
       "arquivo": "email_direito-tributario.eml",
       "previa": "email_direito-tributario.html",
-      "total_itens": 5,
+      "total_itens": 55,
       "secoes_publicadas": [
-        "MinisterioFazenda"
+        "MinisterioFazenda",
+        "PortalReformaTributaria",
+        "TributarioCom"
       ]
     },
     {
@@ -291,7 +342,7 @@
       "template": "Template_Radar Societário_ Fusões e Aquisições.msg",
       "arquivo": "email_societario-ma.eml",
       "previa": "email_societario-ma.html",
-      "total_itens": 5,
+      "total_itens": 1,
       "secoes_publicadas": [
         "BancoCentral"
       ]
@@ -302,11 +353,10 @@
       "template": "Template_Radar Mercado de Capitais e Fundos de Investimento.msg",
       "arquivo": "email_mercado-capitais-fundos.eml",
       "previa": "email_mercado-capitais-fundos.html",
-      "total_itens": 23,
+      "total_itens": 33,
       "secoes_publicadas": [
         "BancoCentral",
-        "COAF",
-        "MinisterioFazenda"
+        "CVM"
       ]
     },
     {
@@ -315,10 +365,17 @@
       "template": "Template_Radar Regulatório e Óleo e Gás.msg",
       "arquivo": "email_regulatorio-oleo-gas.eml",
       "previa": "email_regulatorio-oleo-gas.html",
-      "total_itens": 5,
+      "total_itens": 42,
       "secoes_publicadas": [
-        "EPE",
-        "MME"
+        "ANATEL",
+        "ANM",
+        "ANP",
+        "ANTT",
+        "ANVISA",
+        "AgenciaINFRA",
+        "INFRAEnergia",
+        "MME",
+        "MinisterioFazenda"
       ]
     },
     {
@@ -327,12 +384,15 @@
       "template": "Template_Radar Negócios Imobiliários e Infraestrutura.msg",
       "arquivo": "email_imobiliario-infraestrutura.eml",
       "previa": "email_imobiliario-infraestrutura.html",
-      "total_itens": 7,
+      "total_itens": 28,
       "secoes_publicadas": [
+        "ANTT",
+        "AgenciaINFRA",
+        "CCEE",
         "EPE",
-        "MME",
-        "MinisterioFazenda",
-        "ONS"
+        "INFRAEnergia",
+        "Kollemata",
+        "MME"
       ]
     },
     {
@@ -343,11 +403,10 @@
       "previa": "email_ambiental-esg.html",
       "total_itens": 5,
       "secoes_publicadas": [
+        "CCEE",
         "EPE",
-        "MAPA",
         "MME",
-        "MinisterioFazenda",
-        "ONS"
+        "MinisterioFazenda"
       ]
     },
     {
@@ -356,8 +415,9 @@
       "template": "Template_Radar Propriedade Intelectual_ Tecnologia e Privacidade.msg",
       "arquivo": "email_propriedade-intelectual.eml",
       "previa": "email_propriedade-intelectual.html",
-      "total_itens": 2,
+      "total_itens": 4,
       "secoes_publicadas": [
+        "ANPD",
         "INPI"
       ]
     },
@@ -367,7 +427,7 @@
       "template": "Template_Radar Solução de Conflitos.msg",
       "arquivo": "email_contencioso-civel.eml",
       "previa": "email_contencioso-civel.html",
-      "total_itens": 3,
+      "total_itens": 1,
       "secoes_publicadas": [
         "SENACON"
       ]
