@@ -2437,6 +2437,243 @@ def teste_classificar_ignora_fontes_com_erro_coleta_e_preserva_reprocessamento()
     assert reg_vazio == [] and falh_vazio == [] and unido_vazio["itens"] == []
 
 
+# ---------------------------------------------------------------------------
+# Matriz editorial EXCLUIR / AMBIGUO / MANTER (sinais A e B, Filtro 1 intacto)
+# ---------------------------------------------------------------------------
+
+
+def _definicao_bcb_real():
+    import datetime
+    hoje = datetime.date(2026, 12, 2)
+    agora = datetime.datetime(2026, 12, 2, 9, 0, tzinfo=datetime.timezone.utc)
+    fontes = gb.fontes_execucao(agora - datetime.timedelta(days=1), agora, hoje)
+    return next(f for f in fontes if f["fonte"] == "Banco Central | Normas")
+
+
+def teste_matriz_editorial_casos_sinteticos_e_ajuste_sistema():
+    casos = [
+        # Palavra juridica isolada (LGPD / Lei 13.709 / STF / Resolucao 175) NAO protege.
+        ("Universidade realiza seminário sobre a LGPD", "Evento discutiu a Lei 13.709/2018.", "EXCLUIR"),
+        ("Palestra analisa decisão do STF sobre ICMS", "Especialistas comentaram o julgamento.", "EXCLUIR"),
+        ("CVM 50 anos: painel discute Resolução 175", "Painelistas comentaram a norma.", "EXCLUIR"),
+        # Contexto + predicado performativo de ato concreto -> AMBIGUO (mantem Radar + alerta).
+        ("Em seminário, ANPD anuncia consulta pública sobre IA", "", "AMBIGUO"),
+        ("Presidente sanciona lei do licenciamento em cerimônia no Planalto", "", "AMBIGUO"),
+        ("Anvisa realiza webinar e prorroga prazo da consulta pública 1.200", "", "AMBIGUO"),
+        # Colisoes lexicais protegidas -> MANTER.
+        ("Congresso Nacional aprova MP do setor elétrico", "", "MANTER"),
+        ("Encontro de contas: Receita regulamenta compensação", "", "MANTER"),
+        ("Concurso de credores no STJ define ordem de pagamento", "", "MANTER"),
+        ("Sistema Cantareira", "Resolução regula uso da água.", "MANTER"),
+        # Ajuste A: indisponibilidade de sistema sem impacto -> EXCLUIR; com prazo/obrigacao/protocolo -> AMBIGUO.
+        ("Receita Federal interrompe sistema do CNPJ para implantação de novos módulos cadastrais",
+         "O Fisco federal paralisou a plataforma de registros corporativos para atualizar as ferramentas.", "EXCLUIR"),
+        ("Instabilidade no AVA Visa", "Equipe técnica atua na normalização.", "EXCLUIR"),
+        ("Indisponibilidade do SEI suspende prazos e protocolos administrativos",
+         "O órgão informou que prazos processuais foram suspensos.", "AMBIGUO"),
+        ("Instabilidade no portal da Receita afeta cumprimento de obrigações acessórias",
+         "Contribuintes relatam erro na entrega de declarações.", "AMBIGUO"),
+        # Objeto interno anula verbo performativo.
+        ("ANPD assina contrato com Cebraspe e confirma banca como organizadora do 1º concurso da Agência",
+         "A ANPD assinou contrato com o Cebraspe para definir a banca organizadora de seu primeiro concurso público.", "EXCLUIR"),
+    ]
+    for titulo, resumo, esperado in casos:
+        it = {"fonte": "Tributário.com", "titulo": titulo, "resumo": resumo}
+        res = gb.avaliar_criterio_editorial(it)
+        assert res["decisao"] == esperado, f"{titulo!r}: esperado {esperado}, veio {res}"
+
+        # Confirma comportamento de aplicar_exclusao_editorial sobre Radares ja filtrados.
+        finais = ["direito-tributario"]
+        depois = gb.aplicar_exclusao_editorial(it, finais)
+        if esperado == "EXCLUIR":
+            assert depois == []
+            assert it.get("exclusao_editorial_automatica")
+            assert it.get("radares_elegiveis_antes_da_exclusao") == ["direito-tributario"]
+            assert "alerta_editorial" not in it
+        elif esperado == "AMBIGUO":
+            assert depois == ["direito-tributario"], f"AMBIGUO nunca remove Radar: {titulo!r}"
+            assert it.get("alerta_editorial")
+            assert "exclusao_editorial_automatica" not in it
+        else:
+            assert depois == ["direito-tributario"]
+            assert "exclusao_editorial_automatica" not in it and "alerta_editorial" not in it
+
+
+def teste_matriz_editorial_bcb_rotineiro_ambiguos_e_atos_normativos():
+    defin = _definicao_bcb_real()
+    casos = [
+        # Rotineiros B5 -> EXCLUIR
+        ("Comunicado N° 46.424", "Divulga o resultado de leilões de swap.", "EXCLUIR"),
+        ("Comunicado N° 46.421", "Divulga o valor da Unidade Padrão de Capital (UPC).", "EXCLUIR"),
+        ("Comunicado N° 46.413", "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1 de dezembro de 2026.", "EXCLUIR"),
+        ("Comunicado N° 46.412", "Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub).", "EXCLUIR"),
+        ("Comunicado N° 46.408", "Comunica a ativação dos certificados digitais do Banco Central do Brasil, para uso exclusivo nos ambientes de homologação e de produção do SPI/ICOM, DICT e ARQ, na Rede do Sistema Financeiro Nacional (RSFN).", "EXCLUIR"),
+        # Ajuste B: aprovacoes individuais de dirigentes (46.416 e 46.402) -> AMBIGUO (nao excluir)
+        ("Comunicado N° 46.416", "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.", "AMBIGUO"),
+        ("Comunicado N° 46.402", "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.", "AMBIGUO"),
+        # Atos com efeito externo/procedimental ou normativos -> MANTER
+        ("Comunicado N° 46.409", "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de alteração de controle de 13 de novembro de 2025.", "MANTER"),
+        ("Comunicado N° 46.404", "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a dezembro de 2026.", "MANTER"),
+        ("Comunicado N° 46.415", "Prorroga o prazo para conclusão de inquérito.", "MANTER"),
+        ("Comunicado N° 46.414", "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar.", "MANTER"),
+        ("Instrução Normativa BCB N° 791", "Dispõe sobre procedimento a ser observado por cooperativa de crédito.", "MANTER"),
+        ("Resolução BCB N° 500", "Divulga o resultado de leilões de swap e altera regra.", "MANTER"),
+        # Comunicado com modelo rotineiro + verbo normativo extra -> AMBIGUO
+        ("Comunicado N° 46.999", "Divulga o resultado de leilões de swap e altera regra de margem.", "AMBIGUO"),
+    ]
+    for titulo, resumo, esperado in casos:
+        it = {"fonte": "Banco Central | Normas", "titulo": titulo, "resumo": resumo}
+        res = gb.avaliar_criterio_editorial(it, definicao=defin)
+        assert res["decisao"] == esperado, f"{titulo}: esperado {esperado}, veio {res}"
+        depois = gb.aplicar_exclusao_editorial(it, ["mercado-capitais-fundos"], definicao=defin)
+        if esperado == "EXCLUIR":
+            assert depois == [] and it.get("exclusao_editorial_automatica")
+        elif esperado == "AMBIGUO":
+            assert depois == ["mercado-capitais-fundos"] and it.get("alerta_editorial")
+        else:
+            assert depois == ["mercado-capitais-fundos"]
+
+
+def teste_fallback_sem_ia_nao_reintroduz_excluidos_editorialmente():
+    import sugestao_sem_ia as ss
+    defin_bcb = _definicao_bcb_real()
+    fontes = {
+        "Banco Central | Normas": defin_bcb,
+        "Unico | Noticias": {"url": "https://unico.gov.br"},
+    }
+    filtro1 = {
+        "Banco Central | Normas": ["mercado-capitais-fundos", "direito-tributario"],
+        "Unico | Noticias": ["propriedade-intelectual"],
+    }
+    com_secao = {k: set(v) for k, v in filtro1.items()}
+    termos = ss.termos_do_prompt(gb.PROMPT.read_text(encoding="utf-8"))
+    sugestor = ss.Sugestor(termos, filtro1, com_secao, fontes, gb.NOMES)
+
+    # 1) BCB swap sem IA: ja barrado pela exclusao editorial E tambem por Sugestor.excluida().
+    item_bcb_swap = {
+        "fonte": "Banco Central | Normas",
+        "titulo": "Comunicado N° 46.424",
+        "resumo": "Divulga o resultado de leilões de swap.",
+        "boletins": [],
+        "nao_classificada_pela_ia": True,
+    }
+    assert sugestor.sugerir(item_bcb_swap)["radares"] == []
+    gb.aplicar_exclusao_editorial(item_bcb_swap, [], definicao=defin_bcb)
+
+    # 2) Fonte de 1 Radar (matriz) excluida editorialmente (evento sobre LGPD).
+    item_evento = {
+        "fonte": "Unico | Noticias",
+        "titulo": "Universidade realiza seminário sobre a LGPD",
+        "resumo": "Debate sobre a Lei 13.709/2018.",
+        "boletins": [],
+        "nao_classificada_pela_ia": True,
+    }
+    gb.aplicar_exclusao_editorial(item_evento, [], definicao=None)
+    assert item_evento.get("exclusao_editorial_automatica")
+    assert sugestor.sugerir(item_evento)["radares"] == []
+
+    # 3) Item AMBIGUO (46.416) continua elegivel para sugestao/revisao humana.
+    item_bcb_amb = {
+        "fonte": "Banco Central | Normas",
+        "titulo": "Comunicado N° 46.416",
+        "resumo": "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.",
+        "boletins": [],
+        "nao_classificada_pela_ia": True,
+    }
+    gb.aplicar_exclusao_editorial(item_bcb_amb, [], definicao=defin_bcb)
+    assert item_bcb_amb.get("alerta_editorial") and "exclusao_editorial_automatica" not in item_bcb_amb
+
+    itens = [item_bcb_swap, item_evento, item_bcb_amb]
+    ss.distribuir(itens, sugestor, "gemini-3.5-flash-lite", gb.NOMES)
+    assert item_bcb_swap["boletins"] == []
+    assert item_evento["boletins"] == []
+    assert item_bcb_amb["boletins"] == ["mercado-capitais-fundos"]
+    assert gb.identificar_candidatos_revisao(itens) == []
+    assert gb.resgatar_por_escassez(itens, 5) == []
+    assert len(itens) == 3
+
+
+def teste_relevancia_baixa_nao_exclui_e_padroes_natureza_offline():
+    # Ajuste D: relevancia 'baixa' sozinha nao exclui noticia setorial.
+    it_qav = {
+        "fonte": "iNFRA Energia",
+        "titulo": "Petrobras reajusta preço do querosene de aviação em 0,8%",
+        "resumo": "A Petrobras elevou em R$ 0,05 por litro o valor do QAV.",
+        "boletins": ["regulatorio-oleo-gas"],
+        "relevancia_editorial": "baixa",
+        "natureza_ato": "noticia_setorial",
+    }
+    depois = gb.aplicar_exclusao_editorial(it_qav, list(it_qav["boletins"]))
+    assert depois == ["regulatorio-oleo-gas"]
+    gb.classificar_relevancia_informativa(it_qav)
+    assert it_qav["relevancia_editorial"] == "baixa" and it_qav["boletins"] == ["regulatorio-oleo-gas"]
+
+    # Heuristica offline reconhece verbos normativos e esclarecimentos.
+    it_norma = {"fonte": "Tributário.com", "titulo": "O CONFAZ regulamenta a manutenção de incentivos de ICMS", "resumo": ""}
+    gb.classificar_relevancia_informativa(it_norma)
+    assert it_norma["natureza_ato"] == "norma_ou_regulacao" and it_norma["relevancia_editorial"] == "alta"
+
+    it_veda = {"fonte": "Tributário.com", "titulo": "Sefaz-SP veda uso de NF-e complementar consolidada", "resumo": ""}
+    gb.classificar_relevancia_informativa(it_veda)
+    assert it_veda["natureza_ato"] == "norma_ou_regulacao"
+
+    it_escl = {"fonte": "Tributário.com", "titulo": "Sefaz-SP esclarece incidência do ICMS no café cru", "resumo": ""}
+    gb.classificar_relevancia_informativa(it_escl)
+    assert it_escl["natureza_ato"] == "orientacao_ou_nota_tecnica"
+
+
+def teste_regressao_154_itens_reais_02_12_e_invariancia_filtro1():
+    import copy, datetime
+    caminho = BASE / "output" / "boletim.json"
+    if not caminho.exists():
+        return
+    dados = json.loads(caminho.read_text(encoding="utf-8"))
+    if dados.get("data_execucao") != "2026-12-02" or len(dados.get("itens", [])) != 154:
+        return
+
+    hoje = datetime.date(2026, 12, 2)
+    agora = datetime.datetime(2026, 12, 2, 9, 0, tzinfo=datetime.timezone.utc)
+    fontes = gb.fontes_execucao(agora - datetime.timedelta(days=1), agora, hoje)
+    defs = {" ".join(gb.sem_acento(f.get("fonte", "")).lower().split()): f for f in fontes}
+
+    itens_proc = []
+    com_radar_antes = com_radar_depois = 0
+    ambiguos = []
+    for orig in dados["itens"]:
+        it = copy.deepcopy(orig)
+        it.pop("exclusao_editorial_automatica", None)
+        it.pop("alerta_editorial", None)
+        finais = list(orig.get("boletins") or [])
+        permitidos = set(gb.MAPA.get(gb.chave_fonte(it.get("fonte", "")), []))
+        assert set(finais) <= permitidos
+        if finais:
+            com_radar_antes += 1
+        defin = defs.get(" ".join(gb.sem_acento(it.get("fonte", "")).lower().split()))
+        novos = gb.aplicar_exclusao_editorial(it, finais, definicao=defin)
+        # Invariante do Filtro 1: nunca acrescenta Radar nem sai da matriz.
+        assert set(novos) <= set(finais) <= permitidos
+        it["boletins"] = novos
+        if novos:
+            com_radar_depois += 1
+        if it.get("alerta_editorial"):
+            ambiguos.append(it["titulo"])
+        itens_proc.append(it)
+
+    # Nenhum item e removido do JSON.
+    assert len(itens_proc) == 154
+    assert com_radar_antes == 140 and com_radar_depois == 103
+    # Os 3 casos ambiguos esperados (46.416, 46.402 e INPI Indicacoes Geograficas).
+    assert any("46.416" in t for t in ambiguos)
+    assert any("46.402" in t for t in ambiguos)
+    assert any("Indicações Geográficas" in t for t in ambiguos)
+    assert len(ambiguos) == 3
+    # Prompt mantem Regra 5 com distincao ato concreto x referencia contextual e exemplo LGPD.
+    texto_prompt = gb.PROMPT.read_text(encoding="utf-8")
+    assert "Ato jurídico concreto" in texto_prompt
+    assert "Referência contextual" in texto_prompt
+    assert "seminário sobre a LGPD" in texto_prompt
+
+
 TESTES = [
     teste_busca_sobrevive_em_pagina_grande,
     teste_sem_busca_o_comportamento_nao_muda,
@@ -2536,6 +2773,11 @@ TESTES = [
     teste_seis_lotes_evita_repeticao_de_modelos_404_504_e_persistentes,
     teste_fallback_gemini_3_5_flash_lite_em_sobrecarga_dos_flash,
     teste_classificar_ignora_fontes_com_erro_coleta_e_preserva_reprocessamento,
+    teste_matriz_editorial_casos_sinteticos_e_ajuste_sistema,
+    teste_matriz_editorial_bcb_rotineiro_ambiguos_e_atos_normativos,
+    teste_fallback_sem_ia_nao_reintroduz_excluidos_editorialmente,
+    teste_relevancia_baixa_nao_exclui_e_padroes_natureza_offline,
+    teste_regressao_154_itens_reais_02_12_e_invariancia_filtro1,
 ]
 
 

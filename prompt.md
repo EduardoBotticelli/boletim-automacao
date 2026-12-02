@@ -8,7 +8,7 @@ Identificar publicações que tenham aderência temática aos Radares e retornar
 
 Os Radares são informativos com atualizações legislativas, regulamentações, consultas públicas e publicações de órgãos reguladores.
 
-A classificação deve ser exclusivamente temática. Não classifique por importância, repercussão, urgência ou relevância editorial.
+A classificação é temática e não deve ordenar ou ranquear publicações por importância, repercussão ou urgência. Contudo, confirmar um Radar exige, além do tema, substância jurídica concreta (ato normativo, decisão, consulta pública, sanção, medida regulatória ou alteração efetiva de direitos, deveres ou prazos). A simples menção a um órgão, tema ou lei em contexto meramente institucional ou de evento não basta (ver Regra 5).
 
 ---
 
@@ -78,13 +78,29 @@ Quando houver dúvida temática legítima e razoável, inclua a publicação no 
 
 Nesta fase de validação, é preferível permitir revisão humana posterior a excluir silenciosamente uma publicação potencialmente útil.
 
-Essa regra não autoriza classificações aleatórias ou sem aderência temática.
+Essa regra não autoriza classificações aleatórias ou sem aderência temática, nem se aplica a referências meramente contextuais da Regra 5.
 
-## Regra 5 — Sem classificação editorial
+## Regra 5 — Sem ranking, mas distinguindo ato concreto de referência contextual
 
-Não atribua prioridade, importância, impacto, urgência ou ranking às publicações.
+Não atribua prioridade, ordem, importância, impacto, urgência ou ranking às publicações confirmadas: todas são apresentadas no mesmo nível editorial.
 
-Todas as publicações devem ser apresentadas no mesmo nível editorial.
+Para confirmar um Radar (`boletins_confirmados`), distinga:
+
+1. **Ato jurídico concreto (confirmar o Radar pertinente):**
+   - edição, alteração ou revogação de norma;
+   - decisão administrativa ou judicial;
+   - abertura ou prorrogação de consulta ou audiência pública;
+   - sanção, penalidade ou medida regulatória concreta;
+   - alteração efetiva de direitos, deveres, alíquotas, tarifas ou prazos.
+
+2. **Referência contextual ou expediente operacional rotineiro (manter em `itens` com `boletins_confirmados: []`):**
+   - evento, seminário, palestra, painel, conferência, fórum, encontro ou webinar que apenas menciona ou debate uma lei, regulação ou decisão anterior, sem editar ato nem abrir consulta (ex.: *"Universidade realiza seminário sobre a LGPD"*);
+   - comemoração, aniversário, balanço genérico ou agenda institucional do órgão;
+   - concurso público de servidores, seleção de bolsistas/estagiários, contratação de banca ou equipes internas;
+   - aviso de manutenção ou indisponibilidade de sistema sem impacto explícito em prazos, obrigações ou protocolos;
+   - expediente operacional rotineiro do Banco Central (leilões diários de swap cambial ou de câmbio, operações compromissadas Ofpub, divulgação diária de TR/TBF/Redutor R/UPC e ativação técnica de certificados digitais).
+
+Em caso ambíguo — por exemplo, evento em que se anuncia consulta pública ou sanciona norma, indisponibilidade de sistema com impacto em prazos/protocolos, ou aprovação individual de dirigentes — não exclua: mantenha a classificação para revisão humana.
 
 ## Regra 6 — Preservar múltiplos assuntos
 
@@ -176,7 +192,7 @@ Inclui gestores, administradores fiduciários, distribuidores, assessores de inv
 
 ## Palavras e temas indicativos
 
-IPO; OPA; oferta pública; oferta restrita; oferta registrada; oferta automática; valores mobiliários; ativos virtuais; tokens; debêntures; CVM; B3; ANBIMA; CMN; FIP; FII; FIDC; FIF; ETF; Fiagro; securitização; crédito estruturado; BCB; instituição financeira; SCD; SEP; moeda eletrônica; meios de pagamento; Resolução CVM; prospecto; coordenador líder; bookbuilding; companhia aberta; securitizadora; CRA; CRI; debêntures incentivadas; notas comerciais; LCI; LCA; COE; derivativos; swap; hedge; mercado de balcão; depositário central; custodiante; agente fiduciário; covenant; waiver; direitos creditórios; cotas seniores; cotas subordinadas; gestor; administrador fiduciário; taxa de performance; investidor qualificado; investidor profissional; crowdfunding; instituição de pagamento; adquirente; credenciadora; fintech; open finance; Pix; Drex; criptoativo; tokenização; stablecoin; VASP; BACEN; Banco Central; SUSEP; PLD; FT; KYC.
+IPO; OPA; oferta pública; oferta restrita; oferta registrada; oferta automática; valores mobiliários; ativos virtuais; tokens; debêntures; CVM; B3; ANBIMA; CMN; FIP; FII; FIDC; FIF; ETF; Fiagro; securitização; crédito estruturado; BCB; instituição financeira; SCD; SEP; moeda eletrônica; meios de pagamento; Resolução CVM; prospecto; coordenador líder; bookbuilding; companhia aberta; securitizadora; CRA; CRI; debêntures incentivadas; notas comerciais; LCI; LCA; COE; derivativos; contratos de swap; hedge; mercado de balcão; depositário central; custodiante; agente fiduciário; covenant; waiver; direitos creditórios; cotas seniores; cotas subordinadas; gestor; administrador fiduciário; taxa de performance; investidor qualificado; investidor profissional; crowdfunding; instituição de pagamento; adquirente; credenciadora; fintech; open finance; Pix; Drex; criptoativo; tokenização; stablecoin; VASP; BACEN; Banco Central; SUSEP; PLD; FT; KYC.
 
 ---
 
@@ -290,7 +306,11 @@ Analise somente o conteúdo incluído no dossier da execução.
 
 Para cada publicação identificada, extraia obrigatoriamente fonte, categoria, título, data de publicação, resumo, URL, palavras-chave detectadas, Radares confirmados, Radares rejeitados e motivo da classificação.
 
-Não transforme elementos de navegação, menus, rodapés, banners, cabeçalhos institucionais, chamadas genéricas, textos permanentes, listas de links sem conteúdo editorial, publicidade ou comunicados meramente operacionais em publicações.
+Não transforme elementos de navegação, menus, rodapés, banners, cabeçalhos institucionais, chamadas genéricas, textos permanentes, listas de links sem conteúdo editorial ou publicidade em publicações.
+
+Publicações individuais datadas dentro da janela (inclusive referências contextuais e comunicados meramente operacionais) devem constar em `itens` com `boletins_confirmados: []` quando não houver ato jurídico concreto (Regra 5); não omita a publicação do JSON.
+
+No Radar Mercado de Capitais, a expressão "contratos de swap" refere-se à regulação de derivativos e contratos de swap; não se aplica aos comunicados diários de leilão de swap cambial do Banco Central.
 
 Evite duplicidades. Quando a mesma publicação aparecer em fontes diferentes, preserve preferencialmente a fonte oficial, o conteúdo mais completo e a URL mais direta.
 
@@ -338,7 +358,7 @@ Explique o assunto central, os motivos das confirmações, rejeições próximas
 
 ## Campos informativos de relevância editorial (`relevancia_editorial`, `natureza_ato`, `motivo_relevancia`)
 
-Estes campos são **estritamente informativos** para apoiar a curadoria humana. **Não** omita publicações nem deixe de preencher `boletins_confirmados` apenas porque `relevancia_editorial` é `baixa`.
+Estes campos são **estritamente informativos** para apoiar a curadoria humana e **não** devem ser usados isoladamente para omitir ou excluir publicações. Uma notícia setorial com aderência ao Radar pode ser confirmada mesmo com `relevancia_editorial` `baixa`. Já publicações de `natureza_ato` `comunicacao_institucional` que sejam apenas referência contextual ou expediente operacional rotineiro (Regra 5) devem constar em `itens` com `boletins_confirmados: []`.
 
 - `relevancia_editorial`: use exatamente um dos valores `"alta"`, `"media"` ou `"baixa"`.
   - `"alta"`: norma ou ato vinculante (lei, MP, decreto, resolução, portaria normativa, instrução normativa), decisão colegiada/judicial relevante, sanção/penalidade ou consulta/audiência pública regulatória com impacto jurídico direto.
@@ -451,3 +471,4 @@ A resposta deve seguir esta estrutura:
 13. Os nomes das fontes correspondem exatamente ao dossier.
 14. Todas as URLs vieram do dossier.
 15. Itens sem classificação permanecem disponíveis para revisão humana.
+16. Nenhuma confirmação se baseia apenas em referência contextual (evento, palestra, comemoração, concurso, aviso de sistema sem impacto em prazos/obrigações/protocolos ou expediente operacional rotineiro da Regra 5).

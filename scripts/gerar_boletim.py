@@ -272,10 +272,249 @@ def _aparar_navegacao_govbr(bruto):
     return bruto
 
 
-def exclusao_institucional(item):
-    t = sem_acento(item.get("titulo", "")).lower()
-    marcadores = ["aviso de pauta", "cumpre agenda", "inscricoes para o curso", "premio anp de inovacao", "programa de formacao", "masterclass", "na midia", "campanha nacional para apresentar", "debate competitividade", "recebe novos tecnicos", "novos servidores"]
-    return next((m for m in marcadores if m in t), "")
+# ---------------------------------------------------------------------------
+# Critérios editoriais determinísticos: matriz EXCLUIR / AMBIGUO / MANTER
+#
+# Atua somente DEPOIS do Filtro 1 (permitidos & sugeridos): nunca acrescenta
+# Radar fora da matriz, nunca apaga o item de boletim.json e nunca usa
+# palavras jurídicas isoladas como proteção absoluta.
+# ---------------------------------------------------------------------------
+
+_MARCADORES_INSTITUCIONAIS_LEGADO = (
+    "aviso de pauta",
+    "cumpre agenda",
+    "inscricoes para o curso",
+    "premio anp de inovacao",
+    "programa de formacao",
+    "masterclass",
+    "na midia",
+    "campanha nacional para apresentar",
+    "debate competitividade",
+    "recebe novos tecnicos",
+    "novos servidores",
+)
+
+# Sinal B: referência contextual (avaliado apenas no TÍTULO).
+_SINAIS_CONTEXTUAIS = (
+    (
+        "evento",
+        "Cobertura de evento ou debate institucional sem ato jurídico concreto.",
+        re.compile(
+            r"\b(?:seminarios?|palestras?|paineis|painel|conferencias?|"
+            r"congressos?(?! nacional)|foruns?|forum|encontros?(?! de contas)|"
+            r"webinars?|dialogo regional|cerimonia|solenidade|"
+            r"debates? internaciona\w*|"
+            r"reune (?:profissionais|liderancas|autoridades|especialistas))\b"
+        ),
+    ),
+    (
+        "comemoracao",
+        "Comemoração ou aniversário institucional sem ato jurídico concreto.",
+        re.compile(r"\b(?:completa \d+ anos|aniversario|\d+ anos d[aeo]s? |celebra(?:cao)? )"),
+    ),
+    (
+        "interno",
+        "Concurso, seleção ou organização interna do órgão, sem efeito jurídico externo.",
+        re.compile(
+            r"\b(?:concursos?(?! de credores| material| formal)|bolsistas?|estagiarios?|"
+            r"processo seletivo|equipes? de contratacao|"
+            r"comissao de etica .{0,30}registra|registra \d+ manifestacoes)\b"
+        ),
+    ),
+    (
+        "sistema",
+        "Aviso operacional de manutenção ou indisponibilidade de sistema sem impacto explícito em prazos, obrigações ou protocolos.",
+        re.compile(
+            r"\b(?:instabilidade|indisponibilidade|interrompe|interrupcao|manutencao|"
+            r"suspende servicos)\b.{0,60}\b(?:sistemas?|sei|portal|servicos digitais|ava)\b"
+            r"|\binstabilidade no\b"
+        ),
+    ),
+)
+
+# Ajuste A: indisponibilidade de sistema com impacto explícito em prazos,
+# obrigações ou protocolos é classificada como AMBIGUO (não excluída).
+_IMPACTO_SISTEMA = re.compile(
+    r"\b(?:prazos?|obrigac(?:ao|oes)|protocolos?|protocoliz\w*|peticionament\w*|"
+    r"entregas? de declarac\w*|venciment\w*|suspensao de prazo|prorrog\w* prazo|"
+    r"cumprimento de obrigac\w*)\b"
+)
+
+# Sinal A: predicado performativo de ato jurídico concreto (verbo de ato +
+# objeto jurídico em até 6 palavras). Palavras jurídicas isoladas ("LGPD",
+# "Lei 13.709", "decisão do STF") sem verbo performativo não acionam o sinal.
+_VERBO_ATO = (
+    r"(?:aprova\w*|edit[aou]\w*|public[aou]\w*|institu\w*|alter[aou]\w*|revog\w*|"
+    r"regulament\w*|sancion\w*|promulg\w*|assin\w*|abr[ei]\w*|lanc\w*|prorrog\w*|"
+    r"decid\w*|julg\w*|conden\w*|determin\w*|aplic\w*|mant\w*|suspend\w*|cass\w*|"
+    r"interdit\w*|homolog\w*|autoriz\w*|outorg\w*|conced\w*|entreg\w*|anunci\w*|"
+    r"fix\w*|estabelec\w*|veda\w*|cri[aou]\w*)"
+)
+_OBJETO_ATO = (
+    r"(?:normas?|leis?|decretos?|resolu\w+|portarias?|instruc\w+ normativ\w+|"
+    r"regras?|regulamentos?|consultas? publicas?|audiencias? publicas?|"
+    r"tomada de subsidios|chamamento publico|multas?|sanc\w+|penalidade\w*|"
+    r"outorgas?|concess\w+|autorizac\w+|certificados? de indicac\w+ geografic\w+|"
+    r"registros? de (?:marca|patente|indicac\w+)|patentes?|prazos?|aliquotas?|"
+    r"tarifas?|reajuste|edital de (?:leilao|licitacao)|acordo de leniencia|"
+    r"termo de (?:ajustamento|compromisso)|tac)"
+)
+_OBJETO_INTERNO = re.compile(
+    r"\b(?:concurso|banca|bolsista|estagiario|comissoes? (?:interna|de etica)|"
+    r"equipes?|servidores|colegiado)\b"
+)
+_PREDICADO_ATO = re.compile(r"\b" + _VERBO_ATO + r"\b(?:\W+\w+){0,6}?\W+" + _OBJETO_ATO + r"\b")
+
+
+def _detectar_ato_concreto(titulo, resumo):
+    """Retorna o trecho performativo (verbo + objeto jurídico externo) ou ''."""
+    for trecho in (titulo, resumo):
+        normalizado = " ".join(sem_acento(trecho or "").lower().split())
+        for m in _PREDICADO_ATO.finditer(normalizado):
+            janela = normalizado[max(0, m.start() - 20): m.end() + 40]
+            if not _OBJETO_INTERNO.search(janela):
+                return m.group(0)
+    return ""
+
+
+def avaliar_criterio_editorial(item, definicao=None):
+    """
+    Aplica a matriz EXCLUIR / AMBIGUO / MANTER combinando sinais contextuais
+    (B1-B5) e predicado de ato jurídico concreto (Sinal A).
+
+    Regras de segurança:
+    - Nenhuma palavra jurídica isolada protege ou exclui sozinha.
+    - Casos ambíguos nunca são excluídos (mantêm Radar + alerta_editorial).
+    - Itens nunca são removidos de boletim.json.
+    """
+    titulo_raw = item.get("titulo", "") or ""
+    resumo_raw = item.get("resumo", "") or ""
+    titulo = " ".join(sem_acento(titulo_raw).lower().split())
+    resumo = " ".join(sem_acento(resumo_raw).lower().split())
+
+    # 1. Sinal B5: expediente rotineiro configurado na definição da fonte
+    regra_exp = (definicao or {}).get("expediente_rotineiro")
+    if regra_exp and titulo:
+        if any(titulo.startswith(sem_acento(tipo).lower()) for tipo in regra_exp.get("tipos", [])):
+            alvo = resumo or titulo
+            ato_extra = any(re.search(p, alvo) for p in regra_exp.get("ato_extra", []))
+            for amb in regra_exp.get("ambiguos", []):
+                if re.search(amb["padrao"], alvo) and not ato_extra:
+                    return {
+                        "decisao": "AMBIGUO",
+                        "motivo": amb["motivo"],
+                        "sinal_contexto": "B5:expediente_ambiguo",
+                        "sinal_ato": "",
+                    }
+            if any(re.search(p, alvo) for p in regra_exp.get("modelos_excluir", [])):
+                if ato_extra:
+                    return {
+                        "decisao": "AMBIGUO",
+                        "motivo": "Comunicado com padrão operacional acompanhado de possível ato jurídico: caso ambíguo mantido para revisão humana.",
+                        "sinal_contexto": "B5:expediente_rotineiro",
+                        "sinal_ato": "ato_extra",
+                    }
+                return {
+                    "decisao": "EXCLUIR",
+                    "motivo": regra_exp.get("motivo", "Expediente operacional rotineiro da fonte, sem ato normativo."),
+                    "sinal_contexto": "B5:expediente_rotineiro",
+                    "sinal_ato": "",
+                }
+            return {"decisao": "MANTER", "motivo": "", "sinal_contexto": "", "sinal_ato": ""}
+
+    if not titulo:
+        return {"decisao": "MANTER", "motivo": "", "sinal_contexto": "", "sinal_ato": ""}
+
+    # 2. Sinais B1-B4 (avaliados apenas no título)
+    contextos = []
+    motivo_ctx = ""
+    for nome_ctx, motivo_padrao, padrao in _SINAIS_CONTEXTUAIS:
+        if padrao.search(titulo):
+            contextos.append(nome_ctx)
+            if not motivo_ctx:
+                motivo_ctx = motivo_padrao
+
+    if not contextos:
+        legado = next((m for m in _MARCADORES_INSTITUCIONAIS_LEGADO if m in titulo), "")
+        if legado:
+            contextos.append("institucional")
+            motivo_ctx = f"Comunicação institucional sem ato jurídico concreto ({legado})."
+
+    if not contextos:
+        return {"decisao": "MANTER", "motivo": "", "sinal_contexto": "", "sinal_ato": ""}
+
+    sinal_ctx = "B:" + ",".join(contextos)
+
+    # Ajuste A: indisponibilidade/manutenção de sistema com impacto explícito
+    # em prazos, obrigações ou protocolos é AMBIGUO (nunca excluído).
+    if "sistema" in contextos:
+        texto_completo = f"{titulo} {resumo}".strip()
+        m_imp = _IMPACTO_SISTEMA.search(texto_completo)
+        if m_imp:
+            return {
+                "decisao": "AMBIGUO",
+                "motivo": (
+                    f"Indisponibilidade ou manutenção de sistema com impacto explícito "
+                    f"em prazos, obrigações ou protocolos ('{m_imp.group(0)}'): "
+                    "caso ambíguo mantido para revisão humana."
+                ),
+                "sinal_contexto": sinal_ctx,
+                "sinal_ato": m_imp.group(0),
+            }
+
+    # Sinal A: predicado performativo de ato jurídico concreto (título ou resumo)
+    ato = _detectar_ato_concreto(titulo_raw, resumo_raw)
+    if ato:
+        return {
+            "decisao": "AMBIGUO",
+            "motivo": (
+                f"Referência contextual no título ({', '.join(contextos)}) acompanhada "
+                f"de indício de ato jurídico concreto ('{ato}'): caso ambíguo mantido "
+                "para revisão humana."
+            ),
+            "sinal_contexto": sinal_ctx,
+            "sinal_ato": ato,
+        }
+
+    return {
+        "decisao": "EXCLUIR",
+        "motivo": motivo_ctx,
+        "sinal_contexto": sinal_ctx,
+        "sinal_ato": "",
+    }
+
+
+def exclusao_institucional(item, definicao=None):
+    """Retorna o motivo quando o item é EXCLUIR pela matriz editorial, ou ''."""
+    resultado = avaliar_criterio_editorial(item, definicao=definicao)
+    return resultado["motivo"] if resultado["decisao"] == "EXCLUIR" else ""
+
+
+def aplicar_exclusao_editorial(item, finais, definicao=None):
+    """
+    Aplica a matriz EXCLUIR / AMBIGUO / MANTER sobre 'finais' (já filtrado
+    pelo Filtro 1). Só pode zerar Radares elegíveis, nunca acrescentar.
+    - EXCLUIR: grava 'exclusao_editorial_automatica' e
+      'radares_elegiveis_antes_da_exclusao'; retorna [].
+    - AMBIGUO: mantém 'finais' intactos e grava 'alerta_editorial'.
+    - MANTER: retorna 'finais' sem alterações.
+    """
+    if item.get("exclusao_editorial_automatica"):
+        if finais:
+            item["radares_elegiveis_antes_da_exclusao"] = list(finais)
+        return []
+
+    resultado = avaliar_criterio_editorial(item, definicao=definicao)
+    decisao = resultado["decisao"]
+    if decisao == "EXCLUIR":
+        item["exclusao_editorial_automatica"] = resultado["motivo"]
+        if finais:
+            item["radares_elegiveis_antes_da_exclusao"] = list(finais)
+        return []
+    if decisao == "AMBIGUO":
+        item["alerta_editorial"] = resultado["motivo"]
+        return finais
+    return finais
 
 
 def excluir_avisos_agricultura(itens):
@@ -337,6 +576,34 @@ def fontes_execucao(inicio, agora, hoje):
              "assuntos": [r"inquerito", r"sindicancia", r"processo administrativo disciplinar", r"servidor(a|es|as)?",
                           r"lotacao", r"funcao comissionada", r"substitut[oa]s?", r"ferias", r"delega(cao de)? competencia",
                           r"regimento interno", r"estrutura organizacional", r"componente organizacional", r"departamento"],
+         },
+         # Sinal B5 (lista fechada): comunicados de mesa e expediente rotineiro
+         # do BCB (swap, cambio conjugado, compromissadas Ofpub, TBF/TR, UPC,
+         # certificados RSFN) ficam sem Radar. Aprovacoes individuais de
+         # dirigentes (ex.: 46.416 e 46.402) sao tratadas como AMBIGUO (mantidas
+         # com alerta_editorial). IN, Resolucao e Circular nunca entram aqui.
+         "expediente_rotineiro": {
+             "motivo": "Comunicado operacional rotineiro do Banco Central (mesa de câmbio/swap, operações compromissadas, taxas diárias ou certificados digitais), sem ato normativo.",
+             "tipos": ["Comunicado"],
+             "modelos_excluir": [
+                 r"^(?:divulga|comunica)\b.{0,40}\b(?:"
+                 r"(?:resultado|realizacao) de leil(?:ao|oes) de swap|"
+                 r"leil(?:ao|oes) de swap cambial|"
+                 r"condicoes de oferta publica para a realizacao de operac(?:ao|oes) (?:de swap|compromissadas)|"
+                 r"leil(?:ao|oes) de venda conjugad\w+ com leil(?:ao|oes) de compra|"
+                 r"taxas basicas financeiras|"
+                 r"valor da unidade padrao de capital|"
+                 r"ativacao dos certificados digitais)",
+             ],
+             "ambiguos": [
+                 {
+                     "padrao": r"^(?:divulga|comunica)\b.{0,40}\bnome(?:s)? aprovados? de pessoas eleitas",
+                     "motivo": "Aprovação individual de dirigente em Comunicado do Banco Central: caso ambíguo mantido para revisão humana.",
+                 },
+             ],
+             "ato_extra": [
+                 r"\b(?:altera|institui|revoga|disp(?:oe|or)|regulamenta|estabelece|controle|taxa legal|consulta publica|audiencia publica)\b",
+             ],
          }},
         # A propria busca da CCEE ja filtra a janela; os resultados sao os links "/-/".
         {"fonte": "CCEE | Noticias", "categoria": "Energia e Recursos", "url": f"https://www.ccee.org.br/busca-ccee?q=&dtIni={di}&dtFim={df}&structure=ccee-noticias&ordenacao=Mais%20recentes", "ativo": True, "coleta": "html", "padrao_link": "/-/"},
@@ -1087,7 +1354,9 @@ _PADROES_NATUREZA = (
         "alta",
         re.compile(
             r"\b(lei n|medida provisoria|decreto n|resolucao|portaria|instrucao normativa|"
-            r"circular n|ato declaratorio|ato normativo|regulamento|altera a resolucao|edita norma)\b"
+            r"circular n|ato declaratorio|ato normativo|regulamento|altera a resolucao|edita norma|"
+            r"regulamenta|regulamentacao|estabelece regras|define (novas )?regras|fixa (o )?marco|fixa prazo|"
+            r"autoriza credito|veda|restringe|exige|convenio icms|ajuste sinief|cotepe|lei complementar)\b"
         ),
     ),
     (
@@ -1109,7 +1378,7 @@ _PADROES_NATUREZA = (
     (
         "orientacao_ou_nota_tecnica",
         "media",
-        re.compile(r"\b(nota tecnica|parecer|oficio-circular|oficio circular|orientacao|manual|guia|comunicado tecnico)\b"),
+        re.compile(r"\b(nota tecnica|parecer|oficio-circular|oficio circular|orientacao|manual|guia|comunicado tecnico|solucao de consulta|esclarece)\b"),
     ),
 )
 
@@ -1769,6 +2038,9 @@ def main():
     }
     bloqueios, rejeicoes, palavras = {}, Counter(), Counter()
     resumos_limpos = {"alterados": 0, "esvaziados": 0}
+    definicoes = {" ".join(sem_acento(f.get("fonte", "")).lower().split()): f for f in ativas}
+    exclusoes_editoriais = []
+    alertas_editoriais = []
     for item in itens:
         # Restos da pagina da fonte ("Loading...", menu, tags) nao chegam ao
         # portal nem ao e-mail, venha o resumo da coleta ou da IA.
@@ -1783,11 +2055,23 @@ def main():
         sugeridos = {s for s in item.get("boletins_confirmados", []) if s in SLUGS}
         finais = [s for s in SLUGS if s in permitidos & sugeridos]
         impedidos = sugeridos - permitidos
-        if exclusao_institucional(item):
-            item["exclusao_editorial_automatica"] = "Comunicação institucional sem impacto jurídico externo concreto."
-            finais = []
-        elif item.get("exclusao_editorial_automatica"):
-            finais = []
+        # Matriz editorial atua somente dentro do Filtro 1: recebe 'finais'
+        # (ja interseccionado com a matriz) e nunca acrescenta Radar.
+        definicao = definicoes.get(" ".join(sem_acento(fonte).lower().split()))
+        ja_excluido = bool(item.get("exclusao_editorial_automatica"))
+        finais = aplicar_exclusao_editorial(item, finais, definicao=definicao)
+        if item.get("exclusao_editorial_automatica") and not ja_excluido:
+            exclusoes_editoriais.append({
+                "fonte": fonte, "titulo": item.get("titulo", ""), "url": item.get("url", ""),
+                "motivo": item["exclusao_editorial_automatica"],
+                "radares_elegiveis_antes_da_exclusao": item.get("radares_elegiveis_antes_da_exclusao", []),
+            })
+        elif item.get("alerta_editorial"):
+            alertas_editoriais.append({
+                "fonte": fonte, "titulo": item.get("titulo", ""), "url": item.get("url", ""),
+                "motivo": item["alerta_editorial"],
+                "boletins": list(finais),
+            })
         rejs = [x for x in item.get("boletins_rejeitados", []) if isinstance(x, dict)]
         for slug in impedidos:
             bloqueios.setdefault(slug, []).append(item.get("titulo", ""))
@@ -1803,6 +2087,12 @@ def main():
                 rejeicoes[r["boletim"]] += 1
     log["resumos_limpos"] = resumos_limpos
     log["exclusoes_editoriais_agricultura"] = exclusoes_agricultura
+    log["exclusoes_editoriais"] = {"total": len(exclusoes_editoriais), "itens": exclusoes_editoriais}
+    log["alertas_editoriais"] = {"total": len(alertas_editoriais), "itens": alertas_editoriais}
+    if exclusoes_editoriais:
+        print(f"Exclusão editorial: {len(exclusoes_editoriais)} item(ns) sem Radar, preservado(s) no boletim para a curadoria.")
+    if alertas_editoriais:
+        print(f"Alerta editorial (ambíguos): {len(alertas_editoriais)} item(ns) mantido(s) com Radar para revisão humana.")
     distribuicao = distribuir_sem_ia(itens, ativas, modelo)
     log["distribuicao_sem_ia"] = distribuicao
     resgates = resgatar_por_escassez(itens, PISO_RESGATE)
