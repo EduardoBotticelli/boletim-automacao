@@ -87,16 +87,28 @@ def linhas_fontes_com_motivo(boletim, chave):
     return linhas
 
 
-def main():
-    boletim = carregar_json(BOLETIM_PATH)
-    log = carregar_json(LOG_PATH)
+ROTULOS_COBERTURA = {
+    "funcionando": "Funcionando",
+    "sem_novidades": "Sem novidades",
+    "falha_tecnica": "Falha técnica",
+    "conteudo_nao_extraido": "Conteúdo não extraído",
+    "suspensa": "Suspensa",
+}
 
+
+def renderizar_auditoria(boletim, log):
     config = boletim.get("boletins_config", {})
     nomes_radares = config.get("nomes_radares", {})
     itens = boletim.get("itens", [])
     validacoes = {
         registro.get("fonte"): registro
         for registro in boletim.get("validacao_fontes", [])
+        if isinstance(registro, dict) and registro.get("fonte")
+    }
+    cobertura_bloco = boletim.get("cobertura_fontes") or log.get("cobertura_fontes") or {}
+    cobertura_por_fonte = {
+        registro.get("fonte"): registro
+        for registro in cobertura_bloco.get("fontes", [])
         if isinstance(registro, dict) and registro.get("fonte")
     }
 
@@ -119,19 +131,26 @@ def main():
     )
 
     cobertura = []
+    vistas = set()
 
     for registro in log.get("fontes_processadas", []):
         fonte = registro.get("fonte", "")
+        vistas.add(fonte)
         validacao = validacoes.get(fonte, {})
+        cov = cobertura_por_fonte.get(fonte, {})
 
         resultados_busca = validacao.get(
             "publicacoes_localizadas",
             registro.get("publicacoes_localizadas", 0),
         )
+        estado_cod = cov.get("estado_cobertura") or validacao.get("estado_cobertura") or ""
+        estado_rotulo = ROTULOS_COBERTURA.get(estado_cod, estado_cod or registro.get("status", ""))
+        motivo_cov = cov.get("motivo_cobertura") or validacao.get("motivo_cobertura") or registro.get("erro", "")
 
         cobertura.append(
             [
                 escapar(fonte),
+                escapar(estado_rotulo),
                 escapar(registro.get("status")),
                 escapar(registro.get("tamanho_chars", 0)),
                 escapar(resultados_busca),
@@ -139,8 +158,46 @@ def main():
                 escapar(aprovadas_por_fonte.get(fonte, 0)),
                 escapar(validacao.get("status_editorial")),
                 escapar(sim_nao(validacao.get("conteudo_truncado", False))),
+                escapar(motivo_cov),
             ]
         )
+
+    for registro in cobertura_bloco.get("fontes", []):
+        fonte = registro.get("fonte", "")
+        if not fonte or fonte in vistas:
+            continue
+        vistas.add(fonte)
+        estado_cod = registro.get("estado_cobertura", "")
+        cobertura.append(
+            [
+                escapar(fonte),
+                escapar(ROTULOS_COBERTURA.get(estado_cod, estado_cod)),
+                escapar(registro.get("status_cobertura_interno", estado_cod)),
+                escapar(registro.get("tamanho_chars", 0)),
+                escapar(0),
+                escapar(0),
+                escapar(0),
+                escapar(estado_cod),
+                escapar("Não"),
+                escapar(registro.get("motivo_cobertura", "")),
+            ]
+        )
+
+    resumo_cov = cobertura_bloco.get("resumo") or {}
+    if not resumo_cov:
+        resumo_cov = {
+            "funcionando": sum(1 for v in validacoes.values() if v.get("publicacoes_aprovadas", 0) > 0),
+            "sem_novidades": sum(1 for v in validacoes.values() if v.get("status_editorial") == "sem_publicacao_na_janela"),
+            "falha_tecnica": sum(1 for v in validacoes.values() if v.get("status_editorial") == "erro_tecnico"),
+            "conteudo_nao_extraido": sum(1 for v in validacoes.values() if v.get("status_editorial") == "sem_publicacao_individual_extraida"),
+            "suspensa": len(config.get("fontes_em_defeso", [])),
+        }
+        resumo_cov["total"] = sum(resumo_cov.values())
+
+    resumo_linhas = [
+        [escapar(ROTULOS_COBERTURA[chave]), escapar(resumo_cov.get(chave, 0))]
+        for chave in ROTULOS_COBERTURA
+    ] + [["Total", escapar(resumo_cov.get("total", 0))]]
 
     fontes_suspensas = []
     for registro in config.get("fontes_em_defeso", []):
@@ -233,10 +290,17 @@ def main():
     secoes = [
         secao(
             1,
+            "Resumo de cobertura",
+            tabela(["Estado", "Fontes"], resumo_linhas),
+            f"{resumo_cov.get('total', len(cobertura))} fontes monitoradas",
+        ),
+        secao(
+            2,
             "Cobertura por fonte",
             tabela(
                 [
                     "Fonte",
+                    "Estado de cobertura",
                     "Coleta",
                     "Caracteres",
                     "Resultados da busca",
@@ -244,13 +308,14 @@ def main():
                     "Aprovadas nos Radares",
                     "Situação editorial",
                     "Truncada",
+                    "Motivo",
                 ],
                 cobertura,
             ),
-            f"{len(cobertura)} fontes processadas",
+            f"{len(cobertura)} fontes listadas",
         ),
         secao(
-            2,
+            3,
             "Fontes sem resultado",
             tabela(
                 ["Fonte", "Motivo"],
@@ -258,7 +323,7 @@ def main():
             ),
         ),
         secao(
-            3,
+            4,
             "Fontes sem publicação",
             tabela(
                 ["Fonte", "Motivo"],
@@ -269,7 +334,7 @@ def main():
             ),
         ),
         secao(
-            4,
+            5,
             "Erros técnicos",
             tabela(
                 ["Fonte", "Motivo"],
@@ -280,37 +345,37 @@ def main():
             ),
         ),
         secao(
-            5,
+            6,
             "Fontes em defeso",
             tabela(["Fonte", "Motivo", "Retomada"], fontes_suspensas),
         ),
         secao(
-            6,
+            7,
             "Totais por Radar",
             tabela(["Radar", "Total"], totais_radares),
         ),
         secao(
-            7,
+            8,
             "Bloqueios por Radar",
             tabela(["Radar", "Quantidade"], bloqueios_por_radar),
         ),
         secao(
-            8,
+            9,
             "Itens bloqueados",
             tabela(["Radar", "Item"], itens_bloqueados),
         ),
         secao(
-            9,
+            10,
             "Rejeições por Radar",
             tabela(["Radar", "Quantidade"], rejeicoes),
         ),
         secao(
-            10,
+            11,
             "Palavras-chave",
             tabela(["Palavra", "Ocorrências"], palavras_chave),
         ),
         secao(
-            11,
+            12,
             "Itens sem classificação",
             tabela(
                 ["Fonte", "Item", "Exclusão automática"],
@@ -318,7 +383,7 @@ def main():
             ),
         ),
         secao(
-            12,
+            13,
             "Páginas de validação",
             f'<div class="links">{"".join(links)}</div>',
         ),
@@ -410,7 +475,7 @@ def main():
         }
     """
 
-    documento = f"""<!doctype html>
+    return f"""<!doctype html>
 <html lang="pt-BR">
 <head>
     <meta charset="utf-8">
@@ -430,6 +495,11 @@ def main():
 </html>
 """
 
+
+def main():
+    boletim = carregar_json(BOLETIM_PATH)
+    log = carregar_json(LOG_PATH)
+    documento = renderizar_auditoria(boletim, log)
     AUDITORIA_PATH.write_text(documento, encoding="utf-8")
     print(f"Auditoria gerada em: {AUDITORIA_PATH}")
 

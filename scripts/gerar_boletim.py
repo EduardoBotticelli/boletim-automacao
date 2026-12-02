@@ -244,9 +244,26 @@ def montar_conteudo(bruto, descobertas):
     return bruto[:espaco] + "\n\n" + bloco, len(bloco), len(bruto) > espaco
 
 
+def falha_conteudo(conteudo):
+    return coleta_direta.detectar_falha_conteudo(conteudo)
+
+
 def pagina_erro(conteudo):
-    t = conteudo.lower()
-    return next((m for m in ["estamos em manutenção", "estamos em manutencao", "conteúdo restrito", "conteudo restrito", "access denied", "internal server error"] if m in t), "")
+    categoria, motivo = falha_conteudo(conteudo)
+    return motivo if categoria == "erro_conteudo_origem" else ""
+
+
+def _aparar_navegacao_govbr(bruto):
+    """Em pagina inteira do gov.br maior que MAX_CHARS, pula o menu inicial quando ha cabecalho principal."""
+    if len(bruto) <= MAX_CHARS:
+        return bruto
+    topo = bruto[:800].lower()
+    if "ir para o" not in topo and "ir para a" not in topo:
+        return bruto
+    cabecalho = re.search(r"\n#\s+[^\n]{4,}", bruto)
+    if cabecalho and len(bruto) - cabecalho.start() >= MIN_CHARS:
+        return bruto[cabecalho.start() + 1:]
+    return bruto
 
 
 def exclusao_institucional(item):
@@ -404,6 +421,8 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
             "busca_pedida": bool(fonte.get("busca")), "busca_executada": False, "descobertas": [],
         }
         if metodo != "firecrawl":
+            url_fallback = ""
+            pular_firecrawl = False
             try:
                 resultado = coletor(cliente, fonte, inicio, hoje)
                 registro["requisicoes_diretas"] = resultado.get("requisicoes", 0)
@@ -424,23 +443,37 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                 )
             except Exception as erro:
                 motivo = erro_resumo(erro, 240)
-                if metodo in ("email", "mme_consultas"):
+                url_fallback = getattr(erro, "url_fallback", "") or ""
+                pular_firecrawl = bool(getattr(erro, "pular_firecrawl", False))
+                tipo_erro = getattr(erro, "tipo", "erro")
+                if pular_firecrawl:
+                    registro.update(status=tipo_erro or "erro_conteudo_origem", erro=motivo, aviso_coleta=motivo, metodo_usado=metodo)
+                    print(f"::warning title=Coleta de {nome}::{motivo}")
+                elif metodo in ("email", "mme_consultas"):
                     registro.update(status="erro", erro=motivo, aviso_coleta=motivo, metodo_usado=metodo)
                     print(f"::warning title=Coleta de {nome}::{motivo}")
                 else:
                     registro.update(queda_firecrawl=True, motivo_queda=motivo)
                     print(f"::warning title=Queda para o Firecrawl::{nome}: {motivo}")
-        if not registro["estruturado"] and metodo not in ("email", "mme_consultas"):
+        else:
+            url_fallback = ""
+            pular_firecrawl = False
+        if not registro["estruturado"] and not pular_firecrawl and metodo not in ("email", "mme_consultas"):
+            url_coleta = url_fallback or fonte["url"]
             registro["metodo_usado"] = "firecrawl"
             registro["creditos_firecrawl"] = 1
+            if url_coleta != fonte["url"]:
+                registro["url_coletada"] = url_coleta
             esperar_firecrawl()
             try:
-                resultado = scrape_retry(fc, fonte["url"], not fonte.get("pagina_inteira"))
+                resultado = scrape_retry(fc, url_coleta, not fonte.get("pagina_inteira"))
                 bruto = resultado.markdown or ""
+                if fonte.get("pagina_inteira"):
+                    bruto = _aparar_navegacao_govbr(bruto)
                 registro.update(pagina=bruto, chars_pagina=len(bruto))
-                marcador = pagina_erro(bruto[:MAX_CHARS])
-                if marcador:
-                    registro.update(status="erro_conteudo_origem", erro=f"A origem retornou página de erro/manutenção ({marcador}).")
+                categoria, motivo_conteudo = falha_conteudo(bruto[:MAX_CHARS])
+                if categoria:
+                    registro.update(status=categoria, erro=motivo_conteudo)
             except Exception as erro:
                 registro.update(status="erro", erro=erro_resumo(erro, 300))
         material.append(registro)
@@ -457,7 +490,7 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
     buscas = []
     for alvo, grupo in grupos.items():
         nomes = [r["fonte"] for r in grupo]
-        de_pe = [r for r in grupo if r["status"] == "ok"]
+        de_pe = [r for r in grupo if r["status"] in ("ok", "conteudo_nao_extraido")]
         busca = {"escopo": alvo, "fontes": nomes, "executada": False, "resultados": 0, "erro": ""}
         buscas.append(busca)
         for registro in grupo:
@@ -623,6 +656,19 @@ def montar_dossier(material):
         if registro["status"] == "erro_conteudo_origem":
             dossier.append(dict(base, conteudo="", erro_tecnico=registro["erro"]))
             processadas.append(dict({"fonte": nome, "status": "erro_conteudo_origem", "tamanho_chars": registro.get("chars_pagina", 0), "erro": registro["erro"]}, **origem))
+            continue
+        if registro["status"] == "conteudo_nao_extraido":
+            if not descobertas:
+                processadas.append(dict({"fonte": nome, "status": "conteudo_nao_extraido", "tamanho_chars": registro.get("chars_pagina", 0), "erro": registro["erro"]}, **origem))
+                continue
+            conteudo, chars_busca, truncado = montar_conteudo("", descobertas)
+            dossier.append(dict(base, tipo_coleta=registro.get("tipo_coleta", "pagina"), publicacoes_localizadas=len(descobertas), conteudo=conteudo))
+            processada = {**origem, "fonte": nome, "status": "ok", "tamanho_chars": len(conteudo), "publicacoes_localizadas": len(descobertas), "busca_complementar_executada": registro.get("busca_executada", False), "chars_busca_complementar": chars_busca, "conteudo_truncado": truncado, "pagina_inteira": registro.get("pagina_inteira", False), "conteudo_da_busca_complementar": True}
+            if registro.get("escopo_busca"):
+                processada["escopo_busca"] = registro["escopo_busca"]
+            if registro.get("busca_compartilhada_com"):
+                processada["busca_compartilhada_com"] = registro["busca_compartilhada_com"]
+            processadas.append(processada)
             continue
         if registro.get("estruturado"):
             publicacoes = registro.get("publicacoes") or []
@@ -1152,6 +1198,132 @@ def motivo_fonte_nao_classificada(registro):
     return f"{causa}; {destino}"
 
 
+ESTADOS_COBERTURA = ("funcionando", "sem_novidades", "falha_tecnica", "conteudo_nao_extraido", "suspensa")
+
+
+def filtrar_orgaos_fallback(itens, fontes, processadas):
+    """Aplica o filtro de orgaos centrais quando uma fonte com 'orgaos' caiu para Firecrawl."""
+    orgaos_por_fonte = {f["fonte"]: f["orgaos"] for f in fontes if f.get("orgaos")}
+    estruturadas = {x["fonte"] for x in processadas if x.get("metodo_usado") != "firecrawl" and not x.get("queda_firecrawl")}
+    excluidos = {}
+    for item in itens:
+        fonte = item.get("fonte", "")
+        if fonte not in orgaos_por_fonte or fonte in estruturadas:
+            continue
+        titulo = str(item.get("titulo") or "")
+        achado = re.search(r"(?:\s+-\s+|\bn[ºo°]\s*[\d./-]+\s*-\s*)([A-Za-zÀ-ÿ0-9/]+)\s*$", titulo)
+        if not achado:
+            continue
+        orgao = achado.group(1).strip()
+        raiz = orgao.split("/")[0].strip()
+        aceitos = {sem_acento(o).strip().lower() for o in orgaos_por_fonte[fonte] if str(o).strip()}
+        if raiz and sem_acento(raiz).lower() not in aceitos:
+            item["exclusao_editorial_automatica"] = f"Órgão {orgao} fora da lista de órgãos da fonte."
+            cont = excluidos.setdefault(fonte, Counter())
+            cont[raiz] += 1
+    return {f: dict(c.most_common()) for f, c in excluidos.items()}
+
+
+def montar_cobertura_fontes(ativas, suspensas, processadas, itens, etapa_ia, sr, sp):
+    """Relatorio canonico de cobertura diferenciando os cinco estados."""
+    por_fonte_total = Counter(i.get("fonte", "") for i in itens)
+    por_fonte_aprovadas = Counter(i.get("fonte", "") for i in itens if i.get("boletins"))
+    proc_por_fonte = {x.get("fonte", ""): x for x in processadas}
+    nao_classificadas = (etapa_ia or {}).get("fontes_nao_classificadas") or {}
+    registros = []
+
+    for f in ativas:
+        nome = f["fonte"]
+        x = proc_por_fonte.get(nome, {"fonte": nome, "status": "ok"})
+        extraidas = por_fonte_total.get(nome, 0)
+        aprovadas = por_fonte_aprovadas.get(nome, 0)
+        ia_info = nao_classificadas.get(nome)
+        status_proc = x.get("status", "ok")
+        if x.get("metodo") == "dou":
+            status_ia = "nao_aplicavel_dou"
+        elif ia_info:
+            status_ia = ia_info.get("situacao", "falhou")
+        elif x.get("sem_publicacao_na_janela") or status_proc != "ok":
+            status_ia = "sem_itens_para_ia"
+        else:
+            status_ia = "classificado"
+
+        if status_proc in ("erro", "erro_conteudo_origem", "erro_tecnico"):
+            estado_cov = "falha_tecnica"
+            motivo_cov = x.get("erro") or "Falha técnica na coleta."
+        elif status_proc == "conteudo_nao_extraido":
+            estado_cov = "conteudo_nao_extraido"
+            motivo_cov = x.get("erro") or "Conteúdo não extraído da página."
+        elif extraidas > 0 or (x.get("publicacoes_enviadas") or 0) > 0:
+            estado_cov = "funcionando"
+            if ia_info:
+                qtd = extraidas or x.get("publicacoes_enviadas", 0)
+                motivo_cov = f"Coleta obteve {qtd} publicação(ões); IA não classificou o lote ({ia_info.get('situacao')})."
+            else:
+                motivo_cov = f"{extraidas} publicação(ões) extraída(s), {aprovadas} aprovada(s) em Radar(es)."
+        elif x.get("sem_publicacao_na_janela") or nome in sp:
+            estado_cov = "sem_novidades"
+            motivo_cov = x.get("motivo_sem_publicacao") or "Fonte acessível, sem publicações dentro da janela."
+        else:
+            estado_cov = "conteudo_nao_extraido"
+            if ia_info:
+                motivo_cov = motivo_fonte_nao_classificada(ia_info)
+            elif x.get("conteudo_truncado"):
+                motivo_cov = "Página truncada no limite de caracteres sem publicações extraídas."
+            else:
+                motivo_cov = "Página coletada sem erro HTTP, mas nenhuma publicação individual foi extraída."
+
+        registros.append({
+            "fonte": nome,
+            "categoria": f.get("categoria", ""),
+            "coleta_configurada": f.get("coleta", "firecrawl"),
+            "metodo_usado": x.get("metodo_usado", f.get("coleta", "firecrawl")),
+            "queda_firecrawl": bool(x.get("queda_firecrawl")),
+            "estado_cobertura": estado_cov,
+            "motivo_cobertura": motivo_cov,
+            "status_cobertura_interno": status_proc,
+            "status_ia": status_ia,
+            "publicacoes_listadas": x.get("publicacoes_listadas"),
+            "publicacoes_na_janela": x.get("publicacoes_na_janela"),
+            "publicacoes_enviadas": x.get("publicacoes_enviadas"),
+            "publicacoes_extraidas": extraidas,
+            "publicacoes_aprovadas": aprovadas,
+            "tamanho_chars": x.get("tamanho_chars", 0),
+            "conteudo_truncado": bool(x.get("conteudo_truncado", False)),
+            "reativada_com_erro": bool(f.get("suspenso") and f.get("reativar_em") and estado_cov in ("falha_tecnica", "conteudo_nao_extraido")),
+        })
+
+    for f in suspensas:
+        reativar = f.get("reativar_em", "")
+        motivo = f.get("motivo_suspensao", "Suspensão temporária")
+        if reativar:
+            motivo = f"{motivo} (retomada prevista: {reativar})"
+        registros.append({
+            "fonte": f["fonte"],
+            "categoria": f.get("categoria", ""),
+            "coleta_configurada": f.get("coleta", "firecrawl"),
+            "metodo_usado": "suspensa",
+            "queda_firecrawl": False,
+            "estado_cobertura": "suspensa",
+            "motivo_cobertura": motivo,
+            "status_cobertura_interno": "suspensa",
+            "status_ia": "nao_aplicavel",
+            "publicacoes_listadas": None,
+            "publicacoes_na_janela": None,
+            "publicacoes_enviadas": None,
+            "publicacoes_extraidas": 0,
+            "publicacoes_aprovadas": 0,
+            "tamanho_chars": 0,
+            "conteudo_truncado": False,
+            "reativar_em": reativar,
+            "reativada_com_erro": False,
+        })
+
+    resumo = {estado_cov: sum(1 for r in registros if r["estado_cobertura"] == estado_cov) for estado_cov in ESTADOS_COBERTURA}
+    resumo["total"] = len(registros)
+    return {"resumo": resumo, "fontes": registros}
+
+
 def fontes_reativadas_com_erro(ativas, processadas, hoje):
     """
     Fonte que estava suspensa com data de retomada, ja voltou e continua com
@@ -1286,6 +1458,14 @@ def main():
     # o Filtro 1 e a limpeza do resumo, abaixo, valem para eles como para os outros.
     itens.extend(itens_do_dou(material))
     exclusoes_agricultura = excluir_avisos_agricultura(itens)
+    excluidos_orgaos_fallback = filtrar_orgaos_fallback(itens, ativas, processadas)
+    for fonte_org, por_org in excluidos_orgaos_fallback.items():
+        total_exc = sum(por_org.values())
+        filtro_de_orgaos.setdefault(fonte_org, {"excluidas": 0, "por_orgao": {}, "enviadas": 0})
+        filtro_de_orgaos[fonte_org]["excluidas"] += total_exc
+        for org, qtd in por_org.items():
+            filtro_de_orgaos[fonte_org]["por_orgao"][org] = filtro_de_orgaos[fonte_org]["por_orgao"].get(org, 0) + qtd
+        log["filtro_de_orgaos"] = filtro_de_orgaos
     log["dou"] = resumo_dou(material)
     if log["dou"] and args.reprocessar:
         # Os atos vem do dossier guardado: o credito foi gasto na coleta, nao agora.
@@ -1346,13 +1526,14 @@ def main():
                 if isinstance(r, dict) and r.get("boletim"):
                     rejeicoes[r["boletim"]] += 1
 
-    erros = [{"fonte": x.get("fonte"), "motivo": x.get("erro", "Erro técnico") } for x in processadas if x.get("status") != "ok"]
+    erros = [{"fonte": x.get("fonte"), "motivo": x.get("erro", "Erro técnico")} for x in processadas if x.get("status") in ("erro", "erro_conteudo_origem", "erro_tecnico")]
     ja_com_erro = {e["fonte"] for e in erros}
     for nome in lotes_falhos:
         if nome not in ja_com_erro:
             erros.append({"fonte": nome, "motivo": motivo_fonte_nao_classificada(etapa_ia["fontes_nao_classificadas"][nome])})
             ja_com_erro.add(nome)
     nomes_erro = {x["fonte"] for x in erros}
+    nao_extraidas = {x.get("fonte"): x.get("erro", "Conteúdo não extraído.") for x in processadas if x.get("status") == "conteudo_nao_extraido"}
     def lista(chave, padrao):
         resultado = []
         for x in boletim.get(chave, []):
@@ -1362,16 +1543,38 @@ def main():
                 resultado.append({"fonte": fonte, "motivo": motivo})
         return resultado
     sem_resultado = lista("fontes_sem_resultado", "A página foi coletada, mas nenhuma publicação individual utilizável foi extraída.")
+    vistos_sr = {x["fonte"] for x in sem_resultado}
+    for fonte_ne, motivo_ne in nao_extraidas.items():
+        if fonte_ne and fonte_ne not in vistos_sr and fonte_ne not in nomes_erro:
+            sem_resultado.append({"fonte": fonte_ne, "motivo": motivo_ne})
+            vistos_sr.add(fonte_ne)
     sem_publicacao = lista("fontes_sem_publicacao_hoje", "Nenhuma publicação foi identificada dentro da janela.")
     por_fonte = Counter(i.get("fonte", "") for i in itens)
     sr, sp = {x["fonte"] for x in sem_resultado}, {x["fonte"] for x in sem_publicacao}
+    cobertura_fontes = montar_cobertura_fontes(ativas, suspensas, processadas, itens, etapa_ia, sr, sp)
+    cov_por_fonte = {r["fonte"]: r for r in cobertura_fontes["fontes"]}
     validacao = []
     for x in processadas:
         fonte = x.get("fonte"); aprovadas = por_fonte.get(fonte, 0)
-        situacao = "erro_tecnico" if x.get("status") != "ok" else "itens_incluidos" if aprovadas else "sem_publicacao_individual_extraida" if fonte in sr else "sem_publicacao_na_janela" if fonte in sp else "publicacoes_sem_aderencia_editorial"
-        validacao.append({"fonte": fonte, "status_coleta": x.get("status"), "publicacoes_localizadas": x.get("publicacoes_localizadas", 0), "publicacoes_aprovadas": aprovadas, "status_editorial": situacao, "busca_complementar_executada": x.get("busca_complementar_executada", False), "conteudo_truncado": x.get("conteudo_truncado", False)})
+        cov = cov_por_fonte.get(fonte, {})
+        localizadas = max(x.get("publicacoes_localizadas", 0), aprovadas)
+        situacao = (
+            "erro_tecnico" if x.get("status") in ("erro", "erro_conteudo_origem", "erro_tecnico")
+            else "sem_publicacao_individual_extraida" if x.get("status") == "conteudo_nao_extraido" or (fonte in sr and not aprovadas)
+            else "itens_incluidos" if aprovadas
+            else "sem_publicacao_na_janela" if fonte in sp
+            else "publicacoes_sem_aderencia_editorial"
+        )
+        validacao.append({
+            "fonte": fonte, "status_coleta": x.get("status"), "publicacoes_localizadas": localizadas,
+            "publicacoes_aprovadas": aprovadas, "status_editorial": situacao,
+            "estado_cobertura": cov.get("estado_cobertura", ""), "motivo_cobertura": cov.get("motivo_cobertura", ""),
+            "status_ia": cov.get("status_ia", ""),
+            "busca_complementar_executada": x.get("busca_complementar_executada", False),
+            "conteudo_truncado": x.get("conteudo_truncado", False),
+        })
     stats = {s: {"nome": NOMES[s], "clusters": CLUSTERS[s], "total": sum(s in i.get("boletins", []) for i in itens)} for s in SLUGS}
-    boletim.update({"data_execucao": hoje.isoformat(), "janela_aplicada": {"inicio": inicio_iso, "fim": fim_iso}, "modelo_gemini_utilizado": modelo, "itens": itens, "fontes_sem_resultado": sem_resultado, "fontes_sem_publicacao_hoje": sem_publicacao, "fontes_com_erro_tecnico": erros, "validacao_fontes": validacao, "estatisticas_por_boletim": stats})
+    boletim.update({"data_execucao": hoje.isoformat(), "janela_aplicada": {"inicio": inicio_iso, "fim": fim_iso}, "modelo_gemini_utilizado": modelo, "itens": itens, "fontes_sem_resultado": sem_resultado, "fontes_sem_publicacao_hoje": sem_publicacao, "fontes_com_erro_tecnico": erros, "validacao_fontes": validacao, "cobertura_fontes": cobertura_fontes, "estatisticas_por_boletim": stats})
     boletim["boletins_config"] = {"descricao": "Informativo com atualizações legislativas, regulamentações, consultas públicas e publicações de órgãos reguladores.", "boletins_disponiveis": SLUGS, "nomes_radares": NOMES, "clusters_por_boletim": CLUSTERS, "fontes_email_pendentes": EMAIL, "fontes_pendentes_integracao": {"regulatorio-oleo-gas": ["Câmara dos Deputados", "Senado Federal", "Agência Eixos"]}, "mapeamento_fonte_boletim": MAPA, "fontes_em_defeso": log["fontes_suspensas"]}
     boletim["auditoria"] = {"total_itens": len(itens), "itens_com_alguma_rejeicao": sum(bool(i.get("boletins_rejeitados")) for i in itens), "itens_com_bloqueio_f1": len(
         {
@@ -1381,7 +1584,17 @@ def main():
             if titulo
         }
     ), "rejeicoes_por_boletim": dict(rejeicoes), "resgates_por_escassez": resgates, "cascata_gemini": cascata, "nao_classificadas_pela_ia": len(nao_devolvidas), "sugestoes_sem_ia": {k: distribuicao[k] for k in ("com_radar_sugerido", "por_metodo", "sem_radar")}, "top_palavras_chave_detectadas": [{"palavra": p, "ocorrencias": c} for p, c in palavras.most_common(20)]}
-    log["resultado"] = {"status": "sucesso", "etapa_ia": etapa_ia["situacao"], "modelo_gemini_utilizado": modelo, "itens_aceitos": len(itens), "fontes_ativas": len(material), "fontes_suspensas": len(suspensas), "fontes_inativas": len(inativas), "fontes_sem_resultado": len(sem_resultado), "fontes_sem_publicacao_hoje": len(sem_publicacao), "fontes_com_erro_tecnico": len(erros), "itens_por_boletim": stats, "filtro1_bloqueios": {s: len(v) for s, v in bloqueios.items()}, "auditoria": boletim["auditoria"]}
+    log["cobertura_fontes"] = cobertura_fontes
+    log["resultado"] = {"status": "sucesso", "etapa_ia": etapa_ia["situacao"], "modelo_gemini_utilizado": modelo, "itens_aceitos": len(itens), "fontes_ativas": len(material), "fontes_suspensas": len(suspensas), "fontes_inativas": len(inativas), "fontes_sem_resultado": len(sem_resultado), "fontes_sem_publicacao_hoje": len(sem_publicacao), "fontes_com_erro_tecnico": len(erros), "cobertura_resumo": cobertura_fontes["resumo"], "itens_por_boletim": stats, "filtro1_bloqueios": {s: len(v) for s, v in bloqueios.items()}, "auditoria": boletim["auditoria"]}
+    resumo_cov = cobertura_fontes["resumo"]
+    print(
+        "Cobertura: "
+        f"{resumo_cov['funcionando']} funcionando, "
+        f"{resumo_cov['sem_novidades']} sem novidades, "
+        f"{resumo_cov['falha_tecnica']} falha técnica, "
+        f"{resumo_cov['conteudo_nao_extraido']} conteúdo não extraído, "
+        f"{resumo_cov['suspensa']} suspensa(s)."
+    )
     if bloqueios:
         log["filtro1_bloqueios_detalhe"] = bloqueios
     salvar(BOLETIM, boletim)
