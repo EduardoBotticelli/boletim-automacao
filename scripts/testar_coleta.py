@@ -227,7 +227,7 @@ def teste_todos_os_lotes_falhando_devolve_nada():
 
 
 # ---------------------------------------------------------------------------
-# Resgate por escassez
+# Resgate por escassez desativado / candidatos recuperaveis para revisao humana
 # ---------------------------------------------------------------------------
 
 
@@ -243,64 +243,91 @@ def item(fonte, titulo, boletins, rejeitados, **extras):
     return registro
 
 
-def teste_resgate_preenche_ate_o_piso():
+def teste_piso_resgate_desativado():
+    """Nao deve existir cota minima artificial de 5 noticias por Radar."""
+    assert gb.PISO_RESGATE == 0
+
+
+def teste_resgate_nao_preenche_radar_vazio_nem_parcial():
     """
-    Radar abaixo do piso recebe os recusados pela IA, na ordem, ate o piso.
+    Radares com menos de 5 noticias ou vazios permanecem como estao:
+    nenhuma noticia e promovida apenas para atingir quantidade.
     """
     itens = [
+        item("SENACON | Notícias", "Aprovada 1", ["contencioso-civel"], []),
+        item("SENACON | Notícias", "Aprovada 2", ["contencioso-civel"], []),
+    ] + [
         item(
             "SENACON | Notícias",
-            f"Publicacao {i}",
-            ["regulatorio-oleo-gas"],
+            f"Descartada {i}",
+            [],
             [{"boletim": "contencioso-civel", "motivo": "Possivel, mas insuficiente."}],
         )
-        for i in range(8)
+        for i in range(6)
     ]
 
     resgates = gb.resgatar_por_escassez(itens, 5)
 
+    assert resgates == []
+    # Todos os 8 itens continuam preservados (nenhum descartado foi excluido).
+    assert len(itens) == 8
+    # Radar parcial permanece com 2 noticias (nao e preenchido ate 5).
     promovidos = [i for i in itens if "contencioso-civel" in i["boletins"]]
-    assert len(promovidos) == 5, f"promoveu {len(promovidos)}, esperava 5"
-    assert len([r for r in resgates if r["boletim"] == "contencioso-civel"]) == 5
-
-    # A recusa sai da lista de rejeitados de quem foi promovido.
-    for registro in promovidos:
-        assert not any(
-            r.get("boletim") == "contencioso-civel" for r in registro["boletins_rejeitados"]
-        )
-
-    # E quem nao foi promovido continua recusado.
-    for registro in itens:
-        if "contencioso-civel" not in registro["boletins"]:
-            assert any(
-                r.get("boletim") == "contencioso-civel" for r in registro["boletins_rejeitados"]
-            )
+    assert len(promovidos) == 2
+    # Radar vazio (ex.: ambiental-esg) permanece com 0 noticias.
+    assert [i for i in itens if "ambiental-esg" in i["boletins"]] == []
 
 
-def teste_resgate_identifica_o_item_para_a_curadoria():
+def teste_resgate_preserva_candidatos_descartados_para_revisao_humana():
+    """
+    Candidatos legitimos descartados pela IA nao sao excluidos, mantem
+    boletins_rejeitados e motivo_filtragem intactos, e ficam marcados em
+    candidatos_revisao para recuperacao humana.
+    """
     itens = [
         item(
             "SENACON | Notícias",
-            "Publicacao",
-            ["regulatorio-oleo-gas"],
+            "Decisao relevante sobre recall",
+            [],
             [{"boletim": "contencioso-civel", "motivo": "Possivel, mas insuficiente."}],
+            url="https://www.gov.br/mj/pt-br/senacon/recall",
         )
     ]
 
-    gb.resgatar_por_escassez(itens, 5)
+    resgates = gb.resgatar_por_escassez(itens, 5)
+    candidatos = gb.identificar_candidatos_revisao(itens)
 
+    assert resgates == []
+    assert len(itens) == 1
     registro = itens[0]
-    assert registro["motivo_filtragem"].startswith("[Resgatado por escassez:")
-    assert "Radar Solução de Conflitos" in registro["motivo_filtragem"]
-    assert "Motivo original." in registro["motivo_filtragem"]
-    assert registro["resgates"][0]["boletim"] == "contencioso-civel"
-    assert registro["resgates"][0]["motivo_da_recusa"] == "Possivel, mas insuficiente."
+    assert registro["boletins"] == []
+    assert registro["boletins_rejeitados"] == [
+        {"boletim": "contencioso-civel", "motivo": "Possivel, mas insuficiente."}
+    ]
+    assert registro["motivo_filtragem"] == "Motivo original."
+    assert "resgates" not in registro
+    assert registro["candidatos_revisao"] == [
+        {
+            "boletim": "contencioso-civel",
+            "nome_radar": gb.NOMES["contencioso-civel"],
+            "motivo_da_recusa": "Possivel, mas insuficiente.",
+        }
+    ]
+    assert candidatos == [
+        {
+            "boletim": "contencioso-civel",
+            "fonte": "SENACON | Notícias",
+            "titulo": "Decisao relevante sobre recall",
+            "url": "https://www.gov.br/mj/pt-br/senacon/recall",
+            "motivo_da_recusa": "Possivel, mas insuficiente.",
+        }
+    ]
 
 
-def teste_resgate_respeita_o_filtro_1():
+def teste_candidatos_revisao_respeitam_filtro_1():
     """
-    A matriz continua mandando: fonte nao mapeada para o Radar nao e
-    promovida, nem quando o Radar esta vazio.
+    A matriz continua mandando: fonte nao mapeada para o Radar nao vira
+    candidato recuperavel para aquele Radar.
     """
     itens = [
         item(
@@ -311,51 +338,33 @@ def teste_resgate_respeita_o_filtro_1():
         )
     ]
 
-    resgates = gb.resgatar_por_escassez(itens, 5)
+    candidatos = gb.identificar_candidatos_revisao(itens)
 
-    assert resgates == [], resgates
+    assert candidatos == []
+    assert "candidatos_revisao" not in itens[0]
     assert itens[0]["boletins"] == ["propriedade-intelectual"]
 
 
-def teste_resgate_ignora_recusa_do_filtro_1():
-    """Recusa escrita pelo Filtro 1 nao e opiniao da IA: nao vira resgate."""
+def teste_candidatos_revisao_ignoram_recusa_do_filtro_1():
+    """Recusa escrita pelo Filtro 1 nao e opiniao da IA: nao vira candidato."""
     itens = [
         item(
             "SENACON | Notícias",
             "Publicacao",
-            ["regulatorio-oleo-gas"],
+            [],
             [{"boletim": "contencioso-civel", "motivo": "Filtro 1: fonte 'x' não está mapeada"}],
         )
     ]
-    assert gb.resgatar_por_escassez(itens, 5) == []
+    assert gb.identificar_candidatos_revisao(itens) == []
+    assert "candidatos_revisao" not in itens[0]
+    assert len(itens) == 1
 
 
-def teste_resgate_nao_toca_radar_cheio():
-    itens = [
-        item(
-            "SENACON | Notícias",
-            f"Publicacao {i}",
-            ["contencioso-civel"],
-            [],
-        )
-        for i in range(5)
-    ]
-    itens.append(
-        item(
-            "SENACON | Notícias",
-            "Candidata",
-            ["regulatorio-oleo-gas"],
-            [{"boletim": "contencioso-civel", "motivo": "Possivel, mas insuficiente."}],
-        )
-    )
-
-    resgates = gb.resgatar_por_escassez(itens, 5)
-
-    assert [r for r in resgates if r["boletim"] == "contencioso-civel"] == []
-    assert "contencioso-civel" not in itens[-1]["boletins"]
-
-
-def teste_resgate_nao_promove_excluido_por_conteudo_institucional():
+def teste_candidatos_revisao_ignoram_exclusao_institucional():
+    """
+    Item com exclusao institucional continua preservado na lista, mas nao
+    e sinalizado como candidato recuperavel nem promovido.
+    """
     itens = [
         item(
             "SENACON | Notícias",
@@ -366,33 +375,64 @@ def teste_resgate_nao_promove_excluido_por_conteudo_institucional():
         )
     ]
     assert gb.resgatar_por_escassez(itens, 5) == []
+    assert gb.identificar_candidatos_revisao(itens) == []
+    assert len(itens) == 1
     assert itens[0]["boletins"] == []
+    assert "candidatos_revisao" not in itens[0]
 
 
-def teste_resgate_mantem_a_ordem_dos_slugs():
+def teste_candidatos_revisao_mantem_ordem_dos_slugs_e_nao_altera_selecao():
+    """
+    Multiplos Radares recuperaveis seguem a ordem de SLUGS e a selecao dos
+    demais itens permanece inalterada.
+    """
     itens = [
         item(
             "Planalto | Resenha Diaria",
-            "Publicacao",
+            "Medida provisoria abrangente",
             ["regulatorio-oleo-gas"],
-            [{"boletim": "direito-tributario", "motivo": "Possivel, mas insuficiente."}],
+            [
+                {"boletim": "contencioso-civel", "motivo": "Impacto indireto."},
+                {"boletim": "direito-tributario", "motivo": "Impacto tributario secundario."},
+                {"boletim": "regulatorio-oleo-gas", "motivo": "Duplicado ja selecionado."},
+            ],
         )
     ]
     gb.resgatar_por_escassez(itens, 5)
-    boletins = itens[0]["boletins"]
-    assert boletins == [s for s in gb.SLUGS if s in boletins], boletins
+    assert itens[0]["boletins"] == ["regulatorio-oleo-gas"]
+    slugs_candidatos = [c["boletim"] for c in itens[0]["candidatos_revisao"]]
+    assert slugs_candidatos == ["direito-tributario", "contencioso-civel"]
+    assert slugs_candidatos == [s for s in gb.SLUGS if s in slugs_candidatos]
 
 
-def teste_piso_zero_desliga_o_resgate():
-    itens = [
-        item(
-            "SENACON | Notícias",
-            "Publicacao",
-            [],
-            [{"boletim": "contencioso-civel", "motivo": "Possivel, mas insuficiente."}],
-        )
-    ]
-    assert gb.resgatar_por_escassez(itens, 0) == []
+def teste_auditoria_html_exibe_candidato_recuperavel():
+    """Itens sem classificacao na auditoria mostram os Radares recuperaveis."""
+    import gerar_auditoria_html
+
+    boletim = {
+        "data_execucao": "2026-04-14",
+        "janela_aplicada": {"inicio": "2026-04-13", "fim": "2026-04-14"},
+        "itens": [
+            {
+                "fonte": "SENACON | Notícias",
+                "titulo": "Nota tecnica descartada pela IA",
+                "boletins": [],
+                "candidatos_revisao": [
+                    {
+                        "boletim": "contencioso-civel",
+                        "nome_radar": gb.NOMES["contencioso-civel"],
+                        "motivo_da_recusa": "Possivel, mas insuficiente.",
+                    }
+                ],
+            }
+        ],
+        "boletins_config": {"boletins_disponiveis": gb.SLUGS, "nomes_radares": gb.NOMES},
+        "auditoria": {},
+    }
+    html = gerar_auditoria_html.renderizar_auditoria(boletim, {})
+    assert "Candidato recuperável" in html
+    assert "Nota tecnica descartada pela IA" in html
+    assert gb.NOMES["contencioso-civel"] in html
 
 
 # ---------------------------------------------------------------------------
@@ -1923,14 +1963,14 @@ TESTES = [
     teste_lotes_cobrem_todas_as_fontes,
     teste_lote_que_falha_nao_derruba_os_outros,
     teste_todos_os_lotes_falhando_devolve_nada,
-    teste_resgate_preenche_ate_o_piso,
-    teste_resgate_identifica_o_item_para_a_curadoria,
-    teste_resgate_respeita_o_filtro_1,
-    teste_resgate_ignora_recusa_do_filtro_1,
-    teste_resgate_nao_toca_radar_cheio,
-    teste_resgate_nao_promove_excluido_por_conteudo_institucional,
-    teste_resgate_mantem_a_ordem_dos_slugs,
-    teste_piso_zero_desliga_o_resgate,
+    teste_piso_resgate_desativado,
+    teste_resgate_nao_preenche_radar_vazio_nem_parcial,
+    teste_resgate_preserva_candidatos_descartados_para_revisao_humana,
+    teste_candidatos_revisao_respeitam_filtro_1,
+    teste_candidatos_revisao_ignoram_recusa_do_filtro_1,
+    teste_candidatos_revisao_ignoram_exclusao_institucional,
+    teste_candidatos_revisao_mantem_ordem_dos_slugs_e_nao_altera_selecao,
+    teste_auditoria_html_exibe_candidato_recuperavel,
     teste_503_espera_e_repete_no_mesmo_modelo,
     teste_503_persistente_desce_so_depois_das_esperas,
     teste_429_retrocede_com_espera_e_sucesso_no_mesmo_modelo,
