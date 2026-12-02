@@ -182,14 +182,17 @@ class Sugestor:
         Presidente que decreta liquidacao extrajudicial nao e interno.
         """
         regra = (self.fontes.get(normalizar(item.get("fonte", ""))) or {}).get("sem_sugestao")
-        if not regra:
-            return ""
         titulo = normalizar(item.get("titulo", ""))
-        if not any(titulo.startswith(normalizar(tipo)) for tipo in regra.get("tipos", [])):
-            return ""
         texto = normalizar(f"{item.get('titulo', '')} {item.get('resumo', '')}")
-        if any(re.search(r"(?<![a-z0-9])(?:" + assunto + r")(?![a-z0-9])", texto) for assunto in regra.get("assuntos", [])):
-            return regra.get("motivo", "publicação excluída da sugestão pela definição da fonte")
+        if regra and any(titulo.startswith(normalizar(tipo)) for tipo in regra.get("tipos", [])):
+            if any(re.search(r"(?<![a-z0-9])(?:" + assunto + r")(?![a-z0-9])", texto) for assunto in regra.get("assuntos", [])):
+                return regra.get("motivo", "publicação excluída da sugestão pela definição da fonte")
+        rotina = (self.fontes.get(normalizar(item.get("fonte", ""))) or {}).get("expediente_rotineiro")
+        if rotina and any(titulo.startswith(normalizar(tipo)) for tipo in rotina.get("tipos", [])):
+            alvo = normalizar(item.get("resumo", "")) or titulo
+            ato_extra = any(re.search(p, alvo) for p in rotina.get("ato_extra", []))
+            if not ato_extra and any(re.search(p, alvo) for p in rotina.get("modelos_excluir", [])):
+                return rotina.get("motivo", "expediente operacional rotineiro da fonte, sem ato normativo")
         return ""
 
     def _nome_da_fonte(self, fonte):
@@ -215,6 +218,13 @@ class Sugestor:
         {"radares": [slug], "metodo": ..., "evidencia": ...}, ou radares vazio
         com "motivo_sem_radar" quando nenhuma regra decide com seguranca.
         """
+        if item.get("exclusao_editorial_automatica"):
+            return {
+                "radares": [],
+                "metodo": None,
+                "motivo_sem_radar": str(item["exclusao_editorial_automatica"]),
+                "excluida_da_sugestao": True,
+            }
         fonte = item.get("fonte", "")
         chave = normalizar(fonte)
         filtro = self.filtro1.get(chave)
