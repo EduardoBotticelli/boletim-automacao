@@ -113,8 +113,11 @@ LOTE_FONTES = 6
 # minuto, e cinco chamadas grandes em um minuto continuam estourando. Dar
 # espaco entre elas custa tempo de execucao e nada mais.
 INTERVALO_LOTES = 20
-# Piso de publicacoes por Radar para o resgate por escassez.
-PISO_RESGATE = 5
+# Preenchimento por escassez desativado: o objetivo editorial e preservar
+# noticias relevantes, nao atingir uma quantidade minima por Radar.
+# Radares com menos de 5 itens ou vazios sao permitidos; candidatos
+# descartados pela IA ficam preservados e recuperaveis para revisao humana.
+PISO_RESGATE = 0
 # Pausa entre chamadas ao Firecrawl, coleta ou busca.
 PAUSA_FIRECRAWL = 6.5
 # O Firecrawl cobra 2 creditos a cada 10 resultados de busca pedidos.
@@ -982,67 +985,76 @@ def resumo_cascata(lotes):
     }
 
 
-def resgatar_por_escassez(itens, piso):
+def identificar_candidatos_revisao(itens):
     """
-    Promove, nos Radares que ficaram abaixo do piso, as publicacoes que a IA
-    considerou tematicamente possiveis mas insuficientes.
+    Identifica e preserva candidatos descartados pela IA que continuam
+    elegiveis pela matriz (Filtro 1) e nao foram excluidos por regra
+    institucional, deixando-os recuperaveis para revisao humana sem
+    alterar a selecao automatica de 'boletins'.
 
-    O Filtro 1 continua valendo: so entra o que a matriz permite para aquela
-    fonte. Publicacao excluida por conteudo institucional nao e resgatada.
-
-    O item chega ao portal identificado como resgatado dentro do
-    'motivo_filtragem', que e o campo de motivo que a curadoria ja exibe, e
-    guarda o detalhe em 'resgates' para a auditoria. Quem decide continua
-    sendo a pessoa: o resgate so coloca o item na mesa.
-
-    Devolve a lista de resgates feitos.
+    Nenhum item e excluido da lista e 'boletins_rejeitados' permanece
+    intacto. Devolve a lista consolidada de candidatos recuperaveis para
+    a auditoria.
     """
-    if piso <= 0:
-        return []
-
-    total = Counter()
+    candidatos = []
     for item in itens:
-        for slug in item.get("boletins") or []:
-            total[slug] += 1
-
-    resgates = []
-    for slug in SLUGS:
-        for item in itens:
-            if total[slug] >= piso:
-                break
-            if slug in (item.get("boletins") or []):
-                continue
-            if item.get("exclusao_editorial_automatica"):
-                continue
-            if slug not in set(MAPA.get(chave_fonte(item.get("fonte", "")), [])):
-                continue
-
-            recusa = next(
-                (
-                    r
-                    for r in item.get("boletins_rejeitados") or []
-                    if isinstance(r, dict)
-                    and r.get("boletim") == slug
-                    and not str(r.get("motivo", "")).startswith("Filtro 1:")
-                ),
-                None,
-            )
-            if recusa is None:
-                continue
-
-            item["boletins"] = [s for s in SLUGS if s in set(item.get("boletins") or []) | {slug}]
-            item["boletins_rejeitados"] = [r for r in item.get("boletins_rejeitados") or [] if r is not recusa]
-            item.setdefault("resgates", []).append({"boletim": slug, "motivo_da_recusa": recusa.get("motivo", "")})
-            total[slug] += 1
-            resgates.append({"boletim": slug, "fonte": item.get("fonte", ""), "titulo": item.get("titulo", ""), "motivo_da_recusa": recusa.get("motivo", "")})
-
-    for item in itens:
-        if not item.get("resgates"):
+        item.pop("candidatos_revisao", None)
+        if item.get("exclusao_editorial_automatica"):
             continue
-        nomes = ", ".join(NOMES[r["boletim"]] for r in item["resgates"] if r["boletim"] in NOMES)
-        item["motivo_filtragem"] = f"[Resgatado por escassez: {nomes}] {item.get('motivo_filtragem', '')}".strip()
+        permitidos = set(MAPA.get(chave_fonte(item.get("fonte", "")), []))
+        selecionados = set(item.get("boletins") or [])
+        por_slug = {}
+        for recusa in item.get("boletins_rejeitados") or []:
+            if not isinstance(recusa, dict):
+                continue
+            slug = recusa.get("boletim")
+            if slug not in SLUGS or slug in selecionados or slug not in permitidos:
+                continue
+            if str(recusa.get("motivo", "")).startswith("Filtro 1:"):
+                continue
+            por_slug.setdefault(slug, recusa.get("motivo", ""))
+        if not por_slug:
+            continue
+        lista_item = []
+        for slug in SLUGS:
+            if slug not in por_slug:
+                continue
+            motivo = por_slug[slug]
+            lista_item.append(
+                {
+                    "boletim": slug,
+                    "nome_radar": NOMES.get(slug, slug),
+                    "motivo_da_recusa": motivo,
+                }
+            )
+            candidatos.append(
+                {
+                    "boletim": slug,
+                    "fonte": item.get("fonte", ""),
+                    "titulo": item.get("titulo", ""),
+                    "url": item.get("url", ""),
+                    "motivo_da_recusa": motivo,
+                }
+            )
+        item["candidatos_revisao"] = lista_item
+    return candidatos
 
-    return resgates
+
+def resgatar_por_escassez(itens, piso=PISO_RESGATE):
+    """
+    Mantida por compatibilidade, sem promocao artificial por quantidade.
+
+    O objetivo editorial nao e preencher Radares ate um piso minimo:
+    Radares com menos de 5 noticias ou vazios permanecem com sua selecao
+    legitima. Em vez de promover itens descartados para atingir uma cota,
+    esta etapa marca os candidatos elegiveis descartados pela IA como
+    recuperaveis para revisao humana (em 'candidatos_revisao'), mantendo
+    'boletins', 'boletins_rejeitados' e 'motivo_filtragem' intactos.
+
+    Devolve sempre [] (nenhuma promocao artificial por escassez).
+    """
+    identificar_candidatos_revisao(itens)
+    return []
 
 
 def _chave_url(url):
@@ -1518,13 +1530,12 @@ def main():
     distribuicao = distribuir_sem_ia(itens, ativas, modelo)
     log["distribuicao_sem_ia"] = distribuicao
     resgates = resgatar_por_escassez(itens, PISO_RESGATE)
-    if resgates:
-        print(f"Resgate por escassez: {len(resgates)} publicação(ões) promovida(s).")
-        rejeicoes = Counter()
-        for item in itens:
-            for r in item.get("boletins_rejeitados") or []:
-                if isinstance(r, dict) and r.get("boletim"):
-                    rejeicoes[r["boletim"]] += 1
+    candidatos_revisao = identificar_candidatos_revisao(itens)
+    if candidatos_revisao:
+        print(
+            f"Revisão humana: {len(candidatos_revisao)} candidato(s) "
+            "descartado(s) pela IA preservado(s) para possível recuperação."
+        )
 
     erros = [{"fonte": x.get("fonte"), "motivo": x.get("erro", "Erro técnico")} for x in processadas if x.get("status") in ("erro", "erro_conteudo_origem", "erro_tecnico")]
     ja_com_erro = {e["fonte"] for e in erros}
@@ -1583,7 +1594,7 @@ def main():
             for titulo in titulos
             if titulo
         }
-    ), "rejeicoes_por_boletim": dict(rejeicoes), "resgates_por_escassez": resgates, "cascata_gemini": cascata, "nao_classificadas_pela_ia": len(nao_devolvidas), "sugestoes_sem_ia": {k: distribuicao[k] for k in ("com_radar_sugerido", "por_metodo", "sem_radar")}, "top_palavras_chave_detectadas": [{"palavra": p, "ocorrencias": c} for p, c in palavras.most_common(20)]}
+    ), "rejeicoes_por_boletim": dict(rejeicoes), "resgates_por_escassez": resgates, "candidatos_revisao_humana": candidatos_revisao, "cascata_gemini": cascata, "nao_classificadas_pela_ia": len(nao_devolvidas), "sugestoes_sem_ia": {k: distribuicao[k] for k in ("com_radar_sugerido", "por_metodo", "sem_radar")}, "top_palavras_chave_detectadas": [{"palavra": p, "ocorrencias": c} for p, c in palavras.most_common(20)]}
     log["cobertura_fontes"] = cobertura_fontes
     log["resultado"] = {"status": "sucesso", "etapa_ia": etapa_ia["situacao"], "modelo_gemini_utilizado": modelo, "itens_aceitos": len(itens), "fontes_ativas": len(material), "fontes_suspensas": len(suspensas), "fontes_inativas": len(inativas), "fontes_sem_resultado": len(sem_resultado), "fontes_sem_publicacao_hoje": len(sem_publicacao), "fontes_com_erro_tecnico": len(erros), "cobertura_resumo": cobertura_fontes["resumo"], "itens_por_boletim": stats, "filtro1_bloqueios": {s: len(v) for s, v in bloqueios.items()}, "auditoria": boletim["auditoria"]}
     resumo_cov = cobertura_fontes["resumo"]

@@ -272,11 +272,17 @@ def renderizar_auditoria(boletim, log):
         if not isinstance(item, dict) or item.get("boletins"):
             continue
 
+        recuperaveis = ", ".join(
+            c.get("nome_radar") or nomes_radares.get(c.get("boletim"), c.get("boletim", ""))
+            for c in item.get("candidatos_revisao") or []
+            if isinstance(c, dict)
+        )
         sem_classificacao.append(
             [
                 escapar(item.get("fonte")),
                 escapar(item.get("titulo")),
                 escapar(item.get("exclusao_editorial_automatica")),
+                escapar(recuperaveis),
             ]
         )
 
@@ -378,7 +384,7 @@ def renderizar_auditoria(boletim, log):
             12,
             "Itens sem classificação",
             tabela(
-                ["Fonte", "Item", "Exclusão automática"],
+                ["Fonte", "Item", "Exclusão automática", "Candidato recuperável"],
                 sem_classificacao,
             ),
         ),
