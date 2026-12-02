@@ -2,21 +2,21 @@
   "versao_formato": 2,
   "revisao_concluida": true,
   "origem": "portal-curadoria",
-  "confirmado_em": "2026-11-30T14:26:26.242Z",
-  "data_execucao": "2026-11-30",
-  "total_itens": 51,
-  "total_aprovados": 44,
-  "total_rejeitados": 7,
+  "confirmado_em": "2026-12-02T21:11:38.804Z",
+  "data_execucao": "2026-12-02",
+  "total_itens": 154,
+  "total_aprovados": 140,
+  "total_rejeitados": 14,
   "decisoes": [
     {
-      "id": "it-bb9aaa5d",
+      "id": "it-a1d890b3",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46394",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46424",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.394",
+      "titulo": "Comunicado N° 46.424",
       "radares_originais": [
         "mercado-capitais-fundos"
       ],
@@ -28,14 +28,14 @@
       ]
     },
     {
-      "id": "it-b49a9f58",
+      "id": "it-a6d89892",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46393",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46423",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.393",
+      "titulo": "Comunicado N° 46.423",
       "radares_originais": [
         "mercado-capitais-fundos"
       ],
@@ -47,14 +47,14 @@
       ]
     },
     {
-      "id": "it-b59aa0eb",
+      "id": "it-a7d89a25",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46392",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46422",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.392",
+      "titulo": "Comunicado N° 46.422",
       "radares_originais": [
         "mercado-capitais-fundos"
       ],
@@ -66,14 +66,14 @@
       ]
     },
     {
-      "id": "it-b69aa27e",
+      "id": "it-a4d8956c",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46391",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46421",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.391",
+      "titulo": "Comunicado N° 46.421",
       "radares_originais": [
         "mercado-capitais-fundos"
       ],
@@ -85,14 +85,223 @@
       ]
     },
     {
-      "id": "it-b79aa411",
+      "id": "it-a5d896ff",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46390",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46420",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.390",
+      "titulo": "Comunicado N° 46.420",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-2cd11cbf",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46419",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.419",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-2bd11b2c",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46418",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.418",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-32d12631",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46417",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.417",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-31d1249e",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46416",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.416",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-30d1230b",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46415",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.415",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-2fd12178",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46414",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.414",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-36d12c7d",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46413",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.413",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-35d12aea",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46412",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.412",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-34d12957",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46411",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.411",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-33d127c4",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46410",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.410",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-30d361a2",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46409",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.409",
       "radares_originais": [
         "societario-ma",
         "mercado-capitais-fundos"
@@ -107,14 +316,14 @@
       ]
     },
     {
-      "id": "it-aa985103",
+      "id": "it-31d36335",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46389",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46408",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.389",
+      "titulo": "Comunicado N° 46.408",
       "radares_originais": [
         "mercado-capitais-fundos"
       ],
@@ -126,58 +335,52 @@
       ]
     },
     {
-      "id": "it-a9984f70",
+      "id": "it-762d2544",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46388",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instrução%20Normativa%20BCB&numero=791",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.388",
+      "titulo": "Instrução Normativa BCB N° 791",
       "radares_originais": [
-        "societario-ma",
         "mercado-capitais-fundos"
       ],
       "radares_finais": [
-        "societario-ma",
         "mercado-capitais-fundos"
       ],
       "boletins": [
-        "societario-ma",
         "mercado-capitais-fundos"
       ]
     },
     {
-      "id": "it-b898670d",
+      "id": "it-32d364c8",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46387",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46407",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.387",
+      "titulo": "Comunicado N° 46.407",
       "radares_originais": [
-        "societario-ma",
         "mercado-capitais-fundos"
       ],
       "radares_finais": [
-        "societario-ma",
         "mercado-capitais-fundos"
       ],
       "boletins": [
-        "societario-ma",
         "mercado-capitais-fundos"
       ]
     },
     {
-      "id": "it-b798657a",
+      "id": "it-33d3665b",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46386",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46406",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.386",
+      "titulo": "Comunicado N° 46.406",
       "radares_originais": [
         "mercado-capitais-fundos"
       ],
@@ -189,14 +392,14 @@
       ]
     },
     {
-      "id": "it-b69863e7",
+      "id": "it-34d367ee",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46385",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46405",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.385",
+      "titulo": "Comunicado N° 46.405",
       "radares_originais": [
         "mercado-capitais-fundos"
       ],
@@ -208,14 +411,14 @@
       ]
     },
     {
-      "id": "it-b5986254",
+      "id": "it-35d36981",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46384",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46404",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.384",
+      "titulo": "Comunicado N° 46.404",
       "radares_originais": [
         "mercado-capitais-fundos"
       ],
@@ -227,14 +430,14 @@
       ]
     },
     {
-      "id": "it-b49860c1",
+      "id": "it-36d36b14",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46383",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46403",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.383",
+      "titulo": "Comunicado N° 46.403",
       "radares_originais": [
         "mercado-capitais-fundos"
       ],
@@ -246,14 +449,14 @@
       ]
     },
     {
-      "id": "it-b3985f2e",
+      "id": "it-37d36ca7",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46382",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46402",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.382",
+      "titulo": "Comunicado N° 46.402",
       "radares_originais": [
         "mercado-capitais-fundos"
       ],
@@ -265,14 +468,14 @@
       ]
     },
     {
-      "id": "it-b1985c08",
+      "id": "it-38d36e3a",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46380",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46401",
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.380",
+      "titulo": "Comunicado N° 46.401",
       "radares_originais": [
         "mercado-capitais-fundos"
       ],
@@ -284,421 +487,776 @@
       ]
     },
     {
-      "id": "it-b2985d9b",
+      "id": "it-12c668c5",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46381",
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.381",
-      "radares_originais": [
-        "mercado-capitais-fundos"
-      ],
-      "radares_finais": [
-        "mercado-capitais-fundos"
-      ],
-      "boletins": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "id": "it-b2961f04",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46379",
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.379",
-      "radares_originais": [
-        "societario-ma",
-        "mercado-capitais-fundos"
-      ],
-      "radares_finais": [
-        "societario-ma",
-        "mercado-capitais-fundos"
-      ],
-      "boletins": [
-        "societario-ma",
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "id": "it-b3962097",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46378",
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.378",
-      "radares_originais": [
-        "societario-ma",
-        "mercado-capitais-fundos"
-      ],
-      "radares_finais": [
-        "societario-ma",
-        "mercado-capitais-fundos"
-      ],
-      "boletins": [
-        "societario-ma",
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "id": "it-a8960f46",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46377",
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.377",
-      "radares_originais": [
-        "mercado-capitais-fundos"
-      ],
-      "radares_finais": [
-        "mercado-capitais-fundos"
-      ],
-      "boletins": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "id": "it-a99610d9",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46376",
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.376",
-      "radares_originais": [
-        "mercado-capitais-fundos"
-      ],
-      "radares_finais": [
-        "mercado-capitais-fundos"
-      ],
-      "boletins": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "id": "it-a6960c20",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46375",
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.375",
-      "radares_originais": [
-        "mercado-capitais-fundos"
-      ],
-      "radares_finais": [
-        "mercado-capitais-fundos"
-      ],
-      "boletins": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "id": "it-a7960db3",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46374",
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.374",
-      "radares_originais": [
-        "mercado-capitais-fundos"
-      ],
-      "radares_finais": [
-        "mercado-capitais-fundos"
-      ],
-      "boletins": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "id": "it-1492c2cb",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/ministerio-da-fazenda-abrira-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono",
-      "fonte": "Ministério da Fazenda | Notícias",
-      "titulo": "Ministério da Fazenda abrirá consultas públicas sobre regras do mercado regulado de carbono",
-      "radares_originais": [
-        "direito-tributario",
-        "ambiental-esg"
-      ],
-      "radares_finais": [
-        "direito-tributario",
-        "ambiental-esg"
-      ],
-      "boletins": [
-        "direito-tributario",
-        "ambiental-esg"
-      ]
-    },
-    {
-      "id": "it-210fbabf",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-divulga-versoes-provisorias-dos-conteudos-programaticos-do-concurso-para-auditor-fiscal-e-analista-tributario",
-      "fonte": "Ministério da Fazenda | Notícias",
-      "titulo": "Receita Federal divulga versões provisórias dos conteúdos programáticos do concurso para auditor fiscal e analista tributário",
-      "radares_originais": [
-        "direito-tributario"
-      ],
-      "radares_finais": [
-        "direito-tributario"
-      ],
-      "boletins": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "id": "it-31924233",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro",
-      "fonte": "Ministério da Fazenda | Notícias",
-      "titulo": "Governo Central registra superávit primário de R$ 52,3 bilhões em outubro",
-      "radares_originais": [
-        "direito-tributario"
-      ],
-      "radares_finais": [
-        "direito-tributario"
-      ],
-      "boletins": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "id": "it-c8335a7d",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-sobre-emissao-de-documento-fiscal-por-condominios",
-      "fonte": "Ministério da Fazenda | Notícias",
-      "titulo": "Receita Federal e CGIBS esclarecem sobre emissão de documento fiscal por condomínios",
-      "radares_originais": [
-        "direito-tributario",
-        "imobiliario-infraestrutura"
-      ],
-      "radares_finais": [
-        "direito-tributario",
-        "imobiliario-infraestrutura"
-      ],
-      "boletins": [
-        "direito-tributario",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "id": "it-5f97203d",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-quadro-de-bagagem-e-de-limite-de-compras-para-o-guia-do-viajante",
-      "fonte": "Ministério da Fazenda | Notícias",
-      "titulo": "Receita Federal publica quadro de bagagem e de limite de compras para o Guia do Viajante",
-      "radares_originais": [
-        "direito-tributario"
-      ],
-      "radares_finais": [
-        "direito-tributario"
-      ],
-      "boletins": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "id": "it-2445eb34",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/investimentos-no-tesouro-direto-somam-r-10-56-bilhoes-em-outubro-aponta-balanco-divulgado-nesta-sexta-feira",
-      "fonte": "Ministério da Fazenda | Notícias",
-      "titulo": "Investimentos no Tesouro Direto somam R$ 10,56 bilhões em outubro, aponta balanço divulgado nesta sexta, 27/11",
-      "radares_originais": [
-        "mercado-capitais-fundos"
-      ],
-      "radares_finais": [
-        "mercado-capitais-fundos"
-      ],
-      "boletins": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "id": "it-6870c38a",
-      "status": "rejeitado",
-      "status_portal": "sem_radar",
-      "acao_revisao": "sem_radar",
-      "origem": "scraper",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-e-mda-antecipam-conclusao-de-meta-de-melhoria-dos-servicos-do-governo-do-brasil-para-a-agricultura-familiar",
-      "fonte": "CGU | Notícias",
-      "titulo": "CGU e MDA antecipam conclusão de meta de melhoria dos serviços do Governo do Brasil para a agricultura familiar",
-      "radares_originais": [],
-      "radares_finais": [],
-      "boletins": [],
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
-    },
-    {
-      "id": "it-dc0cea37",
-      "status": "rejeitado",
-      "status_portal": "sem_radar",
-      "acao_revisao": "sem_radar",
-      "origem": "scraper",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/ministro-destaca-legado-da-cgu-duranteencerramento-doencontro-de-dirigentes",
-      "fonte": "CGU | Notícias",
-      "titulo": "Ministro destaca legado da CGU durante encerramento do Encontro de Dirigentes",
-      "radares_originais": [],
-      "radares_finais": [],
-      "boletins": [],
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
-    },
-    {
-      "id": "it-577d9239",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/pl-da-carreira-de-auditoria-federal-de-financas-e-controle-e-enviado-ao-congresso-nacional",
-      "fonte": "CGU | Notícias",
-      "titulo": "PL da Carreira de Auditoria Federal de Finanças e Controle é enviado ao Congresso Nacional",
-      "radares_originais": [
-        "trabalhista-empresarial"
-      ],
-      "radares_finais": [
-        "trabalhista-empresarial"
-      ],
-      "boletins": [
-        "trabalhista-empresarial"
-      ]
-    },
-    {
-      "id": "it-282a54d6",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-apresenta-avancos-do-gas-do-povo-e-destaca-combate-a-pobreza-energetica-em-seminario",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/alexandre-silveira-participa-em-sao-paulo-do-primeiro-leilao-de-baterias-da-historia-do-brasil",
       "fonte": "MME | Notícias",
-      "titulo": "MME apresenta avanços do Gás do Povo e destaca combate à pobreza energética em seminário",
+      "titulo": "Alexandre Silveira participa, em São Paulo, do primeiro leilão de baterias da história do Brasil",
       "radares_originais": [
         "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura",
         "ambiental-esg"
       ],
       "radares_finais": [
         "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura",
         "ambiental-esg"
       ],
       "boletins": [
         "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura",
         "ambiental-esg"
       ]
     },
     {
-      "id": "it-ed548c68",
+      "id": "it-c14e6358",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/brasil-bate-tres-recordes-consecutivos-de-demanda-de-energia-eletrica-e-chega-a-108-2-gw",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/brasil-sedia-i-dialogo-regional-sobre-pobreza-energetica-e-transicao-justa-na-america-latina-e-no-caribe",
       "fonte": "MME | Notícias",
-      "titulo": "Brasil bate três recordes consecutivos de demanda de energia elétrica e chega a 108,2 GW",
+      "titulo": "Brasil sedia I Diálogo Regional sobre Pobreza Energética e Transição Justa na América Latina e no Caribe",
       "radares_originais": [
         "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
+        "ambiental-esg"
       ],
       "radares_finais": [
         "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
+        "ambiental-esg"
       ],
       "boletins": [
         "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
+        "ambiental-esg"
       ]
     },
     {
-      "id": "it-9ef14562",
+      "id": "it-5a8904af",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/pde-projeta-r-127-bilhoes-em-investimentos-na-transmissao-de-energia-e-ampliacao-da-rede-eletrica-ate-2036",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-investimento-de-r-234-milhoes-nova-linha-de-transmissao-fortalece-infraestrutura-elétrica-no-norte-do-pais",
       "fonte": "MME | Notícias",
-      "titulo": "PDE projeta R$ 127 bilhões em investimentos na transmissão de energia e ampliação da rede elétrica até 2036",
+      "titulo": "Com investimento de R$ 234 milhões, nova linha de transmissão fortalece infraestrutura elétrica no Norte do país",
       "radares_originais": [
+        "regulatorio-oleo-gas",
         "imobiliario-infraestrutura"
       ],
       "radares_finais": [
+        "regulatorio-oleo-gas",
         "imobiliario-infraestrutura"
       ],
       "boletins": [
+        "regulatorio-oleo-gas",
         "imobiliario-infraestrutura"
       ]
     },
     {
-      "id": "it-7c2fc792",
+      "id": "it-7228f378",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13612",
-      "fonte": "ONS | Notícias",
-      "titulo": "ONS prevê crescimento da carga no SIN e em todos os subsistemas ao final de dezembro",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/comissao-de-etica-da-antt-registra-331-manifestacoes-em-2026-e-reforca-atuacao-preventiva",
+      "fonte": "ANTT | Notícias - Defeso Eleitoral",
+      "titulo": "Comissão de Ética da ANTT registra 331 manifestações em 2026 e reforça atuação preventiva",
       "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-a32d9ecc",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-participa-da-construcao-do-planejamento-nacional-de-transportes-ate-2050",
+      "fonte": "ANTT | Notícias - Defeso Eleitoral",
+      "titulo": "ANTT participa da construção do planejamento nacional de transportes até 2050",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
         "imobiliario-infraestrutura"
       ],
       "radares_finais": [
+        "regulatorio-oleo-gas",
         "imobiliario-infraestrutura"
       ],
       "boletins": [
+        "regulatorio-oleo-gas",
         "imobiliario-infraestrutura"
       ]
     },
     {
-      "id": "it-7a2fc46c",
+      "id": "it-e34d9862",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13610",
-      "fonte": "ONS | Notícias",
-      "titulo": "ONS abre período para envio de ofertas do 2º Mecanismo Competitivo de Serviço Ancilar para Suporte de Potência Reativa",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-avanca-em-investimentos-seguranca-viaria-e-modernizacao-dos-transportes-em-novembro",
+      "fonte": "ANTT | Notícias - Defeso Eleitoral",
+      "titulo": "ANTT avança em investimentos, segurança viária e modernização dos transportes em novembro",
       "radares_originais": [
+        "regulatorio-oleo-gas",
         "imobiliario-infraestrutura"
       ],
       "radares_finais": [
+        "regulatorio-oleo-gas",
         "imobiliario-infraestrutura"
       ],
       "boletins": [
+        "regulatorio-oleo-gas",
         "imobiliario-infraestrutura"
       ]
     },
     {
-      "id": "it-80320c75",
+      "id": "it-d279a8ff",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13600",
-      "fonte": "ONS | Notícias",
-      "titulo": "ONS indica como média a probabilidade de acionamento do Plano de Gestão de Excedentes de Energia em 29 de novembro de 2026",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-aprova-revisao-e-reajuste-das-tarifas-de-pedagio-da-motiva-parana",
+      "fonte": "ANTT | Notícias - Defeso Eleitoral",
+      "titulo": "ANTT aprova revisão e reajuste das tarifas de pedágio da Motiva Paraná",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-32595307",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gr/cl/v2.k1.-keBej1oNC_EgT3A5k3FM0X73vExmFBt07J7oH-D95ATwBEcYT3ts6Y12zFDK6rWumTLf1YV6-dQfqOiRAHMylAgGDbFfqbRg7iSBKGVAJf_Spa5aY-rzN8CK68mhhtcpnzSwXA5GGK-nwQ_7sbcKZuvwfUm7LZ7MOdw9_ZYb1ITWiqernUUpL9nGLTdNs1lwmRVnCKErQpLx-a4w1K5j_wveuvb3sUij8TdPgeMvw8IyfcyhoCD3a4XdotBF0h6okXE7P7CZmox-dRyS9B83gPEuBTop9xqyQX_GGe6k0hIcLmHYkve3Kfi2tAhkRXNgSK2IytmIYBl6OWRWWgujwwYdHt5nGkZ-I_8UrQgJeaFlYE2D2ZXGKn0_EhvIEXYn2iFa2fgTLpfdxyjOCSRCESLDRi1fAWAQpB1TeygIWbcXTi8aHIxgZJFneXuKUQG_yh_2w-p69k504-FZ64_MrfdlKl_2Im0nbtH7DfP3u_cKMyNesxXZuooeyqU695HSPlwXUuRjHiOFIfGA7Gla8Qd_xETOruOwTrpUUKNpVd2X8cY7UyARA",
+      "fonte": "Tributário.com",
+      "titulo": "A retomada da tributação de doações e heranças no exterior pelo Estado do Rio de Janeiro",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-a0dd1fa6",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gh/c/v2.k1.D5qENRZsX6hBq7xFW8WACdteQ_6UZFiljJS1YOO0KC3pCj6H-uGhI8gPDYgKCYZq2nyY3XGKDmrJI0Cvwarmx8nS6xXMq_UVORO2k5ijDaL9ucRx-xgAiz8_79FpjbTUTN-c5g2Zr4opJgDxOf79YnOPO19SfLFgKCt0eW-obeufUoPkhdySVCjAqGgimkGbMI-irGzwHcBUv7vQfNGcID7y1hsy-CGzsTu5FYk8AXqIBxhsfvmoyUmUZiokEb9s30o_ZkX_bB0FFsOY8wNj3rFQMjBobllfL5j-iuCVr5L5-TBMYHU23Floq38YNvYzA2FFugt29EFxhHyWdK5ZrQDLv9b7TvkI2WOFD6zK89q9GcajikfEgBphMOmgg98aVhsupc2y21znXeMRsXvV1vWSe36xcWT7OWUGjqATTX-RHKiLgPJsB-AFlwLJZp0UXTDF7RN0bsQPfQAwP-aVplWQFQNnx13TOFVkqBOMQoggDFRY9JnVJJ_qwEutp_wAH__CjTSsqUnVmezgTGJqVkrWzin3ZdGimCRNPLgwVdEytS1DT3fs5keloHyser2LNiQUTRF5Sq3LGg3GWQKQm-doCG5DQ5XdoQxdbKrlXpoCMppBKtoP-XnjRKc",
+      "fonte": "Tributário.com",
+      "titulo": "Sefaz-SP restringe regime especial de 4% de ICMS a alimentos preparados e exige segregação de revendas",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-905d4855",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gr/c/v2.k1.5rhaxdFBH-tfvSoD3YZuQdqPM0IFPj85cX4lWYGaFiErPFCF4xsEUANrEsigiREZTOf4c6vclrfL-uv-AL1Q2kz1dAlNFz4HCS7NufF-hx9Kc06YrTthzutvcuiuibDtrDRdNOi0KrdHQF8GfJT9631__4keLr9AnsVI1-WoJZzYPCv6PV3oZA00WeY3y4n_msIEc34vfphFVOq5912HnAR5v7XtA3QZ1kj6EJ5BPJ4zlioR4A3yf54eO6YXrE1uMhdl5SiIpKAnjew7HM86CtBsC3VTzuyxbN1UxSXelgmmQfkCd1VocE9VVycbAjs0VMuvXG5fpx-4tXflUfAUr2glZ-ugQ0WFK5HBwk4AYhN_Oc4cGghbvmLZUSbRS_D1BR35yRIRtME9g9vXdezxvT9CfOhym5KmjHGzQ_3EOVtJ-qXyxS0jDWSvAkwov9yzzcooXucoQmzUU_nLnfHpUZQiRQOWUDuA6kQccjzPr3jdmkFgUuq3ZfqgwT1xNrquhRxwp5s9EHP9aghOMEaxej883yL92mk926eNuZL4Kn5qsCMB-saoINnS70drQPa0ondK7t--hnDa70asOWx98QBW46ZSn2GIwIi0dMJsOJm8JQioVGNOTcprHM8QrKv2Yq1o5A",
+      "fonte": "Tributário.com",
+      "titulo": "O princípio da cooperação tributária impõe novos parâmetros para atuação do Fisco e prevenção de litígios",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-cb181ee0",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gh/cl/v2.k1.zqFTEthtHUHd7Hdri_T-LT-tRiqnYtjr7f3eiqDHdbcZ_YA7E9oxbdsSs1r0J6AXilc2BmPs11lsHnTx1TlmwzdaArnjv-CbLacRE_SfvwmChEWtF9tAobqQxaKxG-AyUIbcLxsRPZUtTcFhnaC5u8VGfQuFJ4k5PN0UlJua-dfJOsRzxdf6xtMoPlygy6uHYh2pmq3Y3X9o7lu6JdikpyBjxFZjXNY0SJWKo9gVGtGU_ahUJaTmGoSaU24tu1ZiyY56WyWSg2vE06Av2LNIe3RqzS6e2h9OqjMgBT_ZPCCs8Oa6JgWJ45gz-IMlvJ6EFf-xGkycQ2_8Xrar-YuEsbkRKbYEE9cO1cOT_PcS1_Ik5cyDYvYB4pVgDro6ZkQUvKR79gq5IZthQxhU7w-YA38f5uHxIhpp3q9gJU8C7WJvIVCz0CUUzprCcftGqMhtWAWI9IxQ5ZxFY0NkWa6fpyT3sRlNVKiTvX3VnLqR7fuvpPlA5mVI5vFR48hM2RR-PE0bwDfgXtKFxNJbKZTe550FEiaWoxZT8cnxOt0JSMMgGlD1MwUYR4HAvkQ64U8svpZe8lGPoeTz9ZKjJShyT1rdo80wz40zhH8",
+      "fonte": "Tributário.com",
+      "titulo": "Empresas do Simples Nacional devem computar operações de permuta na receita bruta tributável",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-11df8a51",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gh/c/v2.k1.vnBZbImgy55ZYvF_Syszd1zGuEdQmZdE3AceReElH6pAo33QEsD6b88KeNsu7Nl82ZQVthSYi4LMWWOIx89ndeJq_05nwSYrbvrKnm9ta8UI3FQDwoESLq-Ay5zoDgw1AgQMc4oJbpb9_5zPiD3UGuGZZ8N6D4v_uXyXeElJKORycU6ik8WZcRMhomTY3dwxg5GJ-JJtA6PvMG6woFEQKDtLi3gSpl8BBa-3UwTpSCqF_7PJENgIgcAWf7w7y2Py0PdbbChWvCrDb9pxEcQn1Y7on9BSVkNqcz_rHqlWr1yWB4AJx6A3_ZSXfQEOZwujkL7fdzsM-I-idg_uImQ-f9G7fplFQwtSYPMYXamAP-aMxJnQC803JDOvPSlw8Hvp3IMZ9tLAvPYRtefZAQXDE86r6KRlnqsOvBz3wG9yLYo0HOxLXuR5RytLOOTkz_4ivXLyN1VlI4TXbzBEeVbWE8-M_qsk7nL6-ccogDWAzWxg5lhLGw4l6xrNCFrkx7gzbYNKXsHTUMHZ0jwS9gJCQG-wgX0B4tHjmKP7BomCgZQb0ro8HeIRn0X3xw2Sv7gDHNggIshGRQaoJQ",
+      "fonte": "Tributário.com",
+      "titulo": "Secretaria da Economia de Goiás detalha atuação e governança do Comitê Gestor do IBS",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-cedf6261",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gh/cl/v2.k1.iL-XFOQwsM8QxEuzYxM6Mk3EaW9yy2kQOoFpcCaIUGNG7DqtiNqzNl7q2R63HrJnhcs1GAA9cfhU5_oDLyaSWzb6-bny7tHXrQo4x-9In1Y-Lpz_29sBoX0zbl02kd0s-yWlRRMah1TnIioARWg2mo7_EqxdFTPYTfXw-kOK-6iB76sjIgmmJs6_u9qJHt6nRiWzPHrxfnTdQ20RFwTCgv6ib4wWcJ806hKPcgsxdbxeI7Ygc-Eh7FLnex1csJuHZ97bxYDDAbYYWT72nUGEzT72oXHaxieQUmQFofaSkwl6nxM5VbYP71WWRtuZZ27RPzWFXeTkeCeEWN8pXDYhseP0rAIGsPXi1MhPrXICbUcM5TUFFoClhwxqXfvQYoM5l2rhIKSfk5RhmlpqRYcBDf8rBD4LhYxfyx3XWjoShxiVDIP0Nn8mSJlQ1wLOPmosf6EKEa1HbRgmjR1nQSBa7CQIDgvEp3qVg_TX5ntwxxLfc7f78UO_-4XXwCCvRvdC7chUVvIIT9Sma43cPRx85LNT1mvayUNAGIl5A6ZZ6_fToAsXGxGqTtU_Qy5gJaKlstTG22VZMqWc31Qdqva8Cin7GLbGtdqbF7Fda287SZZ9kNuR9h1LaD9JF4ApWAkPlMYnlg",
+      "fonte": "Tributário.com",
+      "titulo": "O Ministério da Fazenda terá no comando defensor histórico da simplificação da tributação sobre o consumo",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-8bb0417c",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gk/cl/v2.k1.7vM-t492W5GqUeEz3HVv12wDaTToxuy75rkMbU3WA_Ek7vm2TySFWkNWMbgJg8sXZ1b4awRd_vB4sPr3bCo0iBDYgPzkA2bytSXfWoxCBl-hQ5A9qufi2xj537UHnC_JpZi-FbxeQ_mFj16CjIffTzn9g821zu6I-gN1QSVaSoXao5RdJcHz_KUFX9c612JJmjclPFQISpikksr84K3pVPT-VcS4pP1cWnRpdJJY2QXTUmohWhKRALeJQPD52GFk0NxUcEWDWU9wQK2WDyPJvnGafrdpYo4Xw2Y6k_vv0-UhSzoIEBIh-_KQ5d7XMVT6yoqvnY94PdzXyHEbDccWGjg_ymD_2mk-rnfUhEaCA1WAe8Z_QlLg4YtX1OIbduCWEuR95gJakdp4oth1_kt_oYOHSgHRj90xVlDPi9MwV0_E_gNT7g_BbI3A8d2EZCNpoeSruk_PN28Th4LuskuEkkfrEeyEV0xq4kbdYl1Pxn9Uk5RiXwuvdbxqz3z_CrZm0_By72c6Vwusb-oAN0GywhY6m_rcZ4dNK3uPhJNzhWXz9I1YyP587pdIL6SaGGiJzJXvVxXEuiOCrnrmCd6unz-btsHvBg3OgUkzZHJ9JZd84oDxIGvdHzIrlK7M_aS6VXI",
+      "fonte": "Tributário.com",
+      "titulo": "A reforma tributária impõe novos controles operacionais e fiscais para empresas da Zona Franca de Manaus",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-8db5b38e",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gr/c/v2.k1.ezwb3MCLWs8kO0rmVtcybrFd7-JtCn9dv5jwcKy90ttuYUx_5jP512Ru27NcgF0S20DcQA5Gaqc3zRV5Fb1GZIdebUHA6JxaHF-AqOBPOkTIvTDq4C5-ECby4Wg52Kwh0vozAj2HABICfIR3gelTe02PfKm9lu6AtB1JiVUnvWrUiH8d2nAs78QP_gjuZh8trq9bHooVDjeGfembmdGkODR59606O_YPAqPlpqR5Fr9O5OAvNRgEu84NaC_9CWyxfEkotPOWDlZZ0XLsw87zqoK5vxtap3_yhx6Dctwc-SL3QA1fgsYnkzmbrztMim-lZ3cKWMueuVp80JSfmHpj_WGrrZuD9AEzWk7lp634mz3EjLplexgdhdfHsN11jV0nR7TC2eFhUtTm7poiTQe-b5AfEgrGJ4wP2gu5djqwQ1tqV8aXNT9nB0h4HtI8A3CHyRxVVk43TApBpotsw9gEQNW0l9sZDd9PLVovSETSCVBCh5vrwodmgOL6iCjMHEOs8d41PfgrVbNV3iFCuyJ3AORbJeAOp-LN6W9CVWTZ_j8F1g900tp2-fTcIBatm3-HGnEgJeP9Qi-XMVJBH6iqkc90BT_kF08j2TAiodKb_RDEKxgrPDOvImXgsRzvruKlFpM",
+      "fonte": "Tributário.com",
+      "titulo": "O Comitê Gestor do IBS consolida modelo de governança cooperativa e deliberação paritária entre os entes",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-953b0dca",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gp/cl/v2.k1.n2yb8RqB6nwdSGD251UJm3uIz1i7aVGkd47z7OHPlqKvBvJ3KKUrHdy83vd9cDQ9txbsczaYb7cxc0zlvPVaQnTNUtbaJYVtcBQL7Btm7sG5afEZ46jC8GlpK-132DJHFKf9NyAoZ-PpWjh91i0x78ihuaF1VnSgbQBdtf--BCaoTHc1iGcszXVuVYe7SvOx05pAlKUOERfkSN1iPLhGUFlqKODELDnaFGdo4Lizs73niy23ZkvhXL7WZeUtng4pKcjWS9tZdQ5MnB2rZRZqXtHQZUG9alTBctwuiEwd3qyl116s2Y3raAWBlT-1psYH0PPYHbav84z-S2jpBIUCrtJhvl20WmiyujYIBuEu9kqQDFokYjO_4sCKdnjKcuCOZE7dXYT-k2WZLLKYCEXXv6lbU8GKmAU27E3yTaP_h_FSivhlL7CWbHfoo9oCiMyv00Qt2jHMJXM2EqAojKB6VASkCHrPpJ84TUlSyKiVKgMLc8eVdpglKiUZgEb9mtVNGH8D3IECBCoSN6zzIe5TgB826CtsDogpK-vVb1hfq49rd1DUqXOYgGpbSDC7ESd9gEwlFwBff-T9NZp0Vc4",
+      "fonte": "Tributário.com",
+      "titulo": "A reforma tributária avança em 2027 com a cobrança da CBS, do IBS e do Imposto Seletivo",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-b964cc8c",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gp/c/v2.k1.svf4gq7Cs7N8ueVAE5jnWicRPaSv28Dnv9B8o89dAoMzwXl7UFih9w1MpsXy0ZmDz7OsDfHpaCvTYdOAPI7ivVF4skAcQ_W7rkL5Io8pXY8YgJLYxMhx7aLIi5d5p9wApuhrAkQuK-D7PnRMW_Eb8CYYRHUn2TBss2NWSljPFhtNs_xXuIbBNWGmEO_STyhCOcvudSjMI7mIV27O5ZEa9nB_2xuAS-Nt98A0RZInxXZaDWCCbBgpfH3JHGE2_I_O_VmbJe-v2vsLrYsKWFCwQPiQTuyDwEQ8yngXXU1S0z15cnmvRw3Xs2b8ZOcRNYh32W-Flm2JkOdfYXPmNVeYO1NQlXr76Q9wuw9ueboI8YL9VmjM1lZyVolbqsgCcY025EZdq1B7Pqxzii1PrFTMnpWEgttj-ENaXjVIQ33efQcKX3SRKjo2LrFn2KSfdYuWu4iwy0SoVgw8XQwV48mXIh4EUgMZZ9v-kR-YinOJDiD4xQVkNYyoCEAWNunxjV0Qw7tra5hjvJq7ii0GRiwfbOvBssYOrEQcvbHr7TZn-t1QzPCDW7VBFMYT9zOhQHU7NYck__zqBiPwtx8Qqj7_1ViJO80UCjI7AY49h6IXzDbxL0pBVI4trEQslpQlk5uL",
+      "fonte": "Tributário.com",
+      "titulo": "Inclusão da CBS na base do ICMS a partir de 2027 e o obstáculo do art. 166 do CTN para a conversão em caixa",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-c6eab8df",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gr/c/v2.k1.64E-1MxqDw9ifrjW9sCrfMofpAnjD2yEg9p1Un6_qCrYALdFzmsvsKV6SZSkE_tkGI6v9g9-FKEWQWUUPFQOX308FxXkAWUltALM9-kGIPLTrG6VrNurRqsJfpRYWtlOWB_dZeV1OECOlOVjthzqfJEyleSXHCkEG7GS3VKQcmHwn8wXPBPyofCOmS64u9TGUMqyfgrFUui7VhXnIlVEnevbklvuwWDFLBxrHPRQEPvjxxBIHOLmBYQmidDyACdLmQ7dzoAhVDK-7hr9TBoyGpfNe15cY-5Wg-_MLjeqgHsg3TuBwOFc4W0uHptPV6ErqjmbulGBjkMHDNeHJ8953KmEEglOZIz952hG3n5NjbBFfaiVZa8zJ_J23rVDlDnaFwa7E4OqNTJHUtKzTjiUjO6-r7mhMHgGp_WQHL4b8R154Nib1yxO9JoiuVFPqA-y5SoOUEGRED3BaX9qvb7WVSS4Twp8H-BmhzNgy208CbTVB_v2zPJdJMhNA2uSb8305-CkiXQfz24hT4ybIMDbC1GeJo9ucjVNrgnyx06kfTNQyM0RED06Fhg67ICWcRQc8sxM0vBm3o8AwkucF_o41nHRlzxJNd22Hcftn7fNvERjcnL-G4ue9QOq-HU",
+      "fonte": "Tributário.com",
+      "titulo": "TRF-3 veda aplicação da TLP no cálculo de juros sobre capital próprio para apuração do IRPJ e da CSLL",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-e1997453",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gm/cl/v2.k1.um0gTY06G6VZ40FRk5M4mdvrtMMcn4sdaYjeqswmWKkCfXNtvtJlvDw6YzDx1Pj1x9R8yH8s8a9ZeA9ScVZvxMxNVRuFvLSWFo4_tSrLGATMJsFZrbBDpYPJqAjg_RDt_HFLmYxXM1ORKrIr9eHB7J1S_x17oZFKXH7V9_mxHCLnL8soGlA9U8NnDfY2QSSt5b_U4wyx5n-FVnBCVHZMzWrEyywop-mOia6KiG1ryZgxgLYxpSqXvzSAgtQzAyeK8mVzOf7-u2dDPA5OwUVm7SnnORoGM3ht6lI8qc9Sh1WViMwrh-4PzlZgZf2_b-Eu6NRv9JQ4onn1uNmoLlPOVwNM66asIfEKjQBjlBgFGad-_dtHe1ZEeTM_UbJoyQBEVAKxAd1a7X3NydEsblI4Dm97myz_gGCTlsvf_t3ektLBnFAoMWFLshd1SeteufYbvxLLbs_VqaBZX61MmOSxSprXRX5GFyHO5FN8Wv3bMmpnpVlHcJsutu_5DbQZI6F5IS_gNvvTfRAIVoSPRf-wDI9p-G9zR-hcE_rLEbDck3h0Ee4ebaEqw3KHLsKhyfcqQrpZWVmr1Jzf5JPDNuk4TQ",
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal interrompe sistema do CNPJ para implantação de novos módulos cadastrais",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-9194a9be",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gh/cl/v2.k1.fuyN07bB5LhH3dCvd7wdvisyf1FV3m-RO-etBRAavn64rkfUgfpxG_PlFcAYa_mBxR0c-V_QNMLACRoD4S9zhveuhkgeQp4IHviRe_mRX3fBeu-5A5Ugbl4HbIAO2Ko2O_W7LMZHXVDyQ4wLiNuKVKwgZr8xk4_ubLyGOedO33pQxaFQRc0nZJ0XDPSo7fv0qwukOHHFbMIglt7iFxLQerIuYKdZ-2MkxdB4hqWmZQEigEdWthAiCc7TbpRytUrgcJaBvXHmIJIjC7l5Yhc3o50FwXxG2lHrtdQnTZX7xTW-5pZu_D01eLj4SAX_PTsLChi7nyVy4Svgg0hXteKVxI3MVKiScyLApVXKJqea7RQOd_7kilk9Jlx2J7GDbHT9nGKf0mtyCh6sTYtPqNbpFCpw0DxhGfSWrRwufe0IRz3SKnXuYahzToN_x_iZdzAaGPpbaZVu1NLz_cKwQa2SQXGQuIDgLYBNgMP-0BljEP6tBfFFU_8a9iqbDN-bazVXdMue2YcvICS5IeuBwajd4Lo-ImDwqfltZ_3AYfuEN9u7bjDRqXPfXP9KDY8fTxNRqi7sqtEkgUjieH06ekitT1Y2Wo2KGMVvKDWkwuiYLnJn9cuoba_N6CF5dFDI4218wW6MStoKxwfktfekRlYriwnsubQtV0SOxgITDbZoyuHrgeYZ",
+      "fonte": "Tributário.com",
+      "titulo": "Conselho de Recursos Fiscais do Amazonas completa 70 anos e avalia impactos da reforma tributária no contencioso estadual",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-afe7a058",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gh/c/v2.k1.4yYF5yb6-EMa2ZezbihZnbJIApN1Se_1kI4RyvRv01AfLzwnZAFDgLaP53sOuotMdr6Nxp12z7ieaTvYC1BJB3kCG_4m6-KsgNWmEzD9DNst1Xxfl00QukJPMd-QLopYCbVWta62pyS_g9Xsh0QBdl-ScqF9ZnkYJVMnpejgExJqBSfdwoM7r4xEdJZ_QvSf_6OTuZsDH7v7rzM37sXsx8abA12yE29uXHl9_X7krvsoLyjOWi61_hafcsqu9dgwgTGB1HVN3p-kADM-eMnCnlbt2onGkCcmLX6N7F__txhi3QZN5yj3laAWAz4nbRKJnlNN5VS2g9CPiodk1_0qSTUghagU9La10cJ6ZP85E7QvAROkKil667soS0xiWmcQHc1-nMJJh_UjBiG1iS-znedZYx0iwvaOZLVP6zC6i3ZHWNTMv_dHCjWyroUfe9Tzt8tGEAoaTARVh2qOwy8QjvYejhk4EMUyLBa5ox-2VmpIkehUB7liaInPAcTo1Svz_fKdGG-x8w3OFsiYTHO--6Tprqht65USt-WDEQeRvoSdKoROOQoC5IdepuHvPF746t2xxGG8o_dzkvG4Yv94nJk42Ag5szZUil4T_lru",
+      "fonte": "Tributário.com",
+      "titulo": "CARF admite dedução de PLR paga a diretores com vínculo empregatício na base do IRPJ e da CSLL",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-df212943",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gw/cl/v2.k1.ammzNGdDpiHSyFdSvBuLsy53BnW6Q7GclGXnrGeCDJ0uGDtvATaMmVFHgjZaED1U-ySgZ7E8dmI0tWU0TGi_ISh6eLysqs98QUZJM7BiYEM0gTpAp5hT0a6fW_WhxqbMtxYSrSPYHZCrXu955tTx2NusZaL6LzevLttTWCMXJG8c2QF5dbpusc-EDRGf-a7VmAwDve-B4-mRyZ6tu-qjcPys9_mMeaep_7onn-X2gShMyOgkEGGPIwi5pINJQOiQJCtaxp_gmgGVlZzKHR0-QTFh1iWEONrWJ_bjOvXjczA2FTLw-g4JWgnQ6L3JL3JvQkU59KNwuWRNL12dvB6x_sOxn3mi8grL5CHbP3teGlvQX6lGvePdHnqQG4u2U2wEboPFhPnke0KAPQkO37Qv9bAMA5WGPOoBx6nRHXO11OBsctpOjDp2YZXuT-qP09MhExtVhwyRgPKEMeUlx9zstswil52Qqls5gXqO2q2kwG-m5SvxnruYZ7q5k9ZJHE9o4ODrUO5YamZTLfPF3v3Ok5CLKTidXmDh8mucfWPBM9ZeLfo9wSOuxbq2P2cKfRPsetN2VG_C3NKHl1FPx1VxMTE4wo-g2qCgqd7jme6mSH8fhw",
+      "fonte": "Tributário.com",
+      "titulo": "SEFAZ-RJ define novas regras para o Registro 1400 da EFD-ICMS/IPI no cálculo do valor adicionado",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-de48c592",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gw/c/v2.k1.g_xxW9LQbsBr2Matczi3xPeVgvCz7VF2cNbXmU-l2Cixa4yxHtbuvjg__VQF6MiM7-d5Jwpn0VXroRblScCd2UcMU57M_UdWiq08e0GnV2OTcH7wN-8NP4LdIfBQ1iAu9M60watvQlYi8bFO3fsbBxnCLNPyuavcByv5sr-9tpHEjsCxiOxoHh1-WEnIQiJX41vIOzL9jgUCIK0sXq5-hWRMR7SLhhZ3d-nmsFvAno-goG9Gt231EO60BHjgFespIvVzNwxMsY3r7KrsoFhxD7Da7YpCUTUsGxXi_mtg_GZlTVSamIpX-s5oDNmFmX0Bg7enEiBh-36kFE1m5Lnm8_I6WX40-oPKag1sftkg1ZdGyCrifZElaMFMFdrsBhxj9z4abPaj1ByvDwnbGnQ0W9m2rZ1AIB56YAcoUzy19T8OoYo5nzmUsZ-LxpwP7DRb-HuUOIhxTnGhrFI4pv7iUCVZVl9nBWfz6xqY80HCZNwItUHqBNOniozHhc6jmjGOBPUa8Kk9wLdYHtHOGYKe79DvDI7P3Q-CMr_B_dH2gEaaxENxnMJYVt4550wNUVZ1vxy_8r8LMNdnCT15ZOsSiB-RGppIPwYvjSVIbknIjG9gegoS",
+      "fonte": "Tributário.com",
+      "titulo": "Governo de São Paulo retira 149 mercadorias do ICMS-ST e atinge redução de 92% dos itens do regime",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-27f7e41a",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gw/cl/v2.k1.MJ9qOGXLZhiceRNIGXmxbWLT85iPM_ht73pUxgQdXdiQGRF7RKQJ1WRAJHxB69aKyYC4DI_ookj2K8fS4pX4rdIn_t19QqnFr903rYKokVfc_WXh9gfGc-VO5BMEHJifU9av1Veoo21jTp2XlRA5gLmZ5tz3t__HYObaR9ebb3Zb5pzOjOWc6toQ92CUZgJl1rmzEkL4BKx7tCEQVfcGlYIC40qWVO2ZISjUqwQczQzlOpzc5nmNky36kpHJodMDBj-dRwKgtbis2MjWcCgIxu7G3IZm5gBvrFEZzuv4VZcEr3LanKqJ9SHaC8dhFffLz_-AiZnCD_nRYn_aRs-9D38yM9CNzd5Eyz7IXsLY5E4BY3SiB3oFFMKhlDVUh962rKZDwid4LAwOmPDmwDfvtYHmPykJHuYnZy5YHH9FnCxmYUoK-jT3CymvicGUFQJfL-dmSMIy5ytRud_gMls11kvBd0LRfUFCWtp1ZQs4dWKb45WrcMCPfLOHQ3k4jMrw06Hki6dh5ij3Dd1x7m7zuhBA_GNFCfZf6j_T_1bvHff1CW1xWYn8Wak3Nne06tiD1XtbTB5K5neM13se5pzUhsrAANsJ7nNGLGq0bxKOV8vylKh3o94Yp3HJTksEQYglBkHMb0MOOC7Cw8FLXrKsOwCiLXmClk_T",
+      "fonte": "Tributário.com",
+      "titulo": "A implementação da CBS a partir de 2027 exige reestruturação operacional and contratual de pequenas e médias empresas",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-fc35e556",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gp/cl/v2.k1.QjXij5zo4BNE3FIuITYRYW27shTnbRPq9yE3lGxmlY4lqWqYqRUe_IdJNqdhk8871_ay11fyZIZNyZYhqCPzpQamiQUYXjI5plfr2fpyEy707mpSWKARMMS9B0Y5fLGyr5nH8WeKyy84R2ukuSBmTS4LsMBxnRkpW3FMLgwczqAWJ0ytNdQpjKY8b4iLybdhOQ-xkimcF8wFmeQNBAfnVW2xTb8ZIdy3jDihVqWPm2HWyYkHLUhW4SS2eDnQOUVzoL2ZNWOcepmDuGNUqFgC_eIQ-0QyOIesGVwTWY7VqMsru-Zmwm1XJPSsLnvgSVnuIYCwSFc3yW1TBY_MwB592ejXuYO9z7QNXyW0z_nLOmzh5nJ3Qd-JtEb-qD0360KxvN6zN3HvyXMGemS8NvLvld-3Rf7estth_c02chTDDOpTt1Gwh4AJK7v5gfzKfOyGi0yGEnZhxHtmlVJFIsT1NNTTKFa2e0Ro1ndWi7e8iH92a_QrkD-iywjw08yrblTuo8DEMHRMhv8Vrf4PL044fmaX5zr9433jYrr_ZQV3qg2DHy9j3BjAl1Op_Caqkypwf9OnCmXmpQQMZQ",
+      "fonte": "Tributário.com",
+      "titulo": "CARF autoriza créditos de PIS e Cofins sobre IPTU e condomínio integrados a aluguéis",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-3e2d66db",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gp/c/v2.k1.tBoGBGlhYxgOI40DchcIi_uJf-1MRAIirHJqdK3ItvnJRnmjBrzZZ27DDLQ7aO1sviTALtEBGdzh5cNy7lq-qwsXzT_YfdHZcWEnTfSHkrFbGuhoBN1HCA8z9wBQKBsKqxh9Ysah_qA2MG8n7WbcN5G7uOmRZ_nQkhhiRFandMDdPu8xMOgXpJcroQbpRKAjIbLBTEoEyobDw12-SPcmMAE8F2f3Tfv-dvoaCAwKP0mfN6WzR_xxViS_a9KYCWlDBLb5iSi8U9NsrSISbWGpyMM4R4hWVuIc9XL10aLMz8Au7KVgnoTpgV_ojpe6O-1v3R2lp-YDy6WnTWqP0b_bFxRF6ENntyQj3JoVHEmaE54PeRUeEEItULzqVCvNwkVsnura9ZRdfC-Do9uRKnwvCOV-SmhMu-RKFAtwyR-Aer3vXc0eIL1K3BCNrbOUNKJlXDnnyfzb18Dp8tXKFTg1Ho9sk3lu0Jx_3VhW_U09h9HXBMy6D2Gy-XqtwDAlQSJkr9ce7RCcTSg9E4UQUBGPzO15BSMtIINB_QWNBy9T-u5uk20zb-pEdgH64eh7jBcRGOzFSPss8YMrcc6M33KJLxmn26O5GGinwVA1Acgg_1qoXHE0oyyUjp4B1DZ16v25sBiL6TXQ4AkZiw",
+      "fonte": "Tributário.com",
+      "titulo": "A Receita Federal e o Comitê Gestor do IBS delimitam a incidência de obrigações tributárias para condomínios",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-b6e9f87f",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gw/cl/v2.k1.AjYceGoYyHw8EhtKByOKs28KGzXfUh8FD_EJWNb6W2hFZvf9eHeHKa3Hst_iUrKpSVFa9GLvvRgkRVjA623WOcKE4w6PIixP6Fr2VAFjvgOkxGc5QfZc_9xe6G_u7jOQSWz9EqyDP0m6clCbkcNuaJgDwEQkCUk_oAu3ku7DobVSd5eZFH1r62NsR-mOhSRLDP9m2UXHFtrQzxeWvfEkkXFTE-QlrDg5TNEqkEbKiTT3sMHsw12w8W96YjwtzhkgW4SpHa4nkgChSJN82FTZvfORA-KS04-vx1Nu8NUF-0YrtujJzHKhG8EQB-f8cnjQRVUoVBScYJualV3zJqiVm_mDAsEyt6yBv9dYQcpzoPugGwNcYGnpOPcHEsVWhFiUlrzRGzYsbtgP9_7_z2vOeDX4l12tS-OgNwwwcooss-F3K6alHW2eb5zCYLCjmyEDA3C3TD6_YHerB6_i9DDyILhrbpTy-GQgo8S3DdvLBeKv6RDq2hJ-prJBWassffYiAT5GDAqfu9dO0meiNLeKwMMDyq0AsSJVsNKFCe1Nn0me2QWCSd_jqqQQZ457SWgoK31-N1AOQQAyW-dzXUBmOO7BL7ggQNwPbKC74OnWM09ziRdzcmh_smUVQA_VyM9T",
+      "fonte": "Tributário.com",
+      "titulo": "O CARF decide que bonificações monetárias por performance integram a base de cálculo do PIS e da Cofins",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-06c3b45c",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gp/c/v2.k1.yKHsVFjfS2Jyjom4ahh8zNZhX-23bKlfEkBqckYucaXphOsCTRTQbrCmWP3Lr7dU6mx9QNMyVWUuILTCbj-5Pir2CPVKyubhmBIBmkDz7gZxkD0zBvpfY0XDhhLmMYwHYmeH_hYID89FXMv9UekojJMtEwfW0fKMXOdoZyNOFARvsDKbRUr3LpLnKDDeqYKpyUkGNWd-27_meECI0X-2t7TXr1AXLaT67o2zv_C7Bk-lFSBGDRIgPUYRR7F_Aigwf_D9LdoCAXakqqpnqVTOvjvEA8IDNh-JJdw2JO_K0_UvoFgG0ONP_EhNJhxgY_ACbscZTJJhWab1wNaz5xDrO-OTIVypd6IbIYmiWjOcslAzhNgjSrQIVboapi1VZm5KXWYOFZWF7jxSRQIU5ZCs6MgOViXAaFgvI_e59l9NIeh8u2ygbnDyMNtFJGRfdU9m-ceJ0BKA6HzdtqR-bpCRciXWzynFcWnQ3u9uWHCNxRz5fBo9nHQ62Jpg4hJZgKED1SadZ5FzJySWmraFxL417c6WnwVinhDpHAUp8Psid1ZSQAvKjLO65RYy5TcrD54dkw41qV0ZLeu_Mg",
+      "fonte": "Tributário.com",
+      "titulo": "CARF mantém incidência de PIS e Cofins sobre ingressos do exterior no setor offshore",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-e8624c9f",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gm/c/v2.k1.qfAXvNbBI13Nu5xgnPffCqvnM_Hqjy8K75KcDL3a5x-mXsqO1RXOdNL-dtOVsG5lRvKPTn-Xc9sG4yl20-owjt5nZstO9PYAJ3ksRHhR5gVtNGrWU82yrNrtx3HEceA-6IFtCbY8xI_IrQPVrwZUlp3iiwX8I9PK3Z7jPQZdRlGN3NjDR1OrsCwctVipTo09RoXvILk3Lnn3WQ1eiL4iDx0qCd0f8ublfSBLC7CaaN9HtehuV5F1rhDXBfZmG6BUH4P0kySAGjen-VKINyOEBe705iVXAfxKCRhXja24pZNci4vmiwh0wm4K57eeUttMOAJG_aJg163q8UJQzAuZFLxfaVOz774l7hxJ5Rjo5ilMzc6Yr5BOUHLJDpjT7v4oBW-VfemyDeaOkgOzu7xxvfjgSbbw2tXrXhxedcHJXsOuPCS7CEdplN9YnPQf5NkkCO-It1Jv7wkVyYpUZmBlnCP1gqi4BZFAQn7lxbdRHAaBzYKYJzoIgjuHE1Gv8m5jO6cuVhLGfkLRtmeFLkErS5RlEKvcPZD_H_pazFDSD3sYOODNXCWrUEqGRXwJuThgsXgZOAfVAVeGJVmz_kw",
+      "fonte": "Tributário.com",
+      "titulo": "O CARF decide que descontos comerciais condicionados compõem a base do PIS e da Cofins",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-7a5a77a2",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gp/c/v2.k1.Q9uoqIrDcVgEX-qXCdoPdBZCOqyI-2FZt4hCXMx6_bAZmBKBd9tG_aVNZtQuH6jscnifDILhjpvZNVGlFIh00rULZ5gVnSUJro5Ry-POcgyFgwUGHUntyT5vCP5w67-EUScP0USAKhkEXJkT_6qF76srDBka7OZpUwE3SZK0STzpQMeHIcp4sltjX76vPexj4AGRW3f-AqHULT-6fHGu9BLxE_24MyeIF0JbYSoJV-9x3DeFkHSIxR_eX1v825h8obewsP6UuPQd-bdsmLTCRRTorKVqRy1GZKUlCyPFOhP6A1Rtav2mLUj3LigkrYcAQcQC-vLCKX9wjAu3XzNe5sUtBv3bGw1zU9sIOl6MmEqxSgmF7OrET44gTokkI3emfn_ftm0Mjrd0kCLWzjTaKtssyjofvnECW4I89Q15Du_oJq5ctBzXe5-qeR_x6-tUEoBX0JSGQY4sD4a3b8DzzAVe6cQXh6wBZVtnaIaUJ8br0xL3W9Vuhz2FXkAbTNPMAiBFQ4FsCdH2dyAyXTwVJgheuBUZFMYfIl7JMgmHxUnwdLbOLgPhTnwcRRWxQ221LaOrYwmEGEWI8E44yQtAfzEoeyZxxlaKvaSP6Tvd_cRvHS5kaNzEllUPeNfc9Dnn7nPpnmKxbWRrdxRNidWO6xiA9q1_RQ8P07z0OwnQbMIHAZunzWo",
+      "fonte": "Tributário.com",
+      "titulo": "O Tribunal de Justiça de São Paulo afasta ICMS sobre bonificações incondicionais e dispensa exigência do artigo 166 do CTN",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-1d9e10fb",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gw/cl/v2.k1.j-dKoBXLIowF4WhqauGnCajF25HcsDXJ4_xrQ084KrwaNdysslgOW2-OgBGELBaS0S7nOfv4aUspW43UoVQty-PAMYf7eJ4ztY2I4jB9NOCX793Km3wbNaUchZdfMrFBqEPBB8VYjTUHRCXAaqmvbr2AvoKNArU8-srcr2NOId5pGn_Trqh8fawgiWH_I8BF5Th9pEr_Dk_dlFSSHp3gVmLhh-y8AWZ7riVHxdaXqrepfzoR0dKjO31gMA5VEaRgbDL5yIiDdv7WvahpGvFXTdawkpF8SMcJDEBrVlvlS3fZl5TYjSP_LcliUDGpOaFta0C9NTCSbNGlzYcgFRGH02glzs1r0PBCp5UL5AxQBLrvkm2X1SxQo7omRm8SrwtcOXBDuUKqImYG3WdevH3XfodKFSxxdVdIvuUYmrOPAvD7ONCrnmzHKKpqkSjGHSRvCqacuvFX6YPe2R7i_z54Odl7V8A3zzrqXA5C8BSiUeg87Jdy92ANY0lmvpW8tIzoMG_SxrnirJU1NFmppE5ikiqH8hvzJRbNBPBEE6O0jLAOESpTdK_v6Qd5xIJ4dn48Qo_v99C_ToZvc4RcvV4I2x-nFZdhKyFBJGmfmw",
+      "fonte": "Tributário.com",
+      "titulo": "Sefaz-SP veda reversão de estorno de ICMS na reintegração de peças de bens locados ao estoque",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-7a15f1d9",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gk/c/v2.k1.GjZ-GeIR-Tnw-7SnR9A-E4cNvDgivVor1h7BXZPdL51lDjDfknMTTh2ziwrYG8hRIaAmppKj3fd_pL6n50JTrMUBcmjbuskOT6qY_cr3acoxOnol03ZvT2IdLUAkJUG3PEtIluvDeYAq4zMly7IfmZ7s17ZJc-171SecYOUNiSrR0IkNGY5UgQw0VO50GBZ0ADth-yJWah2gaUslrP8OJKskg8NSKXWCH01gIiwcWJEfzN7MTp7PRNrLxLRqR-ix38X_zda7sHkjEaS3f8UZsp785GadNkCrwm9dzLfzOaBC1JgqqhNid8o1NTXbmT2kaZ6mwCNRwt7teQRiiI29wlqxtjeid0lNGCMrMFxHOLC_X7gUFwFfNEFmyCV7r4SqW2vNm5dK_cO9DbGSSG8r_b-4yy8QZOJi9zx4U3W244cASPjWgyuyoZKEmwLA-rWXUh-0naoniHdf",
+      "fonte": "Tributário.com",
+      "titulo": "Comentários à LC nº 236/2026 - Parte I",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-376ae21a",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gm/cl/v2.k1.2co6DGLWXlhSjt6x4dsd0wC3lNyywhC9dUsL8U_KzZuSYirJXuEcOa5vWTpgF1QQ2qsnOvY5sPMjehSvUcOCrWfG6gLZWeVueDqwigQvfazXHv_FaIZGuytR0XFP0YKxuY37piJPi1vmSKO_DKnQDsluuHCpn3nEDFd_AqSp53_DC3O4KeZUs3BM5qDg-n_jo8KZAUyvuojN_9n3ytaxMrYDY86c-ieREwD5rzwAJ8MDhzOXpSbEsqLRdHo-SGceh_g8_C0VmMNgfHurzgxwKvA83XH0ordzRn5Aby1iePvsaDWYBf8FY84CvWFwaJ3sd1pLBCOmJrCI9NyrC8ozc8km1UKZW0-b8dOyv6s5ItVdN-7v1rpXTGvZOsXv4U7TvbPGVpGfbbxvV5T_dLjq57qhnDSlbrZekeptg65QB6we4RO-pAHYT3RxruUPbobkz-iUtqDy0YZ6fVWrikdqJbOQrmHz6Cen1hnV_TSq9moUolBXySvZ5nhezGX1sml2x0BflNL1gbHuvafHP_ckdclLq8iWuZD41gwNiF9R9hiJF_-e-QPdKaTJ",
+      "fonte": "Tributário.com",
+      "titulo": "Sefaz-SP estabelece calendário de recolhimento do ICMS para dezembro de 2026",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-ffeebea5",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gr/cl/v2.k1.vyfNCuOnUAtYKVErO3_20WcfOLNdUKdzKliYyoFrNDo-HYZDgCVZsGH0jHcgxoVEfYkycM6bMIErraXlO9qr84GP7umLy5jztzN6VvTHX7tiyshU0mHvwd-swsf-_lLq7ZLLM0XDeZaKRWlPqFO4OnyjBZzYFzU94G2_O9Zylr_LpXX0usEQLkK-2kG7IP7-yWd7ox2p--fPnWGxCnhg29rT6amw5ow7EdE5TJR1pPwzfaClIswRM_IN1VlkPc9n8vWCvMfVM1fZNtHogo-2HDhZP6FijeNAJT4EI-W2rnZ1IpX8IfEtWKRFqN3FWQxpGR2IlY4UohDR7-p3YB_4x6XWeCvdf2wktVDbUoAd4_h54RvzXk_mbKsQ25XZWFve3eZVC_r4Mg0IsT7pbLoIY3ZNR3VbTWhuidVugzEtf5OEB2w3EZewOcgb7vu1N2PJkKMBDVh1MlOIxncj4sNaNLyN8nOXPhmOw1KugdmJIIsyxfkLmOCdm7uEh5JcfMDkhL7_efrstWTeA2mMFzy0Yb2q0xd9J2TdoNS1eJP9k8-99KWyF73ROOGrWWpF6wRT_MGirVy70lM",
+      "fonte": "Tributário.com",
+      "titulo": "A Receita Federal apresenta modelos de educação e cidadania fiscal em fórum do CIAT",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-2311acfd",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gk/c/v2.k1.WAwdOp5Obbmlq719NghDKRJWRIgqemUrGpCR1hzUK-_-qxtBixx61wrwiHTq35n4Fb5AkbRYDqQI_AdtNqH3L28leS4UB437d-Upn8WpS5X5Ad7kPJQptDGv9BuV0oMntk23Vnsf0iVaTsG7RhhjhZRcnyg_6gVoD5QmdEvTb0659sXz6NASx4NUWLrlpreuV9Lh67glQuJxj2tS9T4fGuBbyuYwDmzkWm4PH-jlQlF1hcdO_LY_GtNw0dMs6pTKxwq2581II-66CsHimRtxr_I3TDO10AOQTayluWxqFPu__IeMcRBPQBGv57NhvRebY__TIKSkDODmHwT-EOkwjKjoaVT0gLDfW1adc0Z4z7dSMM5oQ999HD4DY9dlM6t214HsiJ6qI7Ym6QaX6ZxCu2uz5IcG_9zdu5rUowThjCvLXGoRSe1xrKQPn9-82id1CS5zXCpD0iOLsdQ4qbPLufYdGECd4SDrKCmPqIXTBV-EvQgyVSObPQdkOuK4HDT3a_3qjK5ho6SatsxZCA7NUu4iii6kzmJPnnhU3JxYTNC-ETKmST9z083Eg7wBojBdztHmU8K9Nh4i8-d9FImtM5RjJrog4avIpQWn93AeNxJtLGCdAf-HE9HCS4NXFov7TqEMKQ",
+      "fonte": "Tributário.com",
+      "titulo": "Prefeitura de Belo Horizonte passa a exigir CNPJ de profissionais autônomos para emissão de notas fiscais",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-0c933385",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gw/c/v2.k1.4dUepCp5PBltN1Mr_HPIPcj-4RUxzDwoaynEvRyZc4_TWRzr8uL-uoA2bs8P-2O73AX4MIwYTz0CeDfKkt7lzG6OdZaGP5D99XYTz2VYHavPzFVJjlj7-POxgJPErf19l_pi6n_LSBC0XBrwpMsFtfCC1_ZzY4W2ta_ZKLJsNaSSEhkWXiBHUXJwMQkfxuJmSe0LqPSjQw76X73Xt2rm5eN0CBBkEGeLrdoWwl8zfaM818NtKqRV2gCiDIKtVMsbVf02xoxBkeQH47P4sWBFJY97jmDnSG04-HMmlITu61N_PgOF9Tf92iOqTS81nM3u-GzC9i8usPsBrrBZxbcuSi93VCGRVb33c6b2jz0_ih6fSYHMnTYAb8ulTHIYnv-dgNBQkEmbhf2sFVaMmODee1ezgHb8-h7AtaFewRV9WZgGmwBp9rEk1-SpZJQqMozaTZzcqo0hfcKMfAdswM0_S8yiYe-HbBHeJy7wH82i_POTKFDlpoGi9pQZsPKSTdgi0R78dUTDFFnN3mnc--KRUX-Cb_V1ZDXIk6T8rwFFbvJ1K1ytUCmhPG7xoG1dyCZBZsGiXU-sm4CMNCPlFgvnh_nDEF9g52OgiJWTpOx-ac_Sja3B3IXQSUqDWZV77VYM2Zm8ag",
+      "fonte": "Tributário.com",
+      "titulo": "Projeto Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-7752034f",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gh/cl/v2.k1.QCBU5vhHCIyifAetkywmnzWSXnnMQRR0Cspra5F-aHJsA4LPEkY3qtZIGADFeG9BBT_aJNMtfEPA7fNqsHzDd0ij4QCmSWnYpRadr6zx3e8BFxN6Btfv9LimHaO168p3OtJOpC-o-FKIuuXhQRNjYLVHo5rad8jVrOF7YwpP7x0bo8-FqRl8Uy2By00efIdAWGGb_brkjSeIRk00ueESnSU4XGltVVj5uwpmTY_mek8W9IDl7fANwQQgpeyyL43T_X3R0ef_0uqhEXauXlUA_oSk-vujs0weubmxfh2PDZIW2YoliVtTRB8R2vQS3Z_KTqLul-XcrF9VFw8y6huZ_UznN6Q3p9DwVCjhWJxta7iG844DDpvh0-er1uJGOpbdpOhSNg7wzvgdGtAkBiwolRbugDI-LXCOKYPTEJwJx0QS_yWyZ89xhaZKYAGYeUSHLLj6o2bKrDGkQ9Ohy8E7-l4lpRkg-x3iIQlr5Ewx7Kby9HCN2Gjk6FlL4goBPcg0D29aLoNM28YHU0-gNe6nTVQbTy5I62WJDJmlaKcIVjv7Yzana3AimGC_imLbyLbW9hJRLsyqNfcYsk5Q9Ynm5WSNw3YOtMYDplhx3jLAIaTAmQphM34vLVm7_NNzHNIFbDKQ_J9jKR_T2Ks2tu0",
+      "fonte": "Tributário.com",
+      "titulo": "A reforma tributária impulsiona escritórios e departamentos fiscais a padronizar orientações aos contribuintes",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-6b39f979",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gh/c/v2.k1.TLH7DDd5VhhAlWH_Xv68DOVoPjKsDmTdjWMxrB69pP1pKeuc2Gd8DAw8Mq-1RT8DeqsxzDYHdDFWFOx_YKNFIll_qp0q6nHukLuxxIgkyvlxDstfLrfV5fCTMhw-OGT2jn9-k2Ay6_ABd82vfjcFosUoQuiHG1pbYB7HoKU5OLrIbr-ti_38ohqphtC_i8TjH3eVhqXeU_AXFnZCGWWYcnRki8RNdE2-aoKMNdQ84arArAricpO75gpTJIPBxst7evyMG5IXEVgGJhXk_dlczOuhuYh16U0TEq6H0FRsOtBMmujvzb7DMXu-RoffX6b8hDAEptnWKoDbFJQyks7F3X6aFU1ysy3hllvLFRC3DrCRP1siEAf3UIuo2pgGxGPM8rjGAGgeh3lpBVa3LQL3Mm-A3S1Hg8Sixmg-KrenuOEyzeB1M1K0wFQfeA-fNd48-CkmNYWX-LIlG01FOkv_H23VSOm-RVGM3OhrfCx19yHv3MkF_iEWl-ATDXbAgqq0MmTS3bQZvtJHcSSIYo7S-54ykxdr50ZbfV06osWTQbZ3V1ftxTSSO0doj7FFNWxRzcJpI_N3nPsNwpNL0Fe0osqlWGoUcCZcOcgYV_5ChcPaxG89HqsjKHXbF5EN9w",
+      "fonte": "Tributário.com",
+      "titulo": "O impacto da reforma tributária sobre o planejamento empresarial mobiliza entidades do setor produtivo",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-7752034f-2",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gh/cl/v2.k1.QCBU5vhHCIyifAetkywmnzWSXnnMQRR0Cspra5F-aHJsA4LPEkY3qtZIGADFeG9BBT_aJNMtfEPA7fNqsHzDd0ij4QCmSWnYpRadr6zx3e8BFxN6Btfv9LimHaO168p3OtJOpC-o-FKIuuXhQRNjYLVHo5rad8jVrOF7YwpP7x0bo8-FqRl8Uy2By00efIdAWGGb_brkjSeIRk00ueESnSU4XGltVVj5uwpmTY_mek8W9IDl7fANwQQgpeyyL43T_X3R0ef_0uqhEXauXlUA_oSk-vujs0weubmxfh2PDZIW2YoliVtTRB8R2vQS3Z_KTqLul-XcrF9VFw8y6huZ_UznN6Q3p9DwVCjhWJxta7iG844DDpvh0-er1uJGOpbdpOhSNg7wzvgdGtAkBiwolRbugDI-LXCOKYPTEJwJx0QS_yWyZ89xhaZKYAGYeUSHLLj6o2bKrDGkQ9Ohy8E7-l4lpRkg-x3iIQlr5Ewx7Kby9HCN2Gjk6FlL4goBPcg0D29aLoNM28YHU0-gNe6nTVQbTy5I62WJDJmlaKcIVjv7Yzana3AimGC_imLbyLbW9hJRLsyqNfcYsk5Q9Ynm5WSNw3YOtMYDplhx3jLAIaTAmQphM34vLVm7_NNzHNIFbDKQ_J9jKR_T2Ks2tu0",
+      "fonte": "Tributário.com",
+      "titulo": "A classificação fiscal de mercadorias ganha relevância estratégica com a transição para a CBS e o I",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-d0d43d94",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.ccee.org.br/-/ccee-e-itaipu-avancam-em-parceria-pioneira-para-ampliar-o-mercado-brasileiro-de-certificados-de-energia-renovavel",
+      "fonte": "CCEE | Noticias",
+      "titulo": "CCEE e Itaipu avançam em parceria pioneira para ampliar o mercado brasileiro de certificados de energia renovável",
       "radares_originais": [
         "imobiliario-infraestrutura",
         "ambiental-esg"
@@ -713,89 +1271,14 @@
       ]
     },
     {
-      "id": "it-a3dd006a",
-      "status": "rejeitado",
-      "status_portal": "sem_radar",
-      "acao_revisao": "sem_radar",
-      "origem": "scraper",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/consultoria-juridica-do-mapa-conquista-selo-consultivo-diamante-da-agu",
-      "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Consultoria Jurídica do Mapa conquista Selo Consultivo Diamante da AGU",
-      "radares_originais": [],
-      "radares_finais": [],
-      "boletins": [],
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
-    },
-    {
-      "id": "it-c6491c2c",
-      "status": "rejeitado",
-      "status_portal": "sem_radar",
-      "acao_revisao": "sem_radar",
-      "origem": "scraper",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-e-homenageado-na-3a-edicao-do-premio-canasplan-na-paraiba",
-      "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Ministro André de Paula é homenageado na 3ª edição do Prêmio Canasplan, na Paraíba",
-      "radares_originais": [],
-      "radares_finais": [],
-      "boletins": [],
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
-    },
-    {
-      "id": "it-0084b051",
+      "id": "it-ebf69a2a",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-indea-fiscalizam-aviacao-agricola-e-uso-de-agrotoxicos-em-seis-municipios-de-mato-grosso",
-      "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Mapa e Indea fiscalizam aviação agrícola e uso de agrotóxicos em seis municípios de Mato Grosso",
-      "radares_originais": [
-        "ambiental-esg"
-      ],
-      "radares_finais": [
-        "ambiental-esg"
-      ],
-      "boletins": [
-        "ambiental-esg"
-      ]
-    },
-    {
-      "id": "it-33a0714b",
-      "status": "rejeitado",
-      "status_portal": "sem_radar",
-      "acao_revisao": "sem_radar",
-      "origem": "scraper",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-participa-da-regulamentacao-do-programa-nacional-de-pesquisa-e-inovacao-para-a-agricultura-familiar-e-a-agroecologia",
-      "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Mapa participa da regulamentação do Programa Nacional de Pesquisa e Inovação para a Agricultura Familiar e a Agroecologia",
-      "radares_originais": [],
-      "radares_finais": [],
-      "boletins": [],
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
-    },
-    {
-      "id": "it-14a0229c",
-      "status": "rejeitado",
-      "status_portal": "sem_radar",
-      "acao_revisao": "sem_radar",
-      "origem": "scraper",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-apexbrasil-promovem-encontro-nacional-do-agro-e-dos-adidos-agricolas-2026-em-brasilia",
-      "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Mapa e ApexBrasil promovem Encontro Nacional do Agro e dos Adidos Agrícolas 2026 em Brasília",
-      "radares_originais": [],
-      "radares_finais": [],
-      "boletins": [],
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
-    },
-    {
-      "id": "it-17430f15",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-publica-atualizacoes-nos-manuais-de-desenhos-industriais-e-indicacoes-geograficas",
-      "fonte": "INPI | Notícias",
-      "titulo": "INPI publica novas versões dos Manuais de Desenhos Industriais e de Indicações Geográficas",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-assina-contrato-com-cebraspe-primeiro-concurso",
+      "fonte": "ANPD | Notícias",
+      "titulo": "ANPD assina contrato com Cebraspe e confirma banca como organizadora do 1º concurso da Agência",
       "radares_originais": [
         "propriedade-intelectual"
       ],
@@ -807,47 +1290,14 @@
       ]
     },
     {
-      "id": "it-c42d77e3",
-      "status": "rejeitado",
-      "status_portal": "sem_radar",
-      "acao_revisao": "sem_radar",
-      "origem": "scraper",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-prorroga-projeto-de-gestao-de-pessoas-por-12-meses",
-      "fonte": "INPI | Notícias",
-      "titulo": "INPI prorroga projeto de gestão de pessoas por 12 meses",
-      "radares_originais": [],
-      "radares_finais": [],
-      "boletins": [],
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
-    },
-    {
-      "id": "it-a9a70cc5",
+      "id": "it-f6751781",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-reorganiza-diretoria-de-patentes-e-amplia-o-numero-de-divisoes-de-exame-tecnico",
-      "fonte": "INPI | Notícias",
-      "titulo": "INPI reorganiza Diretoria de Patentes e amplia o número de divisões de exame técnico",
-      "radares_originais": [
-        "propriedade-intelectual"
-      ],
-      "radares_finais": [
-        "propriedade-intelectual"
-      ],
-      "boletins": [
-        "propriedade-intelectual"
-      ]
-    },
-    {
-      "id": "it-c53d4008",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-aplica-multa-de-r-14-6-milhoes-ao-brb-por-infracoes-ao-codigo-de-defesa-do-consumidor",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-participa-de-encontro-sobre-integracao-entre-orgaos-de-defesa-do-consumidor-no-espirito-santo-1",
       "fonte": "SENACON | Notícias",
-      "titulo": "Senacon aplica multa de R$ 14,6 milhões ao BRB por infrações ao Código de Defesa do Consumidor",
+      "titulo": "Senacon participa de encontro sobre integração entre órgãos de defesa do consumidor no Espírito Santo",
       "radares_originais": [
         "contencioso-civel"
       ],
@@ -859,71 +1309,91 @@
       ]
     },
     {
-      "id": "it-176d8cde",
+      "id": "it-a43d1ecb",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-amplia-dialogo-com-orgaos-de-defesa-do-consumidor-em-mato-grosso-do-sul",
-      "fonte": "SENACON | Notícias",
-      "titulo": "Senacon amplia diálogo com órgãos de defesa do consumidor em Mato Grosso do Sul",
-      "radares_originais": [
-        "contencioso-civel"
-      ],
-      "radares_finais": [
-        "contencioso-civel"
-      ],
-      "boletins": [
-        "contencioso-civel"
-      ]
-    },
-    {
-      "id": "it-c480b98d",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-participa-do-19o-encontro-estadual-de-procons-em-mato-grosso",
-      "fonte": "SENACON | Notícias",
-      "titulo": "Senacon participa do 19º Encontro Estadual de Procons em Mato Grosso",
-      "radares_originais": [
-        "contencioso-civel"
-      ],
-      "radares_finais": [
-        "contencioso-civel"
-      ],
-      "boletins": [
-        "contencioso-civel"
-      ]
-    },
-    {
-      "id": "it-3c2cb830",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/saiba-quais-empresas-foram-multadas-pelo-coaf-por-descumprimento-de-regras-de-prevencao-a-lavagem-de-dinheiro",
-      "fonte": "COAF | Notícias",
-      "titulo": "Saiba quais empresas foram multadas pelo Coaf no último julgamento",
-      "radares_originais": [
-        "mercado-capitais-fundos"
-      ],
-      "radares_finais": [
-        "mercado-capitais-fundos"
-      ],
-      "boletins": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "id": "it-0a82e007",
-      "status": "aprovado",
-      "status_portal": "aprovado",
-      "acao_revisao": "mantida",
-      "origem": "scraper",
-      "url": "https://www.epe.gov.br/pt/imprensa/noticias/o-futuro-do-hidrogenio-pode-passar-pelos-gasodutos-de-hoje-",
+      "url": "https://www.epe.gov.br/pt/imprensa/noticias/pobreza-energetica-e-tema-de-encontro-promovido-pela-epe-mme-e-cepal",
       "fonte": "EPE | Notícias",
-      "titulo": "O futuro do hidrogênio pode passar pelos gasodutos de hoje?",
+      "titulo": "Pobreza Energética é tema de encontro promovido pela EPE, MME e Cepal",
+      "radares_originais": [
+        "imobiliario-infraestrutura",
+        "ambiental-esg"
+      ],
+      "radares_finais": [
+        "imobiliario-infraestrutura",
+        "ambiental-esg"
+      ],
+      "boletins": [
+        "imobiliario-infraestrutura",
+        "ambiental-esg"
+      ]
+    },
+    {
+      "id": "it-de560188",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://spgo.latinlawyer.com/f/a/q7KskFkwk4X-6f_KbcUi7w~~/AABA9hA~/kONnmj3gKRGHi1S4UuHHCcrvP85_Jhrp0fNjACspZI58e0M-BhGqLJs6J-PF6Pu1enf1P9orJbsmleIKFX87aIt-zef0U8UXnLsoTs2dkODnKamJgHxXBxk67lZUDHnSkf7xTkMkTCh_bdBsyu6tJQ~~",
+      "fonte": "Latin Lawyer",
+      "titulo": "Winston Taylor boosts LatAm practice with King & Spalding Miami trio",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-29829f9c",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-abre-consulta-publica-sobre-produtos-da-zona-franca-e-aliquotas-do-ipi-a-partir-de-2027",
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "Receita abre consulta pública sobre produtos da Zona Franca e alíquotas do IPI a partir de 2027",
+      "radares_originais": [
+        "direito-tributario",
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "direito-tributario",
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "direito-tributario",
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-bf152e5d",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "Receita Federal disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-28bedb48",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mercado-regulado-de-carbono-do-brasil-ganha-projecao-na-cop31",
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "Mercado regulado de carbono do Brasil ganha projeção na COP31",
       "radares_originais": [
         "regulatorio-oleo-gas",
         "ambiental-esg"
@@ -938,14 +1408,202 @@
       ]
     },
     {
-      "id": "it-63d734c3",
+      "id": "it-dc60b774",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.epe.gov.br/pt/imprensa/noticias/pde-2036-preve-r-127-bilhoes-em-investimentos-na-transmissao-de-energia-e-ampliacao-da-rede-eletrica-ate-2036",
-      "fonte": "EPE | Notícias",
-      "titulo": "PDE 2036 prevê R$ 127 bilhões em investimentos na transmissão de energia e ampliação da rede elétrica até 2036",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-apresenta-em-seminario-iniciativas-para-promover-equidade-de-genero-e-raca",
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "PGFN apresenta em seminário iniciativas para promover equidade de gênero e raça",
+      "radares_originais": [
+        "trabalhista-empresarial",
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "trabalhista-empresarial",
+        "direito-tributario"
+      ],
+      "boletins": [
+        "trabalhista-empresarial",
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-cd5d80fd",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/professora-da-universidade-de-stanford-eua-faz-palestra-na-conferencia-de-aniversario-da-cvm",
+      "fonte": "CVM | Notícias",
+      "titulo": "Professora da Universidade de Stanford, EUA, faz palestra na Conferência de aniversário da CVM",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-4b53daab",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/dia2-representantes-de-orgaos-internacionais-tokenizacao-e-mercado-de-carbono-sao-destaques-do-2o-dia-da-conferencia-cvm-50-anos",
+      "fonte": "CVM | Notícias",
+      "titulo": "#Dia2: representantes de órgãos internacionais, tokenização e mercado de carbono são destaques do 2º dia da Conferência dos 50 anos da CVM",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-506c2d76",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/palestra-internacional-e-debate-sobre-mercado-de-carbono-encerram-segundo-dia-da-conferencia-de-anos-da-cvm",
+      "fonte": "CVM | Notícias",
+      "titulo": "Palestra internacional e debate sobre mercado de carbono encerram segundo dia da Conferência de 50 anos da CVM",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-4f80a153",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/algoritmos-e-ativos-tokenizados-pautam-debate-sobre-supervisao-de-mercado-na-conferencia-cvm-50-anos",
+      "fonte": "CVM | Notícias",
+      "titulo": "Algoritmos e ativos tokenizados pautam debate sobre supervisão de mercado na Conferência CVM 50 anos",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-68924fbf",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/secretario-geral-da-iosco-participa-do-segundo-dia-da-conferencia-em-celebracao-aos-50-anos-da-cvm",
+      "fonte": "CVM | Notícias",
+      "titulo": "Secretário-Geral da IOSCO participa do segundo dia da Conferência em celebração aos 50 anos da CVM",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-aa7e2a50",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/paineis-da-conferencia-em-celebracao-aos-50-anos-da-cvm-debatem-infraestrutura-do-mercado-de-capitais-e-tokenizacao-de-ativos",
+      "fonte": "CVM | Notícias",
+      "titulo": "Painéis da Conferência em celebração aos 50 anos da CVM debatem infraestrutura do mercado de capitais e tokenização de ativos",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-c4076f52",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/segundo-dia-da-conferencia-dos-50-anos-da-cvm-abre-com-palestra-do-presidente-da-cnvda-argentina",
+      "fonte": "CVM | Notícias",
+      "titulo": "Segundo dia da Conferência dos 50 anos da CVM abre com palestra do presidente da CNV da Argentina",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-4cb52d6a",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-edita-regra-com-ajustes-pontuais-a-resolucao-cvm-160",
+      "fonte": "CVM | Notícias",
+      "titulo": "CVM edita regra com ajustes pontuais à Resolução 160",
+      "radares_originais": [
+        "mercado-capitais-fundos"
+      ],
+      "radares_finais": [
+        "mercado-capitais-fundos"
+      ],
+      "boletins": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "id": "it-b296a7d1",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-abertura-do-encontro-nacional-do-agro-e-dos-adidos-agricolas-2026",
+      "fonte": "Ministério da Agricultura | Notícias",
+      "titulo": "Ministro André de Paula participa da abertura do Encontro Nacional do Agro e dos Adidos Agrícolas 2026",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-09578d6f",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/k6bv8CAresz?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Diretoria da ANM - Portaria 682/2026",
       "radares_originais": [
         "regulatorio-oleo-gas",
         "imobiliario-infraestrutura"
@@ -960,14 +1618,234 @@
       ]
     },
     {
-      "id": "it-4253be7a",
+      "id": "it-9c1fb4f8",
       "status": "aprovado",
       "status_portal": "aprovado",
       "acao_revisao": "mantida",
       "origem": "scraper",
-      "url": "https://www.epe.gov.br/pt/imprensa/noticias/um-quarto-do-seculo-xxi-epe-publica-versao-comemorativa-do-balanco-energetico-nacional",
-      "fonte": "EPE | Notícias",
-      "titulo": "Um Quarto do Século XXI: EPE publica versão comemorativa do Balanço Energético Nacional",
+      "url": "https://us.list-manage.com/I_hI99wpoaH?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "ANM como ICT - Resolução ANM 257/2026",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-0ac4a13c",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/DQT5FR69xj1?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Angra e Proinfa - Portaria 7.205/2026",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-73adbb5b",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/6nW6riyelzQ?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Cotas do Proinfa - Resolução Homologatória ANEEL 3.620/2026",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-f9edc493",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/wNQlcP6EX5t?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Equatorial Piauí - Resolução Homologatória ANEEL 3.621/2026",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-bd375f8d",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/3XH85bFJCEW?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Reforma tributária - Resolução Normativa ANEEL 1.182/2026",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-f76f77d8",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/skv07elQ3CG?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "PCH em Minas Gerais - Despacho ANEEL 4.504/2026",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-5ac0868a",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/1A8hSHSYNML?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Conexão da Cegero - Despacho ANEEL 4.379/2026",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-93e1b3ec",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/ijK3FButx42?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Bandeira tarifária - Despacho ANEEL 4.516/2026",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-9a597bf9",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/10hT84HDajY?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Fiscalização - Despacho ANEEL 4.544/2026",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-85db0a04",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/XlTmRokR82q?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Cotas de Itaipu - Despacho ANEEL 4.548/2026",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-61c8d3b5",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/Lx59NCwcbEa?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Descomissionamento - Despacho 1.842/2026",
       "radares_originais": [
         "regulatorio-oleo-gas"
       ],
@@ -976,6 +1854,1107 @@
       ],
       "boletins": [
         "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-2ee1144f",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/pbdiNpHNAjk?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Cemig elege Otto Reis como presidente da companhia",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-c26a64cd",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/NgKv6MjinKJ?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "ANEEL aprova regra definitiva de rateio de custos de Angra 1 e 2",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-6b02ea5e",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/1AFBwUWCOhS?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "ANEEL prorroga prazo para regularizar benefício na conta de luz",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-d9b4430f",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/DmiYjVL1WxT?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "ANEEL aprova resoluções para reduzir impacto da tributária na conta de luz",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-26ddb17c",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/KoSHoEZirGy?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Enel perde recurso e multa de R$ 16 milhões aplicada pela ANEEL é mantida",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-7c795519",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/XJ1n47kN6Se?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "BP obtém licença para exploração de gás offshore na Venezuela",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-2db37992",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/d7VrKgtlD_f?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Petrobras amplia opções de contratos de gás natural para clientes",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-fa696034",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/TQxltkAxNJ9?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Plataformas P-19 e P-26 da Petrobras, desativadas, serão leiloadas dia 7 para reciclagem",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-6eb918bb",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/12VYjrcv4oo?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "TJ-BA derruba liminar e libera venda de ações de estatal de gás da Bahia",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-32794e56",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/15WknF58Tjo?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "iNFRA Energia",
+      "titulo": "Petrobras reajusta preço do querosene de aviação em 0,8%",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-dd26507a",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/municipios-de-tres-regioes-do-brasil-adotam-ferramentas-da-cgu-para-aprimorar-corregedorias",
+      "fonte": "CGU | Notícias",
+      "titulo": "Municípios de três regiões do Brasil adotam ferramentas da CGU para aprimorar corregedorias",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-57766263",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-novo-guia-tecnico-para-aprimoramento-de-apuracoes-em-processos-disciplinares",
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU lança novo guia técnico para aprimoramento de apurações em processos disciplinares",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-d58a0d06",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-fraudes-na-aplicacao-de-recursos-da-educacao-na-paraiba",
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU e PF apuram suspeitas de fraudes na aplicação de recursos da educação na Paraíba",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-1aafb6bf",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-municipais-mostram-avancos-no-controle-interno-com-apoio-do-time-brasil",
+      "fonte": "CGU | Notícias",
+      "titulo": "Experiências municipais mostram avanços no Controle Interno com apoio do Time Brasil",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-dd2a8191",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/dia-internacional-contra-a-corrupcao-cgu-reune-autoridades-para-discutir-integridade-e-transparencia",
+      "fonte": "CGU | Notícias",
+      "titulo": "Dia Internacional Contra a Corrupção: CGU reúne autoridades para discutir integridade e transparência",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-f32502a3",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/municipios-de-quatro-regioes-do-pais-fortalecem-codigos-de-conduta-e-comissoes-de-etica-com-programa-time-brasil",
+      "fonte": "CGU | Notícias",
+      "titulo": "Municípios de quatro regiões do país fortalecem códigos de conduta e comissões de ética com Programa Time Brasil",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-2e64596b",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-e-ita-apresentam-trabalhos-sobre-aplicacao-de-ia-nas-telecomunicacoes",
+      "fonte": "ANATEL | Notícias",
+      "titulo": "Anatel e ITA apresentam trabalhos sobre aplicação de IA nas telecomunicações",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-25967024",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-promove-encontro-institucional-sobre-protecao-digital-no-dia-16-12-em-parceria-com-instituto-teckids",
+      "fonte": "ANATEL | Notícias",
+      "titulo": "Anatel promove encontro institucional sobre proteção digital no dia 16/12 em parceria com Instituto Teckids",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-a9e4fb63",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-realiza-xii-forum-nacional-de-conselhos-de-usuarios-com-foco-em-inteligencia-artificial-no-atendimento",
+      "fonte": "ANATEL | Notícias",
+      "titulo": "Anatel realiza XII Fórum Nacional de Conselhos de Usuários com foco em Inteligência Artificial no atendimento",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-f9d62d90",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/bXNV5x3XWa3?e=9b59b83749&c2id=1897bc5370181121e0fe052fa19e0fc7___.YzJ1OmxvYm9kZXJpenpvOmM6bzphYjRkNGQ4ZjU4ZTdlYjBmYzQwNDg4NzM0NTVlNWY4ZDo3OmJlZWE6Y2U0MmVmYmZiOTM4NTAyMjQ1NGM4ODFjZWVmMTc5ZTU5MTE5NjdhMmY0ODkwZTdhNzI3NTJmZWQ5MDI5MTE2NzpoOlQ6Tg",
+      "fonte": "Agência iNFRA",
+      "titulo": "Forte de Copacabana em consulta pública",
+      "radares_originais": [
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-c0531238",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/YbIZsnAGvr0?e=9b59b83749&c2id=1897bc5370181121e0fe052fa19e0fc7___.YzJ1OmxvYm9kZXJpenpvOmM6bzphYjRkNGQ4ZjU4ZTdlYjBmYzQwNDg4NzM0NTVlNWY4ZDo3OmYwYjk6MGI2OGVkMTk2NTgzMWRlOGE2OTNlZDkyODYzZGEzYzlmMmFhNTNmNTBjMDJjZmMxYjkxYjM3NTBmYTNkZDYxMDpoOlQ6Tg",
+      "fonte": "Agência iNFRA",
+      "titulo": "Tarifas da Sabesp",
+      "radares_originais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-797e376c",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/z9YVJQgbT8j?e=9b59b83749&c2id=1897bc5370181121e0fe052fa19e0fc7___.YzJ1OmxvYm9kZXJpenpvOmM6Ojg0N2M6NDQyYzY2ZmVlOWY5M2Q5ZDY3NjA0YzFhNmRlMTc4YTg1MjAzNTA4NTM2ODBiY2VmZWYwNGM5OGE1MWI0MGFlZDpoOlQ6Tg",
+      "fonte": "Agência iNFRA",
+      "titulo": "Resultado preliminar",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-71c71537",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/3cp2h35C2Z8?e=9b59b83749&c2id=1897bc5370181121e0fe052fa19e0fc7___.YzJ1OmxvYm9kZXJpenpvOmM6OjQyY2Y6MjEyZjQ4OTE2Y2MwY2U4OWM1NzczYjgyMzc3NjVlYTUzN2I1NDNlZDU5NDBhMmRmOWJjZDIwZDZlODYyZDQzNTpoOlQ6Tg",
+      "fonte": "Agência iNFRA",
+      "titulo": "Sistema Cantareira",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-f698925b",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/UcvjSILxqFX?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac___.YzJ1OmxvYm9kZXJpenpvOmM6bzo2NGFmNWJlYTg4ZWE5OThiYTM2OThiNWM3NWViNDQwZjo3OmQ4NjI6ZTI5MDc0OWFiMGM5MjdhOGVlYjY2NzE0MzFiZmY5YmZiMjUzODU3ZWJmOWQ5NjNhZWUyZmFlOWU1YWZhZGU4YzpoOlQ6Tg",
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Programa de conformidade da CBS",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-5b22701d",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/zh575nLOe_b?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac___.YzJ1OmxvYm9kZXJpenpvOmM6bzo2NGFmNWJlYTg4ZWE5OThiYTM2OThiNWM3NWViNDQwZjo3OjRkZjk6OTJhYzY1ODM1NTNiOWFhMDk3MTg3ZjJmNmJlYTlhNDdlMTgzMTVlZjkwNGVmOWMxMGE3YmU5MzE4MzFkMWFmYzpoOlQ6Tg",
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Impacto da Lei Complementar 239 de 2026 nos créditos",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-ee1cf5f6",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/APrIzPcVLwL?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac___.YzJ1OmxvYm9kZXJpenpvOmM6bzo2NGFmNWJlYTg4ZWE5OThiYTM2OThiNWM3NWViNDQwZjo3OmIyM2E6NjhjZDBkNDY4MDJlYjk5NjU1NDAzNTc0N2NmOTA0ZjU4MzJjNWViODdmMzczN2VjNzlkMWI3ODk3NjYwMDE5MDpoOlQ6Tg",
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Split payment e boletos",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-ae51019b",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/Jj8hKbAneFv?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac___.YzJ1OmxvYm9kZXJpenpvOmM6bzo2NGFmNWJlYTg4ZWE5OThiYTM2OThiNWM3NWViNDQwZjo3OjA1MjE6NjBmN2JkNTljNjNlZTM1MmU1YjgwMDY5ZjQ1ZDg4N2U4MWEyNTZiZGIyNmUxMzY1MWJlZjg5NDdkMWUwNTQ2MTpoOlQ6Tg",
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Testes no ambiente DeRE",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-6e7cf9f6",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/13Gtl9xyYQv?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac___.YzJ1OmxvYm9kZXJpenpvOmM6bzo2NGFmNWJlYTg4ZWE5OThiYTM2OThiNWM3NWViNDQwZjo3OjY2Njk6ODQxYzQzYWNjZWM4ZDBiNGI4MGJkNzhlN2YxYTI5NWI2NWM4ZGRmY2ZhMDEyOWYzYTg4MmJhYWYwNWIyMDQxYTpoOlQ6Tg",
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Comissão de ética do Comitê Gestor do IBS",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-148ab344",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/H5n8yt1GmP6?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac___.YzJ1OmxvYm9kZXJpenpvOmM6bzo2NGFmNWJlYTg4ZWE5OThiYTM2OThiNWM3NWViNDQwZjo3OjUxMTg6N2IwNjlmNzBlYjdlNTg4YTZmNGZkMmExYzRhYzJjNDI0OWYwYjc0NzZiNjY3ZDViZjFkNjJmODY4YmI1MjRiMzpoOlQ6Tg",
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Equipes de contratação do Comitê Gestor do IBS",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-e959da35",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/n2McufGGpro?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac___.YzJ1OmxvYm9kZXJpenpvOmM6bzo2NGFmNWJlYTg4ZWE5OThiYTM2OThiNWM3NWViNDQwZjo3OjIwZDI6NzA0OWJhYmRkM2FkOWMwMDVmMDdjZGUzYjllMWYzZjA4ODZhYzFiNWE1OTkxZDgyY2FiZDYzZTQwZDVjMTllNzpoOlQ6Tg",
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Transição tributária e sistemas ERP",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-ebbd650c",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/MUutShUrfGg?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac___.YzJ1OmxvYm9kZXJpenpvOmM6bzo2NGFmNWJlYTg4ZWE5OThiYTM2OThiNWM3NWViNDQwZjo3OjQ3NWM6NjgyMjM5Njk0YmJhM2Q2MmQ0ZmEzZWM1Mjc5MWNiMzVlMTc4OWRmODllNDkxZjYwMWYxMDY3YjExYTkzMTVmMDpoOlQ6Tg",
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Debate sobre noventena para IBS e CBS",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-a0333458",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/kQy4WmriqT2?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac___.YzJ1OmxvYm9kZXJpenpvOmM6bzo2NGFmNWJlYTg4ZWE5OThiYTM2OThiNWM3NWViNDQwZjo3OjYyNmU6MTJlNGFlNGEzYjAxYjJkMWY5M2M3N2ZiZWNhMDJlMmQwYTY2NTRmYzc1NzI2ZTNmZmViZGUxZTFkMWM0NTcxZjpoOlQ6Tg",
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Novas alíquotas da CBS sobre combustíveis",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-247fadf4",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/1fXzY11gtnJ?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac___.YzJ1OmxvYm9kZXJpenpvOmM6bzo2NGFmNWJlYTg4ZWE5OThiYTM2OThiNWM3NWViNDQwZjo3OjhiMTg6M2ZlMDdmYzhkZWNmYmRlNDVkMDgwMDE1N2RlYzgyMTZiOTRjZDNkMDIzNDcyNDc3YjZiYzdhOTNjNmVlZTBlZTpoOlQ6Tg",
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Efeitos práticos de decisões sobre CBS na base do ICMS",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-7b3417a3",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://us.list-manage.com/zi1trYqGAAr?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Relator espera votar a CBS até 9 de dezembro",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-04f652f9",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-prorroga-ate-11-12-a-consulta-previa-sobre-a-agenda-regulatoria-2027-2028",
+      "fonte": "ANP | Notícias",
+      "titulo": "ANP prorroga até 11/12 a consulta prévia sobre a Agenda Regulatória 2027-2028",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-349a5c1a",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-cria-novo-canal-de-comunicacao-para-agentes-regulados-sobre-nao-conformidades-em-produtos",
+      "fonte": "ANP | Notícias",
+      "titulo": "ANP cria novo canal de comunicação para agentes regulados sobre não conformidades em produtos",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-c119399a",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-divulga-dados-consolidados-da-producao-de-petroleo-e-gas-em-outubro-de-2026",
+      "fonte": "ANP | Notícias",
+      "titulo": "ANP divulga dados consolidados da produção de petróleo e gás em outubro de 2026",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-ab52a247",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-26-2026",
+      "fonte": "ANP | Consultas e Audiências Públicas",
+      "titulo": "Consulta e Audiência Públicas nº 26/2026",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-e7f3d8ea",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/instabilidade-no-ava-visa",
+      "fonte": "ANVISA | Notícias",
+      "titulo": "Instabilidade no AVA Visa",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-7d933e18",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-abre-consulta-publica-sobre-importacao-de-produtos-para-uso-proprio",
+      "fonte": "ANVISA | Notícias",
+      "titulo": "Anvisa abre consulta pública sobre importação de produtos para uso próprio",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-a9d5e1d1",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/webinar-vai-apresentar-resultados-dos-encontros-regionais-do-snvs",
+      "fonte": "ANVISA | Notícias",
+      "titulo": "Webinar vai apresentar resultados dos Encontros Regionais do SNVS",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-d5e440dc",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-participa-do-lancamento-do-forum-origens-pernambuco-e-entrega-certificados-de-indicacoes-geograficas",
+      "fonte": "INPI | Notícias",
+      "titulo": "INPI participa do lançamento do Fórum Origens Pernambuco e entrega certificados de Indicações Geográficas",
+      "radares_originais": [
+        "propriedade-intelectual"
+      ],
+      "radares_finais": [
+        "propriedade-intelectual"
+      ],
+      "boletins": [
+        "propriedade-intelectual"
+      ]
+    },
+    {
+      "id": "it-924031cd",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-radar-tecnologico-sobre-fluxo-de-depositos-de-ativos-de-pi-entre-brasil-e-uruguai",
+      "fonte": "INPI | Notícias",
+      "titulo": "INPI divulga Radar Tecnológico sobre fluxo de depósitos de ativos de PI entre Brasil e Uruguai",
+      "radares_originais": [
+        "propriedade-intelectual"
+      ],
+      "radares_finais": [
+        "propriedade-intelectual"
+      ],
+      "boletins": [
+        "propriedade-intelectual"
+      ]
+    },
+    {
+      "id": "it-2805081d",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-atualiza-arquivo-da-secao-de-comunicados-da-rpi-no-2917",
+      "fonte": "INPI | Notícias",
+      "titulo": "INPI atualiza arquivo da seção de Comunicados da RPI nº 2917",
+      "radares_originais": [
+        "propriedade-intelectual"
+      ],
+      "radares_finais": [
+        "propriedade-intelectual"
+      ],
+      "boletins": [
+        "propriedade-intelectual"
+      ]
+    },
+    {
+      "id": "it-2d5ba571",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-resultado-provisorio-da-selecao-de-bolsista-de-linguistica",
+      "fonte": "INPI | Notícias",
+      "titulo": "INPI divulga resultado provisório da seleção de bolsista de Linguística",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-82a9f304",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/atualizacao-do-sei-para-a-versao-5-0-suspende-servicos-digitais-neste-fim-de-semana",
+      "fonte": "ANM | Notícias",
+      "titulo": "Atualização do SEI para a versão 5.0 suspende serviços digitais neste fim de semana",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-e0c44853",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/fiscalizacao-arrecadacao-e-geoinformacao-unem-forcas-contra-2018esquentamento2019",
+      "fonte": "ANM | Notícias",
+      "titulo": "Fiscalização, arrecadação e geoinformação unem forças contra ‘esquentamento’",
+      "radares_originais": [
+        "regulatorio-oleo-gas"
+      ],
+      "radares_finais": [
+        "regulatorio-oleo-gas"
+      ],
+      "boletins": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "id": "it-12dfd2f2",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://sinoreg-es.org.br/inventario-em-cartorio-com-menores-exige-protecao-patrimonial/",
+      "fonte": "Kollemata | Decretos",
+      "titulo": "Inventário em cartório com menores exige proteção patrimonial",
+      "radares_originais": [
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-fd050dbe",
+      "status": "rejeitado",
+      "status_portal": "sem_radar",
+      "acao_revisao": "sem_radar",
+      "origem": "scraper",
+      "url": "https://sinoreg-es.org.br/stj-noticias-aborda-efeitos-de-decisao-do-stf-sobre-separacao-obrigatoria-de-bens-para-maiores-de-70-anos/",
+      "fonte": "Kollemata | Decretos",
+      "titulo": "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos",
+      "radares_originais": [],
+      "radares_finais": [],
+      "boletins": [],
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão."
+    },
+    {
+      "id": "it-f3848c78",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://sinoreg-es.org.br/registro-de-imoveis-e-seguranca-juridica-na-era-digital-pautam-debates-internacionais-na-africa-do-sul/",
+      "fonte": "Kollemata | Decretos",
+      "titulo": "Registro de Imóveis e segurança jurídica na era digital pautam debates internacionais na África do Sul",
+      "radares_originais": [
+        "imobiliario-infraestrutura"
+      ],
+      "radares_finais": [
+        "imobiliario-infraestrutura"
+      ],
+      "boletins": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "id": "it-00240beb",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gp/c/v2.k1.Vy4SWOyV9bNan3mKjTwLO-HWzgRbeKaOgVygnzlQ-FDhs7JGmu81O1rhOhXfuNsZaOkqgj1Wwv8c1bk-q8TXKft994AX5Q1gJx1IiTrdSxWlG0kqV3u3cTsQEjfgRK-fXfyi51xFY6Ea3EQB0HEygmVJNj395lCVfNXIZpXJWpLZBseZusBQOlVIqrJS9FxPxJWSVhPSvPLe9gJ_jx9Fjuh5IFuXgV6E2546pneGI8FWqazBHfq4qhEAfYuMRZnO5GA-z2CFaswkSR_6-phpa1YlUO4bDJ0I0bgpVqlRFjSJCgmCH_w_rrpwP3ObzPeOSKODOmhLQPtEipf2KkgaJn19UzwHheO0WXgGV4_veRuo6dLii0j_xwG1SprTjO9me1HckT6wxi-HIptoAc_-9zCo7jXoDjGnYIaWwS9D6xBepGB6Us7Z8UiLkrdBaB7a4idzDxmq6Nw2f5lzcQLKTMNExNR7buijaOVV73vK6kQT-LReygshOKVmtN8N9lUUJlmC7SImXe25DBl77eEoWAUceQ5Zrg6HpWCjpd216dOZeKbSS_wXXfV6bi5imjZCtphZ32Y5alT5J3uKTOlRBL8Elajq9k_jeaBqNIqxGzhfCT_M",
+      "fonte": "Tributário.com",
+      "titulo": "O Comitê Gestor da NFS-e libera testes para emissão do documento fiscal na importação de serviços",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-d0761b54",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gp/c/v2.k1.LeZcqmA02b09QkiLq0-4r4owhBmtfEOtmFN6OSigfjwd3_Gof85kZHAmWB4JJ3s5V2D7F_2SFnZ5fg0l4p3YgTqMAmyuqBvGGBTDkPialtlmilrgzrBN3B7DZSa8pZiOCy1E9Gk8wNFfIrvUc3IOOy70E1vzfvoza-BznPyF5iSVLwJFaxM-X_sqwFFX7eLPKuPFK73lMm9crSvWBZyUFEkfajNhZthx0OBuShXzxfgcjNO8bu_QIoYMGiV_r7gHVdx0Mc-Gu8vPEaBaOvd3V8Duz5qpqVBVXHSEnS6n2rQDljjRQNaSvaAfQm0XwzGc7P3eIUXVvbht9T-LrWqUpHC-Xl2xwWmhuTu6mRvurpyLmFbMT5LIBfyaIk1zaeuXwCB3X_tM5xbEX3fpzldayRkNLeo0nmyAzY1zRIq0nWDGHNHdaIHV8bwN0QXd_Z4Uk8_jMqvO0tJ-p2RzLd1DZHZ-ij87-wiiHyjauiB5ziKRopXNPHXe0yxSJc02S_Rx6gMPpo374YWw_RnK7wWVvCiqmxDf3yPjSOa0H1U6MvoDlOBRgdbLq2JPQflLDUzgNPBPy9Gqxnn2H9hKBJCF8QWVk1shz-hqPxFUzYh9qiD4Z8gfvAuM5IBRmcsPZlGvSEQgZ6KiRXJmNg",
+      "fonte": "Tributário.com",
+      "titulo": "O CONFAZ regulamenta a manutenção de incentivos de ICMS vinculados a tributos federais na reforma tributária",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-ebe6e991",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gp/c/v2.k1.guuwhR2u_Of8WQk_wzufwUPn9Nth9xxLl0zfssr-sqq9-4M4cxl8VmtiHu3J1zbjIAdFhLVMg4kn6ojJhbDOEUyKPCoGtBkm87sM08eJwjGuCX2da3L2KjIJbrQkGVS9RNxxQ1sHRF4scQF1CAoMVFxn72D_p4icaCWQ476QoBsFkTHX4f5K2zELJlySCNlBf92kT3vpDnulMbSq8lT3P6Lvwh9fGj5z-wJXTvMiDauG6cPxLNV1xXnNJSAOgKA2Bkt5oBIFUTxPZr0O3n7WkItixLnD9iu7R_xwpdNETObbD9Qa5yahVOsDC6X_UXLpfo3decqPn6mRv9vNk0nimcRokCrZ69B_adl9LI0DKbRel4KMXFrY0kP169IwP3orV54L8QcC_OvLo7Z64OHXnIVtUiCDqxPGkKNfWzntqrwJV0ocrm3UN5kQdp4FLI_iIgoygAf5BH71GwSSlHmh6AsnR0Wa0kD1NfSvxABsTpWC3whGDKA8mYtIkQweCA1mcuUziUz8-ll8BKie2jRdKGfo4Z3EUQq2W8RyH1gfywQ5sDDD4OgtH3cNEwB9bAYV3HjWJEpbu79krdy4nGsfYLnSyIDcBDRnQEJPYK-lvO4HvFOxJLJX1zcQZngHDELmcu4I9vQroz7lg5To",
+      "fonte": "Tributário.com",
+      "titulo": "A regulamentação da CBS estabelece regras para apropriação de créditos presumidos sobre o estoque de abertura",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-e3960e66",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gp/c/v2.k1.JirOfH_jwY6zVgYd_8ESRWVfiBTpha4Zsnpvk8isbVhimtFyziLrkBOIrytN_fz6Eel-YOY7ZT1qlmxvEC8dpvPLrdCwwUZWFA5PVPczs3KLX41doVSSW-TI1zXY-D92i17f4u1naotakuCwrDnngeycQr7XVbs8OKeFmZ_vpN6Eo11EDwXwEfhbf8erVpc-8S8nf-QloORZnWS2sN2N1ha2M_x-VAyvWQ6Z9Jny7k1lmBes0TGkCas6GlhjEhOkrqX2-YrCNKwbWRscc3ocKTCLqbtV7pn9p4eMtIWvADetcGbWJNS27LtqoiT30LzNk0TEfcFFdShiYGxAdzdgDlg3U0eQ_gnF2F7nWKhhXW6Ys1P7QZHO8UoyYj9RRjRjZ9-NFtoKIOSEPBbrpe1O_XvOejUBEvu-tklJS_rK2PWue1JJfQv-CtiD4pUaKQNkzq3GgDKzoLmpD4TGNABU_RtuUapYWrWdSxJ9oPjFPfc4zUw7QSIMSV4utkrLcolUIRGi0K93nR3rN72YAZ46Ihlsc-2vptSO4Yu6pESp8VCcxVWlEPkBozudjPXpEErTa9PaASykBmw_zNXXrvX0QMgHBfb9Hgca",
+      "fonte": "Tributário.com",
+      "titulo": "COTEPE/ICMS atualiza relação de prestadoras de telecomunicações sob regime especial de ICMS",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-23adbfa6",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gm/cl/v2.k1.UGajalbkedMjKqPGhPoAH621XmR1RYn3nbYHGCFbEUovOz5t4-7e2nuEiu8c33D6ga4CCVFjxqlJEDo7CmbnKH9NbBcnvX3JEK8sUHzq6HVAO6U2w32pgfaQKLo1IcZ2WEBTY1Ae_3B3Fd7CHip3qLqu1evmnEbUOy0pZRvlT9vBhD_v8Vm28WXPZQpeZcNf1vFW6x7qJdv3OXYSqysb3iKLgN6bYqtB7yQMoHkvbgVN0rvkATgVLhqk0fp1Hu3ypZGqdiX94Ra4ITwME54tzE6o5u1Q1Gn7Rew5xgJYryqNcitgx0ALiosmzrwNGawKGHvApHh2_Fl2Tfc_oDmUDx6S7x96XR1kjdsMORNK1sH5P7ai1Nwlb7WsZKiOEqk8lxJzgeY_xEE6s7HiLhUXZN9PeBn9jw-GWr3ATlNP8FCt_DFZAnSWEGOJafMcptlQQak_fbfBWv_hlTI0xK7F8tJYZj2le1jvgganWRGRC4jVxAaG5qWGISlVmd3iQ474X2chN50vHpPs27tGSXVzFihdGuVBj_bsHYB3AeaLV0D3K9wCNgQendFIASxYeiv5Sr-sJP0i4gdyRCRIamdX64JR7rUZQg9y",
+      "fonte": "Tributário.com",
+      "titulo": "A NFS-e Nacional implementa novas regras de validação e adapta sistema à reforma tributária",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-9481682c",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gm/c/v2.k1.DIDAd4zfc8OLQtvvXFktx83bzy9u99Kwcq9SavWNh-iXyEtd5yW1i3t_WniGDSN5o7g-wgUsJLeKHc1jwu3BKHgIYRCIhmYuFPxQNsQZxrOzOYR2JRdiQc01Gus4hPZDvkWIhUXOXFC19Xj0hRby42-M2lpirTXIiEyByAD-rdSPVzl0JDfVUIb0sqfmUeeWTFDiI8ycFfYpEjNxy3QAjb__PaU8NcSWCtjw5Y6vj0OPupg4QGjAiZKVGfPdvuSowyJiIleOxjjU44LzXer2e_ov_7w0SgWv2IT7-ySJJRReF9OAtXVhrHQPaZfxLclzpxZkYy66ASdJ2RRr0Ih4PHZcXuDj5DebfOzvnlMsk3MSKmufXeKmPrrOYB8tnU-V7ooka19rKgUZJ_JbR0L7D5sV5_-nt82ihh1TUefhadsMkIklYDk-uIG120V3yYarikl0VuxIgBGqiAJZsgcrDArqrKZbCZw_LUJ4LqIO63INxFZcWHlTjKw_2gewd3qYe7BDGNNVX-iBCG1OsZttrdSj62o-Io0MZe-V0NGgnC3ztxqGI7WgdgIIn2BbDY2FSadvDn7baw77VdStr-O_ZdDNk6qlUlLYzW0xkrycvzcDXLMMExbIb3pIhu27k54U51ExeoFvFHbZop8DFEASqJnpoy557CZLlZnt8j-QL8OweCOBTKx41IqveS_KUxPd",
+      "fonte": "Tributário.com",
+      "titulo": "Sefaz-SP fixa marco inicial de cinco anos para apropriação de crédito de ICMS sobre estoque excluído da substituição tributária",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-829b4fdc",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gr/c/v2.k1.D-H-FQ9WNz-hs_nLlsOJoMaYQPau2yFEu60qTRzaS43oeTtcmMSJFTq_6Y3XgJuau27rJ4wQsQT9kyyFDKw4OixwgldJ9c3NGvsyCmwC_SBF_HUlzNrpuPOq5tQ0P9fsRgLvZZXuJ_T0Vlq3q2Q4U0Zd-qMmcSiwFllhmNhcRtnaoGcGB2s06RYN27Hc-tNkga7tXmE1V3gtwwwDIkjom-NCvAixm-ipK6x50MfoJz2zqg9xDRPf31RY03Nl6PIs7P9PX6cDullm2FDiWjPA_Dwj_vf4sGFH5Pvp4DBw9e2ilDPTVY044O2TzuT6DQC5WgJ9H7ZvIIm9SiT5Jhhlitb-IiUD8Gsj9OGNY5X_cUmCChoCd22M0jIgcGxFBUPB_OVjOBfgQ7gcHFf9aIs5tgf-F6FH3P4T1q-_9gBDSlZtuAjYGYd0SFG7HqXwdjRGklbnndCx0MmXqMAZsUw-zKrw08DoZbZIzLdtPvfsmgJerz2Kt3zvW7eMhVUCR2Tz_qCe4jJeu_6g0_6Lbn0HDkJ-u2aGqPICeYzhprd1uP0OKYfT-DD1b-v-vgTnFcFyBfBMc36F61uG4J-JmUzwxGSnUF_gvck0IXw",
+      "fonte": "Tributário.com",
+      "titulo": "Sefaz-SP esclarece incidência do ICMS e diferimento na transmissão de propriedade de café cru em armazém geral",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-45ffe864",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gp/cl/v2.k1.TBxtv-OGzNAMS_zKlx1sb1MCwlArfAI7iinUGOGUna8p-1mLkjyx4uTdS1Bd3ztCnQA4E3F4vR_h1WjFdX1CwkirxAQat9lz-znb87Sz7JpcHp6LE9STPGMUIIx9apSuQ2xlXECPYdAD8VkL7FOFvdN__1xyUsQ73Re90iMNu3XPzi__y2ahlILJlkUXgBPwV23NQui7V6wyYV80bOYbjCJjIz6fMpBcQBipqhqdgwveIK3wajVg0u8TaypukrB_MDSgenpgItvbOVZ3UbhfaVnKsAW65i1zY64PAODlwGEccT0hItPZuCkRHWxgGVYstreF5gScS7WlJiAzzcIikWbZR_4fYKjwQRN9jg7OiFznUC-XwfRIv4AlJt_UdWB0hfPeQnUrjIKc5nqmTJntJJ0JfPO_f7E3Xg5cwUqilZzi8JMHp0m2Fej8_BbPlTzKh9QJRQxepaju8--9xdjsU3Sdd-V7cFVgjtNxMC_TRlsHqnx02eOHOwAzMDyH2P_LmUM03Zn4catsjPZ1yyCFQaYr7xy7oe4f_468MOOgNiH0SOJ6S4-lvCQj39R0gdRMVQYVGLbQlYUqVoaF8uJGjFazzQ45-_y_PMQRTPNGzkc",
+      "fonte": "Tributário.com",
+      "titulo": "O STJ reconhece relevância de recurso sobre incidência de IRRF sobre a Hora Repouso Alimentação",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-3a1c0ee0",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gr/cl/v2.k1.Rj8HaWG81UuoCRomPLP4MVVHAaMpX-tD5FXaqd6lsFiDTXK-8vUTYptQu94rTdKm3hnHlkzi8MCy5df6z07gn7beOj-0HYAqhgIy3SCzzGjE8jrrfKmbqBW7KgJORRjRRvH1s8tr7w0ajGrarwLS60-AhCHOlMeQwEJw7EwxxNZnofDNx3CzqLcnHD48MSwPIoJ2etYjxMxDH0E9ca2sp9BtmzfiutIucq1imfcpMj44T_W32GXr3oahLF0tLsowdFen3MPblyBnH7SH-akts0SKOYF83HbN5tOxJMFZdH4mF1GZhC1NSspoaIFepHGi9hB7MOZbG8XCIL3hB83WdKGCKtMYcoAnWiXMLq3PzHNhK82BI8jjqoBgJhgXEAiQaMGm-YmD8Z5Aq_-XZO0bnpz8Cum057CyDqQ5AKfotWRtV9-UN-wLmtadkMPpG2fv81TMQGf8EnBlUZF_fdn-dGI4WAadwRkyGx0D-BQD8s9pO0Wuyw5tzlGua1cdWrJYDaiZv13By1cEofmRZsM-LbJImISifRi6Pe5g4z8-QHZjxpJpvldPbwvkbQIV_3uibPGTteQvJuPxznRXARa-IUPk4jeEEIIrxv77E0CLViWzrVYET5VjzjBhAeix9bfYqCLW4ThZJEN9xrU7xGY",
+      "fonte": "Tributário.com",
+      "titulo": "Sefaz-SP autoriza crédito integral de ICMS em devoluções após exclusão de autopeças da substituição tributária",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "id": "it-2592b90c",
+      "status": "aprovado",
+      "status_portal": "aprovado",
+      "acao_revisao": "mantida",
+      "origem": "scraper",
+      "url": "https://info.tributario.com.br/gw/cl/v2.k1.SLKpiPrwQAAOg-nS804TzbM9rJCNAOGjt5S-HW4ZD2ZHvcWC4J5o1ywCeh4q1uUheSCcM5SQB-LWUAX_NPalbBgejpNgmYG-ui6Phlb2nnKUZuHsMGocd6GofSRQdE7DA-AuglMQOTNAy7d4IIT6aM_wqn7Sl-VEDwGmgfLsbKDYX77GGDshAhC0NvarwH0GNkxUcFvM4mPouiIP0gs-Rgjhb6XZLNU4aLUNrHOG0g8XernpZy9tNToTbYyU3ZrODn8alwQvqS50NFE91vkuLr0cz6Hzw3rk1ddTDW2KCKaiv2vdd0X-1ZPPUEv2Q_oE-7ADAmgvfTSBVwBzAvhZAqW7AUkIllyIexipNbBMhD3CgcxN9K4GsaORUU9R2SJK3NBtSVteyTL9dbnvLdr2WWzo6iyinrtP1mc-xGacIBx_fsafDjCZ5XVI3gSF11gvLsczpLTIK2bEBkNrJrBIiKTBWXcpokNg3dmvQ1KFnpXH_tv0APUVs2L4ShcWlH93ECYEiYypj43MOllyNwqVumgkBA3MiQzG4d1XEC5pdCBPYmaW0rMQ0va8yhXcxeOkavNAS2Dx9mrUyAp1d4xC5QD776S9SSrtlun0pwsDE9aY5eqeiTPGbZexbEWcvYZEv2Y",
+      "fonte": "Tributário.com",
+      "titulo": "Sefaz-SP veda uso de NF-e complementar consolidada para apropriação de créditos de ICMS-ST sobre estoque",
+      "radares_originais": [
+        "direito-tributario"
+      ],
+      "radares_finais": [
+        "direito-tributario"
+      ],
+      "boletins": [
+        "direito-tributario"
       ]
     }
   ],
