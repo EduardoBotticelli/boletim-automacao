@@ -336,6 +336,24 @@ Inclua somente expressões encontradas ou claramente representadas no conteúdo.
 
 Explique o assunto central, os motivos das confirmações, rejeições próximas e eventual ausência de data confiável. Não use linguagem promocional nem atribua importância.
 
+## Campos informativos de relevância editorial (`relevancia_editorial`, `natureza_ato`, `motivo_relevancia`)
+
+Estes campos são **estritamente informativos** para apoiar a curadoria humana. **Não** omita publicações nem deixe de preencher `boletins_confirmados` apenas porque `relevancia_editorial` é `baixa`.
+
+- `relevancia_editorial`: use exatamente um dos valores `"alta"`, `"media"` ou `"baixa"`.
+  - `"alta"`: norma ou ato vinculante (lei, MP, decreto, resolução, portaria normativa, instrução normativa), decisão colegiada/judicial relevante, sanção/penalidade ou consulta/audiência pública regulatória com impacto jurídico direto.
+  - `"media"`: nota técnica, orientação, parecer, relatório setorial relevante, tramitação legislativa ou fiscalização em curso.
+  - `"baixa"`: comunicado institucional, evento, agenda, balanço genérico ou notícia sem impacto normativo/jurídico direto.
+- `natureza_ato`: use exatamente um dos valores:
+  - `"norma_ou_regulacao"`
+  - `"consulta_ou_audiencia_publica"`
+  - `"decisao_ou_jurisprudencia"`
+  - `"sancao_ou_fiscalizacao"`
+  - `"orientacao_ou_nota_tecnica"`
+  - `"noticia_setorial"`
+  - `"comunicacao_institucional"`
+- `motivo_relevancia`: frase curta e objetiva justificando a classificação informativa (ou string vazia).
+
 ---
 
 # Preservação dos nomes das fontes
@@ -389,6 +407,9 @@ A resposta deve seguir esta estrutura:
           "motivo": "Motivo objetivo"
         }
       ],
+      "relevancia_editorial": "alta",
+      "natureza_ato": "norma_ou_regulacao",
+      "motivo_relevancia": "Justificativa curta e objetiva",
       "url": "URL da fonte ou publicação"
     }
   ],

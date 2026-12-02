@@ -108,6 +108,9 @@ LIMITE_BUSCA_CHARS = MAX_CHARS * 2 // 5
 # Fontes por chamada ao Gemini. O prompt unico com as trinta passava de 200
 # mil tokens e levava a 429 nos modelos melhores.
 LOTE_FONTES = 6
+# Teto aproximado de caracteres por lote para balancear o volume enviado ao
+# Gemini e evitar lotes desproporcionais que estouram cota ou tempo-limite.
+MAX_CHARS_LOTE = 45_000
 # Intervalo entre lotes. Com 4 segundos, a primeira execucao em lotes ainda
 # viu 429 RESOURCE_EXHAUSTED em quatro dos cinco lotes: a cota do Gemini e por
 # minuto, e cinco chamadas grandes em um minuto continuam estourando. Dar
@@ -897,9 +900,58 @@ def gemini(cliente, prompt, orcamento=None):
     return dados, modelo, logs
 
 
-def lotes_de(dossier, tamanho):
-    for inicio in range(0, len(dossier), tamanho):
-        yield dossier[inicio : inicio + tamanho]
+def _tamanho_item_dossier(entrada):
+    """Tamanho aproximado em caracteres de uma fonte serializada no lote."""
+    return len(json.dumps(entrada, ensure_ascii=False))
+
+
+def lotes_de(dossier, tamanho, max_chars=MAX_CHARS_LOTE):
+    """
+    Agrupa as fontes em lotes balanceados por volume de caracteres,
+    respeitando o limite maximo de fontes ('tamanho') e de caracteres
+    ('max_chars') por lote.
+
+    Quando todas as fontes sao pequenas e cabem com folga em 'max_chars',
+    mantem a quantidade minima de lotes ceil(len(dossier) / tamanho).
+    Uma fonte isolada maior que 'max_chars' segue em lote proprio.
+    """
+    if not dossier:
+        return []
+    tamanho = max(1, int(tamanho))
+    max_chars = max(1, int(max_chars)) if max_chars else math.inf
+    medidos = [(idx, _tamanho_item_dossier(item), item) for idx, item in enumerate(dossier)]
+
+    # Se o fatiamento sequencial ja cabe dentro de 'max_chars' em todos os lotes,
+    # preserva a ordem natural das fontes sem reordenar desnecessariamente.
+    sequenciais = [dossier[i : i + tamanho] for i in range(0, len(dossier), tamanho)]
+    if all(sum(_tamanho_item_dossier(x) for x in bloco) <= max_chars for bloco in sequenciais):
+        return sequenciais
+
+    # First-Fit Decreasing: aloca primeiro as fontes maiores no lote mais leve
+    # que ainda respeita 'tamanho' e 'max_chars'.
+    bins = []  # lista de [peso_chars, [(idx, item), ...]]
+    for idx, tam, item in sorted(medidos, key=lambda x: (-x[1], x[0])):
+        candidato = None
+        for b in bins:
+            if len(b[1]) >= tamanho:
+                continue
+            if b[0] + tam <= max_chars:
+                if candidato is None or b[0] < candidato[0]:
+                    candidato = b
+        if candidato is None:
+            bins.append([tam, [(idx, item)]])
+        else:
+            candidato[0] += tam
+            candidato[1].append((idx, item))
+
+    # Restaura a ordem original das fontes dentro de cada lote e ordena os lotes
+    # pelo menor indice original, mantendo comportamento deterministico.
+    lotes = []
+    for _, pares in bins:
+        pares.sort(key=lambda x: x[0])
+        lotes.append((pares[0][0], [item for _, item in pares]))
+    lotes.sort(key=lambda x: x[0])
+    return [itens_lote for _, itens_lote in lotes]
 
 
 def classificar(cliente, base, contexto, dossier, limite=None):
@@ -930,20 +982,22 @@ def classificar(cliente, base, contexto, dossier, limite=None):
 
     for numero, lote in enumerate(lotes, 1):
         nomes = [d.get("fonte", "") for d in lote]
+        lote_json = json.dumps(lote, ensure_ascii=False)
+        lote_chars = len(lote_json)
         if orcamento.get("esgotado") or restante(orcamento) < MINIMO_CHAMADA:
             orcamento["esgotado"] = True
             print(f"Lote {numero}/{total} da IA: fora do prazo, segue pelas regras sem IA")
-            registro.append({"lote": numero, "fontes": nomes, "modelo": "", "situacao": "fora_do_prazo", "tentativas": [], "espera_por_sobrecarga_s": 0, "duracao_s": 0})
+            registro.append({"lote": numero, "fontes": nomes, "tamanho_chars": lote_chars, "modelo": "", "situacao": "fora_do_prazo", "tentativas": [], "espera_por_sobrecarga_s": 0, "duracao_s": 0})
             falharam.extend(nomes)
             continue
         folga = restante(orcamento)
-        print(f"Lote {numero}/{total} da IA: {len(lote)} fonte(s)" + (f", {duracao_legivel(folga)} até o prazo" if folga != math.inf else ""))
-        prompt = base + contexto + json.dumps(lote, ensure_ascii=False)
+        print(f"Lote {numero}/{total} da IA: {len(lote)} fonte(s), {lote_chars} chars" + (f", {duracao_legivel(folga)} até o prazo" if folga != math.inf else ""))
+        prompt = base + contexto + lote_json
         antes = orcamento["espera"]
         comeco = time.monotonic()
         dados, modelo, tentativas = gemini(cliente, prompt, orcamento)
         situacao = "classificado" if dados is not None else "fora_do_prazo" if orcamento.get("esgotado") else "falhou"
-        registro.append({"lote": numero, "fontes": nomes, "modelo": modelo, "situacao": situacao, "tentativas": tentativas, "espera_por_sobrecarga_s": orcamento["espera"] - antes, "duracao_s": round(time.monotonic() - comeco)})
+        registro.append({"lote": numero, "fontes": nomes, "tamanho_chars": lote_chars, "modelo": modelo, "situacao": situacao, "tentativas": tentativas, "espera_por_sobrecarga_s": orcamento["espera"] - antes, "duracao_s": round(time.monotonic() - comeco)})
         if dados is None:
             print(f"  lote {numero} " + ("ficou fora do prazo; segue pelas regras sem IA" if situacao == "fora_do_prazo" else "falhou em todos os modelos"))
             falharam.extend(nomes)
@@ -976,13 +1030,167 @@ def resumo_cascata(lotes):
     return {
         "modelos_utilizados": modelos,
         "lotes": [
-            {"lote": r["lote"], "modelo": r.get("modelo") or ("fora do prazo" if r.get("situacao") == "fora_do_prazo" else "falhou"), "fontes": r.get("fontes", []), "espera_por_sobrecarga_s": r.get("espera_por_sobrecarga_s", 0)}
+            {
+                "lote": r["lote"],
+                "modelo": r.get("modelo") or ("fora do prazo" if r.get("situacao") == "fora_do_prazo" else "falhou"),
+                "fontes": r.get("fontes", []),
+                "tamanho_chars": r.get("tamanho_chars", 0),
+                "espera_por_sobrecarga_s": r.get("espera_por_sobrecarga_s", 0),
+            }
             for r in lotes
         ],
         "lotes_sem_modelo": sem_modelo,
         "espera_por_sobrecarga_s": sum(r.get("espera_por_sobrecarga_s", 0) for r in lotes),
         "aviso": f"{sem_modelo} lote(s) sem modelo Gemini utilizado." if sem_modelo else "",
     }
+
+
+RELEVANCIAS_EDITORIAIS = ("alta", "media", "baixa")
+NATUREZAS_ATO = (
+    "norma_ou_regulacao",
+    "consulta_ou_audiencia_publica",
+    "decisao_ou_jurisprudencia",
+    "sancao_ou_fiscalizacao",
+    "orientacao_ou_nota_tecnica",
+    "noticia_setorial",
+    "comunicacao_institucional",
+)
+
+_PADROES_NATUREZA = (
+    (
+        "consulta_ou_audiencia_publica",
+        "alta",
+        re.compile(r"\b(consulta publica|audiencia publica|tomada de subsidios|chamamento publico)\b"),
+    ),
+    (
+        "norma_ou_regulacao",
+        "alta",
+        re.compile(
+            r"\b(lei n|medida provisoria|decreto n|resolucao|portaria|instrucao normativa|"
+            r"circular n|ato declaratorio|ato normativo|regulamento|altera a resolucao|edita norma)\b"
+        ),
+    ),
+    (
+        "decisao_ou_jurisprudencia",
+        "alta",
+        re.compile(
+            r"\b(acordao|julgamento|sumula|decisao colegiada|plenario decide|turma decide|"
+            r"tribunal decide|stf|stj|tst|carf|despacho decisorio|precedente|repercussao geral)\b"
+        ),
+    ),
+    (
+        "sancao_ou_fiscalizacao",
+        "alta",
+        re.compile(
+            r"\b(multa|sancao|penalidade|auto de infracao|processo sancionador|"
+            r"termo de compromisso|interdicao|cassacao|autuacao|fiscalizacao)\b"
+        ),
+    ),
+    (
+        "orientacao_ou_nota_tecnica",
+        "media",
+        re.compile(r"\b(nota tecnica|parecer|oficio-circular|oficio circular|orientacao|manual|guia|comunicado tecnico)\b"),
+    ),
+)
+
+
+def _normalizar_relevancia(valor):
+    texto = sem_acento(str(valor or "")).strip().lower()
+    if texto in RELEVANCIAS_EDITORIAIS:
+        return texto
+    return ""
+
+
+def _normalizar_natureza(valor):
+    texto = sem_acento(str(valor or "")).strip().lower().replace(" ", "_")
+    if texto in NATUREZAS_ATO:
+        return texto
+    return ""
+
+
+def classificar_relevancia_informativa(item):
+    """
+    Normaliza ou infere metadados estritamente INFORMATIVOS de relevancia
+    editorial ('alta', 'media', 'baixa') e natureza do ato ('natureza_ato').
+
+    IMPORTANTE: esta funcao nunca exclui noticias nem altera 'boletins' ou
+    'boletins_rejeitados'. Serve apenas como sinalizacao editorial para apoio
+    a curadoria humana.
+    """
+    rel_ia = _normalizar_relevancia(item.get("relevancia_editorial"))
+    nat_ia = _normalizar_natureza(item.get("natureza_ato"))
+    motivo_ia = str(item.get("motivo_relevancia") or "").strip()
+
+    if rel_ia and nat_ia:
+        item["relevancia_editorial"] = rel_ia
+        item["natureza_ato"] = nat_ia
+        item["motivo_relevancia"] = motivo_ia
+        item["relevancia_origem"] = "ia"
+        return item
+
+    # Heuristica informativa offline quando a IA nao preencheu os campos
+    # (ex.: atos do DOU, itens recuperados sem IA ou respostas parciais).
+    if item.get("exclusao_editorial_automatica"):
+        nat_inf, rel_inf = "comunicacao_institucional", "baixa"
+        motivo_inf = motivo_ia or "Sinalizado como comunicação institucional sem alteração normativa."
+    else:
+        texto = sem_acento(
+            f"{item.get('titulo', '')} {item.get('resumo', '')} {item.get('fonte', '')}"
+        ).lower()
+        nat_inf, rel_inf, motivo_inf = "noticia_setorial", "media", motivo_ia
+        for natureza, relevancia, padrao in _PADROES_NATUREZA:
+            if padrao.search(texto):
+                nat_inf, rel_inf = natureza, relevancia
+                break
+
+    item["relevancia_editorial"] = rel_ia or rel_inf
+    item["natureza_ato"] = nat_ia or nat_inf
+    item["motivo_relevancia"] = motivo_inf
+    item["relevancia_origem"] = "ia" if (rel_ia and not nat_ia) else "heuristica"
+    return item
+
+
+def resumo_relevancia_editorial(itens):
+    """Agrega distribuicao informativa de relevancia editorial e natureza."""
+    por_rel = Counter(i.get("relevancia_editorial", "media") for i in itens if isinstance(i, dict))
+    por_nat = Counter(i.get("natureza_ato", "noticia_setorial") for i in itens if isinstance(i, dict))
+    return {
+        "relevancia": {k: por_rel.get(k, 0) for k in RELEVANCIAS_EDITORIAIS},
+        "natureza": dict(por_nat.most_common()),
+    }
+
+
+def separar_falhas_coleta_e_classificacao(processadas, etapa_ia, lotes_falhos):
+    """
+    Separa explicitamente falhas tecnicas de coleta (HTTP, WAF, pagina de erro)
+    de falhas na etapa de classificacao (lotes Gemini que falharam ou passaram
+    do prazo), evitando atribuir falhas da IA a defeito da fonte coletada.
+    """
+    erros_coleta = [
+        {"fonte": x.get("fonte"), "motivo": x.get("erro", "Erro técnico")}
+        for x in processadas
+        if x.get("status") in ("erro", "erro_conteudo_origem", "erro_tecnico")
+    ]
+    nomes_erro_coleta = {e["fonte"] for e in erros_coleta}
+    falhas_classificacao = []
+    vistas_ia = set()
+    nao_classificadas = (etapa_ia or {}).get("fontes_nao_classificadas") or {}
+    for nome in lotes_falhos or []:
+        if not nome or nome in nomes_erro_coleta or nome in vistas_ia:
+            continue
+        vistas_ia.add(nome)
+        registro = nao_classificadas.get(nome) or {
+            "situacao": "falhou",
+            "publicacoes_seguem_pelas_regras": False,
+        }
+        falhas_classificacao.append(
+            {
+                "fonte": nome,
+                "situacao": registro.get("situacao", "falhou"),
+                "motivo": motivo_fonte_nao_classificada(registro),
+            }
+        )
+    return erros_coleta, falhas_classificacao
 
 
 def identificar_candidatos_revisao(itens):
@@ -1531,26 +1739,25 @@ def main():
     log["distribuicao_sem_ia"] = distribuicao
     resgates = resgatar_por_escassez(itens, PISO_RESGATE)
     candidatos_revisao = identificar_candidatos_revisao(itens)
+    for item in itens:
+        classificar_relevancia_informativa(item)
+    resumo_relevancia = resumo_relevancia_editorial(itens)
     if candidatos_revisao:
         print(
             f"Revisão humana: {len(candidatos_revisao)} candidato(s) "
             "descartado(s) pela IA preservado(s) para possível recuperação."
         )
 
-    erros = [{"fonte": x.get("fonte"), "motivo": x.get("erro", "Erro técnico")} for x in processadas if x.get("status") in ("erro", "erro_conteudo_origem", "erro_tecnico")]
-    ja_com_erro = {e["fonte"] for e in erros}
-    for nome in lotes_falhos:
-        if nome not in ja_com_erro:
-            erros.append({"fonte": nome, "motivo": motivo_fonte_nao_classificada(etapa_ia["fontes_nao_classificadas"][nome])})
-            ja_com_erro.add(nome)
+    erros, falhas_classificacao = separar_falhas_coleta_e_classificacao(processadas, etapa_ia, lotes_falhos)
     nomes_erro = {x["fonte"] for x in erros}
+    nomes_falha_ia = {x["fonte"] for x in falhas_classificacao}
     nao_extraidas = {x.get("fonte"): x.get("erro", "Conteúdo não extraído.") for x in processadas if x.get("status") == "conteudo_nao_extraido"}
     def lista(chave, padrao):
         resultado = []
         for x in boletim.get(chave, []):
             fonte = x.get("fonte", "") if isinstance(x, dict) else str(x)
             motivo = x.get("motivo", padrao) if isinstance(x, dict) else padrao
-            if fonte and fonte not in nomes_erro:
+            if fonte and fonte not in nomes_erro and fonte not in nomes_falha_ia:
                 resultado.append({"fonte": fonte, "motivo": motivo})
         return resultado
     sem_resultado = lista("fontes_sem_resultado", "A página foi coletada, mas nenhuma publicação individual utilizável foi extraída.")
@@ -1573,6 +1780,7 @@ def main():
             "erro_tecnico" if x.get("status") in ("erro", "erro_conteudo_origem", "erro_tecnico")
             else "sem_publicacao_individual_extraida" if x.get("status") == "conteudo_nao_extraido" or (fonte in sr and not aprovadas)
             else "itens_incluidos" if aprovadas
+            else "falha_classificacao_ia" if fonte in nomes_falha_ia
             else "sem_publicacao_na_janela" if fonte in sp
             else "publicacoes_sem_aderencia_editorial"
         )
@@ -1585,7 +1793,7 @@ def main():
             "conteudo_truncado": x.get("conteudo_truncado", False),
         })
     stats = {s: {"nome": NOMES[s], "clusters": CLUSTERS[s], "total": sum(s in i.get("boletins", []) for i in itens)} for s in SLUGS}
-    boletim.update({"data_execucao": hoje.isoformat(), "janela_aplicada": {"inicio": inicio_iso, "fim": fim_iso}, "modelo_gemini_utilizado": modelo, "itens": itens, "fontes_sem_resultado": sem_resultado, "fontes_sem_publicacao_hoje": sem_publicacao, "fontes_com_erro_tecnico": erros, "validacao_fontes": validacao, "cobertura_fontes": cobertura_fontes, "estatisticas_por_boletim": stats})
+    boletim.update({"data_execucao": hoje.isoformat(), "janela_aplicada": {"inicio": inicio_iso, "fim": fim_iso}, "modelo_gemini_utilizado": modelo, "itens": itens, "fontes_sem_resultado": sem_resultado, "fontes_sem_publicacao_hoje": sem_publicacao, "fontes_com_erro_tecnico": erros, "fontes_com_falha_classificacao": falhas_classificacao, "validacao_fontes": validacao, "cobertura_fontes": cobertura_fontes, "estatisticas_por_boletim": stats})
     boletim["boletins_config"] = {"descricao": "Informativo com atualizações legislativas, regulamentações, consultas públicas e publicações de órgãos reguladores.", "boletins_disponiveis": SLUGS, "nomes_radares": NOMES, "clusters_por_boletim": CLUSTERS, "fontes_email_pendentes": EMAIL, "fontes_pendentes_integracao": {"regulatorio-oleo-gas": ["Câmara dos Deputados", "Senado Federal", "Agência Eixos"]}, "mapeamento_fonte_boletim": MAPA, "fontes_em_defeso": log["fontes_suspensas"]}
     boletim["auditoria"] = {"total_itens": len(itens), "itens_com_alguma_rejeicao": sum(bool(i.get("boletins_rejeitados")) for i in itens), "itens_com_bloqueio_f1": len(
         {
@@ -1594,9 +1802,9 @@ def main():
             for titulo in titulos
             if titulo
         }
-    ), "rejeicoes_por_boletim": dict(rejeicoes), "resgates_por_escassez": resgates, "candidatos_revisao_humana": candidatos_revisao, "cascata_gemini": cascata, "nao_classificadas_pela_ia": len(nao_devolvidas), "sugestoes_sem_ia": {k: distribuicao[k] for k in ("com_radar_sugerido", "por_metodo", "sem_radar")}, "top_palavras_chave_detectadas": [{"palavra": p, "ocorrencias": c} for p, c in palavras.most_common(20)]}
+    ), "rejeicoes_por_boletim": dict(rejeicoes), "resgates_por_escassez": resgates, "candidatos_revisao_humana": candidatos_revisao, "relevancia_editorial_distribuicao": resumo_relevancia, "cascata_gemini": cascata, "nao_classificadas_pela_ia": len(nao_devolvidas), "sugestoes_sem_ia": {k: distribuicao[k] for k in ("com_radar_sugerido", "por_metodo", "sem_radar")}, "top_palavras_chave_detectadas": [{"palavra": p, "ocorrencias": c} for p, c in palavras.most_common(20)]}
     log["cobertura_fontes"] = cobertura_fontes
-    log["resultado"] = {"status": "sucesso", "etapa_ia": etapa_ia["situacao"], "modelo_gemini_utilizado": modelo, "itens_aceitos": len(itens), "fontes_ativas": len(material), "fontes_suspensas": len(suspensas), "fontes_inativas": len(inativas), "fontes_sem_resultado": len(sem_resultado), "fontes_sem_publicacao_hoje": len(sem_publicacao), "fontes_com_erro_tecnico": len(erros), "cobertura_resumo": cobertura_fontes["resumo"], "itens_por_boletim": stats, "filtro1_bloqueios": {s: len(v) for s, v in bloqueios.items()}, "auditoria": boletim["auditoria"]}
+    log["resultado"] = {"status": "sucesso", "etapa_ia": etapa_ia["situacao"], "modelo_gemini_utilizado": modelo, "itens_aceitos": len(itens), "fontes_ativas": len(material), "fontes_suspensas": len(suspensas), "fontes_inativas": len(inativas), "fontes_sem_resultado": len(sem_resultado), "fontes_sem_publicacao_hoje": len(sem_publicacao), "fontes_com_erro_tecnico": len(erros), "fontes_com_falha_classificacao": len(falhas_classificacao), "cobertura_resumo": cobertura_fontes["resumo"], "itens_por_boletim": stats, "filtro1_bloqueios": {s: len(v) for s, v in bloqueios.items()}, "auditoria": boletim["auditoria"]}
     resumo_cov = cobertura_fontes["resumo"]
     print(
         "Cobertura: "

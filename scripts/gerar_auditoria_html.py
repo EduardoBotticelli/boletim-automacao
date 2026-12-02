@@ -286,6 +286,23 @@ def renderizar_auditoria(boletim, log):
             ]
         )
 
+    falhas_ia = []
+    for registro in boletim.get("fontes_com_falha_classificacao", []):
+        if isinstance(registro, dict):
+            falhas_ia.append(
+                [
+                    escapar(registro.get("fonte")),
+                    escapar(registro.get("situacao")),
+                    escapar(registro.get("motivo")),
+                ]
+            )
+
+    rel_dist = (boletim.get("auditoria", {}).get("relevancia_editorial_distribuicao") or {}).get("relevancia") or {}
+    relevancia_linhas = [
+        [escapar(nivel), escapar(rel_dist.get(nivel, 0))]
+        for nivel in ("alta", "media", "baixa")
+    ]
+
     links = []
     for slug in config.get("boletins_disponiveis", []):
         nome = nomes_radares.get(slug, slug)
@@ -341,7 +358,7 @@ def renderizar_auditoria(boletim, log):
         ),
         secao(
             5,
-            "Erros técnicos",
+            "Erros técnicos de coleta",
             tabela(
                 ["Fonte", "Motivo"],
                 linhas_fontes_com_motivo(
@@ -352,36 +369,49 @@ def renderizar_auditoria(boletim, log):
         ),
         secao(
             6,
+            "Falhas de classificação (IA)",
+            tabela(
+                ["Fonte", "Situação", "Motivo"],
+                falhas_ia,
+            ),
+        ),
+        secao(
+            7,
             "Fontes em defeso",
             tabela(["Fonte", "Motivo", "Retomada"], fontes_suspensas),
         ),
         secao(
-            7,
+            8,
             "Totais por Radar",
             tabela(["Radar", "Total"], totais_radares),
         ),
         secao(
-            8,
+            9,
+            "Relevância editorial (informativa)",
+            tabela(["Relevância", "Itens"], relevancia_linhas),
+        ),
+        secao(
+            10,
             "Bloqueios por Radar",
             tabela(["Radar", "Quantidade"], bloqueios_por_radar),
         ),
         secao(
-            9,
+            11,
             "Itens bloqueados",
             tabela(["Radar", "Item"], itens_bloqueados),
         ),
         secao(
-            10,
+            12,
             "Rejeições por Radar",
             tabela(["Radar", "Quantidade"], rejeicoes),
         ),
         secao(
-            11,
+            13,
             "Palavras-chave",
             tabela(["Palavra", "Ocorrências"], palavras_chave),
         ),
         secao(
-            12,
+            14,
             "Itens sem classificação",
             tabela(
                 ["Fonte", "Item", "Exclusão automática", "Candidato recuperável"],
@@ -389,7 +419,7 @@ def renderizar_auditoria(boletim, log):
             ),
         ),
         secao(
-            13,
+            15,
             "Páginas de validação",
             f'<div class="links">{"".join(links)}</div>',
         ),
