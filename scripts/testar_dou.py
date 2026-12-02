@@ -552,9 +552,20 @@ def teste_trecho_sai_abaixo_do_resumo_na_secao_do_dou():
     assert html.index('href="https://www.in.gov.br/web/dou/-/portaria-conjunta-n-219', lista) > lista
 
 
+def teste_leitura_com_bloqueio_waf_informa_causa():
+    waf_html = "<html><body>The requested URL was rejected. Please consult your administrator. Your support ID is: 572286198714427294</body></html>"
+    try:
+        cd.ler_leitura(waf_html, "dou1")
+    except cd.FalhaDou as erro:
+        assert "rejected" in str(erro).lower() or "erro" in str(erro).lower(), str(erro)
+        return
+    raise AssertionError("WAF deveria falhar com FalhaDou")
+
+
 TESTES = [
     teste_leitura_traz_todos_os_atos_com_os_campos,
     teste_leitura_sem_json_e_falha,
+    teste_leitura_com_bloqueio_waf_informa_causa,
     teste_regulatorio_segue_o_documento_na_secao_1,
     teste_secao_3_so_cade_e_mais_medicos_do_mec_ou_da_saude,
     teste_secao_1_e_fonte_dos_nove_radares,

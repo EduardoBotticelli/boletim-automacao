@@ -140,6 +140,9 @@ BLOCO = {
 }
 IGNORAR = {"script", "style", "noscript", "template", "svg"}
 NAVEGACAO = {"nav", "footer", "aside"}
+TAGS_VAZIAS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+IDS_NAVEGACAO = {"main-navigation", "portal-footer", "portal-header", "navigation", "govbr-busca-input"}
+ROLES_NAVEGACAO = {"navigation", "contentinfo"}
 MARCAS_SPA = ('id="root"', "id='root'", "<app-root", "ng-version", "__next_data__", 'id="app"', "data-reactroot")
 
 
@@ -151,6 +154,7 @@ class Leitor(HTMLParser):
         self.partes = []
         self.ignorando = 0
         self.navegacao = 0
+        self._pilha_nav = []
         self.link = None
         self.titulo = ""
         self.em_titulo = False
@@ -167,7 +171,7 @@ class Leitor(HTMLParser):
         self.partes.append(texto)
 
     def handle_starttag(self, tag, attrs):
-        a = {k: (v or "") for k, v in attrs}
+        a = {k.lower(): (v or "") for k, v in attrs}
         if tag == "script":
             self.scripts += 1
             tipo = a.get("type", "").lower()
@@ -185,7 +189,14 @@ class Leitor(HTMLParser):
             self.em_titulo = True
         if tag in IGNORAR:
             self.ignorando += 1
-        if tag in NAVEGACAO:
+        eh_nav = (
+            tag in NAVEGACAO
+            or a.get("id", "").lower() in IDS_NAVEGACAO
+            or a.get("role", "").lower() in ROLES_NAVEGACAO
+        )
+        if tag not in TAGS_VAZIAS:
+            self._pilha_nav.append((tag, eh_nav))
+        if eh_nav:
             self.navegacao += 1
         if self.ignorando:
             return
@@ -212,8 +223,13 @@ class Leitor(HTMLParser):
         if tag in IGNORAR and self.ignorando:
             self.ignorando -= 1
             return
-        if tag in NAVEGACAO and self.navegacao:
-            self.navegacao -= 1
+        if tag not in TAGS_VAZIAS and any(t == tag for t, _ in self._pilha_nav):
+            while self._pilha_nav:
+                t_aberta, eh_nav = self._pilha_nav.pop()
+                if eh_nav and self.navegacao:
+                    self.navegacao -= 1
+                if t_aberta == tag:
+                    break
         if self.ignorando:
             return
         if tag == "a" and self.link is not None:
@@ -270,7 +286,7 @@ def regiao_de_resultados(html_texto):
 
 
 def ler_html(html_texto, base):
-    """Le o HTML duas vezes se preciso: sem navegacao e, se sobrar pouco, com."""
+    """Le o HTML, mantendo navegacao filtrada exceto se uma tag nao fechada engolir o corpo."""
     leitor = Leitor(base, filtrar_navegacao=True)
     try:
         leitor.feed(html_texto)
@@ -278,7 +294,7 @@ def ler_html(html_texto, base):
     except Exception:
         pass
     total = leitor.chars_texto + leitor.chars_navegacao
-    if total and leitor.chars_navegacao > 0.7 * total:
+    if leitor.navegacao > 0 and total and leitor.chars_navegacao > 0.7 * total:
         # Um <nav> ou <aside> sem fechamento engoliria a pagina inteira.
         completo = Leitor(base, filtrar_navegacao=False)
         try:
@@ -324,6 +340,7 @@ SEGMENTOS_RUIDO = (
     "/acessibilidade", "/mapa-do-site", "/fale-conosco", "/ouvidoria",
     "/login", "/search", "/@@search", "/busca", "/rss", "/feed", "/contato",
     "/redes-sociais", "/perguntas-frequentes", "/servicos",
+    "/calendario-de-atividades", "/institucional", "/transparencia",
 )
 DOMINIOS_RUIDO = (
     "facebook.com", "twitter.com", "x.com", "instagram.com", "youtube.com",
@@ -452,6 +469,58 @@ def _limpar_descricao(trecho):
     return texto if len(texto) >= 20 else ""
 
 
+LINHA_ROTULO_DATA = re.compile(
+    r"publicad[oa] em|publica[cç][aã]o\s*:|atualizad[oa] em|[uú]ltima modifica[cç][aã]o|"
+    r"consulta(?:\s+e\s+audi[eê]ncia)?\s+p[uú]blica\s*:|audi[eê]ncia\s+p[uú]blica\s*:|"
+    r"tomada\s+de\s+subs[ií]dios\s*:|data\s*:|^\s*de\s+\d{1,2}/\d{1,2}/\d{4}\b",
+    re.I,
+)
+NORMAS_COM_DATA = re.compile(
+    r"\b(?:lei(?:\s+complementar)?|decreto(?:-lei)?|medida\s+provis[oó]ria|"
+    r"resolu[cç][aã]o(?:\s+[A-Za-z0-9/.-]+)?|portaria(?:\s+[A-Za-z0-9/.-]+)?|"
+    r"instru[cç][aã]o\s+normativa|emenda\s+constitucional|ato\s+declarat[oó]rio|"
+    r"parecer|nota\s+t[eé]cnica|s[uú]mula)\b[^.\n]{0,80}?"
+    r"(?:,\s*|\s+)de\s+(?:\d{1,2}(?:º|o)?\s+de\s+(?:janeiro|fevereiro|mar[cç]o|abril|maio|junho|"
+    r"julho|agosto|setembro|outubro|novembro|dezembro)\s+de\s+\d{4}|\d{1,2}/\d{1,2}/\d{4})",
+    re.I,
+)
+
+
+def _linha_so_data(linha):
+    resto = linha
+    for padrao in (DATA_BR, DATA_PONTO, DATA_ISO, DATA_EXTENSO, HORA):
+        resto = padrao.sub(" ", resto)
+    resto = METADADO_LINHA.sub(" ", resto)
+    resto = re.sub(r"\b(?:de|ate|até|a|em|às|as|e)\b", " ", resto, flags=re.I)
+    return len(re.findall(r"[A-Za-zÀ-ÿ]", resto)) < 3
+
+
+def escolher_data_publicacao(trecho, titulo=""):
+    """
+    Escolhe a data real da publicacao evitando datas de leis/atos citados no resumo.
+
+    1. Prioriza linhas de metadado/rotulo explicito ("Publicado em", "Consulta
+       Publica: ...", linhas que trazem apenas data/hora ou "de DD/MM/AAAA ate ...").
+    2. Sem linha de metadado, ignora datas ligadas a citacoes normativas
+       ("Lei nº ..., de DD de mes de AAAA").
+    3. Por fim, tenta o titulo (tambem sem citacoes normativas).
+    """
+    for linha in (trecho or "").splitlines():
+        limpa = " ".join(LINK_MD.sub(" ", linha).split())
+        if not limpa:
+            continue
+        if LINHA_ROTULO_DATA.search(limpa) or _linha_so_data(limpa):
+            achadas = datas_em(limpa)
+            if achadas:
+                return achadas[0]
+    sem_normas = NORMAS_COM_DATA.sub(" ", trecho or "")
+    achadas = datas_em(sem_normas)
+    if achadas:
+        return achadas[0]
+    achadas_titulo = datas_em(NORMAS_COM_DATA.sub(" ", titulo or ""))
+    return achadas_titulo[0] if achadas_titulo else None
+
+
 def publicacoes_da_listagem(texto, base, inicio, fim, minimo_titulo=15):
     """
     Publicacoes de uma listagem, com a data que as acompanha.
@@ -486,8 +555,8 @@ def publicacoes_da_listagem(texto, base, inicio, fim, minimo_titulo=15):
         c["depois"] = texto[c["fim"]:proximo]
         c["antes"] = texto[anterior:c["inicio"]]
 
-    depois = sum(1 for c in candidatos if datas_em(c["depois"]))
-    antes = sum(1 for c in candidatos if datas_em(c["antes"]))
+    depois = sum(1 for c in candidatos if escolher_data_publicacao(c["depois"], c["titulo"]))
+    antes = sum(1 for c in candidatos if escolher_data_publicacao(c["antes"], c["titulo"]))
     lado = "depois" if depois >= antes else "antes"
 
     vistos, publicacoes = set(), []
@@ -495,8 +564,7 @@ def publicacoes_da_listagem(texto, base, inicio, fim, minimo_titulo=15):
         if c["chave"] in vistos:
             continue
         vistos.add(c["chave"])
-        datas = datas_em(c[lado]) or datas_em(c["titulo"])
-        data = datas[0] if datas else None
+        data = escolher_data_publicacao(c[lado], c["titulo"])
         hora = HORA.search(c[lado]) if data else None
         publicacoes.append({
             "titulo": c["titulo"][:200],
@@ -785,7 +853,59 @@ PDF_B3 = re.compile(r"\[Download do Documento\]\((https?://[^\s)]+)\)")
 
 
 class FalhaColeta(Exception):
-    """O metodo gratuito nao funcionou; a fonte cai para o Firecrawl."""
+    """O metodo gratuito nao funcionou; a fonte cai para o Firecrawl (ou registra falha)."""
+
+    def __init__(self, mensagem, tipo="erro", url_fallback="", pular_firecrawl=False):
+        super().__init__(mensagem)
+        self.tipo = tipo
+        self.url_fallback = url_fallback
+        self.pular_firecrawl = pular_firecrawl
+
+
+MARCAS_ERRO_ORIGEM = (
+    "estamos em manutenção",
+    "estamos em manutencao",
+    "conteúdo restrito",
+    "conteudo restrito",
+    "é necessário autenticar para visualizar",
+    "e necessario autenticar para visualizar",
+    "require_login",
+    "access denied",
+    "internal server error",
+    "bad gateway",
+    "service unavailable",
+    "the requested url was rejected",
+)
+
+
+def detectar_falha_conteudo(conteudo, publicacoes=None):
+    """
+    Identifica paginas de erro, bloqueio WAF/Cloudflare ou listagens dinamicas
+    nao carregadas no HTML/Markdown.
+
+    Devolve (categoria, motivo), onde categoria e '' quando o conteudo parece
+    valido, 'erro_conteudo_origem' para bloqueio/manutencao/HTTP de erro ou
+    'conteudo_nao_extraido' para SPA/widget vazio.
+    """
+    t = (conteudo or "").lower()
+    if not t.strip():
+        return "", ""
+    for marcador in MARCAS_ERRO_ORIGEM:
+        if marcador in t:
+            return "erro_conteudo_origem", f"A origem retornou página de erro/manutenção ({marcador})."
+    if "cloudflare" in t and any(
+        m in t for m in ("errorcode_520", "origin web server", "attention required", "just a moment", "error 5", "ray id")
+    ):
+        return "erro_conteudo_origem", "A origem retornou página de erro/bloqueio do Cloudflare."
+    sem_links = not publicacoes
+    if sem_links and (
+        re.search(r"resultados da pesquisa:\s*carregando", t)
+        or (("pesquisar notícias" in t or "pesquisar noticias" in t) and "carregando" in t)
+    ):
+        return "conteudo_nao_extraido", "Listagem dinâmica não carregada no HTML (Carregando)."
+    if sem_links and "nenhum item encontrado" in t and "{{" in t and "}}" in t:
+        return "conteudo_nao_extraido", "Listagem dinâmica não renderizada (template JS vazio)."
+    return "", ""
 
 
 def novo_cliente():
@@ -813,11 +933,25 @@ def _json(registro, contexto):
 
 
 def _regiao_de_conteudo(html_texto):
-    """A regiao de conteudo do Plone, sem o menu do gov.br, quando existe."""
+    """A regiao de conteudo do Plone, sem o menu e rodape do gov.br, quando existe."""
     for marca in MARCAS_CONTEUDO:
         posicao = html_texto.find(marca)
         if posicao != -1:
-            return html_texto[posicao:]
+            fim = min(
+                [
+                    x
+                    for x in (
+                        html_texto.find('id="portal-footer', posicao),
+                        html_texto.find("id='portal-footer", posicao),
+                        html_texto.find("<footer", posicao),
+                        html_texto.find('id="main-navigation', posicao),
+                        html_texto.find("id='main-navigation", posicao),
+                    )
+                    if x != -1
+                ]
+                or [len(html_texto)]
+            )
+            return html_texto[posicao:fim]
     return ""
 
 
@@ -836,15 +970,18 @@ def listagem_html(cliente, fonte, inicio, fim):
     registro = _exigir(cliente.baixar(fonte["url"]), "listagem")
     base = registro["url_final"]
     regiao = _regiao_de_conteudo(registro["texto"])
-    publicacoes, texto = [], ""
-    for trecho in ([regiao] if regiao else []) + [registro["texto"]]:
-        texto = ler_html(trecho, base).texto()
-        publicacoes = publicacoes_da_listagem(texto, base, inicio, fim)
-        if fonte.get("padrao_link"):
-            publicacoes = [p for p in publicacoes if fonte["padrao_link"] in p["url"]]
-        if publicacoes:
-            break
+    trecho = regiao if regiao else registro["texto"]
+    texto = ler_html(trecho, base).texto()
+    categoria, motivo = detectar_falha_conteudo(texto)
+    if categoria == "erro_conteudo_origem":
+        raise FalhaColeta(motivo, tipo="erro_conteudo_origem", pular_firecrawl=True)
+    publicacoes = publicacoes_da_listagem(texto, base, inicio, fim)
+    if fonte.get("padrao_link"):
+        publicacoes = [p for p in publicacoes if fonte["padrao_link"] in p["url"]]
     publicacoes = _sem_navegacao(publicacoes)
+    categoria, motivo = detectar_falha_conteudo(texto, publicacoes)
+    if categoria:
+        raise FalhaColeta(motivo, tipo=categoria, pular_firecrawl=(categoria == "erro_conteudo_origem"))
     return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": texto}
 
 
@@ -884,7 +1021,7 @@ def api_bcb(cliente, fonte, inicio, fim):
     return {"publicacoes": publicacoes, "listadas": listadas, "texto": texto}
 
 
-def ler_linhas_receita(html_texto):
+def ler_linhas_receita(html_texto, url_padrao=""):
     """Uma publicacao por linha da tabela de resultados do SIJUT.
 
     O SIJUT já alterou os atributos CSS das linhas. Identifique a estrutura
@@ -896,18 +1033,27 @@ def ler_linhas_receita(html_texto):
         linha = re.sub(r"<!--.*?-->", "", linha_bruta, flags=re.S)
         celulas = [" ".join(html.unescape(re.sub(r"<[^>]+>", " ", c)).split())
                    for c in re.findall(r"<td[^>]*>(.*?)</td>", linha, re.S | re.I)]
+        if len(celulas) < 4:
+            continue
         ato = (
             re.search(r"consulta/externa/(\d+)", linha, re.I)
             or re.search(r"[?&]idAto=(\d+)", html.unescape(linha), re.I)
             or re.search(r"\bidAto=(\d+)", html.unescape(linha), re.I)
+            or re.search(r"""data-(?:id|ato)\s*=\s*["']?(\d{4,})""", linha, re.I)
+            or re.search(r"""\b(?:visualizar|abrir|exibir|consultar)\w*\(\s*["']?(\d{4,})""", linha, re.I)
         )
-        if len(celulas) < 4 or not ato:
+        datas = datas_em(celulas[3])
+        if not ato and not (url_padrao and datas and celulas[0] and celulas[1] and sem_acento(celulas[0]).lower() not in ("tipo", "tipo do ato")):
             continue
         tipo, numero, orgao = celulas[0], celulas[1], celulas[2]
-        datas = datas_em(celulas[3])
+        url = (
+            f"https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/{ato.group(1)}"
+            if ato
+            else url_padrao
+        )
         publicacoes.append({
             "titulo": " ".join(f"{tipo} {orgao} nº {numero}".split()),
-            "url": f"https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/{ato.group(1)}",
+            "url": url,
             "data": datas[0].isoformat() if datas else "",
             "descricao": (celulas[4] if len(celulas) > 4 else "")[:400],
             "orgao": orgao,
@@ -955,7 +1101,7 @@ def tabela_receita(cliente, fonte, inicio, fim, paginas=6):
     for pagina in range(1, paginas + 1):
         url = re.sub(r"([?&])p=\d+", rf"\g<1>p={pagina}", base)
         registro = _exigir(cliente.baixar(url), "tabela da Receita")
-        linhas = ler_linhas_receita(registro["texto"])
+        linhas = ler_linhas_receita(registro["texto"], url_padrao=url)
         if pagina == 2 and not linhas and len(publicacoes) >= 100:
             # Com o filtro da janela, pagina 2 vazia quer dizer que acabou. So
             # desconfia quando a primeira veio grande a ponto de parecer corte.
@@ -1008,17 +1154,29 @@ def pagina_do_ano(cliente, fonte, inicio, fim):
         registro = cliente.baixar(url)
         if registro["status"] == 404:
             continue
-        _exigir(registro, f"página de {ano}")
+        try:
+            _exigir(registro, f"página de {ano}")
+        except FalhaColeta as erro:
+            erro.url_fallback = url
+            raise
         achou_pagina = True
         base = registro["url_final"].rstrip("/")
-        texto = ler_html(_regiao_de_conteudo(registro["texto"]) or registro["texto"], base).texto()
+        trecho = _regiao_de_conteudo(registro["texto"]) or registro["texto"]
+        texto = ler_html(trecho, base).texto()
+        categoria, motivo = detectar_falha_conteudo(texto)
+        if categoria == "erro_conteudo_origem":
+            raise FalhaColeta(motivo, tipo=categoria, url_fallback=url, pular_firecrawl=True)
         textos.append(texto)
-        publicacoes.extend(
+        encontradas = [
             p for p in publicacoes_da_listagem(texto, base, inicio, fim)
             if urlparse(p["url"]).path.rstrip("/").lower().startswith(urlparse(base).path.lower() + "/")
-        )
+        ]
+        categoria, motivo = detectar_falha_conteudo(texto, encontradas)
+        if categoria:
+            raise FalhaColeta(motivo, tipo=categoria, url_fallback=url)
+        publicacoes.extend(encontradas)
     if not achou_pagina:
-        raise FalhaColeta("nenhuma página de ano encontrada")
+        raise FalhaColeta("nenhuma página de ano encontrada", url_fallback=f"{fonte['url'].rstrip('/')}/{fim.year}")
     return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": "\n\n".join(textos)}
 
 

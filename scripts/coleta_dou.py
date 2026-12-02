@@ -121,6 +121,11 @@ def ler_leitura(html_bruto, secao):
     """Os atos que a leitura do jornal traz no JSON embutido (<script id="params">)."""
     achado = re.search(r'<script[^>]*id="params"[^>]*>(.*?)</script>', html_bruto or "", re.S)
     if not achado:
+        import coleta_direta
+
+        _, motivo = coleta_direta.detectar_falha_conteudo(html_bruto)
+        if motivo:
+            raise FalhaDou(motivo)
         raise FalhaDou("a leitura do jornal não trouxe o JSON dos atos")
     try:
         dados = json.loads(achado.group(1))

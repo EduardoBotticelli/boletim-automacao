@@ -1723,6 +1723,198 @@ def teste_log_do_workflow_mostra_o_andamento():
     assert texto.count("GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}") == 3
 
 
+def teste_listagem_dinamica_vazia_nao_extrai_menus_nem_rodape():
+    base = "https://www.gov.br/aneel/pt-br/assuntos/noticias"
+    menu_gigante = "".join(
+        f"<li><a href='https://www.gov.br/aneel/pt-br/assuntos/tema-{i}'>Tema Institucional {i} da Agencia</a></li>"
+        for i in range(40)
+    )
+    html_texto = (
+        f"<html><body><nav id='main-navigation'><ul>{menu_gigante}</ul></nav>"
+        f"<div id='content-core'><h1>Notícias</h1><p>Pesquisar Notícias</p>"
+        f"<p>Resultados da pesquisa:</p><p>Carregando</p></div>"
+        f"<footer id='portal-footer'><ul>{menu_gigante}</ul></footer></body></html>"
+    )
+    cliente = ClienteHttpFalso({base: (200, html_texto)})
+    fonte = {"fonte": "ANEEL | Últimas Notícias", "categoria": "Energia e Recursos", "url": base, "coleta": "html"}
+    try:
+        cd.coletar(cliente, fonte, INICIO, FIM)
+        raise AssertionError("listagem com Carregando deveria falhar em coleta_direta")
+    except cd.FalhaColeta as erro:
+        assert erro.tipo == "conteudo_nao_extraido", erro.tipo
+
+    # Se o Firecrawl tambem receber a tela de Carregando, nao entra no dossier nem vira menu.
+    fc = FirecrawlFalso({base: "Notícias\nPesquisar Notícias\nResultados da pesquisa:\nCarregando\n" + "Menu " * 200}, {})
+    material, _ = gb.coletar(fc, [fonte], INICIO, FIM, pausa=0, cliente=cliente, coletor=cd.coletar)
+    assert material[0]["status"] == "conteudo_nao_extraido", material[0]
+    dossier, processadas = gb.montar_dossier(material)
+    assert dossier == []
+    assert processadas[0]["status"] == "conteudo_nao_extraido"
+
+
+def teste_cvm_carregando_com_busca_aproveita_descobertas():
+    base = "https://www.gov.br/cvm/pt-br/assuntos/noticias"
+    html_texto = (
+        "<div id='content-core'><p>Pesquisar Notícias</p><p>Resultados da pesquisa: Carregando</p></div>"
+        "<footer id='portal-footer'><a href='https://www.gov.br/cvm/pt-br/assuntos/governanca'>Governança</a></footer>"
+    )
+    cliente = ClienteHttpFalso({base: (200, html_texto)})
+    fonte = {"fonte": "CVM | Notícias", "categoria": "Financeiro", "url": base, "coleta": "html", "busca": True}
+    fc = FirecrawlFalso(
+        {base: "Pesquisar Notícias\nResultados da pesquisa:\nCarregando\n" + "Texto " * 150},
+        {"www.gov.br/cvm/pt-br": [("https://www.gov.br/cvm/pt-br/assuntos/noticias/cvm-edita-resolucao", "CVM edita resolução", "Nova norma.")]},
+    )
+    material, buscas = gb.coletar(fc, [fonte], INICIO, FIM, pausa=0, cliente=cliente, coletor=cd.coletar)
+    assert buscas[0]["executada"] and buscas[0]["resultados"] == 1
+    dossier, processadas = gb.montar_dossier(material)
+    assert len(dossier) == 1 and "cvm-edita-resolucao" in dossier[0]["conteudo"]
+    assert processadas[0]["status"] == "ok" and processadas[0]["conteudo_da_busca_complementar"]
+
+
+def teste_pagina_legitima_sem_data_e_sem_marcador_dinamico_e_preservada():
+    base = "https://www.gov.br/mme/pt-br/assuntos/conselhos-e-comites/cnpe/comunicacoes"
+    html_texto = (
+        "<div id='content-core'>"
+        f"<a href='{base}/resolucao-cnpe-1'>Resolução CNPE nº 1 estabelece novas diretrizes de biocombustíveis</a>"
+        f"<a href='{base}/resolucao-cnpe-2'>Resolução CNPE nº 2 aprova cronograma de leilões de capacidade</a>"
+        "</div><footer id='portal-footer'><a href='https://www.gov.br/mme/pt-br/acesso-a-informacao'>Acesso</a></footer>"
+    )
+    cliente = ClienteHttpFalso({base: (200, html_texto)})
+    coleta = cd.coletar(cliente, {"fonte": "CNPE", "url": base, "coleta": "html"}, INICIO, FIM)
+    assert coleta["listadas"] == 2
+    assert all(p["enviar"] and p["data"] == "" for p in coleta["publicacoes"])
+
+
+def teste_extracao_de_data_ignora_lei_citada_antes_da_data_da_consulta():
+    base = "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica"
+    html_texto = (
+        "<div id='content-core'>"
+        f"<p><a href='{base}/2026/consulta-26-2026'>Consulta e Audiência Públicas nº 26/2026</a></p>"
+        "<p>Objetivo: receber contribuições sobre proposta de resolução nos termos previstos na Lei nº 15.075, de 26 de dezembro de 2024, para contratos de E&amp;P.</p>"
+        "<p>Consulta pública: 30/09/2026 a 15/10/2026</p>"
+        "<p>Audiência Pública: 21/10/2026</p>"
+        "</div>"
+    )
+    cliente = ClienteHttpFalso({f"{base}/2026": (200, html_texto)})
+    coleta = cd.coletar(cliente, {"fonte": "ANP | Consultas", "url": base, "coleta": "anp_ano"}, INICIO, FIM)
+    assert coleta["listadas"] == 1
+    pub = coleta["publicacoes"][0]
+    assert pub["data"] == "2026-09-30", pub
+    assert pub["na_janela"] and pub["enviar"], pub
+
+
+def teste_deteccao_de_erros_de_origem_e_mma_sem_credito_firecrawl():
+    # Cloudflare 520, Bad Gateway e template JS vazio (ONS)
+    assert gb.falha_conteudo("Error 520 Cloudflare origin web server Ray ID: abc")[0] == "erro_conteudo_origem"
+    assert gb.falha_conteudo("<html><body><pre>Bad Gateway</pre></body></html>")[0] == "erro_conteudo_origem"
+    assert gb.falha_conteudo("# Notícias\nNenhum item encontrado\n- [{{texto}}](https://x/{{link}})")[0] == "conteudo_nao_extraido"
+    # CCEE com Loading... em carrossel mas com publicacoes nao falha
+    assert cd.detectar_falha_conteudo("Notícia real 10/10/2026 Loading...", publicacoes=[{"titulo": "x"}]) == ("", "")
+
+    # MMA retornando Conteudo Restrito na coleta direta nao gasta Firecrawl
+    url_mma = "https://www.gov.br/mma/pt-br/assuntos/noticias/ultimas-noticias"
+    html_restrito = "<div id='content-core'><h1>Conteúdo Restrito</h1><p>É necessário autenticar para visualizar essa página.</p></div>"
+    cliente = ClienteHttpFalso({url_mma: (200, html_restrito)})
+    fc = FirecrawlFalso({}, {})
+    fonte = {"fonte": "Ministério do Meio Ambiente | Notícias", "categoria": "Ambiental", "url": url_mma, "coleta": "html"}
+    material, _ = gb.coletar(fc, [fonte], INICIO, FIM, pausa=0, cliente=cliente, coletor=cd.coletar)
+    assert fc.coletas == [], f"nao devia gastar Firecrawl em Conteudo Restrito: {fc.coletas}"
+    assert material[0]["status"] == "erro_conteudo_origem"
+
+
+def teste_anp_ano_usa_url_do_ano_no_fallback_e_apara_menu_govbr():
+    base = "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/pautas-atas"
+    url_2026 = f"{base}/2026"
+    fonte = {"fonte": "ANP | Pautas", "categoria": "Energia", "url": base, "coleta": "anp_ano", "pagina_inteira": True}
+
+    def coletor_timeout(cliente, f, inicio, fim):
+        raise cd.FalhaColeta("página de 2026: The read operation timed out", url_fallback=url_2026)
+
+    menu = "[Ir para o Conteúdo](https://www.gov.br/anp#c)\n" + ("- [Menu](https://www.gov.br/anp/menu)\n" * 1000)
+    corpo = "\n# Pautas e Atas 2026\n" + ("Ata da reunião ordinária realizada em 30/09/2026.\n" * 30)
+    fc = FirecrawlFalso({url_2026: menu + corpo}, {})
+    material, _ = gb.coletar(fc, [fonte], INICIO, FIM, pausa=0, cliente=object(), coletor=coletor_timeout)
+    assert fc.coletas == [url_2026], f"fallback deveria usar {url_2026}, usou {fc.coletas}"
+    assert material[0]["url_coletada"] == url_2026
+    assert material[0]["pagina"].startswith("# Pautas e Atas 2026"), material[0]["pagina"][:80]
+
+
+def teste_receita_aceita_linhas_sem_href_e_fallback_filtra_orgaos():
+    url = "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action?p=1"
+    html_sem_link = """<table><tbody>
+    <tr><td>Tipo do ato</td><td>Nº</td><td>Órgão</td><td>Publicação</td><td>Ementa</td></tr>
+    <tr><td>Ato Declaratório Executivo</td><td>71</td><td>ALF/BHE</td><td>30/09/2026</td><td>Habilita no Repetro.</td></tr>
+    <tr><td>Solução de Consulta</td><td>210</td><td>Cosit</td><td>30/09/2026</td><td>Interpreta legislação tributária.</td></tr>
+    </tbody></table>"""
+    linhas = cd.ler_linhas_receita(html_sem_link, url_padrao=url)
+    assert len(linhas) == 2 and all(p["url"] == url for p in linhas), linhas
+
+    itens = [
+        {"fonte": "Receita Federal | Normas", "titulo": "Ato Declaratório Executivo N° 71 - ALF/BHE", "boletins": ["direito-tributario"]},
+        {"fonte": "Receita Federal | Normas", "titulo": "Solução de Consulta N° 210 - Cosit", "boletins": ["direito-tributario"]},
+    ]
+    fontes = [{"fonte": "Receita Federal | Normas", "orgaos": ["RFB", "Cosit", "Corat"]}]
+    processadas = [{"fonte": "Receita Federal | Normas", "metodo_usado": "firecrawl", "queda_firecrawl": True}]
+    excl = gb.filtrar_orgaos_fallback(itens, fontes, processadas)
+    assert excl == {"Receita Federal | Normas": {"ALF": 1}}, excl
+    assert "exclusao_editorial_automatica" in itens[0]
+    assert "exclusao_editorial_automatica" not in itens[1]
+
+
+def teste_relatorio_cobertura_separa_cinco_estados_e_auditoria_html():
+    import gerar_auditoria_html as auditoria_html
+
+    ativas = [
+        {"fonte": "Fonte Funcionando", "categoria": "Tributário", "coleta": "html"},
+        {"fonte": "Fonte Sem Novidades", "categoria": "Energia", "coleta": "html"},
+        {"fonte": "Fonte Falha Tecnica", "categoria": "Energia", "coleta": "firecrawl"},
+        {"fonte": "Fonte Nao Extraida", "categoria": "Energia", "coleta": "html"},
+        {"fonte": "Fonte Estruturada IA Falhou", "categoria": "Ambiental", "coleta": "email"},
+    ]
+    suspensas = [{"fonte": "MME | Consultas Públicas", "categoria": "Energia", "coleta": "mme_consultas", "motivo_suspensao": "Aguardando testes", "reativar_em": ""}]
+    processadas = [
+        {"fonte": "Fonte Funcionando", "status": "ok", "metodo_usado": "html", "publicacoes_listadas": 3, "publicacoes_na_janela": 1, "publicacoes_enviadas": 1, "tamanho_chars": 1200},
+        {"fonte": "Fonte Sem Novidades", "status": "ok", "metodo_usado": "html", "sem_publicacao_na_janela": True, "publicacoes_listadas": 10, "publicacoes_na_janela": 0, "publicacoes_enviadas": 0, "tamanho_chars": 0},
+        {"fonte": "Fonte Falha Tecnica", "status": "erro_conteudo_origem", "metodo_usado": "firecrawl", "erro": "Cloudflare 520", "tamanho_chars": 1200},
+        {"fonte": "Fonte Nao Extraida", "status": "conteudo_nao_extraido", "metodo_usado": "firecrawl", "erro": "Listagem dinâmica não carregada (Carregando).", "tamanho_chars": 900},
+        {"fonte": "Fonte Estruturada IA Falhou", "status": "ok", "metodo_usado": "email", "publicacoes_listadas": 4, "publicacoes_na_janela": 4, "publicacoes_enviadas": 4, "tamanho_chars": 2000},
+    ]
+    itens = [
+        {"fonte": "Fonte Funcionando", "titulo": "Norma 1", "boletins": ["direito-tributario"]},
+        {"fonte": "Fonte Estruturada IA Falhou", "titulo": "Portaria X", "boletins": ["ambiental-esg"]},
+    ]
+    etapa_ia = {"fontes_nao_classificadas": {"Fonte Estruturada IA Falhou": {"situacao": "falhou", "lote": 2, "publicacoes_seguem_pelas_regras": True}}}
+    cov = gb.montar_cobertura_fontes(ativas, suspensas, processadas, itens, etapa_ia, {"Fonte Nao Extraida"}, {"Fonte Sem Novidades"})
+    assert cov["resumo"] == {
+        "funcionando": 2,
+        "sem_novidades": 1,
+        "falha_tecnica": 1,
+        "conteudo_nao_extraido": 1,
+        "suspensa": 1,
+        "total": 6,
+    }, cov["resumo"]
+    por_nome = {r["fonte"]: r for r in cov["fontes"]}
+    assert por_nome["Fonte Estruturada IA Falhou"]["estado_cobertura"] == "funcionando"
+    assert por_nome["Fonte Estruturada IA Falhou"]["status_ia"] == "falhou"
+    assert por_nome["MME | Consultas Públicas"]["estado_cobertura"] == "suspensa"
+
+    boletim_falso = {
+        "boletins_config": {"nomes_radares": gb.NOMES, "boletins_disponiveis": gb.SLUGS, "fontes_em_defeso": [{"fonte": "MME | Consultas Públicas", "motivo": "Aguardando testes", "reativar_em": ""}]},
+        "itens": itens,
+        "validacao_fontes": [],
+        "cobertura_fontes": cov,
+        "fontes_sem_resultado": [{"fonte": "Fonte Nao Extraida", "motivo": "Carregando"}],
+        "fontes_sem_publicacao_hoje": [{"fonte": "Fonte Sem Novidades", "motivo": "Sem itens"}],
+        "fontes_com_erro_tecnico": [{"fonte": "Fonte Falha Tecnica", "motivo": "Cloudflare 520"}],
+        "estatisticas_por_boletim": {},
+        "auditoria": {},
+    }
+    log_falso = {"fontes_processadas": processadas, "cobertura_fontes": cov, "resultado": {}}
+    html_out = auditoria_html.renderizar_auditoria(boletim_falso, log_falso)
+    for rotulo in ("Resumo de cobertura", "Funcionando", "Sem novidades", "Falha técnica", "Conteúdo não extraído", "Suspensa", "MME | Consultas Públicas"):
+        assert rotulo in html_out, rotulo
+
+
 TESTES = [
     teste_busca_sobrevive_em_pagina_grande,
     teste_sem_busca_o_comportamento_nao_muda,
@@ -1803,6 +1995,14 @@ TESTES = [
     teste_resumo_perde_os_restos_da_pagina,
     teste_listagem_tira_data_tags_e_chapeu_e_mantem_os_acentos,
     teste_agricultura_registra_licitacoes_e_titulos_repetidos,
+    teste_listagem_dinamica_vazia_nao_extrai_menus_nem_rodape,
+    teste_cvm_carregando_com_busca_aproveita_descobertas,
+    teste_pagina_legitima_sem_data_e_sem_marcador_dinamico_e_preservada,
+    teste_extracao_de_data_ignora_lei_citada_antes_da_data_da_consulta,
+    teste_deteccao_de_erros_de_origem_e_mma_sem_credito_firecrawl,
+    teste_anp_ano_usa_url_do_ano_no_fallback_e_apara_menu_govbr,
+    teste_receita_aceita_linhas_sem_href_e_fallback_filtra_orgaos,
+    teste_relatorio_cobertura_separa_cinco_estados_e_auditoria_html,
 ]
 
 
