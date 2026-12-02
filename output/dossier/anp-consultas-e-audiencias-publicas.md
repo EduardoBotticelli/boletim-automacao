@@ -167,17 +167,3 @@ Compartilhe:
 [Compartilhe por WhatsApp](https://api.whatsapp.com/send?text=https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/2026)
 
 [link para Copiar para área de transferência](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/2026)
-
-Rejeitar
-
-Fale Agora
-[Refazer a busca](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026)
-
-Ajude a melhorar o gov.br
-
-Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você.
-
-Agora não
-Responder pesquisa
-
-Não exibir esta mensagem novamente.

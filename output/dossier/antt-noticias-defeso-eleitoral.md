@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+ÉTICA E INTEGRIDADE
+
+[Comissão de Ética da ANTT registra 331 manifestações em 2026 e reforça atuação preventiva](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/comissao-de-etica-da-antt-registra-331-manifestacoes-em-2026-e-reforca-atuacao-preventiva)
+
+02/12/2026
+
+-
+Com foco na orientação dos agentes públicos e na prevenção de conflitos de interesses, Comissão também promoveu ações educativas e debates sobre os desafios da inteligência artificial na administração pública
+
+PLANEJAMENTO
+
+[ANTT participa da construção do planejamento nacional de transportes até 2050](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-participa-da-construcao-do-planejamento-nacional-de-transportes-ate-2050)
+
+02/12/2026
+
+-
+Plano Nacional de Logística reúne 112 objetivos e 31 eixos prioritários para orientar investimentos, modernizar a infraestrutura, melhorar o transporte de cargas e passageiros e ampliar a integração entre as regiões brasileiras
+
 BALANÇO DE NOVEMBRO
 
 [ANTT avança em investimentos, segurança viária e modernização dos transportes em novembro](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-avanca-em-investimentos-seguranca-viaria-e-modernizacao-dos-transportes-em-novembro)
@@ -301,24 +319,6 @@ FISCALIZAÇÃO
 -
 Fiscalização percorreu mais de 3.500 quilômetros entre 16 e 23 de novembro, identificou irregularidades que colocam a vida de passageiros em risco
 
-CARGAS
-
-[ANTT abre período de contribuições sobre penalidades por descumprimento de seguros obrigatórios no transporte de cargas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-abre-periodo-de-contribuicoes-sobre-penalidades-por-descumprimento-de-seguros-obrigatorios-no-transporte-de-cargas)
-
-23/11/2026
-
--
-Audiência Pública nº 16/2026 recebe sugestões de 23 de novembro até 6 de janeiro de 2027 e terá sessão híbrida em dezembro
-
-PARTICIPAÇÃO SOCIAL
-
-[ANTT abre consulta sobre projeto ESG para o transporte rodoviário de passageiros](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-abre-consulta-sobre-projeto-esg-para-o-transporte-rodoviario-de-passageiros)
-
-23/11/2026
-
--
-Tomada de Subsídios nº 8/2026 recebe contribuições até 20 de dezembro para aprimorar proposta regulatória sobre práticas ambientais, sociais e de governança no setor
-
 «
 Anterior
 
@@ -353,17 +353,3 @@ Compartilhe:
 [Compartilhe por WhatsApp](https://api.whatsapp.com/send?text=https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt)
 
 [link para Copiar para área de transferência](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt)
-
-Rejeitar
-
-Fale Agora
-[Refazer a busca](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt)
-
-Ajude a melhorar o gov.br
-
-Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você.
-
-Agora não
-Responder pesquisa
-
-Não exibir esta mensagem novamente.

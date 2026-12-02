@@ -109,9 +109,3 @@ Decreto
 [Decreto nº 74.965/1974](https://sinoreg-es.org.br/posts-diversos/decreto-no-74-965-1974/)
 
 [Regulamenta a Lei nº 5.709, de 7 de outubro de 1971, que Dispõe sobre a Aquisição de Imóvel Rural por Estrangeiro Residente no País ou Pessoa Jurídica Estrangeira Autorizada a Funcionar no Brasil.](https://sinoreg-es.org.br/posts-diversos/decreto-no-74-965-1974/)
-
-Rolar para cima
-
-Entre em contato!
-
-Os cookies necessários são cruciais para as funções básicas do site e o site não funcionará como pretendido sem eles. Esses cookies não armazenam nenhum dado pessoalmente identificável. Aceitar

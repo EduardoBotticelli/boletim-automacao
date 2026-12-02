@@ -30,6 +30,6 @@ Please try again in a few minutes.
 
 There is an issue between Cloudflare's cache and your origin web server. Cloudflare monitors for these errors and automatically investigates the cause. To help support the investigation, you can pull the corresponding error log from your web server and submit it our support team. Please include the Ray ID (which is at the bottom of this error page). [Additional troubleshooting resources](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/).
 
-Cloudflare Ray ID: **a63627100fec8e10**•
+Cloudflare Ray ID: **a63b2c8bfaacffbc**•
 Your IP:
-Click to reveal5.183.88.60•Performance & security by [Cloudflare](https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_520&utm_campaign=www.b3.com.br)
+Click to reveal195.64.124.22•Performance & security by [Cloudflare](https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_520&utm_campaign=www.b3.com.br)

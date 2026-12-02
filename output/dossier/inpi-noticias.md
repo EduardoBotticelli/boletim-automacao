@@ -512,17 +512,3 @@ Anterior
 [97](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias?b_start:int=2880)
 
 [Próximo »](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias?b_start:int=30)
-
-Rejeitar
-
-Fale Agora
-[Refazer a busca](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/)
-
-Ajude a melhorar o gov.br
-
-Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você.
-
-Agora não
-Responder pesquisa
-
-Não exibir esta mensagem novamente.

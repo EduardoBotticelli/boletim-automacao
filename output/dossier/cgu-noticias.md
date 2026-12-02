@@ -1,5 +1,29 @@
 id="content-core">
 
+UM ANO DE TIME BRASIL
+
+[Municípios de três regiões do Brasil adotam ferramentas da CGU para aprimorar corregedorias](https://www.gov.br/cgu/pt-br/assuntos/noticias/municipios-de-tres-regioes-do-brasil-adotam-ferramentas-da-cgu-para-aprimorar-corregedorias)
+
+Itatiaia (RJ), Santana (AP) e Palmas (TO) avançam na utilização do Banco de Sanções, ferramenta que contribui para o registro e o acompanhamento de penalidades aplicadas a servidores públicos
+
+tags:
+
+[Um ano de Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Um%20ano%20de%20Time%20Brasil)
+
+[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+publicado
+
+02/12/2026
+
+10h29
+
+Notícia
+
 CORREGEDORIA
 
 [CGU lança novo guia técnico para aprimoramento de apurações em processos disciplinares](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-novo-guia-tecnico-para-aprimoramento-de-apuracoes-em-processos-disciplinares)
@@ -534,30 +558,6 @@ publicado
 
 Notícia
 
-LANÇAMENTO
-
-[Revista reúne histórias e aprendizados da jornada do Integridade Itinerante pelo Brasil](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/revista-reune-historias-e-aprendizados-da-jornada-do-integridade-itinerante-pelo-brasil)
-
-Lançada durante a edição do Distrito Federal, publicação apresenta resultados da iniciativa da CGU e registra experiências construídas em diálogo com instituições de todas as unidades da Federação
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-[Revista](https://www.gov.br/cgu/@@search?SearchableText=Revista)
-
-[Integridade Itinerante](https://www.gov.br/cgu/@@search?SearchableText=Integridade%20Itinerante)
-
-publicado
-
-17/11/2026
-
-17h04
-
-Notícia
-
 «
 Anterior
 
@@ -580,17 +580,3 @@ Anterior
 [34](https://www.gov.br/cgu/pt-br/assuntos/noticias/ultimas-noticias?b_start:int=990)
 
 [Próximo »](https://www.gov.br/cgu/pt-br/assuntos/noticias/ultimas-noticias?b_start:int=30)
-
-Rejeitar
-
-Fale Agora
-[Refazer a busca](https://www.gov.br/cgu/pt-br/assuntos/noticias/ultimas-noticias)
-
-Ajude a melhorar o gov.br
-
-Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você.
-
-Agora não
-Responder pesquisa
-
-Não exibir esta mensagem novamente.

@@ -1,9 +1,9 @@
 {
-  "data_execucao": "2026-12-01",
-  "executado_em": "2026-12-01T21:17:30.491327-03:00",
+  "data_execucao": "2026-12-02",
+  "executado_em": "2026-12-02T11:54:59.770911-03:00",
   "janela": {
-    "inicio": "2026-11-30T00:00",
-    "fim": "2026-12-01T21:17"
+    "inicio": "2026-12-01T00:00",
+    "fim": "2026-12-02T11:54"
   },
   "buscas_complementares": [
     {
@@ -26,13 +26,13 @@
     }
   ],
   "creditos_firecrawl_estimados": {
-    "coletas": 7,
-    "coletas_sem_firecrawl": 35,
+    "coletas": 9,
+    "coletas_sem_firecrawl": 34,
     "buscas": 2,
     "creditos_por_busca": 2,
     "dou": 4,
-    "total": 15,
-    "quedas_para_firecrawl": 4
+    "total": 17,
+    "quedas_para_firecrawl": 6
   },
   "fontes": [
     {
@@ -50,8 +50,8 @@
       "estruturado": false,
       "publicacoes": [],
       "publicacoes_listadas": null,
-      "status": "ok",
-      "erro": "",
+      "status": "erro_conteudo_origem",
+      "erro": "A origem retornou página de erro/manutenção (bad gateway).",
       "chars_pagina": 230,
       "busca_pedida": false,
       "busca_executada": false,
@@ -61,7 +61,7 @@
     {
       "fonte": "Banco Central | Normas",
       "categoria": "Financeiro e Mercado de Capitais",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/buscanormas?dataInicioBusca=30%2F11%2F2026&dataFimBusca=01%2F12%2F2026&tipoDocumento=Todos",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/buscanormas?dataInicioBusca=01%2F12%2F2026&dataFimBusca=02%2F12%2F2026&tipoDocumento=Todos",
       "tipo_coleta": "pagina",
       "pagina_inteira": false,
       "metodo": "api_bcb",
@@ -72,6 +72,114 @@
       "requisicoes_diretas": 2,
       "estruturado": true,
       "publicacoes": [
+        {
+          "titulo": "Comunicado N° 46.424",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46424",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Divulga o resultado de leilões de swap",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Comunicado N° 46.423",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46423",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Comunicado N° 46.422",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46422",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Comunicado N° 46.421",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46421",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Divulga o valor da Unidade Padrão de Capital (UPC).",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Comunicado N° 46.420",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46420",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Comunicado N° 46.419",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46419",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Comunicado N° 46.418",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46418",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Comunicado N° 46.417",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46417",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Comunicado N° 46.416",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46416",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Comunicado N° 46.415",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46415",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Prorroga o prazo para conclusão de inquérito",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Comunicado N° 46.414",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46414",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Comunicado N° 46.413",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46413",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1 de dezembro de 2026.",
+          "na_janela": true,
+          "enviar": true
+        },
         {
           "titulo": "Comunicado N° 46.412",
           "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46412",
@@ -188,165 +296,12 @@
           "descricao": "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de novembro de 2026.",
           "na_janela": true,
           "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.400",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46400",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/01/2027",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.399",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46399",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub).",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.398",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46398",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Prorroga o prazo para conclusão de inquérito",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.397",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46397",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga o resultado de leilões de swap",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.396",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46396",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.395",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46395",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.394",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46394",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.393",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46393",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.392",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46392",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.391",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46391",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.390",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46390",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de alteração de controle de 4 de setembro de 2026",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.389",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46389",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga intenção de cancelar a autorização para funcionamento da Qesh Instituição de Pagamento Ltda.",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.388",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46388",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.387",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46387",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.386",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46386",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em dezembro de 2026.",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.385",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46385",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em dezembro de 2026.",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Comunicado N° 46.384",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46384",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 27 de novembro de 2026.",
-          "na_janela": true,
-          "enviar": true
         }
       ],
-      "publicacoes_listadas": 30,
+      "publicacoes_listadas": 25,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 7710,
+      "chars_pagina": 6366,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -357,7 +312,7 @@
     {
       "fonte": "CCEE | Noticias",
       "categoria": "Energia e Recursos",
-      "url": "https://www.ccee.org.br/busca-ccee?q=&dtIni=30%2F11%2F2026&dtFim=01%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes",
+      "url": "https://www.ccee.org.br/busca-ccee?q=&dtIni=01%2F12%2F2026&dtFim=02%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes",
       "tipo_coleta": "pagina",
       "pagina_inteira": false,
       "metodo": "html",
@@ -376,21 +331,12 @@
           "descricao": "Novo processo contínuo de comercialização amplia as oportunidades para empresas interessadas em fortalecer suas estratégias de descarbonização e consolida o pro",
           "na_janela": true,
           "enviar": true
-        },
-        {
-          "titulo": "CCEE apresenta propostas para simplificar pagamentos e ampliar opções de garantias no mercado de energia",
-          "url": "https://www.ccee.org.br/-/ccee-apresenta-propostas-para-simplificar-pagamentos-e-ampliar-opcoes-de-garantias-no-mercado-de-energia",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Modelo em estudo, apresentado em webinar, permitiria aos agentes pagar por Pix ou boleto pelo banco de sua preferência",
-          "na_janela": true,
-          "enviar": true
         }
       ],
-      "publicacoes_listadas": 2,
+      "publicacoes_listadas": 1,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 2122,
+      "chars_pagina": 1052,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -413,9 +359,9 @@
       "estruturado": false,
       "publicacoes": [],
       "publicacoes_listadas": null,
-      "status": "ok",
-      "erro": "",
-      "chars_pagina": 124,
+      "status": "erro_conteudo_origem",
+      "erro": "A origem retornou página de erro/manutenção (the requested url was rejected).",
+      "chars_pagina": 126,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -436,9 +382,9 @@
       "estruturado": false,
       "publicacoes": [],
       "publicacoes_listadas": null,
-      "status": "ok",
-      "erro": "",
-      "chars_pagina": 10743,
+      "status": "erro",
+      "erro": "Internal Server Error: Failed to scrape. All scraping engines failed to retrieve content from this URL. Engines tried: [index, fire-engine;chrome-cdp, fire-engine(retry);chrome-cdp]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automa",
+      "chars_pagina": 0,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -500,8 +446,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Valor representa alta nominal de 1,25% em relação a setembro",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "PGFN retoma atendimento em unidade de Maceió (AL)",
@@ -509,8 +455,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Prédio estava fechado após incêndio ocorrido no domingo (22/11)",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Receita Federal participa de painel em evento do grupo de trabalho sobre educação fiscal do Confaz",
@@ -518,8 +464,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Participação em painel comemorativo dos 30 anos do Programa Nacional de Educação Fiscal (PNEF) reforçou o compromisso da Receita Federal com o fortalecimento da educação fiscal e da cidadania no Brasil",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Receita Federal participa do Encontro Regional de Cidadania Fiscal 2026 em Bogotá, na Colômbia",
@@ -527,8 +473,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Metodologias ativas e integração entre a extensão universitária e a educação básica foram destaques da contribuição brasileira durante o encontro",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
@@ -536,8 +482,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Receita abre consulta pública sobre regulamentação da tributação de altas rendas e de lucros e dividendos",
@@ -545,8 +491,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "As contribuições poderão ser enviadas até 9 de dezembro, quarta-feira da semana que vem",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Fazenda formaliza parcerias e detalha infraestrutura do mercado regulado de carbono em São Paulo",
@@ -554,8 +500,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Evento na sexta-feira (4/12) marca assinatura de cooperação com B3, CVM e CDSC e apresenta avanços do desenvolvimento do Registro Central do SBCE com o Serpro; haverá coletiva de imprensa ao final",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Ministério da Fazenda abrirá consultas públicas sobre regras do mercado regulado de carbono",
@@ -732,7 +678,7 @@
       "publicacoes_listadas": 30,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 24916,
+      "chars_pagina": 24625,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -1043,90 +989,17 @@
       "tipo_coleta": "pagina",
       "pagina_inteira": false,
       "metodo": "html",
-      "metodo_usado": "html",
-      "queda_firecrawl": false,
-      "motivo_queda": "",
-      "creditos_firecrawl": 2,
-      "requisicoes_diretas": 1,
-      "estruturado": true,
-      "publicacoes": [
-        {
-          "titulo": "Centro de Regulação e Inovação Aplicada (CRIA)",
-          "url": "https://www.gov.br/cvm/pt-br/assuntos/centro-de-regulacao-e-inovacao-aplicada-cria",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Finanças Sustentáveis",
-          "url": "https://www.gov.br/cvm/pt-br/assuntos/financas-sustentaveis",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Centrais de Conteúdo",
-          "url": "https://www.gov.br/cvm/pt-br/centrais-de-conteudo",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Atas de Comitês",
-          "url": "https://www.gov.br/cvm/pt-br/centrais-de-conteudo/atas-de-comites",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Calculadora do Investidor",
-          "url": "https://www.gov.br/cvm/pt-br/centrais-de-conteudo/calculadora-do-investidor",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Central de Sistemas da CVM",
-          "url": "https://www.gov.br/cvm/pt-br/centrais-de-conteudo/central-de-sistemas",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Dados Abertos CVM",
-          "url": "https://www.gov.br/cvm/pt-br/centrais-de-conteudo/dados-abertos-cvm",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Diário Eletrônico da CVM",
-          "url": "https://www.gov.br/cvm/pt-br/centrais-de-conteudo/diario-eletronico-da-cvm",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        }
-      ],
-      "publicacoes_listadas": 8,
+      "metodo_usado": "firecrawl",
+      "queda_firecrawl": true,
+      "motivo_queda": "Listagem dinâmica não carregada no HTML (Carregando).",
+      "creditos_firecrawl": 3,
+      "requisicoes_diretas": 0,
+      "estruturado": false,
+      "publicacoes": [],
+      "publicacoes_listadas": null,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 6359,
+      "chars_pagina": 22742,
       "busca_pedida": true,
       "busca_executada": true,
       "descobertas": [
@@ -1136,53 +1009,51 @@
           "descricao": "A CVM é uma Autarquia vinculada ao Ministério da Fazenda, que tem o objetivo de fiscalizar, normatizar, disciplinar e desenvolver o mercado de valores ..."
         },
         {
-          "titulo": "Presidente Otto Lobo abre a Conferência em celebração aos 50 ...",
-          "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/presidente-otto-lobo-abre-a-conferencia-em-celebracao-aos-50-anos-da-cvm",
-          "descricao": "O evento, que se estende até quarta-feira, 2/12, debate as cinco décadas de atuação e o futuro da regulação, supervisão e desenvolvimento do mercado de capitais ..."
-        },
-        {
           "titulo": "Secretário-Geral da IOSCO participa do segundo dia da Conferência em ...",
           "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/secretario-geral-da-iosco-participa-do-segundo-dia-da-conferencia-em-celebracao-aos-50-anos-da-cvm",
           "descricao": "Secretário-Geral da IOSCO participa do segundo dia da Conferência em celebração aos 50 anos da CVM · Banner comemorativo dos 50 anos da CVM, com selo dourado ..."
         },
         {
-          "titulo": "50 anos de CVM: ex-presidentes da Autarquia se reúnem em debate ...",
-          "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/50-anos-de-cvm-ex-presidentes-da-autarquia-se-reunem-em-debate-sobre-a-historia-e-o-futuro-do-regulador",
-          "descricao": "50 anos de CVM: ex-presidentes da Autarquia se reúnem em debate sobre a história e o futuro do regulador · Roberto Teixeira da Costa (1977–1979), com ..."
-        },
-        {
           "titulo": "Palestra internacional e debate sobre mercado de carbono encerram ...",
           "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/palestra-internacional-e-debate-sobre-mercado-de-carbono-encerram-segundo-dia-da-conferencia-de-50-anos-da-cvm",
-          "descricao": "Gabriela Figueiredo Dias, presidente do IESBA, abordou o tema sustentabilidade; em seguida, painel reuniu iCS, Vale, BNDES, IETA e Itaú Unibanco."
+          "descricao": "O debate abordou a estruturação do mercado de carbono no país e sua integração ao mercado de capitais."
         },
         {
-          "titulo": "Nome do Certificado - Fundos.NET - B3",
-          "url": "https://www.gov.br/cvm/pt-br/assuntos/regulados/consultas-por-participante/companhias/informacoes-de-cri-e-cra-fundos.net/informacoes-de-cri-e-cra-fundos-net",
-          "descricao": "Documentos. Nome do Certificado, Categoria, Tipo, Espécie, Data de Referência, Data de Entrega, Status, Versão, Modalidade de Envio, Ações ..."
+          "titulo": "Comissão de Valores Mobiliários",
+          "url": "https://www.gov.br/cvm/pt-br/@@search?origem=keyword&SearchableText=Tokeniza%C3%A7%C3%A3o",
+          "descricao": "2026 Normas Agenda Regulatória CVM Resoluções Instruções Deliberações Audiências e Consultas Públicas Revisão e Consolidação de Normas Custo de Observância Sandbox Regulatório Notas Explicativas Pareceres de Orientação Portarias Processos"
         },
         {
-          "titulo": "PAINT CVM 2026 — Comissão de Valores Mobiliários - gov.br",
-          "url": "https://www.gov.br/cvm/pt-br/acesso-a-informacao-cvm/auditorias/auditoria-interna/plano-anual-de-atividades-paint/paint-cvm-2026/view",
-          "descricao": "Acesso à Informação Auditorias Auditoria Interna Plano Anual de Atividades (PAINT) PAINT CVM 2026"
+          "titulo": "PDF 19957.014508_2023-19 - gov.br",
+          "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2024/20241224-pa-cvm-19957-014508-2023-19-parecer-do-comite-de-termo-de-compromisso.pdf",
+          "descricao": "COMISSÃO DE VALORES MOBILIÁRIOS PARECER DO COMITÊ DE TERMO DE COMPROMISSO PROCESSO ADMINISTRATIVO CVM No 19957.014508/2023-19 SUMÁRIO"
         },
         {
-          "titulo": "COMISSÃO DE VALORES MOBILIÁRI - gov.br",
-          "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2025/20250528-pas-cvm-19957-001254-2023-79-diretora-marina-copola-manifestacao-de-voto.pdf",
-          "descricao": "COMISSÃO DE VALORES MOBILIÁRIOS PROCESSO ADMINISTRATIVO SANCIONADOR CVM No 19957.001254/2023-79"
+          "titulo": "II - PROCESSOS PAUTADOS: PAS 19957.007916/2019-38",
+          "url": "https://www.gov.br/cvm/pt-br/assuntos/processos/pautas-de-julgamento/Pautadejulgamentos18.12.2024.pdf",
+          "descricao": "De ordem do Diretor Otto Eduardo Fonseca de Albuquerque Lobo, informa-se que o processo em epígrafe, incluído na pauta de julgamento de 19.12.2024, foi retirado de pauta, sine die."
         },
         {
-          "titulo": "Comitê Consultivo de Educação da CVM entrega 19º Prêmio ...",
-          "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/comite-consultivo-de-educacao-da-cvm-entrega-19o-premio-imprensa-de-educacao-ao-investidor",
-          "descricao": "O Comitê Consultivo de Educação da Comissão de Valores Mobiliários (CVM) realizou a entrega do 19º Prêmio Imprensa de Educação ao Investidor aos vencedores desta edição, durante a abertura do 27º Encontro Internacional de Relações com Investidores e Mercado de Capitais, na última ..."
+          "titulo": "Anexo 27-II - gov",
+          "url": "https://www.gov.br/cvm/pt-br/assuntos/regulados/consultas-por-participante/crowdfunding/relatorio-anual-de-ofertas-encerradas/2018/urbe-me-informe-anual-2018",
+          "descricao": "Tipo societário: LTDA Página da sociedade na rede mundial de computadores, se houver: Não há Data de início da oferta: 26/03/2018 Data de encerramento da oferta: 27/03/2018 Quantidade de valores mobiliários objeto da oferta: 1.250 Espécie: Contrato de mútuo não conversível Classe: Única Preço unitário: R$ 1.000 Valor alvo máximo ..."
         },
         {
-          "titulo": "COMISSÃO DE VALORES MOBILIÁRIOS PROCESSO ADMINISTRATIVO ...",
-          "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2021/20210503_PAS_CVM_SEI_19957_009371_2019_02_relatorio_presidente_marcelo_barbosa.pdf",
-          "descricao": "COMISSÃO DE VALORES MOBILIÁRIOS Rua Sete de Setembro, 111/2-5o e 23-34o Andares, Centro, Rio de Janeiro/RJ – CEP: 20050-901 – Brasil - Tel.: (21) 3554-8686"
+          "titulo": "RELATÓRIO da ATIVIDADE SANCIONADORA - gov.br",
+          "url": "https://www.gov.br/cvm/pt-br/centrais-de-conteudo/publicacoes/relatorios/relatorio-de-atividade-sancionadora/relatorio-de-atividade-sancionadora-cvm-2026-2o-trimestre-versao-resumida.pdf/@@download/file",
+          "descricao": "I – Introdução O Relatório da Atividade Sancionadora foi criado com o intuito de consolidar as informações relativas às atividades de supervisão, apuração e fiscalização desempenhadas pela CVM, com vistas à prevenção ou mitigação do cometimento de eventuais ilícitos no mercado de valores mobiliários. A atividade de aplicação e cumprimento das leis (enforcement) tem por ..."
+        },
+        {
+          "titulo": "Estamos em manutenção - gov.br",
+          "url": "https://www.gov.br/cvm/pt-br/@@search?SearchableText=Agente%20Aut%C3%B4nomo",
+          "descricao": "Estamos em manutenção. Desculpe o transtorno. Já estamos trabalhando na solução."
+        },
+        {
+          "titulo": "} u v À } o À ] u v } } r } µ l î ì î í > ] v ] }",
+          "url": "https://www.gov.br/cvm/pt-br/acesso-a-informacao-cvm/servidores/desenvolvimento-de-pessoas/2021-5/despesas_capacitacao-out_2021.pdf/@@download/file",
+          "descricao": "^ À ] } d ] } d u / v _ ] } & ] u ^,W dZ /E D EdK EW: W î ì X ï ï ó X ô ó ì l ì ì ì í r ò ô E ] W W W ] } ] o } ì ñ X ò í ì X ó ó ì l ì ì ì ..."
         }
       ],
-      "aviso_coleta": "",
-      "excluidas_por_orgao": {},
       "escopo_busca": "www.gov.br/cvm/pt-br",
       "busca_compartilhada_com": [],
       "arquivo": "cvm-noticias.md"
@@ -1202,9 +1073,9 @@
       "estruturado": false,
       "publicacoes": [],
       "publicacoes_listadas": null,
-      "status": "ok",
-      "erro": "",
-      "chars_pagina": 1201,
+      "status": "erro_conteudo_origem",
+      "erro": "A origem retornou página de erro/bloqueio do Cloudflare.",
+      "chars_pagina": 1203,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -1224,6 +1095,15 @@
       "requisicoes_diretas": 1,
       "estruturado": true,
       "publicacoes": [
+        {
+          "titulo": "Municípios de três regiões do Brasil adotam ferramentas da CGU para aprimorar corregedorias",
+          "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/municipios-de-tres-regioes-do-brasil-adotam-ferramentas-da-cgu-para-aprimorar-corregedorias",
+          "data": "2026-12-02",
+          "hora": "10h29",
+          "descricao": "Itatiaia (RJ), Santana (AP) e Palmas (TO) avançam na utilização do Banco de Sanções, ferramenta que contribui para o registro e o acompanhamento de penalidades aplicadas a servidores públicos",
+          "na_janela": true,
+          "enviar": true
+        },
         {
           "titulo": "CGU lança novo guia técnico para aprimoramento de apurações em processos disciplinares",
           "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-novo-guia-tecnico-para-aprimoramento-de-apuracoes-em-processos-disciplinares",
@@ -1275,8 +1155,8 @@
           "data": "2026-11-30",
           "hora": "15h44",
           "descricao": "Reconhecimento reuniu 29 trabalhos, 109 servidores, colaboradores de diferentes áreas e 969 profissionais com mais de duas décadas de atuação na instituição",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "CGU e MDA antecipam conclusão de meta de melhoria dos serviços do Governo do Brasil para a agricultura familiar",
@@ -1484,21 +1364,12 @@
           "descricao": "Publicação reúne dez artigos sobre os avanços e desafios da integridade pública no Brasil, com experiências da União, de estados e de municípios",
           "na_janela": false,
           "enviar": false
-        },
-        {
-          "titulo": "Revista reúne histórias e aprendizados da jornada do Integridade Itinerante pelo Brasil",
-          "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/revista-reune-historias-e-aprendizados-da-jornada-do-integridade-itinerante-pelo-brasil",
-          "data": "2026-11-17",
-          "hora": "17h04",
-          "descricao": "Lançada durante a edição do Distrito Federal, publicação apresenta resultados da iniciativa da CGU e registra experiências construídas em diálogo com instituições de todas as unidades da Federação",
-          "na_janela": false,
-          "enviar": false
         }
       ],
       "publicacoes_listadas": 30,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 18581,
+      "chars_pagina": 18297,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -1520,6 +1391,15 @@
       "requisicoes_diretas": 1,
       "estruturado": true,
       "publicacoes": [
+        {
+          "titulo": "ANP prorroga até 11/12 a consulta prévia sobre a Agenda Regulatória 2027-2028",
+          "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-prorroga-ate-11-12-a-consulta-previa-sobre-a-agenda-regulatoria-2027-2028",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Energia, Minerais e Combustíveis",
+          "na_janela": true,
+          "enviar": true
+        },
         {
           "titulo": "ANP cria novo canal de comunicação para agentes regulados sobre não conformidades em produtos",
           "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-cria-novo-canal-de-comunicacao-para-agentes-regulados-sobre-nao-conformidades-em-produtos",
@@ -1544,8 +1424,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Cerimônia de premiação será transmitida ao vivo pelo canal da ANP no YouTube, a partir das 17h.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "ANP apreende 5 milhões de litros de combustíveis em Goiás",
@@ -1780,21 +1660,12 @@
           "descricao": "Agência também avaliará possibilidade de soluções consensuais entre carregadores e transportadoras",
           "na_janela": false,
           "enviar": false
-        },
-        {
-          "titulo": "ANP publica terceira fase de alteração em seu Regimento Interno",
-          "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-publica-terceira-fase-de-alteracao-em-seu-regimento-interno",
-          "data": "2026-11-09",
-          "hora": "",
-          "descricao": "Portaria promove mudanças na estrutura organizacional da ANP, com o objetivo de otimizar processos",
-          "na_janela": false,
-          "enviar": false
         }
       ],
       "publicacoes_listadas": 30,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 13768,
+      "chars_pagina": 13376,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -1819,11 +1690,11 @@
         {
           "titulo": "Consulta e Audiência Públicas nº 26/2026",
           "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-26-2026",
-          "data": "2024-12-26",
+          "data": "2026-12-01",
           "hora": "",
           "descricao": "Objetivo: receber contribuições sobre p roposta de resolução que dispõe sobre os requisitos e procedimentos para a apuração de excedentes de conteúdo local nas unidades estacionárias de produção, nos termos previstos na Lei nº 15.075, de 26 de dezembro de 2024, e para a sua transferência para contra",
-          "na_janela": false,
-          "enviar": false
+          "na_janela": true,
+          "enviar": true
         },
         {
           "titulo": "Consulta Pública nº 25/2026",
@@ -1909,7 +1780,7 @@
         {
           "titulo": "Consulta e Audiência Públicas nº 15/2026",
           "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-15-2026",
-          "data": "2022-11-18",
+          "data": "2026-07-28",
           "hora": "",
           "descricao": "Objetivo: obter contribuições sobre minuta de revisão da Resolução ANP nº 903, de 18 de novembro de 2022, que dispõe sobre as especificações dos combustíveis de uso aquaviário e suas regras de comercialização em território nacional. Consulta Pública: 28/7/2026 a 10/9/2026",
           "na_janela": false,
@@ -1918,7 +1789,7 @@
         {
           "titulo": "Consulta e Audiência Públicas nº 14/2026",
           "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-14-2026",
-          "data": "2026-02-12",
+          "data": "2026-07-16",
           "hora": "",
           "descricao": "Objetivo: obter contribuições sobre a minuta de resolução que altera a Portaria Técnica ANP nº 29/2001, em decorrência da publicação do Decreto nº 12.849, de 12 de fevereiro de 2026, conforme Ação Regulatória 1.19 da Agenda Regulatória da ANP no Biênio 2025-2026. Consulta Pública: 16/7/2026 a 27/7/2",
           "na_janela": false,
@@ -1954,7 +1825,7 @@
         {
           "titulo": "Consulta e Audiência Públicas nº 10/2026",
           "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-10-2026",
-          "data": "2023-10-05",
+          "data": "2026-07-10",
           "hora": "",
           "descricao": "Objetivo: obter contribuições para a minuta de resolução que altera a Resolução ANP nº 946, de 5 de outubro de 2023, que dispõe sobre a comercialização de etanol anidro combustível e a formação de estoques para o período de entressafra da cana-de-açúcar (ação 4.10 da Agenda Regulatória 2025-2026). C",
           "na_janela": false,
@@ -1981,7 +1852,7 @@
         {
           "titulo": "Consulta Pública nº 07/2026",
           "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-publica-no-07-2026",
-          "data": "2026-04-30",
+          "data": "2026-05-08",
           "hora": "",
           "descricao": "Objetivo: obter contribuições sobre a metodologia de cálculo do preço de referência para o GLP de que trata o Art. 5º da Resolução ANP Nº 1000, de 30 de abril de 2026, que regulamenta a metodologia de cálculo do preço de referência para a concessão de subvenção econômica à comercialização de óleo di",
           "na_janela": false,
@@ -2008,7 +1879,7 @@
         {
           "titulo": "Consulta Pública nº 04/2026",
           "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-publica-no-04-2026",
-          "data": "2026-03-12",
+          "data": "2026-04-06",
           "hora": "",
           "descricao": "Objetivo: Obter contribuições sobre a Resolução ANP nº 998/2026, que regulamenta a metodologia de cálculo do preço de referência para a concessão de subvenção econômica à comercialização de óleo diesel, instituída pela Medida Provisória nº 1.340, de 12 de março de 2026. Consulta Pública: 06/04/2026",
           "na_janela": false,
@@ -2045,7 +1916,7 @@
       "publicacoes_listadas": 26,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 15655,
+      "chars_pagina": 15313,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -2089,7 +1960,7 @@
       "publicacoes_listadas": 2,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 60000,
+      "chars_pagina": 1650,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -2104,20 +1975,140 @@
       "tipo_coleta": "indice_documentos",
       "pagina_inteira": true,
       "metodo": "anp_ano",
-      "metodo_usado": "firecrawl",
-      "queda_firecrawl": true,
-      "motivo_queda": "página de 2026: The read operation timed out",
-      "creditos_firecrawl": 1,
-      "requisicoes_diretas": 0,
-      "estruturado": false,
-      "publicacoes": [],
-      "publicacoes_listadas": null,
+      "metodo_usado": "anp_ano",
+      "queda_firecrawl": false,
+      "motivo_queda": "",
+      "creditos_firecrawl": 0,
+      "requisicoes_diretas": 1,
+      "estruturado": true,
+      "publicacoes": [
+        {
+          "titulo": "Pauta atualizada com extrapauta",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1195-com-extrapauta.pdf",
+          "data": "2026-11-23",
+          "hora": "",
+          "descricao": "Reunião de Diretoria Extraordinária nº 72 : 18 de novembro de 2026, quarta-feira, 10h Reunião de Diretoria nº 1.194: 06 de novembro, sexta-feira, 9h . 9 de novembro, segunda-feira, 12h (NOVA DATA) Fechamento de pauta: 30 de outubro, sexta-feira, 9h . 3 de novembro, terça-feira, 14h. (nova data e nov",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Pauta atualizada com extrapauta",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1190-com-extrapauta.pdf",
+          "data": "2026-11-26",
+          "hora": "",
+          "descricao": "Agosto Reunião de Diretoria nº 1.189 : 21 de agosto, sexta-feira, 9h. Fechamento de pauta: 14 de agosto, sexta-feira, 9h. Reunião de Diretoria Extraordinária nº 71 : 18 de agosto de 2026, terça-feira, 10h30 (publicação em 17/08/2026, a pauta é reservada e a reunião não será transmitida) Reunião de D",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Pauta atualizada com extrapauta",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1186-com-extrapauta.pdf",
+          "data": "2026-09-02",
+          "hora": "10h30",
+          "descricao": "Junho Reunião de Diretoria Extraordinária nº 70 : 30 de junho de 2026, terça-feira, 18h30 Reunião de Diretoria nº 1.185 : 26 de junho, sexta-feira, 9h. Fechamento de pauta: 23 de junho, terça-feira, 9h. Reunião de Diretoria nº 1.184 : 12 de junho, sexta-feira, 9h. Fechamento de pauta: 9 de junho, te",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Pauta atualizada com extrapauta 2",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1184-com-extrapauta-2.pdf",
+          "data": "2026-07-08",
+          "hora": "18h30",
+          "descricao": "",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Pauta atualizada com extrapauta",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1184-com-extrapauta.pdf",
+          "data": "2026-06-12",
+          "hora": "",
+          "descricao": "Maio Reunião de Diretoria nº 1.183 : 29 de maio, sexta-feira, 9h. Fechamento de pauta: 26 de maio, terça-feira, 9h. Observação: A RD começou pela sessão reservada e, na sequência, foi iniciada a sessão regulatória.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Pauta atualizada com extrapauta",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1183-com-extrapauta.pdf",
+          "data": "2026-06-11",
+          "hora": "",
+          "descricao": "Reunião de Diretoria nº 1.182 : 15 de maio, sexta-feira, 9h. Fechamento de pauta: 12 de maio, terça-feira, 9h. Observação: A RD começou pela sessão reservada e, na sequência, foi iniciada a sessão regulatória.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Pauta retificada em 14/5",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1182-retificada-2.pdf",
+          "data": "2026-05-27",
+          "hora": "",
+          "descricao": "",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Pauta retificada em 13/5",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1182-retificada.pdf",
+          "data": "2026-05-14",
+          "hora": "",
+          "descricao": "Abril Reunião de Diretoria Extraordinária nº 69 : 30 de abril de 2026, quinta-feira, 9h Reunião de Diretoria nº 1.181 : 24 de abril, sexta-feira, 9h. Aviso: o horário passou para 9h30 . Fechamento de pauta: 16 de abril, quinta-feira, 9h.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Pauta atualizada com extrapauta",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1181-com-extrapauta.pdf",
+          "data": "2026-05-13",
+          "hora": "9h30",
+          "descricao": "Reunião de Diretoria nº 1.180 : 10 de abril, sexta-feira, 9h. Fechamento de pauta: 7 de abril, terça-feira, 9h. Março Retomada da Reunião de Diretoria nº 1.179: 2 de abril, quinta-feira, às 10h. Aviso: A Diretoria Colegiada suspendeu a Reunião de Diretoria nº 1.179, determinando a sua retomada no di",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Pauta atualizada com duas extrapautas",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1179-com-2-extrapauta.pdf",
+          "data": "2026-04-24",
+          "hora": "",
+          "descricao": "",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Pauta atualizada com extrapauta",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1179-com-extrapauta.pdf",
+          "data": "2026-03-26",
+          "hora": "",
+          "descricao": "Reunião de Diretoria nº 1.178 : 13 de março, sexta-feira, 9h20 (horário alterado) . Fechamento de pauta: 10 de março, terça-feira, 9h. Fevereiro Reunião de Diretoria nº 1.177 : 27 de fevereiro, sexta-feira, 9h. Fechamento de pauta: 24 de fevereiro, terça-feira, 9h.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Pauta atualizada com extrapauta",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1177-com-extrapauta-2.pdf",
+          "data": "2026-03-26",
+          "hora": "9h20",
+          "descricao": "",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Pauta atualizada com extrapauta",
+          "url": "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1177-com-extrapauta.pdf",
+          "data": "2026-02-26",
+          "hora": "",
+          "descricao": "Reunião de Diretoria nº 1.176 : 13 de fevereiro, sexta-feira, 9h (a data foi alterada de 12/2 para 13/2 ; e o horário de 14h para 9h ) Fechamento de pauta: 9 de fevereiro, segunda-feira, 14h (a data foi alterada de 5/2 para 9/2; o horário foi alterado de 12h para 14h ) Janeiro Reunião de Diretoria n",
+          "na_janela": false,
+          "enviar": false
+        }
+      ],
+      "publicacoes_listadas": 14,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 157767,
+      "chars_pagina": 21593,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
+      "aviso_coleta": "",
+      "excluidas_por_orgao": {},
       "arquivo": "anp-pautas-e-atas-da-diretoria-colegiada.md"
     },
     {
@@ -2167,8 +2158,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Missão técnica avaliou usinas solares, iniciativas de educação ambiental e estratégias para reduzir o uso de óleo diesel na ilha",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Novas instalações do setor elétrico ampliam oferta de energia e reforçam segurança do abastecimento",
@@ -2176,8 +2167,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Entre julho e outubro de 2026, Brasil acrescentou 2.476 MW à capacidade de geração e 1.763 quilômetros à rede de transmissão",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "MME prorroga consulta pública para modernizar diretrizes do Plano de Outorgas de Transmissão de Energia Elétrica",
@@ -2185,8 +2176,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Interessados podem enviar contribuições até 10 de dezembro. Proposta prevê banco público de desenvolvedores habilitados para elaborar relatórios técnicos dos leilões de transmissão e aperfeiçoa regras de planejamento e emissão do POTEE",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "MME abre consulta pública sobre flexibilidade operativa do Sistema Interligado Nacional",
@@ -2194,8 +2185,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Elaborada pela EPE, metodologia propõe o aprimoramento dos instrumentos do planejamento do setor elétrico a partir da avaliação da flexibilidade operativa do SIN, especialmente diante do crescimento das fontes solar e eólica; contribuições vão até 11 de janeiro de 2027",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "MME apresenta avanços do Gás do Povo e destaca combate à pobreza energética em seminário",
@@ -2408,13 +2399,219 @@
       "publicacoes_listadas": 30,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 15376,
+      "chars_pagina": 15089,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
       "aviso_coleta": "",
       "excluidas_por_orgao": {},
       "arquivo": "mme-noticias.md"
+    },
+    {
+      "fonte": "MME | Consultas Públicas",
+      "categoria": "Energia e Recursos",
+      "url": "https://consultas-publicas.mme.gov.br/home",
+      "tipo_coleta": "lista_estruturada",
+      "pagina_inteira": false,
+      "metodo": "mme_consultas",
+      "metodo_usado": "mme_consultas",
+      "queda_firecrawl": false,
+      "motivo_queda": "",
+      "creditos_firecrawl": 0,
+      "requisicoes_diretas": 2,
+      "estruturado": true,
+      "publicacoes": [
+        {
+          "titulo": "Consulta Pública MME nº 243: Proposta de metodologia e métricas para avaliação da flexibilidade operativa do Sistema Interligado Nacional",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-11-27",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 243. Área: SNTEP/DPOG. Situação: ABERTA. Contribuições: 27/11/2026 a 11/01/2027.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 242: Proposta de revisão do Manual de Operacionalização do Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica - Luz para Todos",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-11-10",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 242. Área: SNEE/DUPS. Situação: ABERTA. Contribuições: 10/11/2026 a 10/12/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 241: Proposta de Metodologias e procedimentos de Cálculo e Revisão da Garantia Física de Energia de Usinas Eólicas e Usinas Solares Fotovoltaicas",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-11-04",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 241. Área: SNTEP/DPOG. Situação: ABERTA. Contribuições: 04/11/2026 a 18/12/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 240: Minuta de diretrizes e Informe Técnico EPE com a Proposta de Formulação dos Preços de Referência e do Custo de Combustível (Ccomb) para o Leilão dos Sistemas Isolados de 2",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-10-29",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 240. Área: SNTEP/DTE. Situação: FECHADA. Contribuições: 29/10/2026 a 17/11/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 239: Proposta de diretrizes para a elaboração do Plano de Outorgas de Transmissão de Energia Elétrica (POTEE) do Ministério de Minas e Energia (MME), desde a concepção dos Estu",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-10-29",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 239. Área: SNTEP/DPOTI. Situação: ABERTA. Contribuições: 29/10/2026 a 10/12/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 238: Proposta de Metas para o Programa Energias da Amazônia",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-10-23",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 238. Área: SNTEP/DTE. Situação: FECHADA. Contribuições: 23/10/2026 a 11/11/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 237: Coleta de contribuições para subsidiar a elaboração de diagnóstico nacional sobre a infraestrutura de recarga de veículos elétricos e sua integração às redes de energia el",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-10-23",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 237. Área: SNTEP/DEMOB. Situação: FECHADA. Contribuições: 23/10/2026 a 30/11/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 236: Propostas sobre a regulamentação dos artigos 2º e 5º da Resolução CNPE nº1/2024.",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-10-09",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 236. Área: SE. Situação: FECHADA. Contribuições: 13/10/2026 a 06/11/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 235: Consulta Pública, minuta do Relatório Síntese do Plano Decenal de Expansão de Energia 2036 - PDE 2036",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-10-08",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 235. Área: SNTEP/DIEE. Situação: FECHADA. Contribuições: 08/10/2026 a 06/11/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 234: Proposta de metas de redução de emissões de Gases de Efeito Estufa (GEE) no mercado de gás natural (ciclo 2027 - 2030)",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-10-05",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 234. Área: SNPGB/DBIO. Situação: FECHADA. Contribuições: 06/10/2026 a 06/11/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 233: Proposta de diretrizes para o tratamento das outorgas de geração de energia hidrelétrica de que trata a Lei nº 12.783, de 11 de janeiro de 2013.",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-09-22",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 233. Área: SNTEP/DPOG. Situação: FECHADA. Contribuições: 23/09/2026 a 30/10/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 232: Proposta de definição das metas compulsórias anuais do RenovaBio (Ciclo 2027 - 2036)",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-09-11",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 232. Área: SNPGB/DBIO. Situação: FECHADA. Contribuições: 15/09/2026 a 29/10/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 231: Orçamento da CDE para a execução do Programa Luz para Todos no ano de 2027",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-09-11",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 231. Área: SNEE/DUPS. Situação: FECHADA. Contribuições: 11/09/2026 a 28/09/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 230: Proposta de Portaria Normativa que estabelece normas complementares para a realização do Leilão de Oferta de Gás Natural Processado da União, a ser promovido pela PPSA, co",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-09-10",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 230. Área: SNPGB/DGN. Situação: FECHADA. Contribuições: 10/09/2026 a 14/09/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 229: Documentação com proposta de aprimoramentos referentes à contratação de reserva de capacidade na forma de potência, de que trata o Decreto nº 10.707/2021, decorrentes da L",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-08-24",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 229. Área: SE. Situação: FECHADA. Contribuições: 24/08/2026 a 08/10/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 228: Documentação com proposta de revisão do Decreto nº 5.163/2004, que regulamenta a comercialização de energia elétrica, o processo de outorga de concessões e de autorizações",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-08-24",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 228. Área: SE. Situação: FECHADA. Contribuições: 24/08/2026 a 08/10/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 227: Proposta de diretrizes para o tratamento da regulamentação da taxa de fiscalização aplicável aos agentes comercializadores de energia elétrica, instituída pela Lei 15.269,",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-08-24",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 227. Área: SE. Situação: FECHADA. Contribuições: 24/08/2026 a 08/10/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 226: Plano de Outorgas de Transmissão de Energia Elétrica - POTEE 2026 - Ampliações e Reforços - Rede Básica e Demais Instalações de Transmissão (1ª Emissão)",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-07-14",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 226. Área: SNTEP/DPOTI. Situação: FECHADA. Contribuições: 14/07/2026 a 13/08/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 225: Minuta do Plano de Ação Nacional para a Mineração Artesanal e em Pequena Escala (PAN-MAPE) de Ouro no Brasil",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-07-09",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 225. Área: SGM/GAB. Situação: FECHADA. Contribuições: 09/07/2026 a 09/09/2026.",
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "Consulta Pública MME nº 224: Estratégia Nacional de Dados Energéticos",
+          "url": "https://consultas-publicas.mme.gov.br/home",
+          "data": "2026-07-01",
+          "hora": "",
+          "descricao": "Consulta Pública MME nº 224. Área: SNTEP/DIEE. Situação: FECHADA. Contribuições: 01/07/2026 a 30/07/2026.",
+          "na_janela": false,
+          "enviar": false
+        }
+      ],
+      "publicacoes_listadas": 20,
+      "status": "ok",
+      "erro": "",
+      "chars_pagina": 0,
+      "busca_pedida": false,
+      "busca_executada": false,
+      "descobertas": [],
+      "aviso_coleta": "",
+      "excluidas_por_orgao": {},
+      "arquivo": "mme-consultas-publicas.md"
     },
     {
       "fonte": "ONS | Notícias",
@@ -2433,7 +2630,7 @@
       "publicacoes_listadas": null,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 1780,
+      "chars_pagina": 2415,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -2446,455 +2643,20 @@
       "tipo_coleta": "pagina",
       "pagina_inteira": false,
       "metodo": "html",
-      "metodo_usado": "html",
-      "queda_firecrawl": false,
-      "motivo_queda": "",
-      "creditos_firecrawl": 0,
-      "requisicoes_diretas": 1,
-      "estruturado": true,
-      "publicacoes": [
-        {
-          "titulo": "Contratos de Concessão e Permissão",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/contratos-de-concessao-e-permissao",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Declaração de Utilidade Pública (DUP)",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/declaracao-de-utilidade-publica-dup",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Gestão Estratégica",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/gestao-estrategica",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Governança Regulatória",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/governanca-regulatoria",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Iluminação Pública",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/iluminacao-publica",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Informações Econômico-Financeiras",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/informacoes-economico-financeiras",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Micro e Minigeração Distribuída",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Programa de Eficiência Energética (PEE)",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/programa-de-eficiencia-energetica",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Programa de Pesquisa, Desenvolvimento e Inovação da ANEEL",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/programa-de-pesquisa-desenvolvimento-e-inovacao",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Transição Energética",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/transicao-energetica",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Veículos Elétricos",
-          "url": "https://www.gov.br/aneel/pt-br/assuntos/veiculos-eletricos",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Calendário de Atividades",
-          "url": "https://www.gov.br/aneel/pt-br/calendario-de-atividades",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Acionamento das Bandeiras Tarifárias",
-          "url": "https://www.gov.br/aneel/pt-br/calendario-de-atividades/acionamento-bandeiras",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Calendário das Reuniões Públicas",
-          "url": "https://www.gov.br/aneel/pt-br/calendario-de-atividades/calendario-das-reunioes-publicas",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Processos Tarifários",
-          "url": "https://www.gov.br/aneel/pt-br/calendario-de-atividades/processos-tarifarios",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Centrais de Conteúdos",
-          "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Biblioteca Virtual",
-          "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/biblioteca",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Boletim de Serviço Eletrônico",
-          "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/boletim-de-servico-eletronico",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Conteúdo Educativo",
-          "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/conteudo-educativo",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Inventários Hidrelétricos",
-          "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/inventarios-hidreletricos",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Manuais, Modelos e Instruções",
-          "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Normas Internas de Organização",
-          "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/normas-internas-de-organizacao",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Procedimentos Regulatórios",
-          "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Publicações Institucionais",
-          "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/publicacoes-institucionais",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Relatórios e Indicadores",
-          "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/relatorios-e-indicadores",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Como registrar uma reclamação",
-          "url": "https://www.gov.br/aneel/pt-br/consumidores/como-registrar-reclamacao",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Consultar minhas solicitações de ouvidoria",
-          "url": "https://www.gov.br/aneel/pt-br/consumidores/consultar-solicitacoes",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Resolução 1000, sobre direitos e deveres",
-          "url": "https://www.gov.br/aneel/pt-br/consumidores/direitos-e-deveres",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Como está sua distribuidora?",
-          "url": "https://www.gov.br/aneel/pt-br/consumidores/indicadores",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Conselhos de Consumidores",
-          "url": "https://www.gov.br/aneel/pt-br/consumidores/conselhos-de-consumidores",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Conteúdo Educativo",
-          "url": "https://www.gov.br/aneel/pt-br/consumidores/conteudo-educativo",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Geração Distribuída",
-          "url": "https://www.gov.br/aneel/pt-br/consumidores/geracao-distribuida",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Índice ANEEL de Satisfação do Consumidor (IASC)",
-          "url": "https://www.gov.br/aneel/pt-br/consumidores/iasc",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Prêmio ANEEL de Ouvidoria",
-          "url": "https://www.gov.br/aneel/pt-br/consumidores/premio-aneel-de-ouvidoria",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Anuências Prévias",
-          "url": "https://www.gov.br/aneel/pt-br/empreendedores/anuencias-previas",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Covid 19: Procedimentos",
-          "url": "https://www.gov.br/aneel/pt-br/empreendedores/covid-19-procedimentos",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Fiscalização Econômica e Financeira",
-          "url": "https://www.gov.br/aneel/pt-br/empreendedores/fiscalizacao-economica-e-financeira",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Guia de Recolhimento da União",
-          "url": "https://www.gov.br/aneel/pt-br/empreendedores/guia-de-recolhimento-da-uniao",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Sandboxes Tarifários",
-          "url": "https://www.gov.br/aneel/pt-br/empreendedores/sandboxes-tarifarios",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Segurança Cibernética",
-          "url": "https://www.gov.br/aneel/pt-br/empreendedores/seguranca-cibernetica",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Inventários Hidrelétricos Aprovados",
-          "url": "https://www.gov.br/aneel/pt-br/empreendedores/inventarios-hidreletricos-aprovados",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Reuniões Públicas",
-          "url": "https://www.gov.br/aneel/pt-br/reunioes-publicas",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Distribuição de Processos",
-          "url": "https://www.gov.br/aneel/pt-br/reunioes-publicas/distribuicao-de-processos",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Sustentação Oral",
-          "url": "https://www.gov.br/aneel/pt-br/reunioes-publicas/sustentacao-oral",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Decisões Monocráticas",
-          "url": "https://www.gov.br/aneel/pt-br/reunioes-publicas/decisoes-monocraticas",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Informativo ANEEL de Deliberações da Diretoria",
-          "url": "https://www.gov.br/aneel/pt-br/reunioes-publicas/informativo-aneel-de-deliberacoes-da-diretoria",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Painel de Processos Distribuídos",
-          "url": "https://www.gov.br/aneel/pt-br/reunioes-publicas/painel-de-processos-distribuidos",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Vídeos das Reuniões",
-          "url": "https://www.gov.br/aneel/pt-br/reunioes-publicas/videos-das-reunioes",
-          "data": "",
-          "hora": "",
-          "descricao": "Redefinir Cookies Todo o conteúdo deste site está publicado sob a licença",
-          "na_janela": false,
-          "enviar": true
-        }
-      ],
-      "publicacoes_listadas": 48,
-      "status": "ok",
-      "erro": "",
-      "chars_pagina": 11886,
+      "metodo_usado": "firecrawl",
+      "queda_firecrawl": true,
+      "motivo_queda": "Listagem dinâmica não carregada no HTML (Carregando).",
+      "creditos_firecrawl": 1,
+      "requisicoes_diretas": 0,
+      "estruturado": false,
+      "publicacoes": [],
+      "publicacoes_listadas": null,
+      "status": "conteudo_nao_extraido",
+      "erro": "Listagem dinâmica não carregada no HTML (Carregando).",
+      "chars_pagina": 1297,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
-      "aviso_coleta": "",
-      "excluidas_por_orgao": {},
       "arquivo": "aneel-ultimas-noticias.md"
     },
     {
@@ -3005,7 +2767,7 @@
       "publicacoes_listadas": 10,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 7884,
+      "chars_pagina": 7544,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -3020,20 +2782,21 @@
       "tipo_coleta": "pagina",
       "pagina_inteira": false,
       "metodo": "html",
-      "metodo_usado": "firecrawl",
-      "queda_firecrawl": true,
-      "motivo_queda": "zero publicações listadas e sem histórico da fonte",
-      "creditos_firecrawl": 1,
-      "requisicoes_diretas": 1,
+      "metodo_usado": "html",
+      "queda_firecrawl": false,
+      "motivo_queda": "",
+      "creditos_firecrawl": 0,
+      "requisicoes_diretas": 0,
       "estruturado": false,
       "publicacoes": [],
       "publicacoes_listadas": null,
       "status": "erro_conteudo_origem",
       "erro": "A origem retornou página de erro/manutenção (conteúdo restrito).",
-      "chars_pagina": 22820,
+      "chars_pagina": 0,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
+      "aviso_coleta": "A origem retornou página de erro/manutenção (conteúdo restrito).",
       "arquivo": "ministerio-do-meio-ambiente-noticias.md"
     },
     {
@@ -3324,59 +3087,59 @@
       "publicacoes_listadas": 30,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 18691,
+      "chars_pagina": 18396,
       "busca_pedida": true,
       "busca_executada": true,
       "descobertas": [
         {
-          "titulo": "Mapa orienta produtores de morango sobre nova regulamentação",
-          "url": "https://www.gov.br/agricultura/pt-br/composicao/sfa/santa-catarina/noticias/mapa-orienta-produtores-de-morango-sobre-nova-regulamentacao",
-          "descricao": "A definição de um padrão de identidade e qualidade para o morango busca promover maior uniformidade na comercialização do produto, além de proporcionar ..."
+          "titulo": "REUNIÃO DA CÂMARA SETORIAL DO ALGODÃO CONJUNTURA E ...",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/camaras-setoriais-tematicas/documentos/camaras-setoriais/algodao/2026/82aro-09-03-2026/app_abit_algodao.pdf",
+          "descricao": "CONGRESSO INTERNACIONAL BRASIL 2026 14 E 15 DE OUTUBRO | FORTALEZA FUTURO EM MOVIMENTO: Transformação, Inovação e Novas Realidades"
         },
         {
-          "titulo": "Ministro André de Paula participa da abertura do Encontro Nacional do ...",
-          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-abertura-do-encontro-nacional-do-agro-e-dos-adidos-agricolas-2026",
-          "descricao": "O ministro da Agricultura e Pecuária, André de Paula, participou, nesta terça-feira (1º), da abertura do Encontro Nacional do Agro e dos Adidos Agrícolas ..."
+          "titulo": "PDF 21000.056789/2026-71 - gov.br",
+          "url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/institucional/comites-estrategicos/comite-interno-de-governanca/26a-reuniao-do-cigov.pdf",
+          "descricao": "No presente caso, contemplará o restante do exercício de 2026, considerando a existência de ações ainda em execução, bem como as ações previstas para o exercício de 2027, estruturadas nos eixos de governança, políticas e procedimentos, comunicação e treinamento, monitoramento e remediação."
         },
         {
-          "titulo": "Ministério da Agricultura e Pecuária - Agroenergia - Portal Gov.br",
-          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/agroenergia/arquivos-producao/011ANLISECOMPARATIVADEDESEMPENHODASSAFRAS20262027DADOSQUINZENAIS_01122026.pdf/view",
-          "descricao": "Oferecer conteúdo interativo;; Melhorar a usabilidade e facilitar o compartilhamento de conteúdo nas redes sociais;; Assistir a vídeos e apresentações animadas ..."
+          "titulo": "www.gov.br",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/laboratorios-credenciados/laboratorios-credenciados/diagnostico-animal/arquivos-diagnostico-animal/JLM_30_05_2025.xlsx",
+          "descricao": "Atualizado em 30/05/2025 Ativo em 08/04/2020 Atualizado em 30/05/2025 Ativo em 03/07/2020 Atualizado em 30/05/2025 Ativo em 24/02/2017 Atualizado em 30/05/2025"
         },
         {
-          "titulo": "008PRODUODEACARPORTIPO...",
-          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/agroenergia/arquivos-producao/008PRODUODEACARPORTIPOSAFRA20262027_01122026.pdf/view",
-          "descricao": "Melhorar as campanhas de informação do governo;; Oferecer conteúdo interativo;; Melhorar a usabilidade e facilitar o compartilhamento de conteúdo nas redes ..."
+          "titulo": "O SECRETÁRIO DE POLÍTICA AGRÍCOLA DO MINISTÉRIO DA ...",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/riscos-seguro/programa-nacional-de-zoneamento-agricola-de-risco-climatico/portarias/safra-vigente/acre/PORTN42.PDF",
+          "descricao": "PORTARIA SPA/MAPA No 412, DE 03 DE SETEMBRO DE 2025 Portaria publicada no D.O.U. do dia 5 de setembro de 2025, seção 1. Dispõe sobre a atualização das cultivares indicadas no Zoneamento Agrícola de Risco Climático – ZARC para a cultura do milho 1a safra , ano-safra 2025/2026."
         },
         {
-          "titulo": "ProducaoMensaldeEtanolAnidro...",
-          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/agroenergia/arquivos-producao/ProducaoMensaldeEtanolAnidroMilho_2627_202611Q1.xlsx/view",
-          "descricao": "Acesso à Informação · Institucional · Estrutura Organizacional · Assuntos · Assistência Técnica e Extensão Rural · O que é Assistência Técnica? · Campanhas."
+          "titulo": "Workshop do Seguro Rural apresenta resultados e perspectivas ...",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/workshop-do-seguro-rural-apresenta-resultados-e-perspectivas-para-2027",
+          "descricao": "O Ministério da Agricultura e Pecuária (Mapa), por meio da Secretaria de Política Agrícola, realizou, nesta quinta-feira (26/11), o Workshop Seguro Rural, com o tema \"Resultados de 2026, Interfaces e Perspectivas para 2027\"."
         },
         {
-          "titulo": "ProducaoMensaldeEtanolHidrat...",
-          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/agroenergia/arquivos-producao/ProducaoMensaldeEtanolHidratadoMilho_2627_202611Q1.xlsx/view",
-          "descricao": "Acesso à Informação · Institucional · Estrutura Organizacional · Assuntos · Assistência Técnica e Extensão Rural · O que é Assistência Técnica? · Campanhas."
+          "titulo": "Ministério da Agricultura e Pecuária - gov.br",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/publicacoes-de-politica-agricola/estatisticas-e-dados-basicos-de-economia-agricola/EDBJunho2026.pdf",
+          "descricao": "Para melhorar a sua experiência na plataforma e prover serviços personalizados, utilizamos cookies. Ao aceitar, você terá acesso a todas as funcionalidades do site. Se clicar em \"Rejeitar Cookies\", os cookies que não forem estritamente necessários serão desativados. Para escolher quais quer autorizar, clique em \"Gerenciar cookies\". Saiba mais em nossa Declaração de Cookies."
         },
         {
-          "titulo": "009ESTOQUESDEACARPORTI...",
-          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/agroenergia/arquivos-producao/009ESTOQUESDEACARPORTIPOSAFRA20262027_01122026.pdf/view",
-          "descricao": "Acesso à Informação · Institucional · Estrutura Organizacional · Assuntos · Assistência Técnica e Extensão Rural · O que é Assistência Técnica? · Campanhas."
+          "titulo": "Embrapa inaugura escritório em São Paulo e firma parceria com ...",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/embrapa-inaugura-escritorio-em-sao-paulo-e-firma-parceria-com-carrefour-para-capacitacao-de-produtores",
+          "descricao": "Assuntos Notícias 2026 Embrapa inaugura escritório em São Paulo e firma parceria com Carrefour para capacitação de produtores"
         },
         {
-          "titulo": "010ANLISECOMPARATIVADED...",
-          "url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/agroenergia/arquivos-producao/010ANLISECOMPARATIVADEDESEMPENHODASSAFRAS20262027DADOSACUMULADOS_01122026.pdf/view",
-          "descricao": "Oferecer conteúdo interativo;; Melhorar a usabilidade e facilitar o compartilhamento de conteúdo nas redes sociais;; Assistir a vídeos e apresentações animadas ..."
+          "titulo": "EDITAL PROCESSO No 21000.006641/2026-95 EDITAL SCRI/MAPA No ...",
+          "url": "https://www.gov.br/agricultura/pt-br/enagro/processos-seletivos/processo-seletivo-adidos-agricolas/publicacoes/Edital_SCRI_MAPA_n_1_18_abril_2026__Abertura_do_processo.pdf",
+          "descricao": "EDITAL PROCESSO No 21000.006641/2026-95 EDITAL SCRI/MAPA No 01, DE 18 DE ABRIL DE 2026 O Presidente da Comissão de Seleção instituída pela Portaria Interministerial MAPA/MRE no 44, de 17 de abril de 2026, torna público o processo interno para seleção de candidatos ao posto de adido agrícola junto às representações diplomáticas brasileiras no exterior, conforme disposto no Decreto ..."
         },
         {
-          "titulo": "copy_of_Autorizados_suspensos...",
-          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy_of_Autorizados_suspensos_padronizados30novembro2026CORRIGIDO.xlsx/view",
-          "descricao": "Acesso à Informação · Institucional · Estrutura Organizacional · Assuntos · Assistência Técnica e Extensão Rural · O que é Assistência Técnica? · Campanhas."
+          "titulo": "Há 69 anos, Ceplac fortalece a produção de cacau no Brasil",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ha-69-anos-ceplac-fortalece-a-producao-de-cacau-no-brasil",
+          "descricao": "No dia 20 de fevereiro de 1957, foi criada a Comissão Executiva do Plano da Lavoura Cacaueira (Ceplac), no âmbito do Ministério da Agricultura e Pecuária, por meio da Lei nº 3.995/1957, com o objetivo de recuperar e expandir a lavoura cacaueira brasileira. Ao longo desses 69 anos, a Ceplac contribuiu para o crescimento e o fortalecimento da cadeia produtiva do cacau no Brasil. Entre as ..."
         },
         {
-          "titulo": "Autorizados_suspensos_padroni...",
-          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/Autorizados_suspensos_padronizados30novembro2026.xlsx/view",
-          "descricao": "Determinar a inclusão de um usuário em um experimento e a validade dos experimentos. ... O portal gov.br depende dos serviços oferecidos por terceiros que ..."
+          "titulo": "Errata FAQ Portaria MAPA nº 539, de 26 de dezembro de 2022 ...",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-vegetal/dipov-1/duvidas-da-inspecao-vegetal/faq-portaria-mapa-539_2022-aguardente-de-cana-e-cachaca.pdf",
+          "descricao": "2) Em relação à água: 2.1) De acordo com o item 6.3 da Portaria Mapa n° 539/2022, “A água utilizada no estabelecimento produtor de aguardente de cana e cachaça deve apresentar os parâmetros oficiais de potabilidade, exceto em relação ao residual mínimo de cloro e dióxido de cloro\". Sendo assim, as análises de água a partir de 1° de fevereiro de 2023 não precisam mais ..."
         }
       ],
       "aviso_coleta": "",
@@ -3400,6 +3163,24 @@
       "estruturado": true,
       "publicacoes": [
         {
+          "titulo": "Instabilidade no AVA Visa",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/instabilidade-no-ava-visa",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Equipes trabalham na correção dos problemas",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Anvisa abre consulta pública sobre importação de produtos para uso próprio",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-abre-consulta-publica-sobre-importacao-de-produtos-para-uso-proprio",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Consulta pública receberá contribuições da sociedade de 7 de dezembro a 4 de fevereiro de 2027",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
           "titulo": "Webinar vai apresentar resultados dos Encontros Regionais do SNVS",
           "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/webinar-vai-apresentar-resultados-dos-encontros-regionais-do-snvs",
           "data": "2026-12-01",
@@ -3414,8 +3195,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Produto também é indicado para tratamento de diabetes e de esteato-hepatite",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "PrEP NÃO é apenas para homens",
@@ -3650,30 +3431,12 @@
           "descricao": "A medida busca corrigir divergências e atualizar a identificação dos estabelecimentos",
           "na_janela": false,
           "enviar": false
-        },
-        {
-          "titulo": "Anvisa aprova nova indicação terapêutica para o Botox",
-          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-nova-indicacao-terapeutica-para-o-botox",
-          "data": "2026-11-16",
-          "hora": "",
-          "descricao": "Toxina botulínica passa as ser indicada para o tratamento de hipertrofia benigna do músculo responsável pela mastigação",
-          "na_janela": false,
-          "enviar": false
-        },
-        {
-          "titulo": "Anvisa proíbe cosmético e saneantes sem registro",
-          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-proibe-cosmetico-e-saneantes-sem-registro",
-          "data": "2026-11-16",
-          "hora": "",
-          "descricao": "Medida foi publicada nesta segunda-feira (16/11)",
-          "na_janela": false,
-          "enviar": false
         }
       ],
       "publicacoes_listadas": 30,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 9881,
+      "chars_pagina": 9847,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -3728,8 +3491,8 @@
           "data": "2026-11-30",
           "hora": "13h28",
           "descricao": "",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "INPI publica novas versões dos Manuais de Desenhos Industriais e de Indicações Geográficas",
@@ -3752,7 +3515,7 @@
         {
           "titulo": "INPI reorganiza Diretoria de Patentes e amplia o número de divisões de exame técnico",
           "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-reorganiza-diretoria-de-patentes-e-amplia-o-numero-de-divisoes-de-exame-tecnico",
-          "data": "2026-09-17",
+          "data": "2026-11-27",
           "hora": "10h00",
           "descricao": "Novo Regimento Interno, em vigor desde 17 de setembro de 2026, detalha a reorganização da Diretoria de Patentes iniciada em dezembro de 2025, com reforço em biotecnologia, biofármacos, telecomunicações e governança",
           "na_janela": false,
@@ -3969,7 +3732,7 @@
       "publicacoes_listadas": 30,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 14349,
+      "chars_pagina": 14049,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -3992,13 +3755,22 @@
       "estruturado": true,
       "publicacoes": [
         {
+          "titulo": "Senacon participa de encontro sobre integração entre órgãos de defesa do consumidor no Espírito Santo",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-participa-de-encontro-sobre-integracao-entre-orgaos-de-defesa-do-consumidor-no-espirito-santo-1",
+          "data": "2026-12-01",
+          "hora": "18h48",
+          "descricao": "Evento promovido pelo Procon-ES debateu fraudes bancárias, superendividamento, apostas, fiscalização e boas práticas",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
           "titulo": "Senacon determina retirada de anúncios de canetas injetoras sem comprovação de regularidade sanitária",
           "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-solicita-bloqueio-de-sites-por-ofertas-de-canetas-injetoras-sem-comprovacao-de-regularidade-sanitaria",
           "data": "2026-11-30",
           "hora": "20h25",
           "descricao": "Medidas cautelares foram adotadas após identificação de ofertas de dispositivos para aplicação de medicamentos e de produtos que podem ser usados na falsificação ou adulteração de medicamentos",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Senacon abre monitoramento sobre preços de passagens aéreas no período da posse presidencial",
@@ -4006,8 +3778,8 @@
           "data": "2026-11-30",
           "hora": "16h56",
           "descricao": "Secretaria solicitou informações às empresas aéreas relacionadas a tarifas, oferta de voos e critérios de formação dos preços para Brasília e respectivos voos de retorno",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Mutirão de negociação de dívidas reúne bancos e empresas de água e energia no MJSP",
@@ -4015,8 +3787,8 @@
           "data": "2026-11-30",
           "hora": "16h35",
           "descricao": "Iniciativa piloto ocorre nesta terça-feira (1º), das 9h às 18h, no Espaço de Convivência do Anexo II; podem participar pessoas com vínculo ao Ministério e familiares de primeiro grau",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Senacon aplica multa de R$ 14,6 milhões ao BRB por infrações ao Código de Defesa do Consumidor",
@@ -4120,7 +3892,7 @@
         {
           "titulo": "Senacon notifica hotéis e plataformas por possível aumento abusivo de preços antes da posse presidencial",
           "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-notifica-hoteis-e-plataformas-por-possivel-aumento-abusivo-de-precos-antes-da-posse-presidencial",
-          "data": "2027-01-10",
+          "data": "2026-11-09",
           "hora": "15h27",
           "descricao": "Hotéis e plataformas de hospedagem terão cinco dias úteis para explicar valores de diárias de 1º a 10 de janeiro de 2027",
           "na_janela": false,
@@ -4251,21 +4023,12 @@
           "descricao": "Evento abordou ludopatia, publicidade, responsabilidades e proteção do consumidor após mudanças no cenário jurídico das apostas",
           "na_janela": false,
           "enviar": false
-        },
-        {
-          "titulo": "Governo Federal amplia fiscalização contra bets ilegais",
-          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-amplia-fiscalizacao-contra-bets-ilegais",
-          "data": "2026-10-02",
-          "hora": "16h51",
-          "descricao": "Novo departamento na Senacon reforça atuação do MJSP; saldo nas plataformas cai 31%",
-          "na_janela": false,
-          "enviar": false
         }
       ],
       "publicacoes_listadas": 30,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 22921,
+      "chars_pagina": 22526,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -4280,131 +4043,20 @@
       "tipo_coleta": "pagina",
       "pagina_inteira": false,
       "metodo": "html",
-      "metodo_usado": "html",
-      "queda_firecrawl": false,
-      "motivo_queda": "",
-      "creditos_firecrawl": 0,
-      "requisicoes_diretas": 1,
-      "estruturado": true,
-      "publicacoes": [
-        {
-          "titulo": "Veja se Você Precisa se Cadastrar no Coaf",
-          "url": "https://www.gov.br/coaf/pt-br/assuntos/veja-se-voce-precisa-se-cadastrar-no-coaf",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Acesso a Sistemas",
-          "url": "https://www.gov.br/coaf/pt-br/assuntos/acesso-a-sistemas-1",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Sistema Eletrônico de Intercâmbio do Coaf (SEI-C)",
-          "url": "https://www.gov.br/coaf/pt-br/assuntos/sistema-eletronico-de-intercambio-do-coaf-sei-c",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "O Sistema de PLD/FTP",
-          "url": "https://www.gov.br/coaf/pt-br/assuntos/o-sistema-de-prevencao-a-lavagem-de-dinheiro",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Informações às Pessoas Obrigadas",
-          "url": "https://www.gov.br/coaf/pt-br/assuntos/informacoes-as-pessoas-obrigadas",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Informações às Pessoas Supervisionadas pelo Coaf",
-          "url": "https://www.gov.br/coaf/pt-br/assuntos/informacoes-as-pessoas-supervisionadas-pelo-Coaf",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Processos Administrativos Sancionadores",
-          "url": "https://www.gov.br/coaf/pt-br/assuntos/processo-administrativo-sancionador-pas",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Centrais de Conteúdo",
-          "url": "https://www.gov.br/coaf/pt-br/centrais-de-conteudo",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Centrais de Conteúdo",
-          "url": "https://www.gov.br/coaf/pt-br/centrais-de-conteudo/centrais-de-conteudo",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Cursos e Treinamentos",
-          "url": "https://www.gov.br/coaf/pt-br/centrais-de-conteudo/cursos-e-treinamentos",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Boletim de Serviço do Coaf",
-          "url": "https://www.gov.br/coaf/pt-br/centrais-de-conteudo/boletim-de-servico-do-coaf-1",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Legislação e Normas",
-          "url": "https://www.gov.br/coaf/pt-br/centrais-de-conteudo/legislacao-e-normas-1",
-          "data": "",
-          "hora": "",
-          "descricao": "Redefinir Cookies Todo o conteúdo deste site está publicado sob a licença",
-          "na_janela": false,
-          "enviar": true
-        }
-      ],
-      "publicacoes_listadas": 12,
+      "metodo_usado": "firecrawl",
+      "queda_firecrawl": true,
+      "motivo_queda": "Listagem dinâmica não carregada no HTML (Carregando).",
+      "creditos_firecrawl": 1,
+      "requisicoes_diretas": 0,
+      "estruturado": false,
+      "publicacoes": [],
+      "publicacoes_listadas": null,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 5814,
+      "chars_pagina": 37329,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
-      "aviso_coleta": "",
-      "excluidas_por_orgao": {},
       "arquivo": "coaf-noticias.md"
     },
     {
@@ -4686,7 +4338,7 @@
       "publicacoes_listadas": 29,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 24277,
+      "chars_pagina": 23990,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -4718,22 +4370,22 @@
           "enviar": true
         },
         {
-          "titulo": "EPE publica Fact Sheets sobre Mudanças Climáticas e seus Impactos no Setor Elétrico Brasileiro nas versões Inglês e Espanhol",
-          "url": "https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-fact-sheets-sobre-mudancas-climaticas-e-seus-impactos-no-setor-eletrico-brasileiro-nas-versoes-ingles-e-espanhol",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "A EPE lançou o terceiro fact sheet em inglês e o primeiro em espanhol de sua série dedicada à análise dos impactos das mudanças climáticas no setor elétrico brasileiro. A mais recente publicação, intitulada “Solar Power Generation and Climate Change” e “Generación de Energía Solar y Cambio Climático",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
           "titulo": "Resenha Mensal: o consumo nacional de eletricidade cresce pelo sétimo mês consecutivo. As classes residencial e comercial lideraram a alta",
           "url": "https://www.epe.gov.br/pt/imprensa/noticias/resenha-mensal-o-consumo-nacional-de-eletricidade-cresce-pelo-setimo-mes-consecutivo-as-classes-residencial-e-comercial-lideraram-a-alta",
           "data": "2026-11-30",
           "hora": "",
           "descricao": "A mais recente edição da Resenha mostra que o consumo nacional de energia elétrica totalizou 48.998 GWh em outubro de 2026, alta de 2,4% na comparação com o mesmo mês de 2025. Esse foi o sétimo avanço consecutivo do consumo nacional na comparação mensal interanual.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
+        },
+        {
+          "titulo": "EPE publica Fact Sheets sobre Mudanças Climáticas e seus Impactos no Setor Elétrico Brasileiro nas versões Inglês e Espanhol",
+          "url": "https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-fact-sheets-sobre-mudancas-climaticas-e-seus-impactos-no-setor-eletrico-brasileiro-nas-versoes-ingles-e-espanhol",
+          "data": "2026-11-30",
+          "hora": "",
+          "descricao": "A EPE lançou o terceiro fact sheet em inglês e o primeiro em espanhol de sua série dedicada à análise dos impactos das mudanças climáticas no setor elétrico brasileiro. A mais recente publicação, intitulada “Solar Power Generation and Climate Change” e “Generación de Energía Solar y Cambio Climático",
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "O futuro do hidrogênio pode passar pelos gasodutos de hoje?",
@@ -4817,122 +4469,20 @@
       "tipo_coleta": "pagina",
       "pagina_inteira": false,
       "metodo": "html",
-      "metodo_usado": "html",
-      "queda_firecrawl": false,
-      "motivo_queda": "",
-      "creditos_firecrawl": 0,
-      "requisicoes_diretas": 1,
-      "estruturado": true,
-      "publicacoes": [
-        {
-          "titulo": "Relações Internacionais",
-          "url": "https://www.gov.br/antaq/pt-br/assuntos/atuacao-internacional",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Gestão Estratégica",
-          "url": "https://www.gov.br/antaq/pt-br/assuntos/gestao-estrategica",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Instalações Portuárias",
-          "url": "https://www.gov.br/antaq/pt-br/assuntos/instalacoes-portuarias",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Chamamentos Públicos",
-          "url": "https://www.gov.br/antaq/pt-br/assuntos/chamamentos-publicos",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Projetos de Concessão",
-          "url": "https://www.gov.br/antaq/pt-br/assuntos/projetos-de-concessao",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Resolução de Conflitos Regulatórios",
-          "url": "https://www.gov.br/antaq/pt-br/assuntos/resolucao-de-conflitos-regulatorios",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Sustentabilidade",
-          "url": "https://www.gov.br/antaq/pt-br/assuntos/sustentabilidade",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Sandbox Regulatório",
-          "url": "https://www.gov.br/antaq/pt-br/assuntos/sandbox-regulatorio-2",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Publicações da ANTAQ",
-          "url": "https://www.gov.br/antaq/pt-br/central-de-conteudos/publicacoes-da-antaq",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Estudos e Pesquisas da ANTAQ",
-          "url": "https://www.gov.br/antaq/pt-br/central-de-conteudos/estudos-e-pesquisas-da-antaq-1",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        },
-        {
-          "titulo": "Informações Geográficas",
-          "url": "https://www.gov.br/antaq/pt-br/central-de-conteudos/informacoes-geograficas",
-          "data": "",
-          "hora": "",
-          "descricao": "",
-          "na_janela": false,
-          "enviar": true
-        }
-      ],
-      "publicacoes_listadas": 11,
-      "status": "ok",
-      "erro": "",
-      "chars_pagina": 6494,
+      "metodo_usado": "firecrawl",
+      "queda_firecrawl": true,
+      "motivo_queda": "Listagem dinâmica não carregada no HTML (Carregando).",
+      "creditos_firecrawl": 1,
+      "requisicoes_diretas": 0,
+      "estruturado": false,
+      "publicacoes": [],
+      "publicacoes_listadas": null,
+      "status": "conteudo_nao_extraido",
+      "erro": "Listagem dinâmica não carregada no HTML (Carregando).",
+      "chars_pagina": 1393,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
-      "aviso_coleta": "",
-      "excluidas_por_orgao": {},
       "arquivo": "antaq-noticias.md"
     },
     {
@@ -5007,7 +4557,7 @@
       "publicacoes_listadas": 6,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 32885,
+      "chars_pagina": 3388,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -5032,7 +4582,7 @@
         {
           "titulo": "Prorroga os prazos para celebrar os acordos de redução proporcional de jornada e de salário e de suspensão temporária do contrato de trabalho e para efetuar o pagamento dos benefícios emergenciais",
           "url": "https://sinoreg-es.org.br/posts-diversos/decreto-federal-no-10-422-2020/",
-          "data": "2020-07-13",
+          "data": "2020-03-18",
           "hora": "",
           "descricao": "",
           "na_janela": false,
@@ -5041,7 +4591,7 @@
         {
           "titulo": "Regulamenta o disposto no inciso X do caput do art. 3º da Lei nº 13.874, de 20 de setembro de 2019, e no art. 2º-A da Lei nº 12.682, de 9 de julho de 2012, para estabelecer a técnica e os requisitos p",
           "url": "https://sinoreg-es.org.br/posts-diversos/decreto-federal-no-10-278/",
-          "data": "2020-03-18",
+          "data": "2019-12-10",
           "hora": "",
           "descricao": "",
           "na_janela": false,
@@ -5050,7 +4600,7 @@
         {
           "titulo": "Altera o Decreto nº 9.309, de 15 de março de 2018, que dispõe sobre a regularização fundiária das áreas rurais",
           "url": "https://sinoreg-es.org.br/posts-diversos/decreto-federal-no-10-165/",
-          "data": "2019-12-10",
+          "data": "2018-02-06",
           "hora": "",
           "descricao": "",
           "na_janela": false,
@@ -5059,7 +4609,7 @@
         {
           "titulo": "regulamenta o Documento Nacional de Identificação (DNI)",
           "url": "https://sinoreg-es.org.br/posts-diversos/decreto-no-9-278/",
-          "data": "2018-02-06",
+          "data": "2016-06-08",
           "hora": "",
           "descricao": "",
           "na_janela": false,
@@ -5068,7 +4618,7 @@
         {
           "titulo": "Institui a Política de Dados Abertos do Poder Executivo federal.",
           "url": "https://sinoreg-es.org.br/posts-diversos/decreto-no-8-777/",
-          "data": "2016-06-08",
+          "data": "2016-05-13",
           "hora": "",
           "descricao": "",
           "na_janela": false,
@@ -5077,7 +4627,7 @@
         {
           "titulo": "Dispõe sobre os atos notariais e de registro civil do serviço consular brasileiro e da dispensa de legalização no Brasil das assinaturas e atos emanados das autoridades consulares brasileiras.",
           "url": "https://sinoreg-es.org.br/posts-diversos/decreto-no-8742/",
-          "data": "2016-05-13",
+          "data": "2016-05-11",
           "hora": "",
           "descricao": "",
           "na_janela": false,
@@ -5086,7 +4636,7 @@
         {
           "titulo": "Institui o Sistema Nacional de Gestão de Informações Territoriais e regulamenta o disposto no art. 41 da Lei nº 11.977, de 7 de julho de 2009",
           "url": "https://sinoreg-es.org.br/posts-diversos/decreto-8764-16-decreto-no-8-764/",
-          "data": "2016-05-11",
+          "data": "2015-06-09",
           "hora": "",
           "descricao": "",
           "na_janela": false,
@@ -5095,7 +4645,7 @@
         {
           "titulo": "Contratação de Parentes Corregedoria",
           "url": "https://sinoreg-es.org.br/posts-diversos/decreto-no-20-cnj/",
-          "data": "2015-06-09",
+          "data": "2014-06-26",
           "hora": "",
           "descricao": "",
           "na_janela": false,
@@ -5104,7 +4654,7 @@
         {
           "titulo": "Institui o Sistema Nacional de Informações de Registro Civil - Sirc e seu comitê gestor, e dá outras providências.",
           "url": "https://sinoreg-es.org.br/posts-diversos/decreto-no-8-270/",
-          "data": "2014-06-26",
+          "data": "1974-11-26",
           "hora": "",
           "descricao": "",
           "na_janela": false,
@@ -5113,7 +4663,7 @@
         {
           "titulo": "Regulamenta a Lei nº 5.709, de 7 de outubro de 1971, que Dispõe sobre a Aquisição de Imóvel Rural por Estrangeiro Residente no País ou Pessoa Jurídica Estrangeira Autorizada a Funcionar no Brasil.",
           "url": "https://sinoreg-es.org.br/posts-diversos/decreto-no-74-965-1974/",
-          "data": "1974-11-26",
+          "data": "1971-10-07",
           "hora": "",
           "descricao": "",
           "na_janela": false,
@@ -5145,66 +4695,12 @@
           "descricao": "Segundo dia do XXIV Congresso do IPRA-CINDER reuniu discussões sobre inteligência artificial, proteção dos direitos imobiliários e finanças descentralizadas, com […]",
           "na_janela": true,
           "enviar": true
-        },
-        {
-          "titulo": "A Tribuna – Certidões, escrituras e até divórcios pela internet",
-          "url": "https://sinoreg-es.org.br/a-tribuna-certidoes-escrituras-e-ate-divorcios-pela-internet/",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Só a plataforma e-Notariado soma cerca de 12,9 milhões de serviços s eletrônicos no país, 118 mil deles no Estado […]",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "No mês da Consciência Negra, governo amplia regularização fundiária e direitos a comunidades quilombolas",
-          "url": "https://sinoreg-es.org.br/no-mes-da-consciencia-negra-governo-amplia-regularizacao-fundiaria-e-direitos-a-comunidades-quilombolas/",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "Ações beneficiam 2.947 famílias em 17 estados e incluem medidas para agilizar a regularização fundiária, fortalecer a produção quilombola e […]",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Resolução estabelece regras para a negociação de precatórios e cria a Central Nacional de Cessões de Créditos de Precatórios",
-          "url": "https://sinoreg-es.org.br/resolucao-estabelece-regras-para-a-negociacao-de-precatorios-e-cria-a-central-nacional-de-cessoes-de-creditos-de-precatorios/",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "A Constituição Federal admite a negociação de créditos de precatórios. Contudo, a baixa padronização dos procedimentos e a insuficiente integração […]",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Artigo – Memória, verdade e registro público: Uma análise da resolução CNJ 704/26 sobre os assentos de óbito decorrentes de intervenções de segurança pública",
-          "url": "https://sinoreg-es.org.br/artigo-memoria-verdade-e-registro-publico-uma-analise-da-resolucao-cnj-704-26-sobre-os-assentos-de-obito-decorrentes-de-intervencoes-de-seguranca-publica/",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "1. Introdução A documentação civil constitui instrumento essencial para a garantia da cidadania, da dignidade da pessoa humana e do […]",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Circular Brain e RARES-NR levam pontos de coleta de lixo eletrônico aos cartórios do Brasil",
-          "url": "https://sinoreg-es.org.br/circular-brain-e-rares-nr-levam-pontos-de-coleta-de-lixo-eletronico-aos-cartorios-do-brasil-2/",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "A RARES-NR (Rede Ambiental e de Responsabilidade Social dos Notários e Registradores) firmou parceria com a Circular Brain, empresa especializada […]",
-          "na_janela": true,
-          "enviar": true
-        },
-        {
-          "titulo": "Sinoreg/ES elege nova diretoria para o biênio 2027–2029",
-          "url": "https://sinoreg-es.org.br/sinoreg-es-elege-nova-diretoria-para-o-bienio-2027-2029/",
-          "data": "2026-11-30",
-          "hora": "",
-          "descricao": "O Sindicato dos Notários e Registradores do Espírito Santo (Sinoreg/ES) elegeu, no último sábado (28), a nova diretoria que vai […]",
-          "na_janela": true,
-          "enviar": true
         }
       ],
-      "publicacoes_listadas": 19,
+      "publicacoes_listadas": 13,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 4221,
+      "chars_pagina": 3990,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -5259,8 +4755,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Evento de divulgação será realizado no dia 3/12, das 11h às 13h, no Auditório Nelson Mitsuo Takayanagi, na sede da Agência",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Anatel faz balanço de atividades durante a segunda edição da Reger",
@@ -5268,8 +4764,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "O encontro reuniu gerentes da Anatel nos estados para discutir os resultados obtidos e alinhar as propostas de trabalho para 2027",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Cerimônia em São Paulo marca formatura de beneficiadas pelo Projeto Mulher + Tech",
@@ -5277,8 +4773,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Com origem em uma obrigação de fazer aprovada pela Agência, iniciativa substitui litígio judicial por acordo e já mobiliza 1,3 mil alunas em dez capitais",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Conselho Diretor da Anatel se reúne no dia 3 de dezembro",
@@ -5286,8 +4782,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Haverá transmissão ao vivo pelo canal da Anatel no YouTube",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Anatel lamenta falecimento de Eunício Oliveira",
@@ -5295,8 +4791,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Ao longo se sua vida pública,, Eunicio Oliveira teve participação ativa no setor de telecomunicações",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Sistema ePDFF é lançado para facilitar consulta do Plano de Atribuição e Destinação de Radiofrequências",
@@ -5528,8 +5024,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Primeira publicação da Coleção Memória & Futuro reúne estudos técnicos sobre o mercado segurador e temas como inclusão, inovação, sustentabilidade e proteção contra riscos",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Conselho Diretor da Susep realiza reunião em 02 de dezembro",
@@ -5537,8 +5033,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Reunião ordinária poderá ser acompanhada no canal da Susep no YouTube, a partir das 14h30",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Susep recebe autorização para nomeação de 40 novos Analistas Técnicos",
@@ -5819,6 +5315,24 @@
       "estruturado": true,
       "publicacoes": [
         {
+          "titulo": "Comissão de Ética da ANTT registra 331 manifestações em 2026 e reforça atuação preventiva",
+          "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/comissao-de-etica-da-antt-registra-331-manifestacoes-em-2026-e-reforca-atuacao-preventiva",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Com foco na orientação dos agentes públicos e na prevenção de conflitos de interesses, Comissão também promoveu ações educativas e debates sobre os desafios da inteligência artificial na administração pública",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "ANTT participa da construção do planejamento nacional de transportes até 2050",
+          "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-participa-da-construcao-do-planejamento-nacional-de-transportes-ate-2050",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Plano Nacional de Logística reúne 112 objetivos e 31 eixos prioritários para orientar investimentos, modernizar a infraestrutura, melhorar o transporte de cargas e passageiros e ampliar a integração entre as regiões brasileiras",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
           "titulo": "ANTT avança em investimentos, segurança viária e modernização dos transportes em novembro",
           "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-avanca-em-investimentos-seguranca-viaria-e-modernizacao-dos-transportes-em-novembro",
           "data": "2026-12-01",
@@ -5842,8 +5356,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Ao todo, são 81 finalistas em 27 categorias, três em cada uma, que abrangem os segmentos do setor de transportes terrestres regulados pela Agência. Vencedores serão anunciados no dia 8 de dezembro, durante cerimônia na sede da ANTT, em Brasília (DF)",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "ANTT aprova revisão e reajuste da tarifa de pedágio da Ponte Rio-Niterói",
@@ -5851,8 +5365,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Atualização tarifária tem como data-base contratual 1º de dezembro; aumento de 4,55% para automóveis, caminhonetes e furgões fica abaixo da variação do IPCA, de 4,63%",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Atuação da Via Mineira restabelece tráfego na BR-040 após deslizamento em Minas Gerais",
@@ -5860,8 +5374,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Em menos de duas horas após o registro da ocorrência, concessionária liberou uma faixa em cada sentido da rodovia. Equipes trabalharam durante a noite até a liberação total do trecho, sob fiscalização da ANTT",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "ANTT atualiza regras do leilão para venda da Concebra e esclarece responsabilidades por dívidas",
@@ -5869,8 +5383,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Mudanças detalham informações sobre riscos financeiros da concessionária e estabelecem novas regras para a responsabilidade por passivos anteriores à transferência das ações",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Ponte Anita Garibaldi tem previsão de retomada do tráfego em duas faixas por sentido até 15 de dezembro",
@@ -6069,30 +5583,12 @@
           "descricao": "Fiscalização percorreu mais de 3.500 quilômetros entre 16 e 23 de novembro, identificou irregularidades que colocam a vida de passageiros em risco",
           "na_janela": false,
           "enviar": false
-        },
-        {
-          "titulo": "ANTT abre período de contribuições sobre penalidades por descumprimento de seguros obrigatórios no transporte de cargas",
-          "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-abre-periodo-de-contribuicoes-sobre-penalidades-por-descumprimento-de-seguros-obrigatorios-no-transporte-de-cargas",
-          "data": "2026-11-23",
-          "hora": "",
-          "descricao": "Audiência Pública nº 16/2026 recebe sugestões de 23 de novembro até 6 de janeiro de 2027 e terá sessão híbrida em dezembro",
-          "na_janela": false,
-          "enviar": false
-        },
-        {
-          "titulo": "ANTT abre consulta sobre projeto ESG para o transporte rodoviário de passageiros",
-          "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-abre-consulta-sobre-projeto-esg-para-o-transporte-rodoviario-de-passageiros",
-          "data": "2026-11-23",
-          "hora": "",
-          "descricao": "Tomada de Subsídios nº 8/2026 recebe contribuições até 20 de dezembro para aprimorar proposta regulatória sobre práticas ambientais, sociais e de governança no setor",
-          "na_janela": false,
-          "enviar": false
         }
       ],
       "publicacoes_listadas": 30,
       "status": "ok",
       "erro": "",
-      "chars_pagina": 16921,
+      "chars_pagina": 16708,
       "busca_pedida": false,
       "busca_executada": false,
       "descobertas": [],
@@ -6120,8 +5616,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Ato governamental que oficializa condições emergenciais em regiões apontadas em registros de incidentes.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria SNPDC nº 4.045, de 18 de novembro de 2026",
@@ -6129,8 +5625,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Determinação que atesta cenário de emergência em zonas delimitadas mediante dados consolidados de desastres.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria ICMBio nº 5.165, de 10 de novembro de 2026",
@@ -6138,8 +5634,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Instrumento que promove alterações na formação do conselho de suporte de unidade preservada situada no território alagoano.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Instrução Normativa SESAN/MDS nº 87, de 18 de novembro de 2026",
@@ -6147,8 +5643,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Renovação de especificações técnicas para tecnologia voltada à captação de recursos hídricos em âmbito social.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Instrução Normativa SEGES/MGI nº 494, de 18 de novembro de 2026",
@@ -6156,8 +5652,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Instituição de nova ferramenta de logística e suprimentos para órgãos públicos federais, alterando diretrizes anteriores.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Instrução Normativa ICMBio nº 26, de 18 de novembro de 2026",
@@ -6165,8 +5661,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Definição de ritos operacionais voltados à conservação e manejo de espécies nativas em risco de extinção.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria Interministerial MPA/MMA nº 77, de 18 de novembro de 2026",
@@ -6174,8 +5670,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Prorrogação excepcional de prazos para trâmites de requerimentos pesqueiros e ambientais conjutos.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria SNPDC nº 4.071, de 23 de novembro de 2026",
@@ -6183,8 +5679,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Ato que homologa situação de anormalidade em territórios citados em relatórios de desastres.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria SDA/MAPA nº 1.712, de 23 de novembro de 2026",
@@ -6192,8 +5688,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Norma técnica que fixa padrões de identidade e qualidade para pescados e filés congelados e conservados.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria SE/MAPA nº 77, de 23 de novembro de 2026",
@@ -6201,8 +5697,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Estabelecimento de diretrizes para atendimento a demandas judiciais que requeiram buscas e consolidação de dados comerciais.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria GM/MMA nº 1.835, de 24 de novembro de 2026",
@@ -6210,8 +5706,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Validação de plano de recuperação e liberação de estudos e pesca voltados à espécie peroá.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria GM/MMA nº 1.836, de 24 de novembro de 2026",
@@ -6219,8 +5715,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Estabelecimento de plano recuperativo que autoriza o manejo de espécies de peixes específicas e determina proteção total a outra.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria GM/MMA nº 1.837, de 24 de novembro de 2026",
@@ -6228,8 +5724,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Norma que valida plano de recuperação e libera a exploração regulada de variadas espécies marinhas de interesse comercial.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Resolução CONAMA nº 519, de 17 de novembro de 2026",
@@ -6237,8 +5733,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Criação de registro oficial voltado ao gerenciamento de dados ambientais sobre equipamentos de mineração.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria ICMBio nº 5.265, de 17 de novembro de 2026",
@@ -6246,8 +5742,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Aprovação de relação contendo áreas protegidas prioritárias para revisão bienal de planos de manejo.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria ICMBio nº 5.287, de 18 de novembro de 2026",
@@ -6255,8 +5751,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Definição de parâmetros para estabelecer prioridades na elaboração de planejamentos de conservação em âmbito federal.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Resolução CD/INCRA nº 84, de 23 de novembro de 2026",
@@ -6264,8 +5760,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Aprovação do novo regimento e da reorganização de cargos comissionados e funções executivas no âmbito do Incra.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria MDS nº 1.227, de 24 de novembro de 2026",
@@ -6273,8 +5769,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Criação de comissão consultiva voltada a tecnologias sociais aplicadas em programa específico de cisternas.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria Normativa AGU nº 244, de 24 de novembro de 2026",
@@ -6282,8 +5778,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Constituição de grupo de trabalho para acompanhar a estruturação de centros culturais e de memória da advocacia pública.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria GM/MS nº 12.563, de 25 de novembro de 2026",
@@ -6291,8 +5787,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Modificações em normas de consolidação para reorganizar centros de inteligência e vigilância em saúde no SUS.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Resolução CAU/BR nº 277, de 23 de novembro de 2026",
@@ -6300,8 +5796,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Alteração em resoluções anteriores sobre cadastros profissionais nos conselhos regionais de arquitetura.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria MAPA nº 981, de 25 de novembro de 2026",
@@ -6309,8 +5805,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Instituição de programa nacional voltado à conservação de recursos genéticos agrícolas e criação de comitê de apoio.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Instrução Normativa SESAN/MDS nº 88, de 25 de novembro de 2026",
@@ -6318,8 +5814,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Atualização de parâmetros construtivos para modelo de cisterna em programas públicos de acesso à água.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria ICMBio nº 5.239, de 16 de novembro de 2026",
@@ -6327,8 +5823,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Prorrogação de prazos em apurações administrativas decorrente de instabilidades em sistemas eletrônicos do órgão ambiental.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria GM/MS nº 12.554, de 25 de novembro de 2026",
@@ -6336,8 +5832,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Modificação de diretrizes sobre participação e controle social no subsistema voltado à saúde indígena.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria GM/MS nº 12.555, de 25 de novembro de 2026",
@@ -6345,8 +5841,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Atualizações nas normativas que regem a política de atenção à saúde voltada aos povos originários.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Decreto nº 13.175, de 26 de novembro de 2026",
@@ -6354,8 +5850,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Regulamentação voltada ao descarte sustentável e recondicionamento de materiais eletrônicos e inclusão digital.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria SDA/MAPA nº 1.711, de 26 de novembro de 2026",
@@ -6363,8 +5859,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Reconhecimento oficial de condições sanitárias ligadas a doenças de cultivos cítricos em regiões goianas.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria SNPDC nº 4.155, de 26 de novembro de 2026",
@@ -6372,8 +5868,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Ato de homologação de situação de emergência em municípios a partir de informações repassadas via formulários.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Instrução Normativa ANVISA nº 478, de 25 de novembro de 2026",
@@ -6381,8 +5877,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Modificação de anexos normativos anteriores vinculados a diretrizes da vigilância sanitária.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Instrução Normativa ANVISA nº 480, de 26 de novembro de 2026",
@@ -6390,8 +5886,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Estabelecimento de critérios para uso de análises otimizadas com base em autoridades internacionais equivalentes para dossiês farmacêuticos.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Resolução ANVISA/RDC nº 1.048, de 26 de novembro de 2026",
@@ -6399,8 +5895,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Revisão de procedimentos administrativos referentes à emissão e cancelamento de autorizações de funcionamento para farmácias.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Instrução Normativa SNDPI nº 1, de 19 de novembro de 2026",
@@ -6408,8 +5904,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Definição de fluxos e critérios para adesão a programa federal voltado à inclusão da pessoa idosa.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Instrução Normativa SNDPI nº 2, de 02 de novembro de 2026",
@@ -6417,8 +5913,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Regras para implantação de rede nacional focada na defesa de direitos humanos da terceira idade.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Resolução CFP nº 18, de 10 de novembro de 2026",
@@ -6426,8 +5922,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Criação de diretrizes internas nos conselhos de psicologia para combater assédios e discriminações laborais.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Memorando Brasil Colombia S/N, de 17 de abril de 2024",
@@ -6435,8 +5931,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Acordo internacional de cooperação bilateral voltado ao combate e repressão ao tráfico humano e proteção a vítimas.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Portaria MAPA nº 980, de 24 de novembro de 2026",
@@ -6444,8 +5940,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Criação de plano voltado ao incentivo e participação feminina na agropecuária, acompanhado de comitê próprio.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Lei nº 11.370, de 18 de novembro de 2026",
@@ -6453,8 +5949,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Concessão de título de patrimônio imaterial e cultural fluminense a tradicional praça de esporte.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Decreto nº 50.566, de 19 de novembro de 2026",
@@ -6462,8 +5958,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Criação de programa estadual para ampliar monitoramento e cobertura de serviços de esgotamento e água.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Instrução Normativa AGENERSA nº 158, de 06 de novembro de 2026",
@@ -6471,8 +5967,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Norma sobre alternativas de saneamento e contabilização para alcance de metas de universalização de serviços.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Instrução Normativa AGENERSA nº 160, de 06 de novembro de 2026",
@@ -6480,8 +5976,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Estabelecimento de critérios e fórmulas para reajuste em tarifas de serviços públicos de água e esgoto regulados.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Instrução Normativa AGENERSA nº 152, de 06 de novembro de 2026",
@@ -6489,8 +5985,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Normatização de condições para manejo de resíduos urbanos e limpeza pública em municípios sob regulação estadual.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Lei nº 11.376, de 26 de novembro de 2026",
@@ -6498,8 +5994,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Atribuição do status de patrimônio cultural imaterial fluminense a tradicional escola de samba.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Resolução CONEMA nº 106, de 17 de novembro de 2026",
@@ -6507,8 +6003,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Modificações em listagens oficiais que protegem espécies endêmicas ameaçadas da flora no Rio de Janeiro.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Deliberação SP-AGUAS nº 34, de 17 de novembro de 2026",
@@ -6516,8 +6012,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Fixação de critérios para outorgas preventivas, perfurações de poços e uso de recursos hídricos no estado de São Paulo.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Resolução SAA nº 76, de 24 de novembro de 2026",
@@ -6525,8 +6021,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Normatização dos fluxos processuais e instâncias de análise do Cadastro Ambiental Rural junto à secretaria agrícola paulista.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         }
       ],
       "publicacoes_listadas": 46,
@@ -6625,9 +6121,18 @@
           "descricao": "De acordo com dados do Deal Tracker da publicação, o escritório internacional Cleary Gottlieb Steen & Hamilton LLP atingiu a liderança em montante financeiro negociado no mercado de capitais de dívida na América Latina na primeira metade de 2026, participando de operações que totalizaram aproximadamente 51 bilhões de dólares.",
           "na_janela": false,
           "enviar": false
+        },
+        {
+          "titulo": "Winston Taylor boosts LatAm practice with King & Spalding Miami trio",
+          "url": "https://spgo.latinlawyer.com/f/a/q7KskFkwk4X-6f_KbcUi7w~~/AABA9hA~/kONnmj3gKRGHi1S4UuHHCcrvP85_Jhrp0fNjACspZI58e0M-BhGqLJs6J-PF6Pu1enf1P9orJbsmleIKFX87aIt-zef0U8UXnLsoTs2dkODnKamJgHxXBxk67lZUDHnSkf7xTkMkTCh_bdBsyu6tJQ~~",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A banca Winston Taylor incorporou três profissionais em Miami vindos da King & Spalding com o propósito de potencializar a atuação transfronteiriça voltada para a América Latina, na esteira de sua fusão recente e do crescimento de escritórios internacionais na localidade.",
+          "na_janela": true,
+          "enviar": true
         }
       ],
-      "publicacoes_listadas": 8,
+      "publicacoes_listadas": 9,
       "status": "ok",
       "erro": "",
       "chars_pagina": 0,
@@ -6713,8 +6218,207 @@
       "creditos_firecrawl": 0,
       "requisicoes_diretas": 0,
       "estruturado": true,
-      "publicacoes": [],
-      "publicacoes_listadas": 0,
+      "publicacoes": [
+        {
+          "titulo": "Diretoria da ANM - Portaria 682/2026",
+          "url": "https://us.list-manage.com/k6bv8CAresz?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A Agência Nacional de Mineração convocou Fabio Fernando Borges e Luiz Paniago Neves para atuarem como diretores substitutos pelo período de até 180 dias, substituindo Roger Romão Cabral e Tasso Mendonça Júnior após o encerramento de seus mandatos.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "ANM como ICT - Resolução ANM 257/2026",
+          "url": "https://us.list-manage.com/I_hI99wpoaH?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A Agência Nacional de Mineração obteve o reconhecimento oficial como Instituição Científica, Tecnológica e de Inovação.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Angra e Proinfa - Portaria 7.205/2026",
+          "url": "https://us.list-manage.com/DQT5FR69xj1?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A ANEEL homologou as tarifas e receitas fixas referentes às unidades nucleares Angra 1 e 2, além de estipular os parâmetros e valores voltados ao rateio energético e de custos do Programa de Incentivo às Fontes Alternativas de Energia Elétrica.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Cotas do Proinfa - Resolução Homologatória ANEEL 3.620/2026",
+          "url": "https://us.list-manage.com/6nW6riyelzQ?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A Agência Nacional de Energia Elétrica definiu os volumes de quotas de eletricidade e de custeio atinentes ao Programa de Incentivo às Fontes Alternativas de Energia Elétrica aplicáveis ao ano de 2027.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Equatorial Piauí - Resolução Homologatória ANEEL 3.621/2026",
+          "url": "https://us.list-manage.com/wNQlcP6EX5t?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A ANEEL oficializou o índice de revisão tarifária anual de 2026 para a Equatorial Piauí, com eficácia iniciada em 2 de dezembro.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Reforma tributária - Resolução Normativa ANEEL 1.182/2026",
+          "url": "https://us.list-manage.com/3XH85bFJCEW?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A autarquia reguladora fixou as diretrizes regulatórias aplicáveis aos acordos de comercialização e geração de eletricidade em decorrência das alterações fiscais da reforma tributária.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "PCH em Minas Gerais - Despacho ANEEL 4.504/2026",
+          "url": "https://us.list-manage.com/skv07elQ3CG?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A DME Energética recebeu autorização da ANEEL para explorar e construir a Pequena Central Hidrelétrica Marambaia, situada em Poços de Caldas (MG), dispondo de 8,5 MW de capacidade instalada e vigência de outorga fixada em 35 anos.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Conexão da Cegero - Despacho ANEEL 4.379/2026",
+          "url": "https://us.list-manage.com/1A8hSHSYNML?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A ANEEL determinou a receita anual referente às estruturas de ligação da HRZ Energia voltadas ao atendimento exclusivo da Cooperativa de Eletricidade de São Ludgero, abrangendo o interregno entre setembro de 2026 e setembro de 2027.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Bandeira tarifária - Despacho ANEEL 4.516/2026",
+          "url": "https://us.list-manage.com/ijK3FButx42?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A agência reguladora determinou a aplicação da bandeira tarifária verde para todos os usuários ligados ao Sistema Interligado Nacional ao longo do mês de dezembro de 2026.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Fiscalização - Despacho ANEEL 4.544/2026",
+          "url": "https://us.list-manage.com/10hT84HDajY?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A ANEEL definiu os valores da Taxa de Fiscalização de Serviços de Energia Elétrica destinada às concessionárias de distribuição que passaram por atualização de tarifas no decorrer de novembro de 2026.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Cotas de Itaipu - Despacho ANEEL 4.548/2026",
+          "url": "https://us.list-manage.com/XlTmRokR82q?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A autarquia estipulou os volumes de energia e potência contratada referentes à usina de Itaipu Binacional para o exercício de 2027, além das respectivas quotas de rateio estipuladas para 2034.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Descomissionamento - Despacho 1.842/2026",
+          "url": "https://us.list-manage.com/Lx59NCwcbEa?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis validou o plano de encerramento das operações e retirada das instalações da unidade FPSO P-31, localizada no campo de Albacora, na Bacia de Campos, sob responsabilidade da Petrobras.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Cemig elege Otto Reis como presidente da companhia",
+          "url": "https://us.list-manage.com/pbdiNpHNAjk?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "O Conselho de Administração da Companhia Energética de Minas Gerais escolheu Otto Alexandre Levy Reis para assumir a presidência da estatal, com início de gestão programado para 6 de janeiro de 2027.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "ANEEL aprova regra definitiva de rateio de custos de Angra 1 e 2",
+          "url": "https://us.list-manage.com/NgKv6MjinKJ?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A agência reguladora fixou o critério definitivo para a divisão das despesas das usinas termonucleares entre os consumidores de eletricidade.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "ANEEL prorroga prazo para regularizar benefício na conta de luz",
+          "url": "https://us.list-manage.com/1AFBwUWCOhS?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Os beneficiários de descontos e tarifas sociais ganharam prazo até 30 de abril de 2027 para acertarem dados de endereço e titularidade em seus cadastros.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "ANEEL aprova resoluções para reduzir impacto da tributária na conta de luz",
+          "url": "https://us.list-manage.com/DmiYjVL1WxT?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "O órgão regulador editou normas para administrar os reflexos das novas alíquotas fiscais sobre as empresas de transmissão, geração, comercialização e distribuição de eletricidade.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Enel perde recurso e multa de R$ 16 milhões aplicada pela ANEEL é mantida",
+          "url": "https://us.list-manage.com/KoSHoEZirGy?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A concessionária de energia teve seu pleito negado, preservando a penalidade pecuniária imposta pelo regulador devido a falhas na apuração de índices de qualidade e continuidade do fornecimento elétrico.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "BP obtém licença para exploração de gás offshore na Venezuela",
+          "url": "https://us.list-manage.com/XJ1n47kN6Se?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A petroleira conquistou autorização para pesquisar recursos naturais em uma poligonal de aproximadamente 3.000 quilômetros quadrados na Plataforma Deltana Ocidental.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Petrobras amplia opções de contratos de gás natural para clientes",
+          "url": "https://us.list-manage.com/d7VrKgtlD_f?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A estatal petrolífera passou a disponibilizar acordos comerciais com prazos de um a quatro anos, contemplando entregas a partir dos anos de 2027 ou 2028.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Plataformas P-19 e P-26 da Petrobras, desativadas, serão leiloadas dia 7 para reciclagem",
+          "url": "https://us.list-manage.com/TQxltkAxNJ9?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Duas antigas unidades produtoras do campo de Marlim, na Bacia de Campos, que foram substituídas por navios-plataforma e encontram-se inativas, serão ofertadas em hasta pública no dia 7 para fins de desmonte e reaproveitamento de materiais.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "TJ-BA derruba liminar e libera venda de ações de estatal de gás da Bahia",
+          "url": "https://us.list-manage.com/12VYjrcv4oo?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "O Tribunal de Justiça baiano cassou decisão provisória que impedia a alienação de papéis da companhia estadual de gás para a empresa Mitsui, embora o processo judicial movido pelo Sindiquímica permaneça em andamento.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Petrobras reajusta preço do querosene de aviação em 0,8%",
+          "url": "https://us.list-manage.com/15WknF58Tjo?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A petroleira elevou em R$ 0,05 por litro o valor do combustível para aviões em comparação ao mês anterior, marcando a menor alta do insumo no ano de 2026 em virtude da desvalorização internacional do petróleo.",
+          "na_janela": true,
+          "enviar": true
+        }
+      ],
+      "publicacoes_listadas": 22,
       "status": "ok",
       "erro": "",
       "chars_pagina": 0,
@@ -6745,8 +6449,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "O Instituto de Registro Imobiliário do Brasil agendou para o dia 1 de dezembro de 2026, entre 9h e 17h, o pleito eletrônico para escolha da Diretoria Executiva e dos Conselhos Deliberativo, Fiscal e de Ética, restrito aos associados efetivos quites com as obrigações financeiras.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Registro de Imóveis brasileiro integra debate internacional sobre o futuro da propriedade na África do Sul",
@@ -6754,8 +6458,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Teve início na Cidade do Cabo a vigésima quarta edição do Congresso Internacional do IPRA-CINDER, reunindo especialistas para debater inovações tecnológicas, segurança jurídica e direitos territoriais no âmbito registral.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Banco Nacional de Solidariedade: indique iniciativas até o dia 11 de dezembro",
@@ -6763,8 +6467,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Os cartórios de registro imobiliário possuem prazo até 11 de dezembro de 2026 para sugerir conselhos da Criança, do Adolescente e do Idoso, além de projetos sociais, por meio de formulário específico para apoio.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "PMCMV: Itaú Unibanco amplia atuação no crédito imobiliário",
@@ -6772,8 +6476,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "O portal Portas informou que a instituição financeira passará a conceder financiamentos habitacionais no âmbito do Programa Minha Casa Minha Vida, de forma gradual e sujeita a critérios de elegibilidade.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "IRIB e UNIREGISTRAL firmam parceria para oferecer descontos em diversos cursos!",
@@ -6781,8 +6485,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "O Instituto de Registro Imobiliário do Brasil estabeleceu acordo com a Universidade do Registro de Imóveis para conceder abatimento de trinta por cento em todos os cursos livres ministrados pela instituição aos seus filiados.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Mestrado e Doutorado em Direito na UNISC: inscrições abertas!",
@@ -6790,8 +6494,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "A Universidade de Santa Cruz do Sul aceita candidaturas para programas de pós-graduação stricto sensu até o dia 14 de dezembro de 2026, com início das atividades acadêmicas previsto para março de 2027, em virtude de convênio com entidades de notários e registradores.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Tokenização imobiliária: limites jurídicos da propriedade em blockchain",
@@ -6799,8 +6503,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "Artigo divulgado pelo portal ConJur e escrito por Pedro Travassos Lopes analisa os impactos e restrições legais da tecnologia blockchain e dos contratos inteligentes aplicados aos bens imóveis, mencionando também o Projeto de Lei n. 4.438/2025.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         },
         {
           "titulo": "Incorporação imobiliária. Patrimônio de afetação. Prazo de carência – denúncia. Unidade autônoma – matrícula – destino. Registro – cancelamento. Procedimento registral.",
@@ -6808,8 +6512,8 @@
           "data": "2026-11-30",
           "hora": "",
           "descricao": "O serviço de esclarecimentos do IRIB tratou de questionamento sobre o cancelamento de registro e o destino de matrículas decorrentes de denúncia de prazo de carência em incorporação imobiliária de empreendimento com quinhentas e oitenta e seis unidades.",
-          "na_janela": true,
-          "enviar": true
+          "na_janela": false,
+          "enviar": false
         }
       ],
       "publicacoes_listadas": 8,
@@ -7077,9 +6781,171 @@
           "descricao": "O fisco de São Paulo proibiu o cancelamento de créditos fiscais estornados quando componentes de equipamentos alugados retornam para o patrimônio da empresa.",
           "na_janela": true,
           "enviar": true
+        },
+        {
+          "titulo": "Comentários à LC nº 236/2026 - Parte I",
+          "url": "https://info.tributario.com.br/gk/c/v2.k1.GjZ-GeIR-Tnw-7SnR9A-E4cNvDgivVor1h7BXZPdL51lDjDfknMTTh2ziwrYG8hRIaAmppKj3fd_pL6n50JTrMUBcmjbuskOT6qY_cr3acoxOnol03ZvT2IdLUAkJUG3PEtIluvDeYAq4zMly7IfmZ7s17ZJc-171SecYOUNiSrR0IkNGY5UgQw0VO50GBZ0ADth-yJWah2gaUslrP8OJKskg8NSKXWCH01gIiwcWJEfzN7MTp7PRNrLxLRqR-ix38X_zda7sHkjEaS3f8UZsp785GadNkCrwm9dzLfzOaBC1JgqqhNid8o1NTXbmT2kaZ6mwCNRwt7teQRiiI29wlqxtjeid0lNGCMrMFxHOLC_X7gUFwFfNEFmyCV7r4SqW2vNm5dK_cO9DbGSSG8r_b-4yy8QZOJi9zx4U3W244cASPjWgyuyoZKEmwLA-rWXUh-0naoniHdf",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Análise inicial a respeito das disposições trazidas pela Lei Complementar número duzentos e trinta e seis do ano de dois mil e vinte e seis.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Sefaz-SP estabelece calendário de recolhimento do ICMS para dezembro de 2026",
+          "url": "https://info.tributario.com.br/gm/cl/v2.k1.2co6DGLWXlhSjt6x4dsd0wC3lNyywhC9dUsL8U_KzZuSYirJXuEcOa5vWTpgF1QQ2qsnOvY5sPMjehSvUcOCrWfG6gLZWeVueDqwigQvfazXHv_FaIZGuytR0XFP0YKxuY37piJPi1vmSKO_DKnQDsluuHCpn3nEDFd_AqSp53_DC3O4KeZUs3BM5qDg-n_jo8KZAUyvuojN_9n3ytaxMrYDY86c-ieREwD5rzwAJ8MDhzOXpSbEsqLRdHo-SGceh_g8_C0VmMNgfHurzgxwKvA83XH0ordzRn5Aby1iePvsaDWYBf8FY84CvWFwaJ3sd1pLBCOmJrCI9NyrC8ozc8km1UKZW0-b8dOyv6s5ItVdN-7v1rpXTGvZOsXv4U7TvbPGVpGfbbxvV5T_dLjq57qhnDSlbrZekeptg65QB6we4RO-pAHYT3RxruUPbobkz-iUtqDy0YZ6fVWrikdqJbOQrmHz6Cen1hnV_TSq9moUolBXySvZ5nhezGX1sml2x0BflNL1gbHuvafHP_ckdclLq8iWuZD41gwNiF9R9hiJF_-e-QPdKaTJ",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A Secretaria da Fazenda e Planejamento do Estado de São Paulo definiu as datas de vencimento para o pagamento do imposto sobre circulação de mercadorias e serviços referentes ao último mês de dois mil e vinte e seis.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "A Receita Federal apresenta modelos de educação e cidadania fiscal em fórum do CIAT",
+          "url": "https://info.tributario.com.br/gr/cl/v2.k1.vyfNCuOnUAtYKVErO3_20WcfOLNdUKdzKliYyoFrNDo-HYZDgCVZsGH0jHcgxoVEfYkycM6bMIErraXlO9qr84GP7umLy5jztzN6VvTHX7tiyshU0mHvwd-swsf-_lLq7ZLLM0XDeZaKRWlPqFO4OnyjBZzYFzU94G2_O9Zylr_LpXX0usEQLkK-2kG7IP7-yWd7ox2p--fPnWGxCnhg29rT6amw5ow7EdE5TJR1pPwzfaClIswRM_IN1VlkPc9n8vWCvMfVM1fZNtHogo-2HDhZP6FijeNAJT4EI-W2rnZ1IpX8IfEtWKRFqN3FWQxpGR2IlY4UohDR7-p3YB_4x6XWeCvdf2wktVDbUoAd4_h54RvzXk_mbKsQ25XZWFve3eZVC_r4Mg0IsT7pbLoIY3ZNR3VbTWhuidVugzEtf5OEB2w3EZewOcgb7vu1N2PJkKMBDVh1MlOIxncj4sNaNLyN8nOXPhmOw1KugdmJIIsyxfkLmOCdm7uEh5JcfMDkhL7_efrstWTeA2mMFzy0Yb2q0xd9J2TdoNS1eJP9k8-99KWyF73ROOGrWWpF6wRT_MGirVy70lM",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "O órgão federal divulgou práticas voltadas ao ensino e à consciência tributária durante evento promovido pelo Centro Interamericano de Administrações Tributárias.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Prefeitura de Belo Horizonte passa a exigir CNPJ de profissionais autônomos para emissão de notas fiscais",
+          "url": "https://info.tributario.com.br/gk/c/v2.k1.WAwdOp5Obbmlq719NghDKRJWRIgqemUrGpCR1hzUK-_-qxtBixx61wrwiHTq35n4Fb5AkbRYDqQI_AdtNqH3L28leS4UB437d-Upn8WpS5X5Ad7kPJQptDGv9BuV0oMntk23Vnsf0iVaTsG7RhhjhZRcnyg_6gVoD5QmdEvTb0659sXz6NASx4NUWLrlpreuV9Lh67glQuJxj2tS9T4fGuBbyuYwDmzkWm4PH-jlQlF1hcdO_LY_GtNw0dMs6pTKxwq2581II-66CsHimRtxr_I3TDO10AOQTayluWxqFPu__IeMcRBPQBGv57NhvRebY__TIKSkDODmHwT-EOkwjKjoaVT0gLDfW1adc0Z4z7dSMM5oQ999HD4DY9dlM6t214HsiJ6qI7Ym6QaX6ZxCu2uz5IcG_9zdu5rUowThjCvLXGoRSe1xrKQPn9-82id1CS5zXCpD0iOLsdQ4qbPLufYdGECd4SDrKCmPqIXTBV-EvQgyVSObPQdkOuK4HDT3a_3qjK5ho6SatsxZCA7NUu4iii6kzmJPnnhU3JxYTNC-ETKmST9z083Eg7wBojBdztHmU8K9Nh4i8-d9FImtM5RjJrog4avIpQWn93AeNxJtLGCdAf-HE9HCS4NXFov7TqEMKQ",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A administração municipal determinou a obrigatoriedade da inscrição no Cadastro Nacional da Pessoa Jurídica para trabalhadores independentes gerarem documentos fiscais.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Projeto Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
+          "url": "https://info.tributario.com.br/gw/c/v2.k1.4dUepCp5PBltN1Mr_HPIPcj-4RUxzDwoaynEvRyZc4_TWRzr8uL-uoA2bs8P-2O73AX4MIwYTz0CeDfKkt7lzG6OdZaGP5D99XYTz2VYHavPzFVJjlj7-POxgJPErf19l_pi6n_LSBC0XBrwpMsFtfCC1_ZzY4W2ta_ZKLJsNaSSEhkWXiBHUXJwMQkfxuJmSe0LqPSjQw76X73Xt2rm5eN0CBBkEGeLrdoWwl8zfaM818NtKqRV2gCiDIKtVMsbVf02xoxBkeQH47P4sWBFJY97jmDnSG04-HMmlITu61N_PgOF9Tf92iOqTS81nM3u-GzC9i8usPsBrrBZxbcuSi93VCGRVb33c6b2jz0_ih6fSYHMnTYAb8ulTHIYnv-dgNBQkEmbhf2sFVaMmODee1ezgHb8-h7AtaFewRV9WZgGmwBp9rEk1-SpZJQqMozaTZzcqo0hfcKMfAdswM0_S8yiYe-HbBHeJy7wH82i_POTKFDlpoGi9pQZsPKSTdgi0R78dUTDFFnN3mnc--KRUX-Cb_V1ZDXIk6T8rwFFbvJ1K1ytUCmhPG7xoG1dyCZBZsGiXU-sm4CMNCPlFgvnh_nDEF9g52OgiJWTpOx-ac_Sja3B3IXQSUqDWZV77VYM2Zm8ag",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Iniciativa voltada ao debate sobre as mudanças nos tributos congregou autoridades e especialistas no estado de Roraima.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "A reforma tributária impulsiona escritórios e departamentos fiscais a padronizar orientações aos contribuintes",
+          "url": "https://info.tributario.com.br/gh/cl/v2.k1.QCBU5vhHCIyifAetkywmnzWSXnnMQRR0Cspra5F-aHJsA4LPEkY3qtZIGADFeG9BBT_aJNMtfEPA7fNqsHzDd0ij4QCmSWnYpRadr6zx3e8BFxN6Btfv9LimHaO168p3OtJOpC-o-FKIuuXhQRNjYLVHo5rad8jVrOF7YwpP7x0bo8-FqRl8Uy2By00efIdAWGGb_brkjSeIRk00ueESnSU4XGltVVj5uwpmTY_mek8W9IDl7fANwQQgpeyyL43T_X3R0ef_0uqhEXauXlUA_oSk-vujs0weubmxfh2PDZIW2YoliVtTRB8R2vQS3Z_KTqLul-XcrF9VFw8y6huZ_UznN6Q3p9DwVCjhWJxta7iG844DDpvh0-er1uJGOpbdpOhSNg7wzvgdGtAkBiwolRbugDI-LXCOKYPTEJwJx0QS_yWyZ89xhaZKYAGYeUSHLLj6o2bKrDGkQ9Ohy8E7-l4lpRkg-x3iIQlr5Ewx7Kby9HCN2Gjk6FlL4goBPcg0D29aLoNM28YHU0-gNe6nTVQbTy5I62WJDJmlaKcIVjv7Yzana3AimGC_imLbyLbW9hJRLsyqNfcYsk5Q9Ynm5WSNw3YOtMYDplhx3jLAIaTAmQphM34vLVm7_NNzHNIFbDKQ_J9jKR_T2Ks2tu0",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "As alterações no sistema de arrecadação exigem que consultorias e equipes contábeis unifiquem as diretrizes repassadas aos pagadores de tributos.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "O impacto da reforma tributária sobre o planejamento empresarial mobiliza entidades do setor produtivo",
+          "url": "https://info.tributario.com.br/gh/c/v2.k1.TLH7DDd5VhhAlWH_Xv68DOVoPjKsDmTdjWMxrB69pP1pKeuc2Gd8DAw8Mq-1RT8DeqsxzDYHdDFWFOx_YKNFIll_qp0q6nHukLuxxIgkyvlxDstfLrfV5fCTMhw-OGT2jn9-k2Ay6_ABd82vfjcFosUoQuiHG1pbYB7HoKU5OLrIbr-ti_38ohqphtC_i8TjH3eVhqXeU_AXFnZCGWWYcnRki8RNdE2-aoKMNdQ84arArAricpO75gpTJIPBxst7evyMG5IXEVgGJhXk_dlczOuhuYh16U0TEq6H0FRsOtBMmujvzb7DMXu-RoffX6b8hDAEptnWKoDbFJQyks7F3X6aFU1ysy3hllvLFRC3DrCRP1siEAf3UIuo2pgGxGPM8rjGAGgeh3lpBVa3LQL3Mm-A3S1Hg8Sixmg-KrenuOEyzeB1M1K0wFQfeA-fNd48-CkmNYWX-LIlG01FOkv_H23VSOm-RVGM3OhrfCx19yHv3MkF_iEWl-ATDXbAgqq0MmTS3bQZvtJHcSSIYo7S-54ykxdr50ZbfV06osWTQbZ3V1ftxTSSO0doj7FFNWxRzcJpI_N3nPsNwpNL0Fe0osqlWGoUcCZcOcgYV_5ChcPaxG89HqsjKHXbF5EN9w",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "Organizações representativas da economia buscam se adaptar às repercussões das novas regras fiscais na estratégia das companhias.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "A classificação fiscal de mercadorias ganha relevância estratégica com a transição para a CBS e o IBS",
+          "url": "https://info.tributario.com.br/gr/cl/v2.k1.nwaCcIc60TKDykPoQI6ZTyxBxO1xTpuIzJY4mZsJ5Mij0bdpCWmM-aVGU-W4HnU9cplXtlbBUwlLQpxJBPl_DIzBX9el16U-WyDuhDFgvGggHh4Im5QeWXa5Zi-JJDZ0ZiUj0nJYVd5wOB6TcJeyGIMCNGDx5BoBIjUu_6qyhEvovWMwZ_vTy3brnB_ezC9syMjmFkSpgVujSE2j7xVv8C-T5y67B09vkJwS8-r6H3BLvCc9w2TrlKt-sGCBy6lnVvqlTDOMXTm1cDI484VCypDjT9kWGItZS3DYcqKhjdSbgQaqoK7o62pXI5Lt3-S0BgsTg43Qb902Nq3whP55zYKkHcgT_fwIxvQDm12IHH2Cw0DIaPmE-eWWw8RtVFGs-AD_GoUqlb2X-mWqDYvwuBVEza5vQTF0QVuvQadF2rdjMPYCqI0bcKyMBeoB4PgbdGqS6ZigNInFZNp67HJrDKLDbh4OJ2QuS611vnc5Jjw-83l9pASvDy41N3ViCwV3rHso54mrifd_b50PiI4CWgy3s4Xo35ab5cm3d682yjqKBx3X8JcOn4XCekyQMqz3IsjeFyHMHtHZVb6zLpHn2Jk-Hr68SzNCU4lupB6brjLjaIXfz06BDPSyyr8",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A correta identificação dos produtos torna-se central em função da substituição dos tributos atuais pela Contribuição sobre Bens e Serviços e pelo Imposto sobre Bens e Serviços.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "O Comitê Gestor da NFS-e libera testes para emissão do documento fiscal na importação de serviços",
+          "url": "https://info.tributario.com.br/gp/c/v2.k1.Vy4SWOyV9bNan3mKjTwLO-HWzgRbeKaOgVygnzlQ-FDhs7JGmu81O1rhOhXfuNsZaOkqgj1Wwv8c1bk-q8TXKft994AX5Q1gJx1IiTrdSxWlG0kqV3u3cTsQEjfgRK-fXfyi51xFY6Ea3EQB0HEygmVJNj395lCVfNXIZpXJWpLZBseZusBQOlVIqrJS9FxPxJWSVhPSvPLe9gJ_jx9Fjuh5IFuXgV6E2546pneGI8FWqazBHfq4qhEAfYuMRZnO5GA-z2CFaswkSR_6-phpa1YlUO4bDJ0I0bgpVqlRFjSJCgmCH_w_rrpwP3ObzPeOSKODOmhLQPtEipf2KkgaJn19UzwHheO0WXgGV4_veRuo6dLii0j_xwG1SprTjO9me1HckT6wxi-HIptoAc_-9zCo7jXoDjGnYIaWwS9D6xBepGB6Us7Z8UiLkrdBaB7a4idzDxmq6Nw2f5lzcQLKTMNExNR7buijaOVV73vK6kQT-LReygshOKVmtN8N9lUUJlmC7SImXe25DBl77eEoWAUceQ5Zrg6HpWCjpd216dOZeKbSS_wXXfV6bi5imjZCtphZ32Y5alT5J3uKTOlRBL8Elajq9k_jeaBqNIqxGzhfCT_M",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "O colegiado responsável pela nota fiscal de serviços eletrônica disponibilizou ambiente de homologação voltado à geração da guia relativa à contratação de serviços do exterior.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "O CONFAZ regulamenta a manutenção de incentivos de ICMS vinculados a tributos federais na reforma tributária",
+          "url": "https://info.tributario.com.br/gp/c/v2.k1.LeZcqmA02b09QkiLq0-4r4owhBmtfEOtmFN6OSigfjwd3_Gof85kZHAmWB4JJ3s5V2D7F_2SFnZ5fg0l4p3YgTqMAmyuqBvGGBTDkPialtlmilrgzrBN3B7DZSa8pZiOCy1E9Gk8wNFfIrvUc3IOOy70E1vzfvoza-BznPyF5iSVLwJFaxM-X_sqwFFX7eLPKuPFK73lMm9crSvWBZyUFEkfajNhZthx0OBuShXzxfgcjNO8bu_QIoYMGiV_r7gHVdx0Mc-Gu8vPEaBaOvd3V8Duz5qpqVBVXHSEnS6n2rQDljjRQNaSvaAfQm0XwzGc7P3eIUXVvbht9T-LrWqUpHC-Xl2xwWmhuTu6mRvurpyLmFbMT5LIBfyaIk1zaeuXwCB3X_tM5xbEX3fpzldayRkNLeo0nmyAzY1zRIq0nWDGHNHdaIHV8bwN0QXd_Z4Uk8_jMqvO0tJ-p2RzLd1DZHZ-ij87-wiiHyjauiB5ziKRopXNPHXe0yxSJc02S_Rx6gMPpo374YWw_RnK7wWVvCiqmxDf3yPjSOa0H1U6MvoDlOBRgdbLq2JPQflLDUzgNPBPy9Gqxnn2H9hKBJCF8QWVk1shz-hqPxFUzYh9qiD4Z8gfvAuM5IBRmcsPZlGvSEQgZ6KiRXJmNg",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "O Conselho Nacional de Política Fazendária estabeleceu normas sobre a preservação de benefícios estaduais conectados a ex-tributos da União no contexto das mudanças constitucionais.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "A regulamentação da CBS estabelece regras para apropriação de créditos presumidos sobre o estoque de abertura",
+          "url": "https://info.tributario.com.br/gp/c/v2.k1.guuwhR2u_Of8WQk_wzufwUPn9Nth9xxLl0zfssr-sqq9-4M4cxl8VmtiHu3J1zbjIAdFhLVMg4kn6ojJhbDOEUyKPCoGtBkm87sM08eJwjGuCX2da3L2KjIJbrQkGVS9RNxxQ1sHRF4scQF1CAoMVFxn72D_p4icaCWQ476QoBsFkTHX4f5K2zELJlySCNlBf92kT3vpDnulMbSq8lT3P6Lvwh9fGj5z-wJXTvMiDauG6cPxLNV1xXnNJSAOgKA2Bkt5oBIFUTxPZr0O3n7WkItixLnD9iu7R_xwpdNETObbD9Qa5yahVOsDC6X_UXLpfo3decqPn6mRv9vNk0nimcRokCrZ69B_adl9LI0DKbRel4KMXFrY0kP169IwP3orV54L8QcC_OvLo7Z64OHXnIVtUiCDqxPGkKNfWzntqrwJV0ocrm3UN5kQdp4FLI_iIgoygAf5BH71GwSSlHmh6AsnR0Wa0kD1NfSvxABsTpWC3whGDKA8mYtIkQweCA1mcuUziUz8-ll8BKie2jRdKGfo4Z3EUQq2W8RyH1gfywQ5sDDD4OgtH3cNEwB9bAYV3HjWJEpbu79krdy4nGsfYLnSyIDcBDRnQEJPYK-lvO4HvFOxJLJX1zcQZngHDELmcu4I9vQroz7lg5To",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "As normas referentes à Contribuição sobre Bens e Serviços definiram os critérios para aproveitamento de créditos fiscais estimados aplicáveis aos bens remanescentes em estoque.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "COTEPE/ICMS atualiza relação de prestadoras de telecomunicações sob regime especial de ICMS",
+          "url": "https://info.tributario.com.br/gp/c/v2.k1.JirOfH_jwY6zVgYd_8ESRWVfiBTpha4Zsnpvk8isbVhimtFyziLrkBOIrytN_fz6Eel-YOY7ZT1qlmxvEC8dpvPLrdCwwUZWFA5PVPczs3KLX41doVSSW-TI1zXY-D92i17f4u1naotakuCwrDnngeycQr7XVbs8OKeFmZ_vpN6Eo11EDwXwEfhbf8erVpc-8S8nf-QloORZnWS2sN2N1ha2M_x-VAyvWQ6Z9Jny7k1lmBes0TGkCas6GlhjEhOkrqX2-YrCNKwbWRscc3ocKTCLqbtV7pn9p4eMtIWvADetcGbWJNS27LtqoiT30LzNk0TEfcFFdShiYGxAdzdgDlg3U0eQ_gnF2F7nWKhhXW6Ys1P7QZHO8UoyYj9RRjRjZ9-NFtoKIOSEPBbrpe1O_XvOejUBEvu-tklJS_rK2PWue1JJfQv-CtiD4pUaKQNkzq3GgDKzoLmpD4TGNABU_RtuUapYWrWdSxJ9oPjFPfc4zUw7QSIMSV4utkrLcolUIRGi0K93nR3rN72YAZ46Ihlsc-2vptSO4Yu6pESp8VCcxVWlEPkBozudjPXpEErTa9PaASykBmw_zNXXrvX0QMgHBfb9Hgca",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A Comissão Técnica Permanente do ICMS modificou o rol de empresas de comunicação contempladas por normas diferenciadas de apuração do imposto estadual.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "A NFS-e Nacional implementa novas regras de validação e adapta sistema à reforma tributária",
+          "url": "https://info.tributario.com.br/gm/cl/v2.k1.UGajalbkedMjKqPGhPoAH621XmR1RYn3nbYHGCFbEUovOz5t4-7e2nuEiu8c33D6ga4CCVFjxqlJEDo7CmbnKH9NbBcnvX3JEK8sUHzq6HVAO6U2w32pgfaQKLo1IcZ2WEBTY1Ae_3B3Fd7CHip3qLqu1evmnEbUOy0pZRvlT9vBhD_v8Vm28WXPZQpeZcNf1vFW6x7qJdv3OXYSqysb3iKLgN6bYqtB7yQMoHkvbgVN0rvkATgVLhqk0fp1Hu3ypZGqdiX94Ra4ITwME54tzE6o5u1Q1Gn7Rew5xgJYryqNcitgx0ALiosmzrwNGawKGHvApHh2_Fl2Tfc_oDmUDx6S7x96XR1kjdsMORNK1sH5P7ai1Nwlb7WsZKiOEqk8lxJzgeY_xEE6s7HiLhUXZN9PeBn9jw-GWr3ATlNP8FCt_DFZAnSWEGOJafMcptlQQak_fbfBWv_hlTI0xK7F8tJYZj2le1jvgganWRGRC4jVxAaG5qWGISlVmd3iQ474X2chN50vHpPs27tGSXVzFihdGuVBj_bsHYB3AeaLV0D3K9wCNgQendFIASxYeiv5Sr-sJP0i4gdyRCRIamdX64JR7rUZQg9y",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "O ambiente nacional da nota fiscal de serviços atualizou seus parâmetros de conferência de dados com foco na harmonização com o novo modelo de tributação.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Sefaz-SP fixa marco inicial de cinco anos para apropriação de crédito de ICMS sobre estoque excluído da substituição tributária",
+          "url": "https://info.tributario.com.br/gm/c/v2.k1.DIDAd4zfc8OLQtvvXFktx83bzy9u99Kwcq9SavWNh-iXyEtd5yW1i3t_WniGDSN5o7g-wgUsJLeKHc1jwu3BKHgIYRCIhmYuFPxQNsQZxrOzOYR2JRdiQc01Gus4hPZDvkWIhUXOXFC19Xj0hRby42-M2lpirTXIiEyByAD-rdSPVzl0JDfVUIb0sqfmUeeWTFDiI8ycFfYpEjNxy3QAjb__PaU8NcSWCtjw5Y6vj0OPupg4QGjAiZKVGfPdvuSowyJiIleOxjjU44LzXer2e_ov_7w0SgWv2IT7-ySJJRReF9OAtXVhrHQPaZfxLclzpxZkYy66ASdJ2RRr0Ih4PHZcXuDj5DebfOzvnlMsk3MSKmufXeKmPrrOYB8tnU-V7ooka19rKgUZJ_JbR0L7D5sV5_-nt82ihh1TUefhadsMkIklYDk-uIG120V3yYarikl0VuxIgBGqiAJZsgcrDArqrKZbCZw_LUJ4LqIO63INxFZcWHlTjKw_2gewd3qYe7BDGNNVX-iBCG1OsZttrdSj62o-Io0MZe-V0NGgnC3ztxqGI7WgdgIIn2BbDY2FSadvDn7baw77VdStr-O_ZdDNk6qlUlLYzW0xkrycvzcDXLMMExbIb3pIhu27k54U51ExeoFvFHbZop8DFEASqJnpoy557CZLlZnt8j-QL8OweCOBTKx41IqveS_KUxPd",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "O fisco paulista estabeleceu o prazo limite quinquenal para aproveitamento de créditos do imposto estadual sobre mercadorias retiradas do regime de retenção antecipada.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Sefaz-SP esclarece incidência do ICMS e diferimento na transmissão de propriedade de café cru em armazém geral",
+          "url": "https://info.tributario.com.br/gr/c/v2.k1.D-H-FQ9WNz-hs_nLlsOJoMaYQPau2yFEu60qTRzaS43oeTtcmMSJFTq_6Y3XgJuau27rJ4wQsQT9kyyFDKw4OixwgldJ9c3NGvsyCmwC_SBF_HUlzNrpuPOq5tQ0P9fsRgLvZZXuJ_T0Vlq3q2Q4U0Zd-qMmcSiwFllhmNhcRtnaoGcGB2s06RYN27Hc-tNkga7tXmE1V3gtwwwDIkjom-NCvAixm-ipK6x50MfoJz2zqg9xDRPf31RY03Nl6PIs7P9PX6cDullm2FDiWjPA_Dwj_vf4sGFH5Pvp4DBw9e2ilDPTVY044O2TzuT6DQC5WgJ9H7ZvIIm9SiT5Jhhlitb-IiUD8Gsj9OGNY5X_cUmCChoCd22M0jIgcGxFBUPB_OVjOBfgQ7gcHFf9aIs5tgf-F6FH3P4T1q-_9gBDSlZtuAjYGYd0SFG7HqXwdjRGklbnndCx0MmXqMAZsUw-zKrw08DoZbZIzLdtPvfsmgJerz2Kt3zvW7eMhVUCR2Tz_qCe4jJeu_6g0_6Lbn0HDkJ-u2aGqPICeYzhprd1uP0OKYfT-DD1b-v-vgTnFcFyBfBMc36F61uG4J-JmUzwxGSnUF_gvck0IXw",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A autoridade tributária do Estado de São Paulo divulgou orientações sobre a aplicação e o adiamento do imposto nas operações de circulação de café em grão armazenado.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "O STJ reconhece relevância de recurso sobre incidência de IRRF sobre a Hora Repouso Alimentação",
+          "url": "https://info.tributario.com.br/gp/cl/v2.k1.TBxtv-OGzNAMS_zKlx1sb1MCwlArfAI7iinUGOGUna8p-1mLkjyx4uTdS1Bd3ztCnQA4E3F4vR_h1WjFdX1CwkirxAQat9lz-znb87Sz7JpcHp6LE9STPGMUIIx9apSuQ2xlXECPYdAD8VkL7FOFvdN__1xyUsQ73Re90iMNu3XPzi__y2ahlILJlkUXgBPwV23NQui7V6wyYV80bOYbjCJjIz6fMpBcQBipqhqdgwveIK3wajVg0u8TaypukrB_MDSgenpgItvbOVZ3UbhfaVnKsAW65i1zY64PAODlwGEccT0hItPZuCkRHWxgGVYstreF5gScS7WlJiAzzcIikWbZR_4fYKjwQRN9jg7OiFznUC-XwfRIv4AlJt_UdWB0hfPeQnUrjIKc5nqmTJntJJ0JfPO_f7E3Xg5cwUqilZzi8JMHp0m2Fej8_BbPlTzKh9QJRQxepaju8--9xdjsU3Sdd-V7cFVgjtNxMC_TRlsHqnx02eOHOwAzMDyH2P_LmUM03Zn4catsjPZ1yyCFQaYr7xy7oe4f_468MOOgNiH0SOJ6S4-lvCQj39R0gdRMVQYVGLbQlYUqVoaF8uJGjFazzQ45-_y_PMQRTPNGzkc",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "A Corte Superior admitiu o caráter expressivo de discussão judicial centrada no desconto do imposto de renda retido na fonte sobre valores pagos a título de repouso e alimentação.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Sefaz-SP autoriza crédito integral de ICMS em devoluções após exclusão de autopeças da substituição tributária",
+          "url": "https://info.tributario.com.br/gr/cl/v2.k1.Rj8HaWG81UuoCRomPLP4MVVHAaMpX-tD5FXaqd6lsFiDTXK-8vUTYptQu94rTdKm3hnHlkzi8MCy5df6z07gn7beOj-0HYAqhgIy3SCzzGjE8jrrfKmbqBW7KgJORRjRRvH1s8tr7w0ajGrarwLS60-AhCHOlMeQwEJw7EwxxNZnofDNx3CzqLcnHD48MSwPIoJ2etYjxMxDH0E9ca2sp9BtmzfiutIucq1imfcpMj44T_W32GXr3oahLF0tLsowdFen3MPblyBnH7SH-akts0SKOYF83HbN5tOxJMFZdH4mF1GZhC1NSspoaIFepHGi9hB7MOZbG8XCIL3hB83WdKGCKtMYcoAnWiXMLq3PzHNhK82BI8jjqoBgJhgXEAiQaMGm-YmD8Z5Aq_-XZO0bnpz8Cum057CyDqQ5AKfotWRtV9-UN-wLmtadkMPpG2fv81TMQGf8EnBlUZF_fdn-dGI4WAadwRkyGx0D-BQD8s9pO0Wuyw5tzlGua1cdWrJYDaiZv13By1cEofmRZsM-LbJImISifRi6Pe5g4z8-QHZjxpJpvldPbwvkbQIV_3uibPGTteQvJuPxznRXARa-IUPk4jeEEIIrxv77E0CLViWzrVYET5VjzjBhAeix9bfYqCLW4ThZJEN9xrU7xGY",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "O governo paulista permitiu o aproveitamento total do imposto em operações de devolução de mercadorias do setor automotivo que saíram do regime de recolhimento concentrado.",
+          "na_janela": true,
+          "enviar": true
+        },
+        {
+          "titulo": "Sefaz-SP veda uso de NF-e complementar consolidada para apropriação de créditos de ICMS-ST sobre estoque",
+          "url": "https://info.tributario.com.br/gw/cl/v2.k1.SLKpiPrwQAAOg-nS804TzbM9rJCNAOGjt5S-HW4ZD2ZHvcWC4J5o1ywCeh4q1uUheSCcM5SQB-LWUAX_NPalbBgejpNgmYG-ui6Phlb2nnKUZuHsMGocd6GofSRQdE7DA-AuglMQOTNAy7d4IIT6aM_wqn7Sl-VEDwGmgfLsbKDYX77GGDshAhC0NvarwH0GNkxUcFvM4mPouiIP0gs-Rgjhb6XZLNU4aLUNrHOG0g8XernpZy9tNToTbYyU3ZrODn8alwQvqS50NFE91vkuLr0cz6Hzw3rk1ddTDW2KCKaiv2vdd0X-1ZPPUEv2Q_oE-7ADAmgvfTSBVwBzAvhZAqW7AUkIllyIexipNbBMhD3CgcxN9K4GsaORUU9R2SJK3NBtSVteyTL9dbnvLdr2WWzo6iyinrtP1mc-xGacIBx_fsafDjCZ5XVI3gSF11gvLsczpLTIK2bEBkNrJrBIiKTBWXcpokNg3dmvQ1KFnpXH_tv0APUVs2L4ShcWlH93ECYEiYypj43MOllyNwqVumgkBA3MiQzG4d1XEC5pdCBPYmaW0rMQ0va8yhXcxeOkavNAS2Dx9mrUyAp1d4xC5QD776S9SSrtlun0pwsDE9aY5eqeiTPGbZexbEWcvYZEv2Y",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "O órgão estadual proibiu a utilização de documentos fiscais suplementares agrupados para tomada de créditos do imposto relativo à retenção anterior sobre mercadorias remanescentes.",
+          "na_janela": true,
+          "enviar": true
         }
       ],
-      "publicacoes_listadas": 24,
+      "publicacoes_listadas": 42,
       "status": "ok",
       "erro": "",
       "chars_pagina": 0,
@@ -7193,9 +7059,18 @@
           "descricao": "Análise jurídica discute os impactos financeiros para empresas que obtêm êxito em litígios envolvendo a inclusão da CBS na base de cálculo do ICMS.",
           "na_janela": true,
           "enviar": true
+        },
+        {
+          "titulo": "Relator espera votar a CBS até 9 de dezembro",
+          "url": "https://us.list-manage.com/zi1trYqGAAr?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
+          "data": "2026-12-02",
+          "hora": "",
+          "descricao": "O senador Eduardo Braga, relator, prevê a votação da CBS até o dia 9 de dezembro, enquanto o Senado dispõe de prazo até 15 de dezembro para definir a alíquota de referência do tributo com início de cobrança previsto para 2027, tendo o TCU sugerido o percentual de 11,3% e a Instituição Fiscal Independente calculado 7,03% sem os tratamentos excepcionais.",
+          "na_janela": true,
+          "enviar": true
         }
       ],
-      "publicacoes_listadas": 10,
+      "publicacoes_listadas": 11,
       "status": "ok",
       "erro": "",
       "chars_pagina": 0,
@@ -7220,11 +7095,11 @@
       "requisicoes_diretas": 0,
       "estruturado": true,
       "dou": true,
-      "dou_edicao": "2026-12-01",
+      "dou_edicao": "2026-12-02",
       "publicacoes": [],
       "publicacoes_listadas": 0,
       "status": "erro",
-      "erro": "Leitura do jornal do DOU falhou: FalhaDou: a leitura do jornal não trouxe o JSON dos atos",
+      "erro": "Leitura do jornal do DOU falhou: FalhaDou: A origem retornou página de erro/manutenção (the requested url was rejected).",
       "chars_pagina": 0,
       "busca_pedida": false,
       "busca_executada": false,
@@ -7248,11 +7123,11 @@
       "requisicoes_diretas": 0,
       "estruturado": true,
       "dou": true,
-      "dou_edicao": "2026-12-01",
+      "dou_edicao": "2026-12-02",
       "publicacoes": [],
       "publicacoes_listadas": 0,
       "status": "erro",
-      "erro": "Leitura do jornal do DOU falhou: FalhaDou: a leitura do jornal não trouxe o JSON dos atos",
+      "erro": "Leitura do jornal do DOU falhou: FalhaDou: A origem retornou página de erro/manutenção (the requested url was rejected).",
       "chars_pagina": 0,
       "busca_pedida": false,
       "busca_executada": false,

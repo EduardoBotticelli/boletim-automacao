@@ -465,17 +465,3 @@ Compartilhe:
 [Compartilhe por WhatsApp](https://api.whatsapp.com/send?text=https://www.gov.br/agricultura/pt-br/assuntos/noticias)
 
 [link para Copiar para área de transferência](https://www.gov.br/agricultura/pt-br/assuntos/noticias)
-
-Rejeitar
-
-Fale Agora
-[Refazer a busca](https://www.gov.br/agricultura/pt-br/assuntos/noticias)
-
-Ajude a melhorar o gov.br
-
-Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você.
-
-Agora não
-Responder pesquisa
-
-Não exibir esta mensagem novamente.

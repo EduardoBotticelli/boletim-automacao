@@ -2,6 +2,24 @@ id="content-core">
 
 CONSUMIDOR
 
+[Senacon participa de encontro sobre integração entre órgãos de defesa do consumidor no Espírito Santo](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-participa-de-encontro-sobre-integracao-entre-orgaos-de-defesa-do-consumidor-no-espirito-santo-1)
+
+Evento promovido pelo Procon-ES debateu fraudes bancárias, superendividamento, apostas, fiscalização e boas práticas
+
+tags:
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+publicado
+
+01/12/2026
+
+18h48
+
+Notícia
+
+CONSUMIDOR
+
 [Senacon determina retirada de anúncios de canetas injetoras sem comprovação de regularidade sanitária](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-solicita-bloqueio-de-sites-por-ofertas-de-canetas-injetoras-sem-comprovacao-de-regularidade-sanitaria)
 
 Medidas cautelares foram adotadas após identificação de ofertas de dispositivos para aplicação de medicamentos e de produtos que podem ser usados na falsificação ou adulteração de medicamentos
@@ -696,30 +714,6 @@ publicado
 
 Notícia
 
-FISCALIZAÇÃO
-
-[Governo Federal amplia fiscalização contra bets ilegais](https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-amplia-fiscalizacao-contra-bets-ilegais)
-
-Novo departamento na Senacon reforça atuação do MJSP; saldo nas plataformas cai 31%
-
-tags:
-
-[BETS](https://www.gov.br/mj/@@search?SearchableText=BETS)
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[SEDIGI](https://www.gov.br/mj/@@search?SearchableText=SEDIGI)
-
-[SPA](https://www.gov.br/mj/@@search?SearchableText=SPA)
-
-publicado
-
-02/10/2026
-
-16h51
-
-Notícia
-
 «
 Anterior
 
@@ -742,17 +736,3 @@ Anterior
 [32](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/noticias-senacon?b_start:int=930)
 
 [Próximo »](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/noticias-senacon?b_start:int=30)
-
-Rejeitar
-
-Fale Agora
-[Refazer a busca](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/defesadoconsumidor/noticias-senacon)
-
-Ajude a melhorar o gov.br
-
-Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você.
-
-Agora não
-Responder pesquisa
-
-Não exibir esta mensagem novamente.

@@ -72,6 +72,15 @@ Na segunda-feira, 30 de novembro, representantes de diversos países latino-amer
 [Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 
+[Resenha Mensal: o consumo nacional de eletricidade cresce pelo sétimo mês consecutivo. As classes residencial e comercial lideraram a alta](https://www.epe.gov.br/pt/imprensa/noticias/resenha-mensal-o-consumo-nacional-de-eletricidade-cresce-pelo-setimo-mes-consecutivo-as-classes-residencial-e-comercial-lideraram-a-alta)
+
+30/11/2026 -
+A mais recente edição da Resenha mostra que o consumo nacional de energia elétrica totalizou 48.998 GWh em outubro de 2026, alta de 2,4% na comparação com o mesmo mês de 2025. Esse foi o sétimo avanço consecutivo do consumo nacional na comparação mensal interanual.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+
 [EPE publica Fact Sheets sobre Mudanças Climáticas e seus Impactos no Setor Elétrico Brasileiro nas versões Inglês e Espanhol](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-fact-sheets-sobre-mudancas-climaticas-e-seus-impactos-no-setor-eletrico-brasileiro-nas-versoes-ingles-e-espanhol)
 
 30/11/2026 -
@@ -81,15 +90,6 @@ A EPE lançou o terceiro fact sheet em inglês e o primeiro em espanhol de sua s
 [Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
 [Meio Ambiente](https://www.epe.gov.br/pt/imprensa/noticias/area-8)
 [Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[Resenha Mensal: o consumo nacional de eletricidade cresce pelo sétimo mês consecutivo. As classes residencial e comercial lideraram a alta](https://www.epe.gov.br/pt/imprensa/noticias/resenha-mensal-o-consumo-nacional-de-eletricidade-cresce-pelo-setimo-mes-consecutivo-as-classes-residencial-e-comercial-lideraram-a-alta)
-
-30/11/2026 -
-A mais recente edição da Resenha mostra que o consumo nacional de energia elétrica totalizou 48.998 GWh em outubro de 2026, alta de 2,4% na comparação com o mesmo mês de 2025. Esse foi o sétimo avanço consecutivo do consumo nacional na comparação mensal interanual.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
 
 [O futuro do hidrogênio pode passar pelos gasodutos de hoje?](https://www.epe.gov.br/pt/imprensa/noticias/o-futuro-do-hidrogenio-pode-passar-pelos-gasodutos-de-hoje-)
 

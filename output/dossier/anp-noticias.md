@@ -51,6 +51,12 @@ Aplicar
 
 Energia, Minerais e Combustíveis
 
+[ANP prorroga até 11/12 a consulta prévia sobre a Agenda Regulatória 2027-2028](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-prorroga-ate-11-12-a-consulta-previa-sobre-a-agenda-regulatoria-2027-2028)
+
+02/12/2026
+
+Energia, Minerais e Combustíveis
+
 [ANP cria novo canal de comunicação para agentes regulados sobre não conformidades em produtos](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-cria-novo-canal-de-comunicacao-para-agentes-regulados-sobre-nao-conformidades-em-produtos)
 
 01/12/2026
@@ -271,15 +277,6 @@ Energia, Minerais e Combustíveis
 -
 Agência também avaliará possibilidade de soluções consensuais entre carregadores e transportadoras
 
-Energia, Minerais e Combustíveis
-
-[ANP publica terceira fase de alteração em seu Regimento Interno](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-publica-terceira-fase-de-alteracao-em-seu-regimento-interno)
-
-09/11/2026
-
--
-Portaria promove mudanças na estrutura organizacional da ANP, com o objetivo de otimizar processos
-
 «
 Anterior
 
@@ -314,17 +311,3 @@ Compartilhe:
 [Compartilhe por WhatsApp](https://api.whatsapp.com/send?text=https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados)
 
 [link para Copiar para área de transferência](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados)
-
-Rejeitar
-
-Fale Agora
-[Refazer a busca](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados)
-
-Ajude a melhorar o gov.br
-
-Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você.
-
-Agora não
-Responder pesquisa
-
-Não exibir esta mensagem novamente.
