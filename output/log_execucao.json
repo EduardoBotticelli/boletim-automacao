@@ -6,24 +6,18 @@
     "fim": "2026-12-02T11:54"
   },
   "creditos_firecrawl": {
-    "coleta": 13,
-    "dou": 4,
-    "total": 17,
-    "saldo_restante": 941,
-    "creditos_do_plano": 1000,
-    "periodo": {
-      "inicio": "2026-11-26T22:02:22.279Z",
-      "fim": "2026-12-26T22:02:22.279Z"
-    }
+    "coleta": 0,
+    "dou": 0,
+    "total": 0,
+    "saldo_restante": null,
+    "saldo_nao_informado": "reprocessamento, sem Firecrawl"
   },
   "creditos_firecrawl_estimados": {
-    "coletas": 9,
-    "coletas_sem_firecrawl": 34,
-    "buscas": 2,
+    "coletas": 0,
+    "buscas": 0,
     "creditos_por_busca": 2,
-    "dou": 4,
-    "total": 17,
-    "quedas_para_firecrawl": 6
+    "dou": 0,
+    "total": 0
   },
   "fontes_com_queda_para_firecrawl": [
     {
@@ -87,24 +81,13 @@
     }
   ],
   "cascata_gemini": {
-    "modelos_utilizados": [],
+    "modelos_utilizados": [
+      "gemini-3.5-flash-lite"
+    ],
     "lotes": [
       {
         "lote": 1,
-        "modelo": "falhou",
-        "fontes": [
-          "Planalto | Resenha Diaria",
-          "Ministério da Fazenda | Notícias",
-          "CVM | Notícias",
-          "Ministério da Agricultura | Notícias",
-          "iNFRA Energia"
-        ],
-        "tamanho_chars": 44826,
-        "espera_por_sobrecarga_s": 180
-      },
-      {
-        "lote": 2,
-        "modelo": "falhou",
+        "modelo": "gemini-3.5-flash-lite",
         "fontes": [
           "Banco Central | Normas",
           "MME | Notícias",
@@ -116,33 +99,33 @@
         "espera_por_sobrecarga_s": 0
       },
       {
-        "lote": 3,
-        "modelo": "falhou",
+        "lote": 2,
+        "modelo": "gemini-3.5-flash-lite",
         "fontes": [
           "CCEE | Noticias",
-          "Receita Federal | Normas",
           "ANPD | Notícias",
           "SENACON | Notícias",
           "EPE | Notícias",
           "Latin Lawyer"
         ],
-        "tamanho_chars": 4498,
+        "tamanho_chars": 3962,
+        "espera_por_sobrecarga_s": 0
+      },
+      {
+        "lote": 3,
+        "modelo": "gemini-3.5-flash-lite",
+        "fontes": [
+          "Ministério da Fazenda | Notícias",
+          "CVM | Notícias",
+          "Ministério da Agricultura | Notícias",
+          "iNFRA Energia"
+        ],
+        "tamanho_chars": 44556,
         "espera_por_sobrecarga_s": 0
       },
       {
         "lote": 4,
-        "modelo": "falhou",
-        "fontes": [
-          "Destaques do D.O.U.",
-          "B3 | Ofícios e Comunicados",
-          "Ministério do Meio Ambiente | Notícias"
-        ],
-        "tamanho_chars": 746,
-        "espera_por_sobrecarga_s": 0
-      },
-      {
-        "lote": 5,
-        "modelo": "falhou",
+        "modelo": "gemini-3.5-flash-lite",
         "fontes": [
           "CGU | Notícias",
           "COAF | Notícias",
@@ -154,8 +137,8 @@
         "espera_por_sobrecarga_s": 0
       },
       {
-        "lote": 6,
-        "modelo": "falhou",
+        "lote": 5,
+        "modelo": "gemini-3.5-flash-lite",
         "fontes": [
           "ANP | Notícias",
           "ANP | Consultas e Audiências Públicas",
@@ -168,9 +151,9 @@
         "espera_por_sobrecarga_s": 0
       }
     ],
-    "lotes_sem_modelo": 6,
-    "espera_por_sobrecarga_s": 180,
-    "aviso": "6 lote(s) sem modelo Gemini utilizado."
+    "lotes_sem_modelo": 0,
+    "espera_por_sobrecarga_s": 0,
+    "aviso": ""
   },
   "fontes_processadas": [
     {
@@ -882,334 +865,44 @@
   "fontes_inativas": [],
   "tentativas_gemini": [
     {
+      "modelo": "gemini-3.5-flash-lite",
       "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "outro",
-      "duracao_s": 0,
+      "status": "sucesso",
+      "duracao_s": 77,
       "lote": 1
     },
     {
+      "modelo": "gemini-3.5-flash-lite",
       "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "espera_antes_da_proxima_s": 15,
-      "lote": 1
-    },
-    {
-      "tentativa": 2,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 2,
-      "espera_antes_da_proxima_s": 30,
-      "lote": 1
-    },
-    {
-      "tentativa": 3,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "espera_antes_da_proxima_s": 45,
-      "lote": 1
-    },
-    {
-      "tentativa": 4,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 30,
-      "lote": 1
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "espera_antes_da_proxima_s": 15,
-      "lote": 1
-    },
-    {
-      "tentativa": 2,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 2,
-      "espera_antes_da_proxima_s": 30,
-      "lote": 1
-    },
-    {
-      "tentativa": 3,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 2,
-      "espera_antes_da_proxima_s": 45,
-      "lote": 1
-    },
-    {
-      "tentativa": 4,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "lote": 1
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
+      "status": "sucesso",
       "duracao_s": 6,
-      "lote": 1
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 23,
-      "lote": 1
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "outro",
-      "duracao_s": 0,
-      "lote": 1
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 3,
       "lote": 2
     },
     {
+      "modelo": "gemini-3.5-flash-lite",
       "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 2,
-      "lote": 2
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "lote": 2
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 0,
-      "lote": 2
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 2,
+      "status": "sucesso",
+      "duracao_s": 30,
       "lote": 3
     },
     {
+      "modelo": "gemini-3.5-flash-lite",
       "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 4,
-      "lote": 3
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 4,
-      "lote": 3
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 4,
-      "lote": 3
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
+      "status": "sucesso",
+      "duracao_s": 22,
       "lote": 4
     },
     {
+      "modelo": "gemini-3.5-flash-lite",
       "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 12,
-      "lote": 4
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 12,
-      "lote": 4
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 3,
-      "lote": 4
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
+      "status": "sucesso",
+      "duracao_s": 13,
       "lote": 5
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "lote": 5
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 1,
-      "lote": 5
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 2,
-      "lote": 5
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 3,
-      "lote": 6
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 2,
-      "lote": 6
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 4,
-      "lote": 6
-    },
-    {
-      "tentativa": 1,
-      "status": "erro",
-      "tipo_erro": "sobrecarga",
-      "duracao_s": 3,
-      "lote": 6
     }
   ],
   "lotes_gemini": [
     {
       "lote": 1,
-      "fontes": [
-        "Planalto | Resenha Diaria",
-        "Ministério da Fazenda | Notícias",
-        "CVM | Notícias",
-        "Ministério da Agricultura | Notícias",
-        "iNFRA Energia"
-      ],
-      "tamanho_chars": 44826,
-      "modelo": "",
-      "situacao": "falhou",
-      "tentativas": [
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "outro",
-          "duracao_s": 0
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 1,
-          "espera_antes_da_proxima_s": 15
-        },
-        {
-          "tentativa": 2,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 2,
-          "espera_antes_da_proxima_s": 30
-        },
-        {
-          "tentativa": 3,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 1,
-          "espera_antes_da_proxima_s": 45
-        },
-        {
-          "tentativa": 4,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 30
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 1,
-          "espera_antes_da_proxima_s": 15
-        },
-        {
-          "tentativa": 2,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 2,
-          "espera_antes_da_proxima_s": 30
-        },
-        {
-          "tentativa": 3,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 2,
-          "espera_antes_da_proxima_s": 45
-        },
-        {
-          "tentativa": 4,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 1
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 6
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 23
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "outro",
-          "duracao_s": 0
-        }
-      ],
-      "espera_por_sobrecarga_s": 180,
-      "duracao_s": 248
-    },
-    {
-      "lote": 2,
       "fontes": [
         "Banco Central | Normas",
         "MME | Notícias",
@@ -1218,120 +911,69 @@
         "Tributário.com"
       ],
       "tamanho_chars": 44752,
-      "modelo": "",
-      "situacao": "falhou",
+      "modelo": "gemini-3.5-flash-lite",
+      "situacao": "classificado",
       "tentativas": [
         {
+          "modelo": "gemini-3.5-flash-lite",
           "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 3
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 2
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 1
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 0
+          "status": "sucesso",
+          "duracao_s": 77
         }
       ],
       "espera_por_sobrecarga_s": 0,
-      "duracao_s": 6
+      "duracao_s": 77,
+      "modelos_indisponiveis": {}
     },
     {
-      "lote": 3,
+      "lote": 2,
       "fontes": [
         "CCEE | Noticias",
-        "Receita Federal | Normas",
         "ANPD | Notícias",
         "SENACON | Notícias",
         "EPE | Notícias",
         "Latin Lawyer"
       ],
-      "tamanho_chars": 4498,
-      "modelo": "",
-      "situacao": "falhou",
+      "tamanho_chars": 3962,
+      "modelo": "gemini-3.5-flash-lite",
+      "situacao": "classificado",
       "tentativas": [
         {
+          "modelo": "gemini-3.5-flash-lite",
           "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 2
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 4
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 4
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 4
+          "status": "sucesso",
+          "duracao_s": 6
         }
       ],
       "espera_por_sobrecarga_s": 0,
-      "duracao_s": 14
+      "duracao_s": 6,
+      "modelos_indisponiveis": {}
+    },
+    {
+      "lote": 3,
+      "fontes": [
+        "Ministério da Fazenda | Notícias",
+        "CVM | Notícias",
+        "Ministério da Agricultura | Notícias",
+        "iNFRA Energia"
+      ],
+      "tamanho_chars": 44556,
+      "modelo": "gemini-3.5-flash-lite",
+      "situacao": "classificado",
+      "tentativas": [
+        {
+          "modelo": "gemini-3.5-flash-lite",
+          "tentativa": 1,
+          "status": "sucesso",
+          "duracao_s": 30
+        }
+      ],
+      "espera_por_sobrecarga_s": 0,
+      "duracao_s": 30,
+      "modelos_indisponiveis": {}
     },
     {
       "lote": 4,
-      "fontes": [
-        "Destaques do D.O.U.",
-        "B3 | Ofícios e Comunicados",
-        "Ministério do Meio Ambiente | Notícias"
-      ],
-      "tamanho_chars": 746,
-      "modelo": "",
-      "situacao": "falhou",
-      "tentativas": [
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 1
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 12
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 12
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 3
-        }
-      ],
-      "espera_por_sobrecarga_s": 0,
-      "duracao_s": 28
-    },
-    {
-      "lote": 5,
       "fontes": [
         "CGU | Notícias",
         "COAF | Notícias",
@@ -1340,39 +982,22 @@
         "Portal da Reforma Tributária"
       ],
       "tamanho_chars": 44793,
-      "modelo": "",
-      "situacao": "falhou",
+      "modelo": "gemini-3.5-flash-lite",
+      "situacao": "classificado",
       "tentativas": [
         {
+          "modelo": "gemini-3.5-flash-lite",
           "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 1
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 1
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 1
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 2
+          "status": "sucesso",
+          "duracao_s": 22
         }
       ],
       "espera_por_sobrecarga_s": 0,
-      "duracao_s": 5
+      "duracao_s": 22,
+      "modelos_indisponiveis": {}
     },
     {
-      "lote": 6,
+      "lote": 5,
       "fontes": [
         "ANP | Notícias",
         "ANP | Consultas e Audiências Públicas",
@@ -1382,204 +1007,38 @@
         "Kollemata | Decretos"
       ],
       "tamanho_chars": 7440,
-      "modelo": "",
-      "situacao": "falhou",
+      "modelo": "gemini-3.5-flash-lite",
+      "situacao": "classificado",
       "tentativas": [
         {
+          "modelo": "gemini-3.5-flash-lite",
           "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 3
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 2
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 4
-        },
-        {
-          "tentativa": 1,
-          "status": "erro",
-          "tipo_erro": "sobrecarga",
-          "duracao_s": 3
+          "status": "sucesso",
+          "duracao_s": 13
         }
       ],
       "espera_por_sobrecarga_s": 0,
-      "duracao_s": 11
+      "duracao_s": 13,
+      "modelos_indisponiveis": {}
     }
   ],
+  "reprocessado_em": "2026-12-02T12:57:50.501392-03:00",
+  "origem_da_coleta": "dossier guardado em output/dossier",
   "etapa_ia": {
-    "situacao": "sem_ia",
+    "situacao": "completa",
     "prazo_s": 900,
-    "duracao_s": 412,
+    "duracao_s": 228,
     "tempo_limite_por_chamada_s": 180,
-    "lotes": 6,
-    "lotes_classificados": 0,
+    "lotes": 5,
+    "lotes_classificados": 5,
     "lotes_fora_do_prazo": 0,
-    "lotes_que_falharam": 6,
+    "lotes_que_falharam": 0,
     "chamadas_sem_resposta": 0,
-    "fontes_nao_classificadas": {
-      "Planalto | Resenha Diaria": {
-        "situacao": "falhou",
-        "lote": 1,
-        "publicacoes_seguem_pelas_regras": false
-      },
-      "Ministério da Fazenda | Notícias": {
-        "situacao": "falhou",
-        "lote": 1,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "CVM | Notícias": {
-        "situacao": "falhou",
-        "lote": 1,
-        "publicacoes_seguem_pelas_regras": false
-      },
-      "Ministério da Agricultura | Notícias": {
-        "situacao": "falhou",
-        "lote": 1,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "iNFRA Energia": {
-        "situacao": "falhou",
-        "lote": 1,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "Banco Central | Normas": {
-        "situacao": "falhou",
-        "lote": 2,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "MME | Notícias": {
-        "situacao": "falhou",
-        "lote": 2,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "ONS | Notícias": {
-        "situacao": "falhou",
-        "lote": 2,
-        "publicacoes_seguem_pelas_regras": false
-      },
-      "ANTT | Notícias - Defeso Eleitoral": {
-        "situacao": "falhou",
-        "lote": 2,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "Tributário.com": {
-        "situacao": "falhou",
-        "lote": 2,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "CCEE | Noticias": {
-        "situacao": "falhou",
-        "lote": 3,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "Receita Federal | Normas": {
-        "situacao": "falhou",
-        "lote": 3,
-        "publicacoes_seguem_pelas_regras": false
-      },
-      "ANPD | Notícias": {
-        "situacao": "falhou",
-        "lote": 3,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "SENACON | Notícias": {
-        "situacao": "falhou",
-        "lote": 3,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "EPE | Notícias": {
-        "situacao": "falhou",
-        "lote": 3,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "Latin Lawyer": {
-        "situacao": "falhou",
-        "lote": 3,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "Destaques do D.O.U.": {
-        "situacao": "falhou",
-        "lote": 4,
-        "publicacoes_seguem_pelas_regras": false
-      },
-      "B3 | Ofícios e Comunicados": {
-        "situacao": "falhou",
-        "lote": 4,
-        "publicacoes_seguem_pelas_regras": false
-      },
-      "Ministério do Meio Ambiente | Notícias": {
-        "situacao": "falhou",
-        "lote": 4,
-        "publicacoes_seguem_pelas_regras": false
-      },
-      "CGU | Notícias": {
-        "situacao": "falhou",
-        "lote": 5,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "COAF | Notícias": {
-        "situacao": "falhou",
-        "lote": 5,
-        "publicacoes_seguem_pelas_regras": false
-      },
-      "ANATEL | Notícias": {
-        "situacao": "falhou",
-        "lote": 5,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "Agência iNFRA": {
-        "situacao": "falhou",
-        "lote": 5,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "Portal da Reforma Tributária": {
-        "situacao": "falhou",
-        "lote": 5,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "ANP | Notícias": {
-        "situacao": "falhou",
-        "lote": 6,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "ANP | Consultas e Audiências Públicas": {
-        "situacao": "falhou",
-        "lote": 6,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "ANVISA | Notícias": {
-        "situacao": "falhou",
-        "lote": 6,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "INPI | Notícias": {
-        "situacao": "falhou",
-        "lote": 6,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "ANM | Notícias": {
-        "situacao": "falhou",
-        "lote": 6,
-        "publicacoes_seguem_pelas_regras": true
-      },
-      "Kollemata | Decretos": {
-        "situacao": "falhou",
-        "lote": 6,
-        "publicacoes_seguem_pelas_regras": true
-      }
-    }
+    "fontes_nao_classificadas": {}
   },
   "dou": {
     "edicao": "2026-12-02",
-    "creditos_firecrawl": 4,
+    "creditos_firecrawl": 0,
     "limite_atos_abertos": 20,
     "atos_abertos": 0,
     "atos_nao_abertos": 0,
@@ -1608,261 +1067,17 @@
     "por_radar": {},
     "noticias_por_radar": {},
     "grupos": {},
-    "nao_abertos_por_motivo": {}
+    "nao_abertos_por_motivo": {},
+    "creditos_firecrawl_na_coleta": 4
   },
   "publicacoes_nao_devolvidas_pela_ia": {
-    "ao_portal": 146,
+    "ao_portal": 10,
     "so_registradas_data_futura": 0,
     "por_fonte": {
-      "Banco Central | Normas": {
-        "ao_portal": 25,
-        "so_registradas": 0,
-        "titulos": [
-          "Comunicado N° 46.424",
-          "Comunicado N° 46.423",
-          "Comunicado N° 46.422",
-          "Comunicado N° 46.421",
-          "Comunicado N° 46.420",
-          "Comunicado N° 46.419",
-          "Comunicado N° 46.418",
-          "Comunicado N° 46.417",
-          "Comunicado N° 46.416",
-          "Comunicado N° 46.415",
-          "Comunicado N° 46.414",
-          "Comunicado N° 46.413",
-          "Comunicado N° 46.412",
-          "Comunicado N° 46.411",
-          "Comunicado N° 46.410",
-          "Comunicado N° 46.409",
-          "Comunicado N° 46.408",
-          "Instrução Normativa BCB N° 791",
-          "Comunicado N° 46.407",
-          "Comunicado N° 46.406",
-          "Comunicado N° 46.405",
-          "Comunicado N° 46.404",
-          "Comunicado N° 46.403",
-          "Comunicado N° 46.402",
-          "Comunicado N° 46.401"
-        ]
-      },
-      "CCEE | Noticias": {
-        "ao_portal": 1,
-        "so_registradas": 0,
-        "titulos": [
-          "CCEE e Itaipu avançam em parceria pioneira para ampliar o mercado brasileiro de certificados de energia renovável"
-        ]
-      },
-      "Ministério da Fazenda | Notícias": {
-        "ao_portal": 4,
-        "so_registradas": 0,
-        "titulos": [
-          "Receita abre consulta pública sobre produtos da Zona Franca e alíquotas do IPI a partir de 2027",
-          "Receita Federal disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
-          "Mercado regulado de carbono do Brasil ganha projeção na COP31",
-          "PGFN apresenta em seminário iniciativas para promover equidade de gênero e raça"
-        ]
-      },
-      "ANPD | Notícias": {
-        "ao_portal": 1,
-        "so_registradas": 0,
-        "titulos": [
-          "ANPD assina contrato com Cebraspe e confirma banca como organizadora do 1º concurso da Agência"
-        ]
-      },
-      "CGU | Notícias": {
-        "ao_portal": 6,
-        "so_registradas": 0,
-        "titulos": [
-          "Municípios de três regiões do Brasil adotam ferramentas da CGU para aprimorar corregedorias",
-          "CGU lança novo guia técnico para aprimoramento de apurações em processos disciplinares",
-          "CGU e PF apuram suspeitas de fraudes na aplicação de recursos da educação na Paraíba",
-          "Experiências municipais mostram avanços no Controle Interno com apoio do Time Brasil",
-          "Dia Internacional Contra a Corrupção: CGU reúne autoridades para discutir integridade e transparência",
-          "Municípios de quatro regiões do país fortalecem códigos de conduta e comissões de ética com Programa Time Brasil"
-        ]
-      },
-      "ANP | Notícias": {
-        "ao_portal": 3,
-        "so_registradas": 0,
-        "titulos": [
-          "ANP prorroga até 11/12 a consulta prévia sobre a Agenda Regulatória 2027-2028",
-          "ANP cria novo canal de comunicação para agentes regulados sobre não conformidades em produtos",
-          "ANP divulga dados consolidados da produção de petróleo e gás em outubro de 2026"
-        ]
-      },
-      "ANP | Consultas e Audiências Públicas": {
-        "ao_portal": 1,
-        "so_registradas": 0,
-        "titulos": [
-          "Consulta e Audiência Públicas nº 26/2026"
-        ]
-      },
-      "MME | Notícias": {
-        "ao_portal": 3,
-        "so_registradas": 0,
-        "titulos": [
-          "Alexandre Silveira participa, em São Paulo, do primeiro leilão de baterias da história do Brasil",
-          "Brasil sedia I Diálogo Regional sobre Pobreza Energética e Transição Justa na América Latina e no Caribe",
-          "Com investimento de R$ 234 milhões, nova linha de transmissão fortalece infraestrutura elétrica no Norte do país"
-        ]
-      },
-      "Ministério da Agricultura | Notícias": {
-        "ao_portal": 1,
-        "so_registradas": 0,
-        "titulos": [
-          "Ministro André de Paula participa da abertura do Encontro Nacional do Agro e dos Adidos Agrícolas 2026"
-        ]
-      },
-      "ANVISA | Notícias": {
-        "ao_portal": 3,
-        "so_registradas": 0,
-        "titulos": [
-          "Instabilidade no AVA Visa",
-          "Anvisa abre consulta pública sobre importação de produtos para uso próprio",
-          "Webinar vai apresentar resultados dos Encontros Regionais do SNVS"
-        ]
-      },
-      "INPI | Notícias": {
-        "ao_portal": 4,
-        "so_registradas": 0,
-        "titulos": [
-          "INPI participa do lançamento do Fórum Origens Pernambuco e entrega certificados de Indicações Geográficas",
-          "INPI divulga Radar Tecnológico sobre fluxo de depósitos de ativos de PI entre Brasil e Uruguai",
-          "INPI atualiza arquivo da seção de Comunicados da RPI nº 2917",
-          "INPI divulga resultado provisório da seleção de bolsista de Linguística"
-        ]
-      },
-      "SENACON | Notícias": {
-        "ao_portal": 1,
-        "so_registradas": 0,
-        "titulos": [
-          "Senacon participa de encontro sobre integração entre órgãos de defesa do consumidor no Espírito Santo"
-        ]
-      },
-      "ANM | Notícias": {
-        "ao_portal": 2,
-        "so_registradas": 0,
-        "titulos": [
-          "Atualização do SEI para a versão 5.0 suspende serviços digitais neste fim de semana",
-          "Fiscalização, arrecadação e geoinformação unem forças contra ‘esquentamento’"
-        ]
-      },
-      "EPE | Notícias": {
-        "ao_portal": 1,
-        "so_registradas": 0,
-        "titulos": [
-          "Pobreza Energética é tema de encontro promovido pela EPE, MME e Cepal"
-        ]
-      },
-      "Kollemata | Decretos": {
-        "ao_portal": 3,
-        "so_registradas": 0,
-        "titulos": [
-          "Inventário em cartório com menores exige proteção patrimonial",
-          "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos",
-          "Registro de Imóveis e segurança jurídica na era digital pautam debates internacionais na África do Sul"
-        ]
-      },
-      "ANATEL | Notícias": {
-        "ao_portal": 3,
-        "so_registradas": 0,
-        "titulos": [
-          "Anatel e ITA apresentam trabalhos sobre aplicação de IA nas telecomunicações",
-          "Anatel promove encontro institucional sobre proteção digital no dia 16/12 em parceria com Instituto Teckids",
-          "Anatel realiza XII Fórum Nacional de Conselhos de Usuários com foco em Inteligência Artificial no atendimento"
-        ]
-      },
-      "ANTT | Notícias - Defeso Eleitoral": {
-        "ao_portal": 4,
-        "so_registradas": 0,
-        "titulos": [
-          "Comissão de Ética da ANTT registra 331 manifestações em 2026 e reforça atuação preventiva",
-          "ANTT participa da construção do planejamento nacional de transportes até 2050",
-          "ANTT avança em investimentos, segurança viária e modernização dos transportes em novembro",
-          "ANTT aprova revisão e reajuste das tarifas de pedágio da Motiva Paraná"
-        ]
-      },
-      "Latin Lawyer": {
-        "ao_portal": 1,
-        "so_registradas": 0,
-        "titulos": [
-          "Winston Taylor boosts LatAm practice with King & Spalding Miami trio"
-        ]
-      },
-      "Agência iNFRA": {
-        "ao_portal": 4,
-        "so_registradas": 0,
-        "titulos": [
-          "Forte de Copacabana em consulta pública",
-          "Tarifas da Sabesp",
-          "Resultado preliminar",
-          "Sistema Cantareira"
-        ]
-      },
-      "iNFRA Energia": {
-        "ao_portal": 22,
-        "so_registradas": 0,
-        "titulos": [
-          "Diretoria da ANM - Portaria 682/2026",
-          "ANM como ICT - Resolução ANM 257/2026",
-          "Angra e Proinfa - Portaria 7.205/2026",
-          "Cotas do Proinfa - Resolução Homologatória ANEEL 3.620/2026",
-          "Equatorial Piauí - Resolução Homologatória ANEEL 3.621/2026",
-          "Reforma tributária - Resolução Normativa ANEEL 1.182/2026",
-          "PCH em Minas Gerais - Despacho ANEEL 4.504/2026",
-          "Conexão da Cegero - Despacho ANEEL 4.379/2026",
-          "Bandeira tarifária - Despacho ANEEL 4.516/2026",
-          "Fiscalização - Despacho ANEEL 4.544/2026",
-          "Cotas de Itaipu - Despacho ANEEL 4.548/2026",
-          "Descomissionamento - Despacho 1.842/2026",
-          "Cemig elege Otto Reis como presidente da companhia",
-          "ANEEL aprova regra definitiva de rateio de custos de Angra 1 e 2",
-          "ANEEL prorroga prazo para regularizar benefício na conta de luz",
-          "ANEEL aprova resoluções para reduzir impacto da tributária na conta de luz",
-          "Enel perde recurso e multa de R$ 16 milhões aplicada pela ANEEL é mantida",
-          "BP obtém licença para exploração de gás offshore na Venezuela",
-          "Petrobras amplia opções de contratos de gás natural para clientes",
-          "Plataformas P-19 e P-26 da Petrobras, desativadas, serão leiloadas dia 7 para reciclagem",
-          "TJ-BA derruba liminar e libera venda de ações de estatal de gás da Bahia",
-          "Petrobras reajusta preço do querosene de aviação em 0,8%"
-        ]
-      },
       "Tributário.com": {
-        "ao_portal": 42,
+        "ao_portal": 10,
         "so_registradas": 0,
         "titulos": [
-          "A retomada da tributação de doações e heranças no exterior pelo Estado do Rio de Janeiro",
-          "Sefaz-SP restringe regime especial de 4% de ICMS a alimentos preparados e exige segregação de revendas",
-          "O princípio da cooperação tributária impõe novos parâmetros para atuação do Fisco e prevenção de litígios",
-          "Empresas do Simples Nacional devem computar operações de permuta na receita bruta tributável",
-          "Secretaria da Economia de Goiás detalha atuação e governança do Comitê Gestor do IBS",
-          "O Ministério da Fazenda terá no comando defensor histórico da simplificação da tributação sobre o consumo",
-          "A reforma tributária impõe novos controles operacionais e fiscais para empresas da Zona Franca de Manaus",
-          "O Comitê Gestor do IBS consolida modelo de governança cooperativa e deliberação paritária entre os entes",
-          "A reforma tributária avança em 2027 com a cobrança da CBS, do IBS e do Imposto Seletivo",
-          "Inclusão da CBS na base do ICMS a partir de 2027 e o obstáculo do art. 166 do CTN para a conversão em caixa",
-          "TRF-3 veda aplicação da TLP no cálculo de juros sobre capital próprio para apuração do IRPJ e da CSLL",
-          "Receita Federal interrompe sistema do CNPJ para implantação de novos módulos cadastrais",
-          "Conselho de Recursos Fiscais do Amazonas completa 70 anos e avalia impactos da reforma tributária no contencioso estadual",
-          "CARF admite dedução de PLR paga a diretores com vínculo empregatício na base do IRPJ e da CSLL",
-          "SEFAZ-RJ define novas regras para o Registro 1400 da EFD-ICMS/IPI no cálculo do valor adicionado",
-          "Governo de São Paulo retira 149 mercadorias do ICMS-ST e atinge redução de 92% dos itens do regime",
-          "A implementação da CBS a partir de 2027 exige reestruturação operacional and contratual de pequenas e médias empresas",
-          "CARF autoriza créditos de PIS e Cofins sobre IPTU e condomínio integrados a aluguéis",
-          "A Receita Federal e o Comitê Gestor do IBS delimitam a incidência de obrigações tributárias para condomínios",
-          "O CARF decide que bonificações monetárias por performance integram a base de cálculo do PIS e da Cofins",
-          "CARF mantém incidência de PIS e Cofins sobre ingressos do exterior no setor offshore",
-          "O CARF decide que descontos comerciais condicionados compõem a base do PIS e da Cofins",
-          "O Tribunal de Justiça de São Paulo afasta ICMS sobre bonificações incondicionais e dispensa exigência do artigo 166 do CTN",
-          "Sefaz-SP veda reversão de estorno de ICMS na reintegração de peças de bens locados ao estoque",
-          "Comentários à LC nº 236/2026 - Parte I",
-          "Sefaz-SP estabelece calendário de recolhimento do ICMS para dezembro de 2026",
-          "A Receita Federal apresenta modelos de educação e cidadania fiscal em fórum do CIAT",
-          "Prefeitura de Belo Horizonte passa a exigir CNPJ de profissionais autônomos para emissão de notas fiscais",
-          "Projeto Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
-          "A reforma tributária impulsiona escritórios e departamentos fiscais a padronizar orientações aos contribuintes",
-          "O impacto da reforma tributária sobre o planejamento empresarial mobiliza entidades do setor produtivo",
-          "A classificação fiscal de mercadorias ganha relevância estratégica com a transição para a CBS e o IBS",
           "O Comitê Gestor da NFS-e libera testes para emissão do documento fiscal na importação de serviços",
           "O CONFAZ regulamenta a manutenção de incentivos de ICMS vinculados a tributos federais na reforma tributária",
           "A regulamentação da CBS estabelece regras para apropriação de créditos presumidos sobre o estoque de abertura",
@@ -1874,23 +1089,6 @@
           "Sefaz-SP autoriza crédito integral de ICMS em devoluções após exclusão de autopeças da substituição tributária",
           "Sefaz-SP veda uso de NF-e complementar consolidada para apropriação de créditos de ICMS-ST sobre estoque"
         ]
-      },
-      "Portal da Reforma Tributária": {
-        "ao_portal": 11,
-        "so_registradas": 0,
-        "titulos": [
-          "Programa de conformidade da CBS",
-          "Impacto da Lei Complementar 239 de 2026 nos créditos",
-          "Split payment e boletos",
-          "Testes no ambiente DeRE",
-          "Comissão de ética do Comitê Gestor do IBS",
-          "Equipes de contratação do Comitê Gestor do IBS",
-          "Transição tributária e sistemas ERP",
-          "Debate sobre noventena para IBS e CBS",
-          "Novas alíquotas da CBS sobre combustíveis",
-          "Efeitos práticos de decisões sobre CBS na base do ICMS",
-          "Relator espera votar a CBS até 9 de dezembro"
-        ]
       }
     }
   },
@@ -1900,180 +1098,23 @@
   },
   "exclusoes_editoriais_agricultura": [],
   "distribuicao_sem_ia": {
-    "itens": 146,
-    "com_radar_sugerido": 109,
+    "itens": 10,
+    "com_radar_sugerido": 10,
     "por_metodo": {
-      "matriz": 64,
-      "palavras_chave": 22,
-      "perfil_da_fonte": 23
+      "matriz": 10,
+      "palavras_chave": 0,
+      "perfil_da_fonte": 0
     },
-    "sem_radar": 37,
+    "sem_radar": 0,
     "por_radar": {
-      "mercado-capitais-fundos": 25,
-      "ambiental-esg": 1,
-      "propriedade-intelectual": 5,
-      "regulatorio-oleo-gas": 18,
-      "imobiliario-infraestrutura": 7,
-      "direito-tributario": 53
+      "direito-tributario": 10
     },
-    "motivos_sem_radar": {
-      "fonte genérica sem dois termos de um Radar só": 4,
-      "nenhuma palavra-chave de Radar no título ou na descrição": 15,
-      "palavras-chave empatadas": 3,
-      "só um termo genérico": 15
-    },
+    "motivos_sem_radar": {},
     "por_fonte": {
-      "Banco Central | Normas": {
-        "itens": 25,
-        "sem_radar": 0,
-        "matriz": 0,
-        "palavras_chave": 4,
-        "perfil_da_fonte": 21
-      },
-      "CCEE | Noticias": {
-        "itens": 1,
-        "sem_radar": 0,
-        "matriz": 0,
-        "palavras_chave": 1,
-        "perfil_da_fonte": 0
-      },
-      "Ministério da Fazenda | Notícias": {
-        "itens": 4,
-        "sem_radar": 4,
-        "matriz": 0,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "ANPD | Notícias": {
-        "itens": 1,
-        "sem_radar": 0,
-        "matriz": 1,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "CGU | Notícias": {
-        "itens": 6,
-        "sem_radar": 6,
-        "matriz": 0,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "ANP | Notícias": {
-        "itens": 3,
-        "sem_radar": 0,
-        "matriz": 0,
-        "palavras_chave": 1,
-        "perfil_da_fonte": 2
-      },
-      "ANP | Consultas e Audiências Públicas": {
-        "itens": 1,
-        "sem_radar": 0,
-        "matriz": 0,
-        "palavras_chave": 1,
-        "perfil_da_fonte": 0
-      },
-      "MME | Notícias": {
-        "itens": 3,
-        "sem_radar": 2,
-        "matriz": 0,
-        "palavras_chave": 1,
-        "perfil_da_fonte": 0
-      },
-      "Ministério da Agricultura | Notícias": {
-        "itens": 1,
-        "sem_radar": 1,
-        "matriz": 0,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "ANVISA | Notícias": {
-        "itens": 3,
-        "sem_radar": 0,
-        "matriz": 3,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "INPI | Notícias": {
-        "itens": 4,
-        "sem_radar": 0,
-        "matriz": 4,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "SENACON | Notícias": {
-        "itens": 1,
-        "sem_radar": 1,
-        "matriz": 0,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "ANM | Notícias": {
-        "itens": 2,
-        "sem_radar": 2,
-        "matriz": 0,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "EPE | Notícias": {
-        "itens": 1,
-        "sem_radar": 1,
-        "matriz": 0,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "Kollemata | Decretos": {
-        "itens": 3,
-        "sem_radar": 0,
-        "matriz": 3,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "ANATEL | Notícias": {
-        "itens": 3,
-        "sem_radar": 3,
-        "matriz": 0,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "ANTT | Notícias - Defeso Eleitoral": {
-        "itens": 4,
-        "sem_radar": 3,
-        "matriz": 0,
-        "palavras_chave": 1,
-        "perfil_da_fonte": 0
-      },
-      "Latin Lawyer": {
-        "itens": 1,
-        "sem_radar": 1,
-        "matriz": 0,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "Agência iNFRA": {
-        "itens": 4,
-        "sem_radar": 1,
-        "matriz": 0,
-        "palavras_chave": 3,
-        "perfil_da_fonte": 0
-      },
-      "iNFRA Energia": {
-        "itens": 22,
-        "sem_radar": 12,
-        "matriz": 0,
-        "palavras_chave": 10,
-        "perfil_da_fonte": 0
-      },
       "Tributário.com": {
-        "itens": 42,
+        "itens": 10,
         "sem_radar": 0,
-        "matriz": 42,
-        "palavras_chave": 0,
-        "perfil_da_fonte": 0
-      },
-      "Portal da Reforma Tributária": {
-        "itens": 11,
-        "sem_radar": 0,
-        "matriz": 11,
+        "matriz": 10,
         "palavras_chave": 0,
         "perfil_da_fonte": 0
       }
@@ -2081,10 +1122,10 @@
   },
   "cobertura_fontes": {
     "resumo": {
-      "funcionando": 22,
-      "sem_novidades": 9,
+      "funcionando": 23,
+      "sem_novidades": 11,
       "falha_tecnica": 7,
-      "conteudo_nao_extraido": 5,
+      "conteudo_nao_extraido": 2,
       "suspensa": 0,
       "total": 43
     },
@@ -2098,7 +1139,7 @@
         "estado_cobertura": "falha_tecnica",
         "motivo_cobertura": "A origem retornou página de erro/manutenção (bad gateway).",
         "status_cobertura_interno": "erro_conteudo_origem",
-        "status_ia": "falhou",
+        "status_ia": "sem_itens_para_ia",
         "publicacoes_listadas": null,
         "publicacoes_na_janela": null,
         "publicacoes_enviadas": null,
@@ -2115,9 +1156,9 @@
         "metodo_usado": "api_bcb",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 25 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "25 publicação(ões) extraída(s), 25 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 25,
         "publicacoes_na_janela": 25,
         "publicacoes_enviadas": 25,
@@ -2134,9 +1175,9 @@
         "metodo_usado": "html",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 1 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "1 publicação(ões) extraída(s), 1 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 1,
         "publicacoes_na_janela": 1,
         "publicacoes_enviadas": 1,
@@ -2155,7 +1196,7 @@
         "estado_cobertura": "falha_tecnica",
         "motivo_cobertura": "A origem retornou página de erro/manutenção (the requested url was rejected).",
         "status_cobertura_interno": "erro_conteudo_origem",
-        "status_ia": "falhou",
+        "status_ia": "sem_itens_para_ia",
         "publicacoes_listadas": null,
         "publicacoes_na_janela": null,
         "publicacoes_enviadas": null,
@@ -2212,7 +1253,7 @@
         "estado_cobertura": "falha_tecnica",
         "motivo_cobertura": "Internal Server Error: Failed to scrape. All scraping engines failed to retrieve content from this URL. Engines tried: [index, fire-engine;chrome-cdp, fire-engine(retry);chrome-cdp]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automa",
         "status_cobertura_interno": "erro",
-        "status_ia": "falhou",
+        "status_ia": "sem_itens_para_ia",
         "publicacoes_listadas": null,
         "publicacoes_na_janela": null,
         "publicacoes_enviadas": null,
@@ -2229,14 +1270,14 @@
         "metodo_usado": "html",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 4 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "4 publicação(ões) extraída(s), 4 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 30,
         "publicacoes_na_janela": 4,
         "publicacoes_enviadas": 4,
         "publicacoes_extraidas": 4,
-        "publicacoes_aprovadas": 0,
+        "publicacoes_aprovadas": 4,
         "tamanho_chars": 1872,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2248,9 +1289,9 @@
         "metodo_usado": "volto",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 1 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "1 publicação(ões) extraída(s), 1 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 30,
         "publicacoes_na_janela": 1,
         "publicacoes_enviadas": 1,
@@ -2266,15 +1307,15 @@
         "coleta_configurada": "html",
         "metodo_usado": "firecrawl",
         "queda_firecrawl": true,
-        "estado_cobertura": "conteudo_nao_extraido",
-        "motivo_cobertura": "A classificação deste lote falhou em todos os modelos da cascata; a página coletada não foi lida.",
+        "estado_cobertura": "funcionando",
+        "motivo_cobertura": "8 publicação(ões) extraída(s), 8 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": null,
         "publicacoes_na_janela": null,
         "publicacoes_enviadas": null,
-        "publicacoes_extraidas": 0,
-        "publicacoes_aprovadas": 0,
+        "publicacoes_extraidas": 8,
+        "publicacoes_aprovadas": 8,
         "tamanho_chars": 26773,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2288,7 +1329,7 @@
         "estado_cobertura": "falha_tecnica",
         "motivo_cobertura": "A origem retornou página de erro/bloqueio do Cloudflare.",
         "status_cobertura_interno": "erro_conteudo_origem",
-        "status_ia": "falhou",
+        "status_ia": "sem_itens_para_ia",
         "publicacoes_listadas": null,
         "publicacoes_na_janela": null,
         "publicacoes_enviadas": null,
@@ -2305,9 +1346,9 @@
         "metodo_usado": "html",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 6 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "6 publicação(ões) extraída(s), 0 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 30,
         "publicacoes_na_janela": 6,
         "publicacoes_enviadas": 6,
@@ -2324,9 +1365,9 @@
         "metodo_usado": "html",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 3 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "3 publicação(ões) extraída(s), 3 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 30,
         "publicacoes_na_janela": 3,
         "publicacoes_enviadas": 3,
@@ -2343,9 +1384,9 @@
         "metodo_usado": "anp_ano",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 1 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "1 publicação(ões) extraída(s), 1 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 26,
         "publicacoes_na_janela": 1,
         "publicacoes_enviadas": 1,
@@ -2400,14 +1441,14 @@
         "metodo_usado": "html",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 3 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "3 publicação(ões) extraída(s), 3 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 30,
         "publicacoes_na_janela": 3,
         "publicacoes_enviadas": 3,
         "publicacoes_extraidas": 3,
-        "publicacoes_aprovadas": 1,
+        "publicacoes_aprovadas": 3,
         "tamanho_chars": 1504,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2437,10 +1478,10 @@
         "coleta_configurada": "firecrawl",
         "metodo_usado": "firecrawl",
         "queda_firecrawl": false,
-        "estado_cobertura": "conteudo_nao_extraido",
-        "motivo_cobertura": "A classificação deste lote falhou em todos os modelos da cascata; a página coletada não foi lida.",
+        "estado_cobertura": "sem_novidades",
+        "motivo_cobertura": "Fonte acessível, sem publicações dentro da janela.",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": null,
         "publicacoes_na_janela": null,
         "publicacoes_enviadas": null,
@@ -2497,7 +1538,7 @@
         "estado_cobertura": "falha_tecnica",
         "motivo_cobertura": "A origem retornou página de erro/manutenção (conteúdo restrito).",
         "status_cobertura_interno": "erro_conteudo_origem",
-        "status_ia": "falhou",
+        "status_ia": "sem_itens_para_ia",
         "publicacoes_listadas": null,
         "publicacoes_na_janela": null,
         "publicacoes_enviadas": null,
@@ -2514,9 +1555,9 @@
         "metodo_usado": "html",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 1 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "1 publicação(ões) extraída(s), 0 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 30,
         "publicacoes_na_janela": 1,
         "publicacoes_enviadas": 1,
@@ -2533,14 +1574,14 @@
         "metodo_usado": "volto",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 3 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "3 publicação(ões) extraída(s), 1 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 30,
         "publicacoes_na_janela": 3,
         "publicacoes_enviadas": 3,
         "publicacoes_extraidas": 3,
-        "publicacoes_aprovadas": 3,
+        "publicacoes_aprovadas": 1,
         "tamanho_chars": 947,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2552,14 +1593,14 @@
         "metodo_usado": "html",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 4 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "4 publicação(ões) extraída(s), 3 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 30,
         "publicacoes_na_janela": 4,
         "publicacoes_enviadas": 4,
         "publicacoes_extraidas": 4,
-        "publicacoes_aprovadas": 4,
+        "publicacoes_aprovadas": 3,
         "tamanho_chars": 1220,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2571,14 +1612,14 @@
         "metodo_usado": "html",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 1 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "1 publicação(ões) extraída(s), 1 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 30,
         "publicacoes_na_janela": 1,
         "publicacoes_enviadas": 1,
         "publicacoes_extraidas": 1,
-        "publicacoes_aprovadas": 0,
+        "publicacoes_aprovadas": 1,
         "tamanho_chars": 516,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2589,10 +1630,10 @@
         "coleta_configurada": "html",
         "metodo_usado": "firecrawl",
         "queda_firecrawl": true,
-        "estado_cobertura": "conteudo_nao_extraido",
-        "motivo_cobertura": "A classificação deste lote falhou em todos os modelos da cascata; a página coletada não foi lida.",
+        "estado_cobertura": "sem_novidades",
+        "motivo_cobertura": "Fonte acessível, sem publicações dentro da janela.",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": null,
         "publicacoes_na_janela": null,
         "publicacoes_enviadas": null,
@@ -2600,7 +1641,7 @@
         "publicacoes_aprovadas": 0,
         "tamanho_chars": 30000,
         "conteudo_truncado": true,
-        "reativada_com_erro": true
+        "reativada_com_erro": false
       },
       {
         "fonte": "ANM | Notícias",
@@ -2609,14 +1650,14 @@
         "metodo_usado": "html",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 2 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "2 publicação(ões) extraída(s), 1 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 29,
         "publicacoes_na_janela": 2,
         "publicacoes_enviadas": 2,
         "publicacoes_extraidas": 2,
-        "publicacoes_aprovadas": 0,
+        "publicacoes_aprovadas": 1,
         "tamanho_chars": 914,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2628,14 +1669,14 @@
         "metodo_usado": "html",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 1 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "1 publicação(ões) extraída(s), 1 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 10,
         "publicacoes_na_janela": 1,
         "publicacoes_enviadas": 1,
         "publicacoes_extraidas": 1,
-        "publicacoes_aprovadas": 0,
+        "publicacoes_aprovadas": 1,
         "tamanho_chars": 625,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2685,14 +1726,14 @@
         "metodo_usado": "wordpress",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 3 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "3 publicação(ões) extraída(s), 2 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 13,
         "publicacoes_na_janela": 3,
         "publicacoes_enviadas": 3,
         "publicacoes_extraidas": 3,
-        "publicacoes_aprovadas": 3,
+        "publicacoes_aprovadas": 2,
         "tamanho_chars": 1304,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2704,14 +1745,14 @@
         "metodo_usado": "volto",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 3 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "3 publicação(ões) extraída(s), 2 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 30,
         "publicacoes_na_janela": 3,
         "publicacoes_enviadas": 3,
         "publicacoes_extraidas": 3,
-        "publicacoes_aprovadas": 0,
+        "publicacoes_aprovadas": 2,
         "tamanho_chars": 1538,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2742,14 +1783,14 @@
         "metodo_usado": "html",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 4 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "4 publicação(ões) extraída(s), 4 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 30,
         "publicacoes_na_janela": 4,
         "publicacoes_enviadas": 4,
         "publicacoes_extraidas": 4,
-        "publicacoes_aprovadas": 1,
+        "publicacoes_aprovadas": 4,
         "tamanho_chars": 2019,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2780,9 +1821,9 @@
         "metodo_usado": "email",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 1 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "1 publicação(ões) extraída(s), 0 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 9,
         "publicacoes_na_janela": 1,
         "publicacoes_enviadas": 1,
@@ -2799,14 +1840,14 @@
         "metodo_usado": "email",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 4 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "4 publicação(ões) extraída(s), 4 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 4,
         "publicacoes_na_janela": 4,
         "publicacoes_enviadas": 4,
         "publicacoes_extraidas": 4,
-        "publicacoes_aprovadas": 3,
+        "publicacoes_aprovadas": 4,
         "tamanho_chars": 2663,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2818,14 +1859,14 @@
         "metodo_usado": "email",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 22 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "22 publicação(ões) extraída(s), 22 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 22,
         "publicacoes_na_janela": 22,
         "publicacoes_enviadas": 22,
         "publicacoes_extraidas": 22,
-        "publicacoes_aprovadas": 10,
+        "publicacoes_aprovadas": 22,
         "tamanho_chars": 8655,
         "conteudo_truncado": false,
         "reativada_com_erro": false
@@ -2875,9 +1916,9 @@
         "metodo_usado": "email",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 42 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "42 publicação(ões) extraída(s), 42 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 42,
         "publicacoes_na_janela": 42,
         "publicacoes_enviadas": 42,
@@ -2894,9 +1935,9 @@
         "metodo_usado": "email",
         "queda_firecrawl": false,
         "estado_cobertura": "funcionando",
-        "motivo_cobertura": "Coleta obteve 11 publicação(ões); IA não classificou o lote (falhou).",
+        "motivo_cobertura": "11 publicação(ões) extraída(s), 11 aprovada(s) em Radar(es).",
         "status_cobertura_interno": "ok",
-        "status_ia": "falhou",
+        "status_ia": "classificado",
         "publicacoes_listadas": 11,
         "publicacoes_na_janela": 11,
         "publicacoes_enviadas": 11,
@@ -2910,21 +1951,21 @@
   },
   "resultado": {
     "status": "sucesso",
-    "etapa_ia": "sem_ia",
-    "modelo_gemini_utilizado": "",
-    "itens_aceitos": 146,
+    "etapa_ia": "completa",
+    "modelo_gemini_utilizado": "gemini-3.5-flash-lite",
+    "itens_aceitos": 154,
     "fontes_ativas": 43,
     "fontes_suspensas": 0,
     "fontes_inativas": 0,
     "fontes_sem_resultado": 2,
-    "fontes_sem_publicacao_hoje": 9,
+    "fontes_sem_publicacao_hoje": 11,
     "fontes_com_erro_tecnico": 7,
-    "fontes_com_falha_classificacao": 25,
+    "fontes_com_falha_classificacao": 0,
     "cobertura_resumo": {
-      "funcionando": 22,
-      "sem_novidades": 9,
+      "funcionando": 23,
+      "sem_novidades": 11,
       "falha_tecnica": 7,
-      "conteudo_nao_extraido": 5,
+      "conteudo_nao_extraido": 2,
       "suspensa": 0,
       "total": 43
     },
@@ -2935,7 +1976,7 @@
           "Amber",
           "Pink"
         ],
-        "total": 0
+        "total": 1
       },
       "direito-tributario": {
         "nome": "Radar Tributário",
@@ -2943,7 +1984,7 @@
           "Tributário Consultivo",
           "Tributário Contencioso"
         ],
-        "total": 53
+        "total": 56
       },
       "societario-ma": {
         "nome": "Radar Societário, Fusões e Aquisições",
@@ -2952,7 +1993,7 @@
           "Purple",
           "Due Diligence"
         ],
-        "total": 0
+        "total": 1
       },
       "mercado-capitais-fundos": {
         "nome": "Radar Mercado de Capitais e Fundos de Investimento",
@@ -2960,7 +2001,7 @@
           "Financeiro Green",
           "Fundos"
         ],
-        "total": 25
+        "total": 33
       },
       "regulatorio-oleo-gas": {
         "nome": "Radar Regulatório e Óleo e Gás",
@@ -2968,7 +2009,7 @@
           "Regulatório",
           "Óleo & Gás Blue"
         ],
-        "total": 18
+        "total": 42
       },
       "imobiliario-infraestrutura": {
         "nome": "Radar Negócios Imobiliários e Infraestrutura",
@@ -2976,21 +2017,21 @@
           "Imobiliário",
           "Infraestrutura"
         ],
-        "total": 7
+        "total": 28
       },
       "ambiental-esg": {
         "nome": "Radar Ambiental e ESG",
         "clusters": [
           "Ambiental"
         ],
-        "total": 1
+        "total": 5
       },
       "propriedade-intelectual": {
         "nome": "Radar Propriedade Intelectual, Tecnologia e Privacidade",
         "clusters": [
           "Propriedade Intelectual"
         ],
-        "total": 5
+        "total": 4
       },
       "contencioso-civel": {
         "nome": "Radar Solução de Conflitos",
@@ -2998,51 +2039,375 @@
           "Contencioso Carbon",
           "Contencioso Gold"
         ],
-        "total": 0
+        "total": 1
       }
     },
-    "filtro1_bloqueios": {},
+    "filtro1_bloqueios": {
+      "trabalhista-empresarial": 2,
+      "regulatorio-oleo-gas": 3,
+      "propriedade-intelectual": 8,
+      "ambiental-esg": 5,
+      "direito-tributario": 2,
+      "societario-ma": 2,
+      "contencioso-civel": 5
+    },
     "auditoria": {
-      "total_itens": 146,
-      "itens_com_alguma_rejeicao": 0,
-      "itens_com_bloqueio_f1": 0,
-      "rejeicoes_por_boletim": {},
+      "total_itens": 154,
+      "itens_com_alguma_rejeicao": 144,
+      "itens_com_bloqueio_f1": 25,
+      "rejeicoes_por_boletim": {
+        "direito-tributario": 40,
+        "societario-ma": 27,
+        "contencioso-civel": 29,
+        "propriedade-intelectual": 14,
+        "imobiliario-infraestrutura": 15,
+        "mercado-capitais-fundos": 11,
+        "ambiental-esg": 11,
+        "regulatorio-oleo-gas": 15,
+        "trabalhista-empresarial": 9
+      },
       "resgates_por_escassez": [],
-      "candidatos_revisao_humana": [],
+      "candidatos_revisao_humana": [
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.424",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46424",
+          "motivo_da_recusa": "O ato trata de operações financeiras de swap e não de obrigações tributárias."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.423",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46423",
+          "motivo_da_recusa": "Não envolve tributos ou contencioso fiscal."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.422",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46422",
+          "motivo_da_recusa": "Sem relação com matéria tributária."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.421",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46421",
+          "motivo_da_recusa": "A UPC refere-se à regulamentação financeira e não a tributos."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.420",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46420",
+          "motivo_da_recusa": "Operações de mercado interbancário de câmbio sem natureza fiscal direta."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.419",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46419",
+          "motivo_da_recusa": "Sem interface direta com arrecadação ou litígio tributário."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.418",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46418",
+          "motivo_da_recusa": "Matéria estritamente de mercado financeiro."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.417",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46417",
+          "motivo_da_recusa": "Sem vínculo com legislação tributária."
+        },
+        {
+          "boletim": "societario-ma",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.416",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46416",
+          "motivo_da_recusa": "Trata de aprovação regulatória de administradores perante o Banco Central, sem constituir operação societária de M&A ou reestruturação."
+        },
+        {
+          "boletim": "societario-ma",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.414",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46414",
+          "motivo_da_recusa": "Aviso regulatório voltado ao mercado financeiro sem configurar operação de M&A."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.413",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46413",
+          "motivo_da_recusa": "Divulgação de taxas financeiras de referência, sem aplicação fiscal direta."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.412",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46412",
+          "motivo_da_recusa": "Matéria estritamente de regulação de mercado financeiro e operações compromissadas."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.411",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46411",
+          "motivo_da_recusa": "Operações cambiais sem natureza fiscal."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.410",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46410",
+          "motivo_da_recusa": "Operação financeira de swap sem incidência de tributos na norma veiculada."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.409",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46409",
+          "motivo_da_recusa": "Alteração de controle regulatório sem discussão de matéria fiscal."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.407",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46407",
+          "motivo_da_recusa": "Sem interface fiscal."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.406",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46406",
+          "motivo_da_recusa": "Sem caráter tributário."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.405",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46405",
+          "motivo_da_recusa": "Sem caráter tributário."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.404",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46404",
+          "motivo_da_recusa": "Apesar de mencionar indicadores econômicos, trata-se de ato normativo de divulgação técnica do Banco Central para o mercado financeiro."
+        },
+        {
+          "boletim": "societario-ma",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.403",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46403",
+          "motivo_da_recusa": "Consulta regulatória sobre administradores perante o regulador financeiro."
+        },
+        {
+          "boletim": "societario-ma",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.402",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46402",
+          "motivo_da_recusa": "Aprovação de diretoria pelo regulador financeiro."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Banco Central | Normas",
+          "titulo": "Comunicado N° 46.401",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46401",
+          "motivo_da_recusa": "Divulgação de taxas financeiras de referência."
+        },
+        {
+          "boletim": "imobiliario-infraestrutura",
+          "fonte": "MME | Notícias",
+          "titulo": "Brasil sedia I Diálogo Regional sobre Pobreza Energética e Transição Justa na América Latina e no Caribe",
+          "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/brasil-sedia-i-dialogo-regional-sobre-pobreza-energetica-e-transicao-justa-na-america-latina-e-no-caribe",
+          "motivo_da_recusa": "O foco é o debate institucional sobre políticas públicas e transição justa, sem envolver diretamente ativos imobiliários ou project finance de infraestrutura."
+        },
+        {
+          "boletim": "ambiental-esg",
+          "fonte": "MME | Notícias",
+          "titulo": "Com investimento de R$ 234 milhões, nova linha de transmissão fortalece infraestrutura elétrica no Norte do país",
+          "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-investimento-de-r-234-milhoes-nova-linha-de-transmissao-fortalece-infraestrutura-elétrica-no-norte-do-pais",
+          "motivo_da_recusa": "A notícia foca na conclusão da obra de infraestrutura econômica, sem detalhar licenciamento ambiental ou métricas ESG específicas."
+        },
+        {
+          "boletim": "regulatorio-oleo-gas",
+          "fonte": "EPE | Notícias",
+          "titulo": "Pobreza Energética é tema de encontro promovido pela EPE, MME e Cepal",
+          "url": "https://www.epe.gov.br/pt/imprensa/noticias/pobreza-energetica-e-tema-de-encontro-promovido-pela-epe-mme-e-cepal",
+          "motivo_da_recusa": "O foco é a pobreza energética geral e políticas públicas regionais, sem menção direta ao setor de óleo e gás."
+        },
+        {
+          "boletim": "societario-ma",
+          "fonte": "Latin Lawyer",
+          "titulo": "Winston Taylor boosts LatAm practice with King & Spalding Miami trio",
+          "url": "https://spgo.latinlawyer.com/f/a/q7KskFkwk4X-6f_KbcUi7w~~/AABA9hA~/kONnmj3gKRGHi1S4UuHHCcrvP85_Jhrp0fNjACspZI58e0M-BhGqLJs6J-PF6Pu1enf1P9orJbsmleIKFX87aIt-zef0U8UXnLsoTs2dkODnKamJgHxXBxk67lZUDHnSkf7xTkMkTCh_bdBsyu6tJQ~~",
+          "motivo_da_recusa": "A notícia trata de movimentação de advogados e expansão de banca, não constituindo uma operação de M&A corporativa."
+        },
+        {
+          "boletim": "mercado-capitais-fundos",
+          "fonte": "Ministério da Fazenda | Notícias",
+          "titulo": "Receita abre consulta pública sobre produtos da Zona Franca e alíquotas do IPI a partir de 2027",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-abre-consulta-publica-sobre-produtos-da-zona-franca-e-aliquotas-do-ipi-a-partir-de-2027",
+          "motivo_da_recusa": "O assunto refere-se a tributação e incentivos fiscais, sem envolver diretamente valores mobiliários ou fundos de investimento."
+        },
+        {
+          "boletim": "trabalhista-empresarial",
+          "fonte": "Ministério da Fazenda | Notícias",
+          "titulo": "Receita Federal disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+          "motivo_da_recusa": "O foco da medida é a atividade econômica e fiscal de pessoas físicas e produtores rurais, e não as relações de trabalho subordinado."
+        },
+        {
+          "boletim": "direito-tributario",
+          "fonte": "Ministério da Fazenda | Notícias",
+          "titulo": "Mercado regulado de carbono do Brasil ganha projeção na COP31",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mercado-regulado-de-carbono-do-brasil-ganha-projecao-na-cop31",
+          "motivo_da_recusa": "O foco é a regulação ambiental e de emissões, e não a arrecadação ou contencioso tributário stricto sensu."
+        },
+        {
+          "boletim": "societario-ma",
+          "fonte": "Ministério da Fazenda | Notícias",
+          "titulo": "PGFN apresenta em seminário iniciativas para promover equidade de gênero e raça",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-apresenta-em-seminario-iniciativas-para-promover-equidade-de-genero-e-raca",
+          "motivo_da_recusa": "O tema discute equidade e tributação em evento acadêmico/institucional, sem envolver operações societárias ou M&A."
+        },
+        {
+          "boletim": "imobiliario-infraestrutura",
+          "fonte": "CVM | Notícias",
+          "titulo": "Painéis da Conferência em celebração aos 50 anos da CVM debatem infraestrutura do mercado de capitais e tokenização de ativos",
+          "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/paineis-da-conferencia-em-celebracao-aos-50-anos-da-cvm-debatem-infraestrutura-do-mercado-de-capitais-e-tokenizacao-de-ativos",
+          "motivo_da_recusa": "O foco é a infraestrutura financeira e de mercado de capitais, e não ativos imobiliários ou grandes obras de infraestrutura física."
+        },
+        {
+          "boletim": "imobiliario-infraestrutura",
+          "fonte": "iNFRA Energia",
+          "titulo": "BP obtém licença para exploração de gás offshore na Venezuela",
+          "url": "https://us.list-manage.com/XJ1n47kN6Se?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+          "motivo_da_recusa": "O foco da exploração é a indústria de petróleo e gás upstream, e não ativos imobiliários ou infraestrutura terrestre nacional."
+        },
+        {
+          "boletim": "trabalhista-empresarial",
+          "fonte": "CGU | Notícias",
+          "titulo": "Municípios de três regiões do Brasil adotam ferramentas da CGU para aprimorar corregedorias",
+          "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/municipios-de-tres-regioes-do-brasil-adotam-ferramentas-da-cgu-para-aprimorar-corregedorias",
+          "motivo_da_recusa": "O foco da notícia é a gestão de corregedorias e servidores públicos, e não as relações de trabalho no âmbito empresarial privado."
+        },
+        {
+          "boletim": "regulatorio-oleo-gas",
+          "fonte": "ANATEL | Notícias",
+          "titulo": "Anatel promove encontro institucional sobre proteção digital no dia 16/12 em parceria com Instituto Teckids",
+          "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-promove-encontro-institucional-sobre-protecao-digital-no-dia-16-12-em-parceria-com-instituto-teckids",
+          "motivo_da_recusa": "Trata de proteção digital e eventos educacionais/institucionais, sem envolver outorgas setoriais de telecomunicações com impacto regulatório direto."
+        },
+        {
+          "boletim": "regulatorio-oleo-gas",
+          "fonte": "Agência iNFRA",
+          "titulo": "Forte de Copacabana em consulta pública",
+          "url": "https://us.list-manage.com/bXNV5x3XWa3?e=9b59b83749&c2id=1897bc5370181121e0fe052fa19e0fc7___.YzJ1OmxvYm9kZXJpenpvOmM6bzphYjRkNGQ4ZjU4ZTdlYjBmYzQwNDg4NzM0NTVlNWY4ZDo3OmJlZWE6Y2U0MmVmYmZiOTM4NTAyMjQ1NGM4ODFjZWVmMTc5ZTU5MTE5NjdhMmY0ODkwZTdhNzI3NTJmZWQ5MDI5MTE2NzpoOlQ6Tg",
+          "motivo_da_recusa": "A concessão envolve patrimônio histórico e turístico administrado pelo BNDES, sem constituir outorga de infraestrutura regulada setorial típica de energia ou transportes."
+        },
+        {
+          "boletim": "imobiliario-infraestrutura",
+          "fonte": "Agência iNFRA",
+          "titulo": "Resultado preliminar",
+          "url": "https://us.list-manage.com/z9YVJQgbT8j?e=9b59b83749&c2id=1897bc5370181121e0fe052fa19e0fc7___.YzJ1OmxvYm9kZXJpenpvOmM6Ojg0N2M6NDQyYzY2ZmVlOWY5M2Q5ZDY3NjA0YzFhNmRlMTc4YTg1MjAzNTA4NTM2ODBiY2VmZWYwNGM5OGE1MWI0MGFlZDpoOlQ6Tg",
+          "motivo_da_recusa": "Refere-se ao suporte administrativo a comitê de bacia hidrográfica, sem envolver contratos de concessão ou obras de infraestrutura."
+        },
+        {
+          "boletim": "imobiliario-infraestrutura",
+          "fonte": "Agência iNFRA",
+          "titulo": "Sistema Cantareira",
+          "url": "https://us.list-manage.com/3cp2h35C2Z8?e=9b59b83749&c2id=1897bc5370181121e0fe052fa19e0fc7___.YzJ1OmxvYm9kZXJpenpvOmM6OjQyY2Y6MjEyZjQ4OTE2Y2MwY2U4OWM1NzczYjgyMzc3NjVlYTUzN2I1NDNlZDU5NDBhMmRmOWJjZDIwZDZlODYyZDQzNTpoOlQ6Tg",
+          "motivo_da_recusa": "Regulação de operação hídrica ordinária, sem conexão com contratos imobiliários ou modelagem de infraestrutura."
+        },
+        {
+          "boletim": "ambiental-esg",
+          "fonte": "ANP | Notícias",
+          "titulo": "ANP prorroga até 11/12 a consulta prévia sobre a Agenda Regulatória 2027-2028",
+          "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-prorroga-ate-11-12-a-consulta-previa-sobre-a-agenda-regulatoria-2027-2028",
+          "motivo_da_recusa": "O foco é a agenda regulatória setorial geral da ANP e não questões ambientais específicas."
+        },
+        {
+          "boletim": "ambiental-esg",
+          "fonte": "ANP | Notícias",
+          "titulo": "ANP divulga dados consolidados da produção de petróleo e gás em outubro de 2026",
+          "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-divulga-dados-consolidados-da-producao-de-petroleo-e-gas-em-outubro-de-2026",
+          "motivo_da_recusa": "Divulgação estatística de produção sem foco em métricas ambientais ou climáticas."
+        },
+        {
+          "boletim": "imobiliario-infraestrutura",
+          "fonte": "ANP | Consultas e Audiências Públicas",
+          "titulo": "Consulta e Audiência Públicas nº 26/2026",
+          "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-26-2026",
+          "motivo_da_recusa": "Embora envolva ativos de produção, o foco normativo está na regulação de E&P e conteúdo local da ANP."
+        },
+        {
+          "boletim": "regulatorio-oleo-gas",
+          "fonte": "ANVISA | Notícias",
+          "titulo": "Instabilidade no AVA Visa",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/instabilidade-no-ava-visa",
+          "motivo_da_recusa": "A notícia refere-se a sistema de vigilância sanitária da Anvisa, sem pertinência com o setor regulado."
+        },
+        {
+          "boletim": "regulatorio-oleo-gas",
+          "fonte": "ANVISA | Notícias",
+          "titulo": "Webinar vai apresentar resultados dos Encontros Regionais do SNVS",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/webinar-vai-apresentar-resultados-dos-encontros-regionais-do-snvs",
+          "motivo_da_recusa": "Trata-se de evento institucional sobre o sistema de saúde e vigilância sanitária."
+        },
+        {
+          "boletim": "propriedade-intelectual",
+          "fonte": "INPI | Notícias",
+          "titulo": "INPI divulga resultado provisório da seleção de bolsista de Linguística",
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-resultado-provisorio-da-selecao-de-bolsista-de-linguistica",
+          "motivo_da_recusa": "O assunto refere-se exclusivamente a processo seletivo administrativo interno de bolsistas."
+        },
+        {
+          "boletim": "regulatorio-oleo-gas",
+          "fonte": "ANM | Notícias",
+          "titulo": "Atualização do SEI para a versão 5.0 suspende serviços digitais neste fim de semana",
+          "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/atualizacao-do-sei-para-a-versao-5-0-suspende-servicos-digitais-neste-fim-de-semana",
+          "motivo_da_recusa": "Aviso técnico sobre indisponibilidade de sistema administrativo, sem impacto regulatório setorial direto."
+        },
+        {
+          "boletim": "ambiental-esg",
+          "fonte": "ANM | Notícias",
+          "titulo": "Fiscalização, arrecadação e geoinformação unem forças contra ‘esquentamento’",
+          "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/fiscalizacao-arrecadacao-e-geoinformacao-unem-forcas-contra-2018esquentamento2019",
+          "motivo_da_recusa": "O foco é a fiscalização de arrecadação, geoinformação e legalidade da produção mineral, e não o licenciamento ou passivo ambiental."
+        }
+      ],
       "relevancia_editorial_distribuicao": {
         "relevancia": {
-          "alta": 26,
-          "media": 120,
-          "baixa": 0
+          "alta": 43,
+          "media": 81,
+          "baixa": 30
         },
         "natureza": {
-          "noticia_setorial": 116,
-          "norma_ou_regulacao": 8,
-          "sancao_ou_fiscalizacao": 7,
-          "decisao_ou_jurisprudencia": 7,
-          "consulta_ou_audiencia_publica": 4,
-          "orientacao_ou_nota_tecnica": 4
+          "norma_ou_regulacao": 41,
+          "comunicacao_institucional": 40,
+          "noticia_setorial": 29,
+          "orientacao_ou_nota_tecnica": 22,
+          "decisao_ou_jurisprudencia": 10,
+          "consulta_ou_audiencia_publica": 7,
+          "sancao_ou_fiscalizacao": 5
         }
       },
       "cascata_gemini": {
-        "modelos_utilizados": [],
+        "modelos_utilizados": [
+          "gemini-3.5-flash-lite"
+        ],
         "lotes": [
           {
             "lote": 1,
-            "modelo": "falhou",
-            "fontes": [
-              "Planalto | Resenha Diaria",
-              "Ministério da Fazenda | Notícias",
-              "CVM | Notícias",
-              "Ministério da Agricultura | Notícias",
-              "iNFRA Energia"
-            ],
-            "tamanho_chars": 44826,
-            "espera_por_sobrecarga_s": 180
-          },
-          {
-            "lote": 2,
-            "modelo": "falhou",
+            "modelo": "gemini-3.5-flash-lite",
             "fontes": [
               "Banco Central | Normas",
               "MME | Notícias",
@@ -3054,33 +2419,33 @@
             "espera_por_sobrecarga_s": 0
           },
           {
-            "lote": 3,
-            "modelo": "falhou",
+            "lote": 2,
+            "modelo": "gemini-3.5-flash-lite",
             "fontes": [
               "CCEE | Noticias",
-              "Receita Federal | Normas",
               "ANPD | Notícias",
               "SENACON | Notícias",
               "EPE | Notícias",
               "Latin Lawyer"
             ],
-            "tamanho_chars": 4498,
+            "tamanho_chars": 3962,
+            "espera_por_sobrecarga_s": 0
+          },
+          {
+            "lote": 3,
+            "modelo": "gemini-3.5-flash-lite",
+            "fontes": [
+              "Ministério da Fazenda | Notícias",
+              "CVM | Notícias",
+              "Ministério da Agricultura | Notícias",
+              "iNFRA Energia"
+            ],
+            "tamanho_chars": 44556,
             "espera_por_sobrecarga_s": 0
           },
           {
             "lote": 4,
-            "modelo": "falhou",
-            "fontes": [
-              "Destaques do D.O.U.",
-              "B3 | Ofícios e Comunicados",
-              "Ministério do Meio Ambiente | Notícias"
-            ],
-            "tamanho_chars": 746,
-            "espera_por_sobrecarga_s": 0
-          },
-          {
-            "lote": 5,
-            "modelo": "falhou",
+            "modelo": "gemini-3.5-flash-lite",
             "fontes": [
               "CGU | Notícias",
               "COAF | Notícias",
@@ -3092,8 +2457,8 @@
             "espera_por_sobrecarga_s": 0
           },
           {
-            "lote": 6,
-            "modelo": "falhou",
+            "lote": 5,
+            "modelo": "gemini-3.5-flash-lite",
             "fontes": [
               "ANP | Notícias",
               "ANP | Consultas e Audiências Públicas",
@@ -3106,21 +2471,145 @@
             "espera_por_sobrecarga_s": 0
           }
         ],
-        "lotes_sem_modelo": 6,
-        "espera_por_sobrecarga_s": 180,
-        "aviso": "6 lote(s) sem modelo Gemini utilizado."
+        "lotes_sem_modelo": 0,
+        "espera_por_sobrecarga_s": 0,
+        "aviso": ""
       },
-      "nao_classificadas_pela_ia": 146,
+      "nao_classificadas_pela_ia": 10,
       "sugestoes_sem_ia": {
-        "com_radar_sugerido": 109,
+        "com_radar_sugerido": 10,
         "por_metodo": {
-          "matriz": 64,
-          "palavras_chave": 22,
-          "perfil_da_fonte": 23
+          "matriz": 10,
+          "palavras_chave": 0,
+          "perfil_da_fonte": 0
         },
-        "sem_radar": 37
+        "sem_radar": 0
       },
-      "top_palavras_chave_detectadas": []
+      "top_palavras_chave_detectadas": [
+        {
+          "palavra": "reforma tributária",
+          "ocorrencias": 16
+        },
+        {
+          "palavra": "aneel",
+          "ocorrencias": 13
+        },
+        {
+          "palavra": "banco central",
+          "ocorrencias": 11
+        },
+        {
+          "palavra": "leilão",
+          "ocorrencias": 9
+        },
+        {
+          "palavra": "cbs",
+          "ocorrencias": 9
+        },
+        {
+          "palavra": "cvm",
+          "ocorrencias": 8
+        },
+        {
+          "palavra": "energia elétrica",
+          "ocorrencias": 7
+        },
+        {
+          "palavra": "comitê gestor do ibs",
+          "ocorrencias": 6
+        },
+        {
+          "palavra": "receita federal",
+          "ocorrencias": 6
+        },
+        {
+          "palavra": "cgu",
+          "ocorrencias": 6
+        },
+        {
+          "palavra": "rolagem",
+          "ocorrencias": 5
+        },
+        {
+          "palavra": "selic",
+          "ocorrencias": 5
+        },
+        {
+          "palavra": "câmbio",
+          "ocorrencias": 5
+        },
+        {
+          "palavra": "icms",
+          "ocorrencias": 5
+        },
+        {
+          "palavra": "carf",
+          "ocorrencias": 5
+        },
+        {
+          "palavra": "anp",
+          "ocorrencias": 5
+        },
+        {
+          "palavra": "swap cambial",
+          "ocorrencias": 4
+        },
+        {
+          "palavra": "energia",
+          "ocorrencias": 4
+        },
+        {
+          "palavra": "antt",
+          "ocorrencias": 4
+        },
+        {
+          "palavra": "inteligência artificial",
+          "ocorrencias": 4
+        }
+      ]
     }
+  },
+  "filtro1_bloqueios_detalhe": {
+    "trabalhista-empresarial": [
+      "CARF admite dedução de PLR paga a diretores com vínculo empregatício na base do IRPJ e da CSLL",
+      "Prefeitura de Belo Horizonte passa a exigir CNPJ de profissionais autônomos para emissão de notas fiscais"
+    ],
+    "regulatorio-oleo-gas": [
+      "CARF mantém incidência de PIS e Cofins sobre ingressos do exterior no setor offshore",
+      "Ministro André de Paula participa da abertura do Encontro Nacional do Agro e dos Adidos Agrícolas 2026",
+      "Novas alíquotas da CBS sobre combustíveis"
+    ],
+    "propriedade-intelectual": [
+      "#Dia2: representantes de órgãos internacionais, tokenização e mercado de carbono são destaques do 2º dia da Conferência dos 50 anos da CVM",
+      "Algoritmos e ativos tokenizados pautam debate sobre supervisão de mercado na Conferência CVM 50 anos",
+      "Painéis da Conferência em celebração aos 50 anos da CVM debatem infraestrutura do mercado de capitais e tokenização de ativos",
+      "Segundo dia da Conferência dos 50 anos da CVM abre com palestra do presidente da CNV da Argentina",
+      "Anatel e ITA apresentam trabalhos sobre aplicação de IA nas telecomunicações",
+      "Anatel promove encontro institucional sobre proteção digital no dia 16/12 em parceria com Instituto Teckids",
+      "Anatel realiza XII Fórum Nacional de Conselhos de Usuários com foco em Inteligência Artificial no atendimento",
+      "Registro de Imóveis e segurança jurídica na era digital pautam debates internacionais na África do Sul"
+    ],
+    "ambiental-esg": [
+      "#Dia2: representantes de órgãos internacionais, tokenização e mercado de carbono são destaques do 2º dia da Conferência dos 50 anos da CVM",
+      "Palestra internacional e debate sobre mercado de carbono encerram segundo dia da Conferência de 50 anos da CVM",
+      "Plataformas P-19 e P-26 da Petrobras, desativadas, serão leiloadas dia 7 para reciclagem",
+      "Resultado preliminar",
+      "Sistema Cantareira"
+    ],
+    "direito-tributario": [
+      "Reforma tributária - Resolução Normativa ANEEL 1.182/2026",
+      "ANEEL aprova resoluções para reduzir impacto da tributária na conta de luz"
+    ],
+    "societario-ma": [
+      "Cemig elege Otto Reis como presidente da companhia",
+      "TJ-BA derruba liminar e libera venda de ações de estatal de gás da Bahia"
+    ],
+    "contencioso-civel": [
+      "Enel perde recurso e multa de R$ 16 milhões aplicada pela ANEEL é mantida",
+      "TJ-BA derruba liminar e libera venda de ações de estatal de gás da Bahia",
+      "Efeitos práticos de decisões sobre CBS na base do ICMS",
+      "Inventário em cartório com menores exige proteção patrimonial",
+      "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos"
+    ]
   }
 }
