@@ -2288,6 +2288,56 @@ def teste_colisao_dupla_url_e_titulo_em_atos_distintos_do_dou():
     assert gerador_final.remover_duplicados([ana_dest, ana_dou1]) == [ana_dest]
 
 
+def teste_formatacao_enxuta_dou_grupos_e_trecho_sem_repeticao():
+    """
+    Grupos do DOU omitem 'Trecho do ato' e compactam distintivos em lotes
+    grandes mantendo todos os links individuais; atos avulsos limitam o
+    trecho a 280 chars e removem pontuacao inicial ou repeticao do resumo.
+    """
+    fonte_dou1 = "Diário Oficial da União | Seção 1"
+    itens_teste = [
+        {
+            "fonte": fonte_dou1,
+            "categoria": "Diário Oficial da União",
+            "titulo": "Agência Nacional de Transportes Terrestres: 8 decisões na mesma edição",
+            "data_publicacao": "2026-12-03",
+            "resumo": "8 atos do mesmo órgão e tipo nesta edição. Exemplo: Decisão SUPAS nº 1.",
+            "trecho_do_ato": {"texto": "Texto bruto muito longo que não deve aparecer no grupo.", "secao": "1", "pagina": 243},
+            "atos_do_grupo": [
+                {"numero": str(i), "titulo": f"Decisão {i}", "url": f"https://www.in.gov.br/web/dou/-/dec-{i}", "distintivo": "Distintivo muito longo " * 4}
+                for i in range(1, 9)
+            ],
+            "url": "https://www.in.gov.br/web/dou/-/dec-1",
+            "boletins": ["regulatorio-oleo-gas"],
+        },
+        {
+            "fonte": fonte_dou1,
+            "categoria": "Diário Oficial da União",
+            "titulo": "PORTARIA SERES/MEC Nº 642 (Secretaria de Regulação)",
+            "data_publicacao": "2026-12-03",
+            "resumo": "Considerando o disposto nos arts. [...]",
+            "trecho_do_ato": {"texto": ". 14 e 16 da Lei nº 15.527. " + ("Texto adicional de fundamentação jurídica. " * 12), "secao": "1", "pagina": 130},
+            "url": "https://www.in.gov.br/web/dou/-/portaria-642",
+            "boletins": ["regulatorio-oleo-gas"],
+        },
+    ]
+    boletim = boletim_exemplo()
+    boletim["itens"] = itens_teste
+    decisoes = payload([
+        decisao(itens_teste[0]["titulo"], itens_teste[0]["url"], fonte_dou1, "aprovado", ["regulatorio-oleo-gas"]),
+        decisao(itens_teste[1]["titulo"], itens_teste[1]["url"], fonte_dou1, "aprovado", ["regulatorio-oleo-gas"]),
+    ])
+    r = executar(boletim, decisoes)
+    assert r.codigo == 0, r.saida
+    html_reg = r.emails["regulatorio-oleo-gas"]
+    assert "Texto bruto muito longo" not in html_reg
+    assert "Distintivo muito longo" not in html_reg
+    for i in range(1, 9):
+        assert f"https://www.in.gov.br/web/dou/-/dec-{i}" in html_reg
+    assert "Trecho do ato (DOU, Seção 1, p. 130):</i> 14 e 16 da Lei" in html_reg
+    assert "[...]" in html_reg
+
+
 TESTES = [
     teste_fluxo_completo,
     teste_atos_dou_do_regulatorio_entram_nas_secoes_cade_mec_mdic,
@@ -2322,6 +2372,7 @@ TESTES = [
     teste_mme_decisoes_nao_misturam_e_geracao_final_preserva_242_e_243,
     teste_duas_noticias_distintas_com_mesma_url_sao_preservadas_no_email_final,
     teste_colisao_dupla_url_e_titulo_em_atos_distintos_do_dou,
+    teste_formatacao_enxuta_dou_grupos_e_trecho_sem_repeticao,
 ]
 
 

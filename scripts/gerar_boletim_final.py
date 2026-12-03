@@ -1049,28 +1049,47 @@ def agrupar_por_secao(
                 }
             )
 
+        resumo = texto_limpo(item.get("resumo"))
         noticia = {
             "titulo": titulo,
             "url": url_segura(item.get("url")),
-            "resumo": texto_limpo(item.get("resumo")),
+            "resumo": resumo,
         }
-        trecho = item.get("trecho_do_ato")
-        if isinstance(trecho, dict) and texto_limpo(trecho.get("texto")):
-            # Ato do DOU: o trecho do texto vai abaixo do resumo (modelo D).
-            noticia["trecho"] = {
-                "texto": texto_limpo(trecho.get("texto")),
-                "secao": texto_limpo(trecho.get("secao")),
-                "pagina": trecho.get("pagina") or "",
-            }
         atos_do_grupo = item.get("atos_do_grupo")
-        if isinstance(atos_do_grupo, list) and atos_do_grupo:
-            # Grupo do DOU (lote ou serie): a lista dos atos, com link, abaixo do trecho.
+        tem_grupo = isinstance(atos_do_grupo, list) and bool(atos_do_grupo)
+        trecho = item.get("trecho_do_ato")
+        if not tem_grupo and isinstance(trecho, dict):
+            texto_trecho = texto_limpo(trecho.get("texto")).lstrip(".,;: ")
+            norm_resumo = normalizar_texto(resumo)
+            norm_trecho = normalizar_texto(texto_trecho)
+            duplicado = bool(
+                norm_resumo
+                and norm_trecho
+                and (norm_trecho in norm_resumo or norm_resumo.endswith(norm_trecho[:40]))
+            )
+            if texto_trecho and not duplicado:
+                if len(texto_trecho) > 280:
+                    corte = texto_trecho.rfind(". ", 0, 280)
+                    if corte > 140:
+                        texto_trecho = texto_trecho[: corte + 1] + " [...]"
+                    else:
+                        corte = texto_trecho.rfind(" ", 0, 280)
+                        texto_trecho = texto_trecho[: corte if corte > 0 else 280].rstrip(" ,;:") + " [...]"
+                noticia["trecho"] = {
+                    "texto": texto_trecho,
+                    "secao": texto_limpo(trecho.get("secao")),
+                    "pagina": trecho.get("pagina") or "",
+                }
+        if tem_grupo:
+            # Grupo do DOU (lote ou serie): preserva todos os links individuais
+            # em formato enxuto, omitindo distintivos longos em lotes grandes.
+            muitos = len(atos_do_grupo) > 6
             noticia["atos_do_grupo"] = [
                 {
                     "numero": texto_limpo(ato.get("numero")),
                     "titulo": texto_limpo(ato.get("titulo")),
                     "url": url_segura(ato.get("url")),
-                    "distintivo": texto_limpo(ato.get("distintivo")),
+                    "distintivo": "" if muitos else texto_limpo(ato.get("distintivo"))[:45].rstrip(" ,;:-"),
                 }
                 for ato in atos_do_grupo
                 if isinstance(ato, dict)

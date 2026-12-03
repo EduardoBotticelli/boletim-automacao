@@ -587,7 +587,7 @@ def ler_pacote_inlabs(conteudo_zip, secao, data_padrao=None):
                     "destaque_tipo": _limpo(artigo.get("highlightType") or ""),
                     "_origem_inlabs": True,
                     "_resumo_xml": resumo_xml,
-                    "_corpo_xml": corpo_pos_ementa if ementa else sem_titulo[len(resumo_xml.rstrip(" [...]")):].strip(),
+                    "_corpo_xml": corpo_pos_ementa if ementa else "",
                 })
                 posicao += 1
     return atos
