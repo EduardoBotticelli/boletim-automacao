@@ -494,35 +494,64 @@ def localizar_decisao(item, indice):
     if len(unicos) == 1:
         return unicos[0]
 
-    # Em caso de colisão de títulos, prioriza URL, depois fonte+título.
+    # Em caso de colisão dupla (mesma URL em atos distintos da mesma página e
+    # mesmo título genérico em páginas diferentes), prioriza interseção exata
+    # url+fonte+título, depois url+título, depois URL isolada e fonte+título.
     url_item = url_segura(item.get("url") or item.get("link")).rstrip("/")
-    if url_item:
+    fonte = normalizar_texto(item.get("fonte"))
+    titulo = normalizar_texto(item.get("titulo"))
+
+    def url_decisao(decisao):
+        return url_segura(
+            decisao.get("url")
+            or decisao.get("link")
+            or decisao.get("url_original")
+        ).rstrip("/")
+
+    def fonte_decisao(decisao):
+        return normalizar_texto(
+            decisao.get("fonte") or decisao.get("fonte_original")
+        )
+
+    def titulo_decisao(decisao):
+        return normalizar_texto(
+            decisao.get("titulo") or decisao.get("titulo_original")
+        )
+
+    if url_item and titulo:
         correspondencias = [
             decisao
             for decisao in unicos
-            if url_segura(
-                decisao.get("url")
-                or decisao.get("link")
-                or decisao.get("url_original")
-            ).rstrip("/")
-            == url_item
+            if url_decisao(decisao) == url_item
+            and fonte_decisao(decisao) == fonte
+            and titulo_decisao(decisao) == titulo
         ]
         if len(correspondencias) == 1:
             return correspondencias[0]
 
-    fonte = normalizar_texto(item.get("fonte"))
-    titulo = normalizar_texto(item.get("titulo"))
+        correspondencias = [
+            decisao
+            for decisao in unicos
+            if url_decisao(decisao) == url_item
+            and titulo_decisao(decisao) == titulo
+        ]
+        if len(correspondencias) == 1:
+            return correspondencias[0]
+
+    if url_item:
+        correspondencias = [
+            decisao
+            for decisao in unicos
+            if url_decisao(decisao) == url_item
+        ]
+        if len(correspondencias) == 1:
+            return correspondencias[0]
+
     correspondencias = [
         decisao
         for decisao in unicos
-        if normalizar_texto(
-            decisao.get("fonte") or decisao.get("fonte_original")
-        )
-        == fonte
-        and normalizar_texto(
-            decisao.get("titulo") or decisao.get("titulo_original")
-        )
-        == titulo
+        if fonte_decisao(decisao) == fonte
+        and titulo_decisao(decisao) == titulo
     ]
 
     return correspondencias[0] if len(correspondencias) == 1 else None
