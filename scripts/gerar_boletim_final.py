@@ -766,7 +766,14 @@ def remover_duplicados(itens):
             url = url_segura(item.get("url")).rstrip("/")
             titulo = normalizar_texto(item.get("titulo"))
             fonte = normalizar_texto(item.get("fonte"))
-            chave = url or (fonte + "||" + titulo)
+            if url and titulo:
+                chave = f"url_titulo:{url}||{titulo}"
+            elif url:
+                chave = f"url:{url}"
+            elif fonte or titulo:
+                chave = f"fonte_titulo:{fonte}||{titulo}"
+            else:
+                chave = ""
 
         if not chave or chave in vistos:
             continue

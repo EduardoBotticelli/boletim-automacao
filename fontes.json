@@ -26,7 +26,7 @@
   {
     "fonte": "Receita Federal | Normas",
     "categoria": "Tributário",
-    "url": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action?ordemColuna=Publicacao&ordemDirecao=DESC&tipoData=2&p=1",
+    "url": "https://normas.receita.fazenda.gov.br/pesquisa",
     "ativo": true,
     "coleta": "receita",
     "orgaos": [
@@ -66,13 +66,13 @@
     "categoria": "Financeiro e Mercado de Capitais",
     "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias",
     "ativo": true,
-    "coleta": "html",
+    "coleta": "volto",
     "busca": true
   },
   {
     "fonte": "B3 | Ofícios e Comunicados",
     "categoria": "Financeiro e Mercado de Capitais",
-    "url": "http://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/",
+    "url": "https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/",
     "ativo": true,
     "coleta": "b3"
   },
@@ -152,7 +152,7 @@
     "categoria": "Energia e Recursos",
     "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias",
     "ativo": true,
-    "coleta": "html",
+    "coleta": "volto",
     "radar_predominante": {
       "radar": "regulatorio-oleo-gas",
       "base": "24 de 24 publicações classificadas de 13/07 a 29/09/2026"
@@ -171,7 +171,7 @@
   {
     "fonte": "Ministério do Meio Ambiente | Notícias",
     "categoria": "Regulatório e Setorial",
-    "url": "https://www.gov.br/mma/pt-br/assuntos/noticias/ultimas-noticias",
+    "url": "https://www.gov.br/mma/pt-br/noticias",
     "ativo": true,
     "suspenso": true,
     "motivo_suspensao": "Defeso eleitoral",
@@ -212,7 +212,7 @@
     "categoria": "Tributário",
     "url": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias",
     "ativo": true,
-    "coleta": "html",
+    "coleta": "volto",
     "suspenso": true,
     "motivo_suspensao": "Defeso eleitoral",
     "reativar_em": "2026-10-26"
@@ -234,9 +234,9 @@
   {
     "fonte": "ANTAQ | Notícias",
     "categoria": "Energia e Recursos",
-    "url": "https://www.gov.br/antaq/pt-br/noticias",
+    "url": "https://www.gov.br/antaq/pt-br/central-de-conteudos/noticias",
     "ativo": true,
-    "coleta": "html"
+    "coleta": "volto"
   },
   {
     "fonte": "CNPE | Comunicações",

@@ -250,8 +250,8 @@ def montar_conteudo(bruto, descobertas):
     return bruto[:espaco] + "\n\n" + bloco, len(bloco), len(bruto) > espaco
 
 
-def falha_conteudo(conteudo):
-    return coleta_direta.detectar_falha_conteudo(conteudo)
+def falha_conteudo(conteudo, url=""):
+    return coleta_direta.detectar_falha_conteudo(conteudo, url=url)
 
 
 def pagina_erro(conteudo):
@@ -744,7 +744,7 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                 if fonte.get("pagina_inteira"):
                     bruto = _aparar_navegacao_govbr(bruto)
                 registro.update(pagina=bruto, chars_pagina=len(bruto))
-                categoria, motivo_conteudo = falha_conteudo(bruto[:MAX_CHARS])
+                categoria, motivo_conteudo = falha_conteudo(bruto[:MAX_CHARS], url=url_coleta)
                 if categoria:
                     registro.update(status=categoria, erro=motivo_conteudo)
             except Exception as erro:
@@ -884,13 +884,39 @@ def resumo_dou(material):
     }
 
 
+def _bloco_publicacao_estruturada(p):
+    data = f"{p['data']} {p.get('hora', '')}".strip() if p.get("data") else "não informada na listagem"
+    return f"- Título: {p['titulo']}\n  Data: {data}\n  URL: {p['url']}\n  Descrição: {p.get('descricao', '')}"
+
+
 def texto_estruturado(publicacoes):
     """As publicacoes de uma fonte coletada sem Firecrawl, no formato do dossier."""
-    linhas = ["## Publicações coletadas direto da fonte (título, data, link e descrição informados por ela)"]
-    for p in publicacoes:
-        data = f"{p['data']} {p.get('hora', '')}".strip() if p.get("data") else "não informada na listagem"
-        linhas.append(f"- Título: {p['titulo']}\n  Data: {data}\n  URL: {p['url']}\n  Descrição: {p.get('descricao', '')}")
-    return "\n".join(linhas)
+    cabecalho = "## Publicações coletadas direto da fonte (título, data, link e descrição informados por ela)"
+    return "\n".join([cabecalho] + [_bloco_publicacao_estruturada(p) for p in publicacoes])
+
+
+def fatiar_publicacoes_estruturadas(publicacoes, limite_chars=MAX_CHARS):
+    """
+    Divide publicacoes estruturadas em fatias completas (sem cortar nenhum item
+    ao meio) quando o total excede 'limite_chars'.
+    """
+    if not publicacoes:
+        return []
+    cabecalho = "## Publicações coletadas direto da fonte (título, data, link e descrição informados por ela)"
+    fatias, atual, tamanho_atual = [], [], len(cabecalho)
+    for pub in publicacoes:
+        bloco = _bloco_publicacao_estruturada(pub)
+        custo = 1 + len(bloco)
+        if atual and tamanho_atual + custo > limite_chars:
+            fatias.append(atual)
+            atual = [pub]
+            tamanho_atual = len(cabecalho) + custo
+        else:
+            atual.append(pub)
+            tamanho_atual += custo
+    if atual:
+        fatias.append(atual)
+    return fatias
 
 
 def montar_dossier(material):
@@ -957,14 +983,59 @@ def montar_dossier(material):
                 # Nada na janela: a fonte nao vai ao Gemini, e o registro diz por que.
                 processadas.append(dict({"fonte": nome, "status": "ok", "sem_publicacao_na_janela": True, "tamanho_chars": 0, "publicacoes_localizadas": 0, "busca_complementar_executada": registro.get("busca_executada", False)}, **origem, **contagem))
                 continue
-            conteudo, chars_busca, truncado = montar_conteudo(texto_estruturado(enviar), descobertas)
-            dossier.append(dict(base, tipo_coleta=registro.get("tipo_coleta", "pagina"), publicacoes_localizadas=len(enviar) + len(descobertas), conteudo=conteudo))
-            processada = dict({"fonte": nome, "status": "ok", "tamanho_chars": len(conteudo), "publicacoes_localizadas": len(enviar) + len(descobertas), "busca_complementar_executada": registro.get("busca_executada", False), "chars_busca_complementar": chars_busca, "conteudo_truncado": truncado}, **origem, **contagem)
+            bloco_busca_len = len(texto_busca(descobertas)[:LIMITE_BUSCA_CHARS]) + 2 if descobertas else 0
+            orcamento_primeira = max(MIN_CHARS, MAX_CHARS - bloco_busca_len)
+            texto_completo = texto_estruturado(enviar)
+            if enviar and len(texto_completo) > orcamento_primeira:
+                fatias_prim = fatiar_publicacoes_estruturadas(enviar, limite_chars=orcamento_primeira)
+                primeira_fatia = fatias_prim[0]
+                restante_pubs = [p for fatia in fatias_prim[1:] for p in fatia]
+                fatias_restantes = fatiar_publicacoes_estruturadas(restante_pubs, limite_chars=MAX_CHARS) if restante_pubs else []
+                todas_fatias = [primeira_fatia] + fatias_restantes
+                total_chars_env = 0
+                chars_busca_total = 0
+                truncado_qualquer = False
+                for idx_f, fatia in enumerate(todas_fatias):
+                    desc_f = descobertas if idx_f == 0 else []
+                    cont_f, cb_f, tr_f = montar_conteudo(texto_estruturado(fatia), desc_f)
+                    dossier.append(dict(
+                        base,
+                        tipo_coleta=registro.get("tipo_coleta", "pagina"),
+                        publicacoes_localizadas=len(fatia) + len(desc_f),
+                        conteudo=cont_f,
+                    ))
+                    total_chars_env += len(cont_f)
+                    chars_busca_total += cb_f
+                    truncado_qualquer = truncado_qualquer or tr_f
+                processada = dict(
+                    {
+                        "fonte": nome, "status": "ok", "tamanho_chars": total_chars_env,
+                        "publicacoes_localizadas": len(enviar) + len(descobertas),
+                        "fatias_estruturadas": len(todas_fatias),
+                        "busca_complementar_executada": registro.get("busca_executada", False),
+                        "chars_busca_complementar": chars_busca_total,
+                        "conteudo_truncado": truncado_qualquer,
+                    },
+                    **origem, **contagem,
+                )
+            else:
+                conteudo, chars_busca, truncado = montar_conteudo(texto_completo, descobertas)
+                dossier.append(dict(base, tipo_coleta=registro.get("tipo_coleta", "pagina"), publicacoes_localizadas=len(enviar) + len(descobertas), conteudo=conteudo))
+                processada = dict({"fonte": nome, "status": "ok", "tamanho_chars": len(conteudo), "publicacoes_localizadas": len(enviar) + len(descobertas), "busca_complementar_executada": registro.get("busca_executada", False), "chars_busca_complementar": chars_busca, "conteudo_truncado": truncado}, **origem, **contagem)
             if registro.get("escopo_busca"):
                 processada["escopo_busca"] = registro["escopo_busca"]
             processadas.append(processada)
             continue
         conteudo, chars_busca, truncado = montar_conteudo(registro.get("pagina", ""), descobertas)
+        if not descobertas:
+            cat_pag, mot_pag = falha_conteudo(conteudo, url=registro.get("url", ""))
+            if cat_pag == "erro_conteudo_origem":
+                dossier.append(dict(base, conteudo="", erro_tecnico=mot_pag))
+                processadas.append(dict({"fonte": nome, "status": "erro_conteudo_origem", "tamanho_chars": len(conteudo), "erro": mot_pag}, **origem))
+                continue
+            if cat_pag == "conteudo_nao_extraido":
+                processadas.append(dict({"fonte": nome, "status": "conteudo_nao_extraido", "tamanho_chars": len(conteudo), "erro": mot_pag}, **origem))
+                continue
         if len(conteudo) < MIN_CHARS and not descobertas:
             motivo = f"Conteúdo insuficiente ({len(conteudo)} caracteres)."
             dossier.append(dict(base, conteudo="", erro_tecnico=motivo))
@@ -1254,7 +1325,7 @@ def classificar(cliente, base, contexto, dossier, limite=None):
     orcamento = {"espera": 0, "limite": limite}
 
     for numero, lote in enumerate(lotes, 1):
-        nomes = [d.get("fonte", "") for d in lote]
+        nomes = list(dict.fromkeys(d.get("fonte", "") for d in lote))
         lote_json = json.dumps(lote, ensure_ascii=False)
         lote_chars = len(lote_json)
         if orcamento.get("esgotado") or restante(orcamento) < MINIMO_CHAMADA:
@@ -1604,6 +1675,60 @@ def preservar_e_deduplicar_mme(itens):
     return saida
 
 
+def reconciliar_metadados_estruturados(material, itens):
+    """
+    Restaura URL canonica e titulo integral de publicacoes estruturadas quando
+    a IA truncou o titulo ou trocou/cortou a URL (ex.: itens com links longos
+    de rastreamento em newsletters).
+    """
+    por_fonte = {}
+    for fonte in material:
+        if not fonte.get("estruturado") or fonte.get("dou") or fonte.get("fonte") == "MME | Consultas Públicas":
+            continue
+        enviadas = [p for p in (fonte.get("publicacoes") or []) if p.get("enviar")]
+        if enviadas:
+            por_fonte[fonte["fonte"]] = enviadas
+
+    reconciliados = 0
+    for item in itens:
+        nome = item.get("fonte", "")
+        candidatas = por_fonte.get(nome)
+        if not candidatas:
+            continue
+        titulo_ia = " ".join(sem_acento(item.get("titulo", "")).lower().split())
+        url_ia = _chave_url(item.get("url"))
+        if not titulo_ia:
+            continue
+        # Se a URL ja bate com uma unica publicacao cujo titulo tambem casa, nada a corrigir.
+        exatas_url = [p for p in candidatas if _chave_url(p.get("url")) == url_ia]
+        if len(exatas_url) == 1:
+            t_col = " ".join(sem_acento(exatas_url[0].get("titulo", "")).lower().split())
+            if t_col == titulo_ia or t_col.startswith(titulo_ia):
+                if len(exatas_url[0].get("titulo", "")) > len(item.get("titulo", "")) and t_col.startswith(titulo_ia):
+                    item["titulo"] = exatas_url[0]["titulo"]
+                    reconciliados += 1
+                continue
+        # Busca casamentos univocos por igualdade ou prefixo de titulo (>= 30 chars).
+        casadas = [
+            p for p in candidatas
+            if (t_c := " ".join(sem_acento(p.get("titulo", "")).lower().split())) == titulo_ia
+            or (len(titulo_ia) >= 30 and t_c.startswith(titulo_ia))
+        ]
+        if len(casadas) == 1:
+            alvo = casadas[0]
+            mudou = False
+            if alvo.get("url") and _chave_url(alvo.get("url")) != url_ia:
+                item["url"] = alvo["url"]
+                mudou = True
+            t_alvo = " ".join(sem_acento(alvo.get("titulo", "")).lower().split())
+            if len(alvo.get("titulo", "")) > len(item.get("titulo", "")) and t_alvo.startswith(titulo_ia):
+                item["titulo"] = alvo["titulo"]
+                mudou = True
+            if mudou:
+                reconciliados += 1
+    return reconciliados
+
+
 def publicacoes_nao_devolvidas(material, itens, modelo):
     """
     Publicacoes que a coleta separou e mandou ao Gemini, mas que nao voltaram.
@@ -1619,17 +1744,25 @@ def publicacoes_nao_devolvidas(material, itens, modelo):
     futura (as consultas da ANP mostram a data da audiencia) fica so no
     registro, para nao reaparecer todo dia.
 
+    Quando multiplas publicacoes coletadas da mesma fonte compartilham a mesma
+    URL (ex.: linhas de tabela sem link individual ou edicao unica de boletim),
+    a comparacao exige tambem o titulo para nao descartar publicacoes irmas.
+
     Devolve (itens novos, registro por fonte).
     """
-    urls = {_chave_url(i.get("url")) for i in itens}
-    titulos = {_chave_titulo(i.get("titulo")) for i in itens}
+    urls = {_chave_url(i.get("url")) for i in itens if _chave_url(i.get("url"))}
+    titulos = {_chave_titulo(i.get("titulo")) for i in itens if _chave_titulo(i.get("titulo"))}
     novos, registro = [], {}
     for fonte in material:
         if not fonte.get("estruturado") or fonte.get("dou"):
             continue
-        for publicacao in fonte.get("publicacoes") or []:
-            if not publicacao.get("enviar"):
-                continue
+        enviadas_fonte = [p for p in (fonte.get("publicacoes") or []) if p.get("enviar")]
+        contagem_url_fonte = {}
+        for p in enviadas_fonte:
+            cu = _chave_url(p.get("url"))
+            if cu:
+                contagem_url_fonte[cu] = contagem_url_fonte.get(cu, 0) + 1
+        for publicacao in enviadas_fonte:
             # MME usa uma URL geral para consultas distintas. Identificar por
             # numero oficial, sem alterar a deduplicacao das outras fontes.
             if fonte.get("fonte") == "MME | Consultas Públicas":
@@ -1652,14 +1785,23 @@ def publicacoes_nao_devolvidas(material, itens, modelo):
                 )
                 if mesmo_id:
                     continue
-            elif _chave_url(publicacao.get("url")) in urls or _chave_titulo(publicacao.get("titulo")) in titulos:
-                continue
+            else:
+                ch_u = _chave_url(publicacao.get("url"))
+                ch_t = _chave_titulo(publicacao.get("titulo"))
+                url_compartilhada = ch_u and contagem_url_fonte.get(ch_u, 0) > 1
+                if url_compartilhada:
+                    if ch_t and ch_t in titulos:
+                        continue
+                elif (ch_u and ch_u in urls) or (ch_t and ch_t in titulos):
+                    continue
             anotacao = registro.setdefault(fonte["fonte"], {"ao_portal": 0, "so_registradas": 0, "titulos": []})
             anotacao["titulos"].append(publicacao.get("titulo", ""))
             if publicacao.get("data") and not publicacao.get("na_janela"):
                 anotacao["so_registradas"] += 1
                 continue
             anotacao["ao_portal"] += 1
+            if _chave_titulo(publicacao.get("titulo")):
+                titulos.add(_chave_titulo(publicacao.get("titulo")))
             novos.append({
                 "fonte": fonte["fonte"], "categoria": fonte.get("categoria", ""), "titulo": publicacao.get("titulo", ""), "url": publicacao.get("url", ""),
                 "data_publicacao": publicacao.get("data", ""), "resumo": publicacao.get("descricao", ""),
@@ -2008,6 +2150,9 @@ def main():
             item["data_publicacao"] = ""
         itens.append(item)
     itens = preservar_e_deduplicar_mme(itens)
+    reconciliados_ia = reconciliar_metadados_estruturados(material, itens)
+    if reconciliados_ia:
+        log["metadados_estruturados_reconciliados"] = reconciliados_ia
     nao_devolvidas, registro_nao_devolvidas = publicacoes_nao_devolvidas(material, itens, modelo)
     itens.extend(nao_devolvidas)
     itens = preservar_e_deduplicar_mme(itens)

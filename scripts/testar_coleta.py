@@ -2674,6 +2674,615 @@ def teste_regressao_154_itens_reais_02_12_e_invariancia_filtro1():
     assert "seminário sobre a LGPD" in texto_prompt
 
 
+# ---------------------------------------------------------------------------
+# Auditoria de cobertura de fontes (Etapa F: 15 cenarios offline)
+# ---------------------------------------------------------------------------
+
+
+class ClienteCoberturaFalso:
+    """Cliente HTTP deterministico (GET e POST JSON) com suporte a redirecionamento."""
+
+    def __init__(self, get_rotas=None, post_fn=None):
+        self.get_rotas = get_rotas or {}
+        self.post_fn = post_fn
+        self.gets = []
+        self.posts = []
+        self.requisicoes = 0
+
+    def baixar(self, url, aceitar=None, extras=None):
+        self.gets.append(url)
+        self.requisicoes += 1
+        achado = (404, "", url)
+        if url in self.get_rotas:
+            bruto = self.get_rotas[url]
+            achado = (*bruto, url) if len(bruto) == 2 else bruto
+        else:
+            for padrao, bruto in self.get_rotas.items():
+                if url.startswith(padrao):
+                    achado = (*bruto, url) if len(bruto) == 2 else bruto
+                    break
+        status, texto, url_final = achado
+        return {
+            "url": url,
+            "status": status,
+            "erro": "" if status == 200 else f"HTTP {status}",
+            "tipo": "application/json" if texto.lstrip().startswith(("{", "[")) else "text/html",
+            "bytes": len(texto),
+            "ms": 0,
+            "url_final": url_final,
+            "texto": texto,
+            "corpo": texto.encode("utf-8"),
+            "bloqueio": cd._bloqueio(status, texto),
+        }
+
+    def post_json(self, url, payload, extras=None):
+        self.posts.append((url, payload, extras))
+        self.requisicoes += 1
+        status, dados = self.post_fn(url, payload) if self.post_fn else (404, {})
+        texto = dados if isinstance(dados, str) else json.dumps(dados, ensure_ascii=False)
+        return {
+            "url": url,
+            "status": status,
+            "erro": "" if status == 200 else f"HTTP {status}",
+            "tipo": "application/json",
+            "bytes": len(texto),
+            "ms": 0,
+            "url_final": url,
+            "texto": texto,
+            "corpo": texto.encode("utf-8"),
+            "bloqueio": cd._bloqueio(status, texto),
+        }
+
+
+def teste_api_receita_json_paginacao_coautores_e_janela_vazia():
+    """
+    Valida a API publica de Normas da Receita Federal:
+    - filtro DD/MM/AAAA em dataPublicacao e paginacao ate quantidadePaginas;
+    - coautores centrais ('RFB / CGIBS', 'PGFN / RFB') aceitos vs unidades locais
+      ('ALF/MNS', 'Disit/SRRF08') excluidas com rastreabilidade;
+    - reconstrucao de URL canonica por idAto quando urlVisualizacao vem vazia;
+    - sonda de saude em janela vazia (sem falso erro de 'zero publicacoes');
+    - upgrade automatico de 'consulta.action' quando retorna shell SPA Angular.
+    """
+    import datetime
+
+    ini = datetime.date(2026, 12, 1)
+    fim = datetime.date(2026, 12, 2)
+    orgaos_cfg = ["RFB", "Cosit", "Corat", "Subsecretaria de Tributação e Contencioso"]
+
+    paginas_api = {
+        1: {
+            "atos": [
+                {
+                    "idAto": 169985,
+                    "tipoAto": {"nomeTipoAto": "Ato Conjunto"},
+                    "numeroAto": "9",
+                    "orgaos": [{"siglaOrgao": "RFB"}, {"siglaOrgao": "CGIBS"}],
+                    "dataPublicacao": "02/12/2026",
+                    "ementa": "<p>Institui o Piloto da Nota Fiscal da CBS e do IBS.</p>",
+                    "urlVisualizacao": "http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=169985",
+                },
+                {
+                    "idAto": 169984,
+                    "tipoAto": {"nomeTipoAto": "Portaria Conjunta"},
+                    "numeroAto": "15",
+                    "orgaos": [{"siglaOrgao": "PGFN"}, {"siglaOrgao": "RFB"}],
+                    "dataPublicacao": "02/12/2026",
+                    "ementa": "Regulamenta transação tributária federal.",
+                    "urlVisualizacao": "",
+                },
+            ],
+            "quantidadePaginas": 2,
+            "quantidadeTotal": 4,
+        },
+        2: {
+            "atos": [
+                # Repete 169985 para provar deduplicacao entre paginas + 2 unidades locais
+                {
+                    "idAto": 169985,
+                    "tipoAto": {"nomeTipoAto": "Ato Conjunto"},
+                    "numeroAto": "9",
+                    "orgaos": [{"siglaOrgao": "RFB"}, {"siglaOrgao": "CGIBS"}],
+                    "dataPublicacao": "02/12/2026",
+                    "ementa": "Duplicado.",
+                    "urlVisualizacao": "http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=169985",
+                },
+                {
+                    "idAto": 169980,
+                    "tipoAto": {"nomeTipoAto": "Ato Declaratório Executivo"},
+                    "numeroAto": "88",
+                    "orgaos": [{"siglaOrgao": "ALF/MNS"}],
+                    "dataPublicacao": "01/12/2026",
+                    "ementa": "Alfândega de Manaus.",
+                    "urlVisualizacao": "",
+                },
+                {
+                    "idAto": 169979,
+                    "tipoAto": {"nomeTipoAto": "Solução de Consulta"},
+                    "numeroAto": "8012",
+                    "orgaos": [{"siglaOrgao": "Disit/SRRF08"}],
+                    "dataPublicacao": "01/12/2026",
+                    "ementa": "Solução vinculada da 8ª Região Fiscal.",
+                    "urlVisualizacao": "",
+                },
+            ],
+            "quantidadePaginas": 2,
+            "quantidadeTotal": 4,
+        },
+    }
+
+    cliente = ClienteCoberturaFalso(
+        post_fn=lambda _u, p: (200, paginas_api[p["paginacaoPaginaAtual"]])
+    )
+    fonte = {
+        "fonte": "Receita Federal | Normas",
+        "categoria": "Tributário",
+        "url": "https://normas.receita.fazenda.gov.br/pesquisa",
+        "coleta": "receita",
+        "orgaos": orgaos_cfg,
+    }
+    res = cd.api_receita(cliente, fonte, ini, fim, paginas=6, por_pagina=2)
+    assert len(cliente.posts) == 2, cliente.posts
+    assert cliente.posts[0][1]["dataInicio"] == "01/12/2026"
+    assert cliente.posts[0][1]["dataFim"] == "02/12/2026"
+    assert res["listadas"] == 4
+
+    for p in res["publicacoes"]:
+        p["na_janela"] = True
+        p["enviar"] = True
+    excl = cd.filtrar_por_orgao(res["publicacoes"], orgaos_cfg)
+    assert excl == {"ALF": 1, "Disit": 1}, excl
+    enviados = [p for p in res["publicacoes"] if p["enviar"]]
+    assert [p["titulo"] for p in enviados] == [
+        "Ato Conjunto RFB / CGIBS nº 9",
+        "Portaria Conjunta PGFN / RFB nº 15",
+    ]
+    assert enviados[1]["url"] == "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/169984"
+
+    # Janela vazia: sonda de saude confirma indice ativo -> sem_publicacao_na_janela sem falso erro.
+    def post_janela_vazia(_u, payload):
+        if payload.get("dataInicio"):
+            return 200, {"atos": [], "quantidadePaginas": 0, "quantidadeTotal": 0}
+        return 200, {"atos": [{"idAto": i, "tipoAto": {"nomeTipoAto": "IN"}, "numeroAto": str(i), "dataPublicacao": "28/11/2026"} for i in range(5)], "quantidadeTotal": 5000}
+
+    cliente_vazio = ClienteCoberturaFalso(post_fn=post_janela_vazia)
+    fc = FirecrawlFalso({}, {})
+    material, _ = gb.coletar(
+        fc, [fonte], ini, fim, pausa=0, cliente=cliente_vazio,
+        historico={"Receita Federal | Normas": 20}, coletor=cd.coletar,
+    )
+    assert not fc.coletas, "janela vazia com sonda saudavel nao deve acionar Firecrawl"
+    _, processadas = gb.montar_dossier(material)
+    assert processadas[0]["sem_publicacao_na_janela"] is True
+    assert processadas[0]["publicacoes_listadas"] == 5
+
+    # Upgrade automatico se URL legada consulta.action devolver SPA Angular sem <table>.
+    spa_html = "<!doctype html><html><body><app-root></app-root></body></html>"
+    url_legada = "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action?p=1"
+    cliente_spa = ClienteCoberturaFalso(
+        get_rotas={url_legada: (200, spa_html)},
+        post_fn=lambda _u, _p: (200, paginas_api[1]),
+    )
+    res_spa = cd.coletar(
+        cliente_spa,
+        {"fonte": "Receita Federal | Normas", "url": url_legada, "coleta": "receita"},
+        ini, fim,
+    )
+    assert len(cliente_spa.posts) == 1 and res_spa["listadas"] == 2
+
+
+def teste_volto_redirecionamento_paginacao_e_hora_iso():
+    """
+    Valida api_volto para portais gov.br migrados para Plone 6 Volto:
+    - redirecionamento automatico quando o caminho antigo (/noticias) retorna 404
+      na ++api++ e redireciona para /central-de-conteudos/noticias (caso ANTAQ);
+    - paginacao multi-pagina via b_start ate sair da janela;
+    - extracao de horario em fuso de Brasilia e remocao de /++api++ na URL final.
+    """
+    import datetime
+
+    ini = datetime.date(2026, 12, 1)
+    fim = datetime.date(2026, 12, 2)
+    api_antiga = "https://www.gov.br/antaq/++api++/pt-br/noticias/@search"
+    url_antiga = "https://www.gov.br/antaq/pt-br/noticias"
+    url_nova = "https://www.gov.br/antaq/pt-br/central-de-conteudos/noticias"
+    api_p1 = (
+        "https://www.gov.br/antaq/++api++/pt-br/central-de-conteudos/noticias/@search"
+        "?portal_type=News%20Item&sort_on=effective&sort_order=descending&b_size=2"
+        "&metadata_fields=effective&metadata_fields=created&metadata_fields=Description"
+    )
+    api_p2 = api_p1.replace("&b_size=2", "&b_size=2&b_start=2")
+
+    p1 = json.dumps({
+        "items_total": 4,
+        "items": [
+            {"@id": "https://www.gov.br/antaq/++api++/pt-br/noticias/n1", "@type": "News Item", "title": "Notícia 1", "description": "Desc 1", "effective": "2026-12-02T14:30:00+00:00"},
+            {"@id": "https://www.gov.br/antaq/++api++/pt-br/noticias/n2", "@type": "News Item", "title": "Notícia 2", "description": "Desc 2", "effective": "2026-12-01T12:15:00-03:00"},
+        ],
+    })
+    p2 = json.dumps({
+        "items_total": 4,
+        "items": [
+            {"@id": "https://www.gov.br/antaq/++api++/pt-br/noticias/n2", "@type": "News Item", "title": "Notícia 2 dup", "description": "Desc 2", "effective": "2026-12-01T12:15:00-03:00"},
+            {"@id": "https://www.gov.br/antaq/++api++/pt-br/noticias/n0", "@type": "News Item", "title": "Notícia antiga", "description": "Desc 0", "effective": "2026-11-28T09:00:00-03:00"},
+        ],
+    })
+    cliente = ClienteCoberturaFalso({
+        api_p2: (200, p2),
+        api_p1: (200, p1),
+        api_antiga: (404, "{}"),
+        url_antiga: (200, "<html></html>", url_nova),
+    })
+    res = cd.api_volto(cliente, {"fonte": "ANTAQ | Notícias", "url": url_antiga}, ini, fim, b_size=2, max_paginas=5)
+    assert res["listadas"] == 3
+    assert [p["url"] for p in res["publicacoes"]] == [
+        "https://www.gov.br/antaq/pt-br/noticias/n1",
+        "https://www.gov.br/antaq/pt-br/noticias/n2",
+        "https://www.gov.br/antaq/pt-br/noticias/n0",
+    ]
+    assert res["publicacoes"][0]["hora"] == "11:30"
+    assert res["publicacoes"][1]["hora"] == "12:15"
+    assert [p["na_janela"] for p in res["publicacoes"]] == [True, True, False]
+
+
+def teste_paginacao_html_bcb_e_wordpress_sem_duplicar():
+    """
+    Garante paginacao completa sem duplicacao em listagem_html (?b_start:int=),
+    api_bcb (startrow=100) e wordpress (page=2 + intersecao com HTML).
+    """
+    import datetime
+
+    ini = datetime.date(2026, 12, 1)
+    fim = datetime.date(2026, 12, 2)
+
+    # 1) listagem_html com paginacao Plone (?b_start:int=10)
+    itens_p1 = "".join(
+        f'<article><a href="https://www.gov.br/mma/pt-br/noticias/noticia-dezembro-{i:02d}">'
+        f'Ministério publica portaria ambiental número {i:02d} de 2026</a>'
+        f'<span>02/12/2026 10h00</span></article>'
+        for i in range(10)
+    )
+    html_p1 = f'<html><body><div id="content-core">{itens_p1}<a href="?b_start:int=10">Próximo</a></div></body></html>'
+    html_p2 = (
+        '<html><body><div id="content-core">'
+        '<article><a href="https://www.gov.br/mma/pt-br/noticias/noticia-dezembro-10">'
+        'Ministério abre consulta pública sobre inspeção veicular</a><span>01/12/2026 18h00</span></article>'
+        '<article><a href="https://www.gov.br/mma/pt-br/noticias/noticia-novembro-99">'
+        'Notícia anterior fora da janela de coleta</a><span>29/11/2026 09h00</span></article>'
+        '</div></body></html>'
+    )
+    base_mma = "https://www.gov.br/mma/pt-br/noticias"
+    cli_html = ClienteCoberturaFalso({
+        f"{base_mma}?b_start:int=10": (200, html_p2),
+        base_mma: (200, html_p1),
+    })
+    res_html = cd.listagem_html(cli_html, {"fonte": "MMA", "url": base_mma}, ini, fim)
+    assert res_html["listadas"] == 12
+    assert sum(1 for p in res_html["publicacoes"] if p["na_janela"]) == 11
+
+    # 2) api_bcb com mais de 100 normativos na janela (startrow=0 -> startrow=100)
+    lote_bcb_1 = [
+        {"Titulo": f"Comunicado N° {46500 - i}", "Data": "2026-12-02T10:00:00Z", "Tipo": "Comunicado", "Numero": str(46500 - i), "Assunto": "Norma"}
+        for i in range(100)
+    ]
+    lote_bcb_2 = [
+        {"Titulo": "Resolução BCB N° 601", "Data": "2026-12-01T10:00:00Z", "Tipo": "Resolução BCB", "Numero": "601", "Assunto": "Câmbio"},
+    ]
+
+    def get_bcb(url):
+        if "startrow=100" in url:
+            return 200, json.dumps({"TotalRows": 101, "conteudo": lote_bcb_2})
+        return 200, json.dumps({"TotalRows": 101, "conteudo": lote_bcb_1})
+
+    cli_bcb = ClienteCoberturaFalso()
+    cli_bcb.baixar = lambda url, aceitar=None, extras=None: {
+        "url": url, "status": 200, "erro": "", "tipo": "application/json",
+        "bytes": 100, "ms": 0, "url_final": url, "texto": get_bcb(url)[1], "corpo": b"", "bloqueio": "",
+    }
+    res_bcb = cd.api_bcb(cli_bcb, {"fonte": "BCB"}, ini, fim)
+    assert res_bcb["listadas"] == 101
+
+    # 3) wordpress paginando page=1 e page=2 e deduplicando item presente no HTML
+    wp_html = (
+        '<html><body><main>'
+        '<a href="https://ccee.exemplo/post-1">CCEE divulga regras de comercialização para 2027</a> 02/12/2026'
+        '</main></body></html>'
+    )
+    wp_p1 = json.dumps([
+        {"date": "2026-12-02T11:00:00", "link": "https://ccee.exemplo/post-1/", "title": {"rendered": "CCEE divulga regras de comercialização para 2027"}, "excerpt": {"rendered": "Resumo 1"}},
+        {"date": "2026-12-02T09:00:00", "link": "https://ccee.exemplo/post-2", "title": {"rendered": "CCEE publica despacho de garantias financeiras"}, "excerpt": {"rendered": "Resumo 2"}},
+    ])
+    wp_p2 = json.dumps([
+        {"date": "2026-12-01T15:00:00", "link": "https://ccee.exemplo/post-3", "title": {"rendered": "CCEE aprova procedimento de comercialização"}, "excerpt": {"rendered": "Resumo 3"}},
+    ])
+    cli_wp = ClienteCoberturaFalso({
+        "https://ccee.exemplo/wp-json/wp/v2/posts?per_page=2&page=2": (200, wp_p2),
+        "https://ccee.exemplo/wp-json/wp/v2/posts?per_page=2": (200, wp_p1),
+        "https://ccee.exemplo/noticias": (200, wp_html),
+    })
+    res_wp = cd.wordpress(cli_wp, {"fonte": "CCEE", "url": "https://ccee.exemplo/noticias"}, ini, fim, per_page=2)
+    assert res_wp["listadas"] == 3, res_wp["publicacoes"]
+
+
+def teste_anp_pautas_atas_extrai_todos_pdfs_contexto_e_fora_de_ordem():
+    """
+    Verifica a extracao completa de Pautas e Atas da Diretoria Colegiada da ANP:
+    - rotulos curtos ('Pauta', 'Ata') sao preservados e contextualizados com a reuniao;
+    - datas '(publicação em DD/MM/AAAA)' logo apos cada PDF prevalecem sobre datas vizinhas;
+    - atas recem-publicadas fora de ordem cronologica (em reunioes antigas) e
+      documentos sem data informada nao sao descartados;
+    - no dossie real salvo de 02/12, todos os 57 PDFs unicos de 2026 sao extraidos.
+    """
+    import datetime
+    from urllib.parse import urlparse
+
+    ini = datetime.date(2026, 12, 1)
+    fim = datetime.date(2026, 12, 2)
+    base = "https://www.gov.br/anp/pt-br/acesso-a-informacao/institucional/diretoria-colegiada/pautas-e-atas-de-reunioes-de-diretoria/2026"
+
+    trecho_sintetico = f"""
+* Reunião de Diretoria nº 1.196 - 04/12/2026
+  * [Pauta]({base}/pauta-1196.pdf) (publicação em 30/11/2026)
+  * [Pauta suplementar]({base}/pauta-1196-sup.pdf)
+* Reunião de Diretoria nº 1.190 - 25/09/2026
+  * [Pauta]({base}/pauta-1190.pdf) (publicação em 19/09/2026)
+  * [Ata]({base}/ata-1190.pdf) (publicação em 02/12/2026)
+  * [Resoluções de Diretoria aprovadas]({base}/rd-1190.pdf) (publicação em 30/09/2026)
+* [1]({base}?p=1)
+* [Próximo]({base}?p=2)
+"""
+    pubs = cd.publicacoes_da_listagem(trecho_sintetico, base, ini, fim, indice_documentos=True)
+    por_arq = {p["url"].rsplit("/", 1)[-1]: p for p in pubs}
+    assert set(por_arq) == {"pauta-1196.pdf", "pauta-1196-sup.pdf", "pauta-1190.pdf", "ata-1190.pdf", "rd-1190.pdf"}
+    assert por_arq["pauta-1196.pdf"]["titulo"] == "Reunião de Diretoria nº 1.196 — Pauta"
+    assert por_arq["pauta-1196.pdf"]["data"] == "2026-11-30"
+    assert por_arq["pauta-1190.pdf"]["data"] == "2026-09-19"
+    # Ata antiga publicada em 02/12/2026 (fora de ordem) entra na janela!
+    assert por_arq["ata-1190.pdf"]["titulo"] == "Reunião de Diretoria nº 1.190 — Ata"
+    assert por_arq["ata-1190.pdf"]["data"] == "2026-12-02" and por_arq["ata-1190.pdf"]["na_janela"] is True
+    # Documento sem data continua sinalizado para envio/inspecao na pagina de indice.
+    assert por_arq["pauta-1196-sup.pdf"]["data"] == ""
+
+    # Fixture real do dossie de 02/12, quando presente no repositorio.
+    dossie_real = BASE / "output" / "dossier" / "anp-pautas-e-atas-da-diretoria-colegiada.md"
+    if dossie_real.exists():
+        md = dossie_real.read_text(encoding="utf-8")
+        base_real = (
+            "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/"
+            "pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026"
+        )
+        caminho_real = urlparse(base_real).path.lower() + "/"
+        reais = [
+            p for p in cd.publicacoes_da_listagem(md, base_real, ini, fim, indice_documentos=True)
+            if urlparse(p["url"]).path.rstrip("/").lower().startswith(caminho_real)
+        ]
+        assert len(reais) == 57, f"esperava os 57 PDFs unicos de 2026, veio {len(reais)}"
+        assert sum(1 for p in reais if p["na_janela"]) == 0
+
+
+def teste_ons_sharepoint_vazio_vira_conteudo_nao_extraido_sem_falso_sem_novidades():
+    """
+    Pagina JS/SharePoint (ex.: ONS | Noticias) que renderiza '# Notícias /
+    Nenhum item encontrado' sem datas e sem filtro temporal na URL deve ser
+    classificada como 'conteudo_nao_extraido' (e nunca como falso 'sem_novidades').
+    """
+    md_ons = "# Notícias\n\nPesquisar\n\nNenhum item encontrado\n"
+    url_ons = "https://www.ons.org.br/paginas/imprensa/noticias"
+    cat, motivo = cd.detectar_falha_conteudo(md_ons, url=url_ons)
+    assert cat == "conteudo_nao_extraido" and "Nenhum item encontrado" in motivo
+
+    # Já uma busca filtrada por data na URL que retorna 'Nenhum item encontrado' é legítima.
+    cat_busca, _ = cd.detectar_falha_conteudo(
+        md_ons, url="https://portal.exemplo.gov.br/busca?dtIni=01/12/2026&dtFim=02/12/2026"
+    )
+    assert cat_busca == ""
+
+    # No pipeline completo (coletar -> montar_dossier), ONS cai em conteudo_nao_extraido.
+    fc = FirecrawlFalso({url_ons: md_ons}, {})
+    fonte_ons = {"fonte": "ONS | Notícias", "categoria": "Energia e Recursos", "url": url_ons}
+    material, _ = gb.coletar(fc, [fonte_ons], INICIO, FIM, pausa=0)
+    assert material[0]["status"] == "conteudo_nao_extraido"
+    dossier, processadas = gb.montar_dossier(material)
+    assert dossier == []
+    assert processadas[0]["status"] == "conteudo_nao_extraido"
+
+
+def teste_robots_txt_retenta_502_transitorio_e_respeita_disallow_post_e_get():
+    """
+    Cliente.regras() retenta 1 vez quando /robots.txt sofre 502/503 transitorio
+    (evitando derrubar todas as fontes gov.br de uma vez) e bloqueia tanto GET
+    quanto POST quando robots.txt proibe o caminho.
+    """
+    import email.message
+    import io
+    import urllib.error
+    import urllib.request
+
+    respostas_rede = {
+        "https://transitorio.gov.br/robots.txt": [
+            (502, "Bad Gateway"),
+            (200, "User-agent: *\nAllow: /\n"),
+        ],
+        "https://transitorio.gov.br/dados": [(200, '{"ok": true}')],
+        "https://restrito.gov.br/robots.txt": [
+            (200, "User-agent: *\nDisallow: /api/privado\n"),
+        ],
+        "https://restrito.gov.br/api/privado": [(200, '{"nao_deve_chamar": true}')],
+    }
+    chamadas_rede = []
+
+    class HandlerMemoria(urllib.request.BaseHandler):
+        def https_open(self, req):
+            url = req.full_url
+            chamadas_rede.append((req.get_method(), url))
+            fila = respostas_rede[url]
+            codigo, corpo = fila.pop(0) if len(fila) > 1 else fila[0]
+            hdrs = email.message.Message()
+            hdrs["Content-Type"] = "text/plain; charset=utf-8"
+            dados = corpo.encode("utf-8")
+            if codigo >= 400:
+                raise urllib.error.HTTPError(url, codigo, "Erro", hdrs, io.BytesIO(dados))
+            resp = urllib.response.addinfourl(io.BytesIO(dados), hdrs, url, codigo)
+            return resp
+
+    esperas = []
+    sleep_real = cd.time.sleep
+    cd.time.sleep = esperas.append
+    try:
+        cli = cd.Cliente()
+        abridor = urllib.request.OpenerDirector()
+        abridor.add_handler(HandlerMemoria())
+        abridor.add_handler(urllib.request.HTTPDefaultErrorHandler())
+        cli.abridor = abridor
+
+        r_ok = cli.post_json("https://transitorio.gov.br/dados", {"pagina": 1})
+        assert r_ok["status"] == 200, r_ok
+        assert chamadas_rede.count(("GET", "https://transitorio.gov.br/robots.txt")) == 2
+
+        r_get_bloq = cli.baixar("https://restrito.gov.br/api/privado")
+        r_post_bloq = cli.post_json("https://restrito.gov.br/api/privado", {"x": 1})
+        assert r_get_bloq["status"] == "robots" and r_post_bloq["status"] == "robots"
+        assert ("GET", "https://restrito.gov.br/api/privado") not in chamadas_rede
+        assert ("POST", "https://restrito.gov.br/api/privado") not in chamadas_rede
+    finally:
+        cd.time.sleep = sleep_real
+
+
+def teste_fatiamento_fonte_grande_reconciliacao_url_e_mesma_url_irmas():
+    """
+    Reproduz e protege contra as 3 perdas silenciosas identificadas na Etapa B:
+    1. Fonte estruturada > 30.000 chars (42 itens Tributario.com com links de
+       rastreamento longos) e fatiada em itens inteiros sem corte no meio;
+    2. Item devolvido pela IA com titulo truncado e URL trocada pela de outro
+       item e reconciliado com o titulo integral e a URL canonica coletada;
+    3. Publicacoes irmas que compartilham legitimamente a mesma URL nao sao
+       descartadas por colisao de URL em publicacoes_nao_devolvidas.
+    """
+    pubs_grandes = [
+        {
+            "titulo": (
+                "Reforma tributária exige revisão imediata de contratos empresariais para absorver a CBS e o IBS"
+                if i == 31
+                else f"Notícia tributária número {i + 1:02d} sobre regulamentação complementar de tributos"
+            ),
+            "url": f"https://tracking.tributario.exemplo/click?id={i + 1:02d}&token={'x' * 720}",
+            "data": "2026-12-02",
+            "hora": "",
+            "descricao": "Resumo completo da publicação coletada por newsletter.",
+            "na_janela": True,
+            "enviar": True,
+        }
+        for i in range(42)
+    ]
+    material_grande = [{
+        "fonte": "Tributário.com",
+        "categoria": "Tributário",
+        "url": "",
+        "status": "ok",
+        "metodo": "email",
+        "metodo_usado": "email",
+        "estruturado": True,
+        "publicacoes_listadas": 42,
+        "publicacoes": pubs_grandes,
+    }]
+    dossier, processadas = gb.montar_dossier(material_grande)
+    assert len(dossier) >= 2, "42 itens com URLs de 750 chars devem gerar 2+ fatias"
+    assert len(processadas) == 1
+    assert processadas[0]["publicacoes_enviadas"] == 42
+    assert processadas[0]["conteudo_truncado"] is False
+    assert all(len(fatia["conteudo"]) <= gb.MAX_CHARS for fatia in dossier)
+    combinado = "\n".join(f["conteudo"] for f in dossier)
+    for p in pubs_grandes:
+        assert p["titulo"] in combinado and p["url"] in combinado
+
+    # Reconciliacao: IA devolveu item #32 com titulo cortado e URL copiada do item #30 ([064] real de 02/12).
+    itens_ia = [
+        {
+            "fonte": "Tributário.com",
+            "titulo": pubs_grandes[29]["titulo"],
+            "url": pubs_grandes[29]["url"],
+            "boletins": ["direito-tributario"],
+        },
+        {
+            "fonte": "Tributário.com",
+            "titulo": "Reforma tributária exige revisão imediata de contratos empresariais para absorver a CBS e o I",
+            "url": pubs_grandes[29]["url"],
+            "boletins": ["direito-tributario"],
+        },
+    ]
+    corrigidos = gb.reconciliar_metadados_estruturados(material_grande, itens_ia)
+    assert corrigidos == 1
+    assert itens_ia[1]["titulo"] == pubs_grandes[31]["titulo"]
+    assert itens_ia[1]["url"] == pubs_grandes[31]["url"]
+
+    # Duas publicacoes distintas compartilhando legitimamente a mesma URL:
+    # se a IA devolveu apenas a primeira, a segunda e resgatada por publicacoes_nao_devolvidas.
+    url_edicao = "https://boletim.exemplo.org/edicao-unica"
+    material_url_comum = [{
+        "fonte": "Portal da Reforma Tributária",
+        "categoria": "Tributário",
+        "estruturado": True,
+        "dou": False,
+        "publicacoes": [
+            {"titulo": "Comitê Gestor aprova regimento interno provisório", "url": url_edicao, "data": "2026-12-02", "descricao": "Ato 1", "na_janela": True, "enviar": True},
+            {"titulo": "Receita publica leiaute técnico da nota fiscal unificada", "url": url_edicao, "data": "2026-12-02", "descricao": "Ato 2", "na_janela": True, "enviar": True},
+        ],
+    }]
+    devolvidos_parcial = [
+        {"fonte": "Portal da Reforma Tributária", "titulo": "Comitê Gestor aprova regimento interno provisório", "url": url_edicao, "boletins": ["direito-tributario"]},
+    ]
+    resgatados, _ = gb.publicacoes_nao_devolvidas(material_url_comum, devolvidos_parcial, "modelo-falso")
+    assert [r["titulo"] for r in resgatados] == ["Receita publica leiaute técnico da nota fiscal unificada"]
+
+
+def teste_fontes_json_43_fontes_configuracao_pos_auditoria_e_filtro1_intacto():
+    """
+    Garante que todas as 43 fontes (40 em fontes.json + 3 dinamicas) estao
+    presentes, com os coletores estruturados pos-auditoria configurados, e que
+    o Filtro 1 (SLUGS, MAPA e templates) permanece 100% inalterado.
+    """
+    import datetime
+
+    brutas = json.loads((BASE / "fontes.json").read_text(encoding="utf-8"))
+    assert len(brutas) == 40, len(brutas)
+    por_nome = {f["fonte"]: f for f in brutas}
+
+    assert por_nome["CVM | Notícias"]["coleta"] == "volto" and por_nome["CVM | Notícias"].get("busca") is True
+    assert por_nome["ANEEL | Últimas Notícias"]["coleta"] == "volto"
+    assert por_nome["COAF | Notícias"]["coleta"] == "volto"
+    assert por_nome["ANTAQ | Notícias"]["coleta"] == "volto"
+    assert por_nome["ANTAQ | Notícias"]["url"] == "https://www.gov.br/antaq/pt-br/central-de-conteudos/noticias"
+    assert por_nome["B3 | Ofícios e Comunicados"]["url"] == "https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/"
+    assert por_nome["Receita Federal | Normas"]["url"] == "https://normas.receita.fazenda.gov.br/pesquisa"
+    assert por_nome["Receita Federal | Normas"]["coleta"] == "receita"
+    assert por_nome["Ministério do Meio Ambiente | Notícias"]["url"] == "https://www.gov.br/mma/pt-br/noticias"
+    assert por_nome["MME | Consultas Públicas"]["coleta"] == "mme_consultas"
+    assert not por_nome["MME | Consultas Públicas"].get("suspenso")
+
+    hoje = datetime.date(2026, 12, 2)
+    agora = datetime.datetime(2026, 12, 2, 12, 0, tzinfo=datetime.timezone.utc)
+    execucao = gb.fontes_execucao(agora - datetime.timedelta(days=1), agora, hoje)
+    ativas = [f for f in execucao if gb.estado(f, hoje) == "ativa"]
+    suspensas = [f for f in execucao if gb.estado(f, hoje) == "suspensa"]
+    assert len(execucao) == 43, len(execucao)
+    assert len(ativas) == 43 and len(suspensas) == 0, ([f["fonte"] for f in suspensas], len(ativas))
+
+    # Invariancia estrita do Filtro 1 (SLUGS e MAPA).
+    assert gb.SLUGS == [
+        "trabalhista-empresarial",
+        "direito-tributario",
+        "societario-ma",
+        "mercado-capitais-fundos",
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura",
+        "ambiental-esg",
+        "propriedade-intelectual",
+        "contencioso-civel",
+    ]
+    assert len(gb.MAPA) == 43
+    assert gb.MAPA["Secretaria de Premios e Apostas | Noticias"] == []
+
+
 TESTES = [
     teste_busca_sobrevive_em_pagina_grande,
     teste_sem_busca_o_comportamento_nao_muda,
@@ -2778,6 +3387,14 @@ TESTES = [
     teste_fallback_sem_ia_nao_reintroduz_excluidos_editorialmente,
     teste_relevancia_baixa_nao_exclui_e_padroes_natureza_offline,
     teste_regressao_154_itens_reais_02_12_e_invariancia_filtro1,
+    teste_api_receita_json_paginacao_coautores_e_janela_vazia,
+    teste_volto_redirecionamento_paginacao_e_hora_iso,
+    teste_paginacao_html_bcb_e_wordpress_sem_duplicar,
+    teste_anp_pautas_atas_extrai_todos_pdfs_contexto_e_fora_de_ordem,
+    teste_ons_sharepoint_vazio_vira_conteudo_nao_extraido_sem_falso_sem_novidades,
+    teste_robots_txt_retenta_502_transitorio_e_respeita_disallow_post_e_get,
+    teste_fatiamento_fonte_grande_reconciliacao_url_e_mesma_url_irmas,
+    teste_fontes_json_43_fontes_configuracao_pos_auditoria_e_filtro1_intacto,
 ]
 
 
