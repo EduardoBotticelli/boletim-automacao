@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T07:18:59-03:00",
+  "atualizado_em": "2026-12-03T07:22:13-03:00",
   "itens": [
     {
       "fonte": "RC Ambiental",
@@ -1407,6 +1407,69 @@
       "url": "https://us.list-manage.com/JqH80PWJzAN?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
       "data": "2026-12-02",
       "descricao": "Documento atualizou diretrizes sobre formação de preços prévia à incorporação dos tributos da reforma, além de modificar a validação de alíquotas de IBS e CBS em compras públicas e ajustar regras de emissão para NF3e, CT-e e BP-e."
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Programa de conformidade da CBS",
+      "url": "https://us.list-manage.com/54W0DCAKINE?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-01",
+      "descricao": "A Receita Federal prevê publicar em 2 de dezembro de 2026 o detalhamento do programa de conformidade da CBS. O projeto, elaborado em parceria com o Comitê Gestor do IBS, prevê a isenção de penalidades para contribuintes de boa-fé que não omitirem dados e tiverem dúvidas procedimentais."
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Impacto da LC 239/2026 nas compensações tributárias",
+      "url": "https://us.list-manage.com/FdWqlB0kYP1?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-01",
+      "descricao": "A restrição às compensações tributárias estabelecida pela Lei Complementar nº 239 de 2026 exigirá que as companhias revisem seus estoques de créditos e reavaliem o planejamento de uso desses montantes, podendo afetar o fluxo de caixa corporativo em 2027 diante de juros elevados e crédito restrito."
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Reflexos do split payment nos boletos",
+      "url": "https://us.list-manage.com/1nZ4zti_TIg?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-01",
+      "descricao": "O mecanismo de split payment exigirá que o recebedor que iniciar uma cobrança por boleto bancário também informe a nota fiscal vinculada à operação, transferindo parte do controle das informações para o emissor do documento."
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Testes na DeRE do Comitê Gestor do IBS",
+      "url": "https://us.list-manage.com/yMHE1OH_9et?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-01",
+      "descricao": "O ambiente de produção restrita DeRE passou a receber eventos periódicos transacionais para testes de processamento e envio por parte das empresas participantes do projeto piloto."
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Comissão de ética do Comitê Gestor do IBS",
+      "url": "https://us.list-manage.com/13__EnHPUbV?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-01",
+      "descricao": "O Comitê Gestor do IBS estabeleceu um colegiado de ética voltado à orientação, prevenção e análise de condutas de seus membros."
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Equipes de processos do Comitê Gestor do IBS",
+      "url": "https://us.list-manage.com/cq6Syzjq5QD?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-01",
+      "descricao": "O órgão instituiu comissões e equipes dedicadas a atuar em procedimentos de contratação, seleção de projetos e credenciamento."
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Organização de dados para a transição tributária",
+      "url": "https://us.list-manage.com/75FTJB10zs8?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-01",
+      "descricao": "A coexistência entre os regimes atuais e os novos tributos CBS e IBS entre 2027 e 2033 exige que as empresas estruturem cadastros e configurem regras fiscais em sistemas ERP antes de realizarem adaptações operacionais."
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Debate sobre noventena para CBS e IBS",
+      "url": "https://us.list-manage.com/6_SgoIMUTQU?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-01",
+      "descricao": "Auditor fiscal integrante do Comitê Gestor do IBS manifestou entendimento pessoal favorável à aplicação da anterioridade nonagesimal de 90 dias para a cobrança da CBS, ponderando que o prazo constitui cláusula pétrea de proteção ao contribuinte."
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Novas alíquotas da CBS sobre combustíveis",
+      "url": "https://us.list-manage.com/12CMcHfUgk3?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-01",
+      "descricao": "O Ministério da Fazenda divulgou tabela com alíquotas atualizadas da CBS aplicáveis a transações com combustíveis a partir de 1º de março de 2027, registrando alta frente aos patamares estipulados para o primeiro bimestre do ano."
     }
   ]
 }
