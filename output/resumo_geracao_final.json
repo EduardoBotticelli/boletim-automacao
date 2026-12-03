@@ -1,24 +1,248 @@
 {
   "status": "sucesso",
-  "data_execucao": "2026-12-02T21:16:38.528280+00:00",
-  "data_edicao": "2026-12-02",
-  "total_itens_boletim": 154,
-  "total_decisoes": 154,
-  "total_aprovados": 140,
+  "data_execucao": "2026-12-03T13:18:31.593203+00:00",
+  "data_edicao": "2026-12-03",
+  "total_itens_boletim": 265,
+  "total_decisoes": 265,
+  "total_aprovados": 202,
   "total_itens_manuais": 0,
-  "total_rejeitados": 14,
+  "total_rejeitados": 63,
   "fora_do_email": [
     {
-      "fonte": "Latin Lawyer",
-      "titulo": "Winston Taylor boosts LatAm practice with King & Spalding Miami trio",
-      "url": "https://spgo.latinlawyer.com/f/a/q7KskFkwk4X-6f_KbcUi7w~~/AABA9hA~/kONnmj3gKRGHi1S4UuHHCcrvP85_Jhrp0fNjACspZI58e0M-BhGqLJs6J-PF6Pu1enf1P9orJbsmleIKFX87aIt-zef0U8UXnLsoTs2dkODnKamJgHxXBxk67lZUDHnSkf7xTkMkTCh_bdBsyu6tJQ~~",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.426",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46426",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Ministro André de Paula participa da abertura do Encontro Nacional do Agro e dos Adidos Agrícolas 2026",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-abertura-do-encontro-nacional-do-agro-e-dos-adidos-agricolas-2026",
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.427",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46427",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.425",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46425",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.424",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46424",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.423",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46423",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.422",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46422",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.421",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46421",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.420",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46420",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.419",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46419",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.418",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46418",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.417",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46417",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.413",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46413",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "PORTARIA FCP Nº 580, DE 2 DE dezembro DE 2026 (Fundação Cultural Palmares)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=40",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "PORTARIA N° 4.283, de 2 de dezembro de 2026 (Secretaria Nacional de Proteção e Defesa Civil)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=151",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "PORTARIA SEFIC/MINC Nº 828, DE 2 DE DEZEMBRO DE 2026 (Secretaria de Fomento e Incentivo à Cultura)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=20",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "LEI Nº 15.562, DE 2 DE DEZEMBRO DE 2026 (Atos do Poder Legislativo)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=1",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "EDITAL DE ABERTURA DO CONCURSO PÚBLICO Nº 2, DE 2 DE DEZEMBRO DE 2026 (Instituto Federal de Educação, Ciência e Tecnologia de Goiás)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=50",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "EDITAL Nº 100, DE 2 DE DEZEMBRO DE 2026 (Ministério da Gestão e da Inovação em Serviços Públicos)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=132",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "EDITAL Nº 5/2026 (Secretaria de Gestão de Pessoas)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=140",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "Tesouro divulga artigo sobre financiamentos do Pronaf e destaca protagonismo das mulheres no programa",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-divulga-artigo-sobre-financiamentos-do-pronaf-e-destaca-protagonismo-das-mulheres-no-programa",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "Seminário organizado pelo Pnuma discute redução da dependência de combustíveis fósseis",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/seminario-organizado-pelo-pnuma-discute-reducao-da-dependencia-de-combustiveis-fosseis",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "PGFN participa do IV Seminário Nacional de Tributação do Agronegócio",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-participa-do-iv-seminario-nacional-de-tributacao-do-agronegocio",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "Receita Federal inaugura nova Aduana da Ponte Internacional Tancredo Neves",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-inaugura-nova-aduana-da-ponte-internacional-tancredo-neves",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CVM | Notícias",
+      "titulo": "#Dia3: Conferência CVM 50 anos termina com debates sobre educação financeira, regulação e supervisão e um olhar para a Agenda Regulatória 2027",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/dia3-conferencia-cvm-50-anos-termina-com-debates-sobre-educacao-financeira-regulacao-e-supervisao-e-um-olhar-para-a-agenda-regulatoria-2027",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CVM | Notícias",
+      "titulo": "Agenda Regulatória 2027 da CVM é tema de painel de encerramento da Conferência em celebração aos 50 anos da Autarquia",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/agenda-regulatoria-2027-da-cvm-e-tema-de-painel-de-encerramento-da-conferencia-em-celebracao-aos-50-anos-da-autarquia",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CVM | Notícias",
+      "titulo": "Conferência dos 50 anos da CVM discute integridade e o futuro da supervisão do mercado",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/conferencia-dos-50-anos-da-cvm-discute-integridade-e-o-futuro-da-supervisao-do-mercado",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CVM | Notícias",
+      "titulo": "Conferência de 50 anos da CVM: painel discute os desafios da educação de investidores na era digital",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/conferencia-de-50-anos-da-cvm-painel-discute-os-desafios-da-educacao-de-investidores-na-era-digital-1",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CVM | Notícias",
+      "titulo": "Painel na Conferência dos 50 anos da CVM debate novos horizontes para a educação financeira com Conselheira da OCDE",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/painel-na-conferencia-dos-50-anos-da-cvm-debate-novos-horizontes-para-a-educacao-financeira-com-conselheira-da-ocde",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CVM | Notícias",
+      "titulo": "Professora da Universidade de Stanford, EUA, faz palestra na Conferência de aniversário da CVM",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/professora-da-universidade-de-stanford-eua-faz-palestra-na-conferencia-de-aniversario-da-cvm",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "ELEIÇÕES IRIB – Gestão 2027/2028: Chapa “Integração para o Futuro” é eleita com 133 votos",
+      "url": "https://us.list-manage.com/gz_ZhkhWA6g?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=jjX0u7w4QZetLEVDhdfbuwwfCvW6Wa2eO-Rk8eK5BuR0Czm7aJWaVu0Gckan",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "Registro de Imóveis brasileiro apresenta contribuições sobre transformação digital e governança territorial em congresso internacional",
+      "url": "https://us.list-manage.com/RYVeywzfSdz?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=L4JwgIPrYk23oqUV1gOSnLcxaMmGuN-h8yFhu-UR7Y7RJ0KAsgOyu7RODRoo",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CCEE | Noticias",
+      "titulo": "CCEE Academy promove Workshop sobre processo de comercialização de I-RECs de ITAIPU",
+      "url": "https://www.ccee.org.br/-/ccee-academy-promove-workshop-sobre-processo-de-comercializacao-de-i-recs-de-itaipu",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CCEE | Noticias",
+      "titulo": "Confira a apresentação e a gravação da edição especial do Encontro do PLD",
+      "url": "https://www.ccee.org.br/-/confira-a-apresentacao-e-a-gravacao-da-edicao-especial-do-encontro-do-pld",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "Brasil sedia evento para construção de estratégia regional anticorrupção com países andinos e amazônicos",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/brasil-sedia-evento-para-construcao-de-estrategia-regional-anticorrupcao-com-paises-andinos-e-amazonicos",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
@@ -30,44 +254,93 @@
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "CGU | Notícias",
-      "titulo": "CGU lança novo guia técnico para aprimoramento de apurações em processos disciplinares",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-novo-guia-tecnico-para-aprimoramento-de-apuracoes-em-processos-disciplinares",
+      "fonte": "Ministério do Meio Ambiente | Notícias",
+      "titulo": "Parque Nacional do Iguaçu celebra 40 anos de reconhecimento como Patrimônio Mundial Natural pela Unesco",
+      "url": "https://www.gov.br/mma/pt-br/noticias/parque-nacional-do-iguacu-celebra-40-anos-de-reconhecimento-como-patrimonio-mundial-natural-pela-unesco",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "CGU | Notícias",
-      "titulo": "CGU e PF apuram suspeitas de fraudes na aplicação de recursos da educação na Paraíba",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-fraudes-na-aplicacao-de-recursos-da-educacao-na-paraiba",
+      "fonte": "EPE | Notícias",
+      "titulo": "EPE e MME concluem Programa de Formação em Planejamento Energético",
+      "url": "https://www.epe.gov.br/pt/imprensa/noticias/epe-e-mme-concluem-programa-de-formacao-em-planejamento-energetico",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "CGU | Notícias",
-      "titulo": "Experiências municipais mostram avanços no Controle Interno com apoio do Time Brasil",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-municipais-mostram-avancos-no-controle-interno-com-apoio-do-time-brasil",
+      "fonte": "EPE | Notícias",
+      "titulo": "EPE conquista Selo Diamante de Transparência Pública pelo segundo ano consecutivo",
+      "url": "https://www.epe.gov.br/pt/imprensa/noticias/epe-conquista-selo-diamante-de-transparencia-publica-pelo-segundo-ano-consecutivo",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "CGU | Notícias",
-      "titulo": "Dia Internacional Contra a Corrupção: CGU reúne autoridades para discutir integridade e transparência",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/dia-internacional-contra-a-corrupcao-cgu-reune-autoridades-para-discutir-integridade-e-transparencia",
+      "fonte": "ANTT | Notícias - Defeso Eleitoral",
+      "titulo": "Comissão de Ética da ANTT registra 331 manifestações em 2026 e reforça atuação preventiva",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/comissao-de-etica-da-antt-registra-331-manifestacoes-em-2026-e-reforca-atuacao-preventiva",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "CGU | Notícias",
-      "titulo": "Municípios de quatro regiões do país fortalecem códigos de conduta e comissões de ética com Programa Time Brasil",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/municipios-de-quatro-regioes-do-pais-fortalecem-codigos-de-conduta-e-comissoes-de-etica-com-programa-time-brasil",
+      "fonte": "Agência iNFRA",
+      "titulo": "Republicanos indica presidente do Porto de Santos para Ministério dos Portos e aliado de Motta para Pesca",
+      "url": "https://us.list-manage.com/CxbPiY4AGDe?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel promove encontro institucional sobre proteção digital no dia 16/12 em parceria com Instituto Teckids",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-promove-encontro-institucional-sobre-protecao-digital-no-dia-16-12-em-parceria-com-instituto-teckids",
+      "fonte": "Agência iNFRA",
+      "titulo": "Pressão de transporte, segurança e agro tenta retirar setores de Estatuto do Aprendiz e atrasam votação",
+      "url": "https://us.list-manage.com/FkulPu80rT2?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Decreto 13.194/2026",
+      "url": "https://us.list-manage.com/1AtFcStQchL?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Diretoria da ANM - Portaria 682/2026",
+      "url": "https://us.list-manage.com/k6bv8CAresz?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Amazônia Legal",
+      "url": "https://us.list-manage.com/1C9aPr64pKa?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Cefonte",
+      "url": "https://us.list-manage.com/RMyY3xoUILS?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Ministério da Agricultura | Notícias",
+      "titulo": "Arábia Saudita – Investigação antidumping sobre as importações de carne de frango",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/arabia-saudita-2013-investigacao-antidumping-sobre-as-importacoes-de-carne-de-frango",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "MME | Notícias",
+      "titulo": "MME participa de encontro do MERCOSUL sobre mineração e geologia",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-participa-de-encontro-do-mercosul-sobre-mineracao-e-geologia",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "ANVISA | Notícias",
+      "titulo": "Sobre apuração da Polícia Federal",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/sobre-apuracao-da-policia-federal",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
@@ -79,30 +352,100 @@
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "ANVISA | Notícias",
-      "titulo": "Webinar vai apresentar resultados dos Encontros Regionais do SNVS",
-      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/webinar-vai-apresentar-resultados-dos-encontros-regionais-do-snvs",
+      "fonte": "INPI | Notícias",
+      "titulo": "INPI divulga nova página de legislação de patentes",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-nova-pagina-de-legislacao-de-patentes",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "INPI | Notícias",
-      "titulo": "INPI divulga resultado provisório da seleção de bolsista de Linguística",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-resultado-provisorio-da-selecao-de-bolsista-de-linguistica",
+      "titulo": "INPI apresenta novo Fale Conosco em encontro com usuários",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-apresenta-novo-fale-conosco-em-encontro-com-usuarios",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "ANM | Notícias",
-      "titulo": "Atualização do SEI para a versão 5.0 suspende serviços digitais neste fim de semana",
-      "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/atualizacao-do-sei-para-a-versao-5-0-suspende-servicos-digitais-neste-fim-de-semana",
+      "fonte": "COAF | Notícias",
+      "titulo": "Coaf sedia III Workshop Sub-regional do grupo El Pacto em Brasília",
+      "url": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-sedia-iii-workshop-sub-regional-do-grupo-el-pacto-em-brasilia",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Kollemata | Decretos",
-      "titulo": "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos",
-      "url": "https://sinoreg-es.org.br/stj-noticias-aborda-efeitos-de-decisao-do-stf-sobre-separacao-obrigatoria-de-bens-para-maiores-de-70-anos/",
+      "titulo": "STJ admite ação contra corregedor para regulamentar registro de gênero não binário",
+      "url": "https://sinoreg-es.org.br/stj-admite-acao-contra-corregedor-para-regulamentar-registro-de-genero-nao-binario/",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Kollemata | Decretos",
+      "titulo": "Nenhuma pessoa deveria precisar provar que existe para ter direitos”: MDHC promove encontro nacional sobre documentação básica",
+      "url": "https://sinoreg-es.org.br/nenhuma-pessoa-deveria-precisar-provar-que-existe-para-ter-direitos-mdhc-promove-encontro-nacional-sobre-documentacao-basica/",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "ANATEL | Notícias",
+      "titulo": "Alexandre Freire recebe Medalha Mérito Legislativo da Câmara dos Deputados",
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/alexandre-freire-recebe-medalha-merito-legislativo-da-camara-dos-deputados",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Latin Lawyer",
+      "titulo": "Winston Taylor boosts LatAm practice with King & Spalding Miami trio",
+      "url": "https://spgo.latinlawyer.com/f/a/q7KskFkwk4X-6f_KbcUi7w~~/AABA9hA~/kONnmj3gKRGHi1S4UuHHCcrvP85_Jhrp0fNjACspZI58e0M-BhGqLJs6J-PF6Pu1enf1P9orJbsmleIKFX87aIt-zef0U8UXnLsoTs2dkODnKamJgHxXBxk67lZUDHnSkf7xTkMkTCh_bdBsyu6tJQ~~",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Latin Lawyer",
+      "titulo": "Littler hires EY Law team and launches new Mexico offices",
+      "url": "https://spgo.latinlawyer.com/f/a/q73iEtD987XSZjwd27YH4A~~/AABA9hA~/6VRnOJcmoNb8y1MKoKrdo_eJ6pdBn1abHKzmADOj-U0ZDiW545FJbqXOn7XfC-ZWxPU-1WrpaoHUHZsYaeahzDZp8xzh3jfgSpwLeQ1oUVfTn3tYj2NtWJdR7Zys1FQ2ZLucPIxvYh047Tgv1iFb-w~~",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Latin Lawyer",
+      "titulo": "DLA Piper restocks tax partnership in Argentina",
+      "url": "https://spgo.latinlawyer.com/f/a/wzEPgY-EZpazO0huqNZTQQ~~/AABA9hA~/6VRnOJcmoNb8y1MKoKrdo_eJ6pdBn1abHKzmADOj-U20TOjRWnFU2EjF_Qumk_o4a1Yh7bBzdJ-CpMtLAz3_QCUqmyaUDUkubXfTSEMkdsytxoobN_v5h50WRZ2z_COFHym0Ya13e1tcivcyW-BDew~~",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Latin Lawyer",
+      "titulo": "TozziniFreire promotes four to partner",
+      "url": "https://spgo.latinlawyer.com/f/a/wgAbQS7mTkyRbrF85BhfNQ~~/AABA9hA~/6VRnOJcmoNb8y1MKoKrdo_eJ6pdBn1abHKzmADOj-U2_RxPNq4sQlyRNxz89m1ZZel2ug171PXyZraBmvrjYJOOmUes4s57AUrHT_JHsYX3HSr5tvSGshm4PVjynDIcakIYrqEiw7pdFLkdc32V9xQ~~",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "A Receita Federal apresenta modelos de educação e cidadania fiscal em fórum do CIAT",
+      "url": "https://info.tributario.com.br/gr/cl/v2.k1.vyfNCuOnUAtYKVErO3_20WcfOLNdUKdzKliYyoFrNDo-HYZDgCVZsGH0jHcgxoVEfYkycM6bMIErraXlO9qr84GP7umLy5jztzN6VvTHX7tiyshU0mHvwd-swsf-_lLq7ZLLM0XDeZaKRWlPqFO4OnyjBZzYFzU94G2_O9Zylr_LpXX0usEQLkK-2kG7IP7-yWd7ox2p--fPnWGxCnhg29rT6amw5ow7EdE5TJR1pPwzfaClIswRM_IN1VlkPc9n8vWCvMfVM1fZNtHogo-2HDhZP6FijeNAJT4EI-W2rnZ1IpX8IfEtWKRFqN3FWQxpGR2IlY4UohDR7-p3YB_4x6XWeCvdf2wktVDbUoAd4_h54RvzXk_mbKsQ25XZWFve3eZVC_r4Mg0IsT7pbLoIY3ZNR3VbTWhuidVugzEtf5OEB2w3EZewOcgb7vu1N2PJkKMBDVh1MlOIxncj4sNaNLyN8nOXPhmOw1KugdmJIIsyxfkLmOCdm7uEh5JcfMDkhL7_efrstWTeA2mMFzy0Yb2q0xd9J2TdoNS1eJP9k8-99KWyF73ROOGrWWpF6wRT_MGirVy70lM",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Projeto Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
+      "url": "https://info.tributario.com.br/gw/c/v2.k1.4dUepCp5PBltN1Mr_HPIPcj-4RUxzDwoaynEvRyZc4_TWRzr8uL-uoA2bs8P-2O73AX4MIwYTz0CeDfKkt7lzG6OdZaGP5D99XYTz2VYHavPzFVJjlj7-POxgJPErf19l_pi6n_LSBC0XBrwpMsFtfCC1_ZzY4W2ta_ZKLJsNaSSEhkWXiBHUXJwMQkfxuJmSe0LqPSjQw76X73Xt2rm5eN0CBBkEGeLrdoWwl8zfaM818NtKqRV2gCiDIKtVMsbVf02xoxBkeQH47P4sWBFJY97jmDnSG04-HMmlITu61N_PgOF9Tf92iOqTS81nM3u-GzC9i8usPsBrrBZxbcuSi93VCGRVb33c6b2jz0_ih6fSYHMnTYAb8ulTHIYnv-dgNBQkEmbhf2sFVaMmODee1ezgHb8-h7AtaFewRV9WZgGmwBp9rEk1-SpZJQqMozaTZzcqo0hfcKMfAdswM0_S8yiYe-HbBHeJy7wH82i_POTKFDlpoGi9pQZsPKSTdgi0R78dUTDFFnN3mnc--KRUX-Cb_V1ZDXIk6T8rwFFbvJ1K1ytUCmhPG7xoG1dyCZBZsGiXU-sm4CMNCPlFgvnh_nDEF9g52OgiJWTpOx-ac_Sja3B3IXQSUqDWZV77VYM2Zm8ag",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "A reforma tributária impulsiona escritórios e departamentos fiscais a padronizar orientações aos contribuintes",
+      "url": "https://info.tributario.com.br/gh/cl/v2.k1.QCBU5vhHCIyifAetkywmnzWSXnnMQRR0Cspra5F-aHJsA4LPEkY3qtZIGADFeG9BBT_aJNMtfEPA7fNqsHzDd0ij4QCmSWnYpRadr6zx3e8BFxN6Btfv9LimHaO168p3OtJOpC-o-FKIuuXhQRNjYLVHo5rad8jVrOF7YwpP7x0bo8-FqRl8Uy2By00efIdAWGGb_brkjSeIRk00ueESnSU4XGltVVj5uwpmTY_mek8W9IDl7fANwQQgpeyyL43T_X3R0ef_0uqhEXauXlUA_oSk-vujs0weubmxfh2PDZIW2YoliVtTRB8R2vQS3Z_KTqLul-XcrF9VFw8y6huZ_UznN6Q3p9DwVCjhWJxta7iG844DDpvh0-er1uJGOpbdpOhSNg7wzvgdGtAkBiwolRbugDI-LXCOKYPTEJwJx0QS_yWyZ89xhaZKYAGYeUSHLLj6o2bKrDGkQ9Ohy8E7-l4lpRkg-x3iIQlr5Ewx7Kby9HCN2Gjk6FlL4goBPcg0D29aLoNM28YHU0-gNe6nTVQbTy5I62WJDJmlaKcIVjv7Yzana3AimGC_imLbyLbW9hJRLsyqNfcYsk5Q9Ynm5WSNw3YOtMYDplhx3jLAIaTAmQphM34vLVm7_NNzHNIFbDKQ_J9jKR_T2Ks2tu0",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "O impacto da reforma tributária sobre o planejamento empresarial mobiliza entidades do setor produtivo",
+      "url": "https://info.tributario.com.br/gh/c/v2.k1.TLH7DDd5VhhAlWH_Xv68DOVoPjKsDmTdjWMxrB69pP1pKeuc2Gd8DAw8Mq-1RT8DeqsxzDYHdDFWFOx_YKNFIll_qp0q6nHukLuxxIgkyvlxDstfLrfV5fCTMhw-OGT2jn9-k2Ay6_ABd82vfjcFosUoQuiHG1pbYB7HoKU5OLrIbr-ti_38ohqphtC_i8TjH3eVhqXeU_AXFnZCGWWYcnRki8RNdE2-aoKMNdQ84arArAricpO75gpTJIPBxst7evyMG5IXEVgGJhXk_dlczOuhuYh16U0TEq6H0FRsOtBMmujvzb7DMXu-RoffX6b8hDAEptnWKoDbFJQyks7F3X6aFU1ysy3hllvLFRC3DrCRP1siEAf3UIuo2pgGxGPM8rjGAGgeh3lpBVa3LQL3Mm-A3S1Hg8Sixmg-KrenuOEyzeB1M1K0wFQfeA-fNd48-CkmNYWX-LIlG01FOkv_H23VSOm-RVGM3OhrfCx19yHv3MkF_iEWl-ATDXbAgqq0MmTS3bQZvtJHcSSIYo7S-54ykxdr50ZbfV06osWTQbZ3V1ftxTSSO0doj7FFNWxRzcJpI_N3nPsNwpNL0Fe0osqlWGoUcCZcOcgYV_5ChcPaxG89HqsjKHXbF5EN9w",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     }
@@ -305,7 +648,16 @@
       }
     }
   },
-  "noticias_em_outras_publicacoes": [],
+  "noticias_em_outras_publicacoes": [
+    {
+      "radar": "societario-ma",
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "EXTRATO DE ATA DA REUNIÃO ORDINÁRIA Nº 565, DE 23 DE NOVEMBRO DE 2026 (Hospital de Clínicas de Porto Alegre)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=131",
+      "origem": "scraper",
+      "publicada_em": "OutrasPublicacoes"
+    }
+  ],
   "radares_sem_conteudo": {
     "gerados_vazios": [],
     "confirmados_no_portal": [],
@@ -318,9 +670,9 @@
       "template": "Template_Radar Trabalhista.msg",
       "arquivo": "email_trabalhista-empresarial.eml",
       "previa": "email_trabalhista-empresarial.html",
-      "total_itens": 1,
+      "total_itens": 2,
       "secoes_publicadas": [
-        "MinisterioDaFazenda"
+        "DiarioOficialDaUniao"
       ]
     },
     {
@@ -329,10 +681,13 @@
       "template": "Template_Radar Tributário.msg",
       "arquivo": "email_direito-tributario.eml",
       "previa": "email_direito-tributario.html",
-      "total_itens": 55,
+      "total_itens": 88,
       "secoes_publicadas": [
+        "DestaquesDOU",
+        "DiarioOficialUniao",
         "MinisterioFazenda",
         "PortalReformaTributaria",
+        "ReceitaFederal",
         "TributarioCom"
       ]
     },
@@ -342,9 +697,11 @@
       "template": "Template_Radar Societário_ Fusões e Aquisições.msg",
       "arquivo": "email_societario-ma.eml",
       "previa": "email_societario-ma.html",
-      "total_itens": 1,
+      "total_itens": 5,
       "secoes_publicadas": [
-        "BancoCentral"
+        "DiarioOficial",
+        "LatinLawyer",
+        "OutrasPublicacoes"
       ]
     },
     {
@@ -353,10 +710,12 @@
       "template": "Template_Radar Mercado de Capitais e Fundos de Investimento.msg",
       "arquivo": "email_mercado-capitais-fundos.eml",
       "previa": "email_mercado-capitais-fundos.html",
-      "total_itens": 33,
+      "total_itens": 11,
       "secoes_publicadas": [
         "BancoCentral",
-        "CVM"
+        "CVM",
+        "DiarioOficialUniao",
+        "LatinLawyer"
       ]
     },
     {
@@ -365,17 +724,23 @@
       "template": "Template_Radar Regulatório e Óleo e Gás.msg",
       "arquivo": "email_regulatorio-oleo-gas.eml",
       "previa": "email_regulatorio-oleo-gas.html",
-      "total_itens": 42,
+      "total_itens": 84,
       "secoes_publicadas": [
-        "ANATEL",
-        "ANM",
+        "ANEEL",
         "ANP",
+        "ANTAQ",
         "ANTT",
         "ANVISA",
         "AgenciaINFRA",
+        "CADE",
+        "CGU",
+        "DestaquesDOU",
+        "DiarioOficialUniao",
+        "EPE",
         "INFRAEnergia",
-        "MME",
-        "MinisterioFazenda"
+        "MDIC",
+        "MEC",
+        "MME"
       ]
     },
     {
@@ -384,15 +749,19 @@
       "template": "Template_Radar Negócios Imobiliários e Infraestrutura.msg",
       "arquivo": "email_imobiliario-infraestrutura.eml",
       "previa": "email_imobiliario-infraestrutura.html",
-      "total_itens": 28,
+      "total_itens": 61,
       "secoes_publicadas": [
+        "ANEEL",
         "ANTT",
         "AgenciaINFRA",
         "CCEE",
+        "DiarioOficialUniao",
         "EPE",
         "INFRAEnergia",
-        "Kollemata",
-        "MME"
+        "IRIB",
+        "LatinLawyer",
+        "MME",
+        "ONS"
       ]
     },
     {
@@ -403,10 +772,8 @@
       "previa": "email_ambiental-esg.html",
       "total_itens": 5,
       "secoes_publicadas": [
-        "CCEE",
-        "EPE",
-        "MME",
-        "MinisterioFazenda"
+        "DiarioOficialUniao",
+        "MinisterioMeioAmbiente"
       ]
     },
     {
@@ -415,10 +782,9 @@
       "template": "Template_Radar Propriedade Intelectual_ Tecnologia e Privacidade.msg",
       "arquivo": "email_propriedade-intelectual.eml",
       "previa": "email_propriedade-intelectual.html",
-      "total_itens": 4,
+      "total_itens": 1,
       "secoes_publicadas": [
-        "ANPD",
-        "INPI"
+        "MinisterioFazenda"
       ]
     },
     {
@@ -427,9 +793,10 @@
       "template": "Template_Radar Solução de Conflitos.msg",
       "arquivo": "email_contencioso-civel.eml",
       "previa": "email_contencioso-civel.html",
-      "total_itens": 1,
+      "total_itens": 2,
       "secoes_publicadas": [
-        "SENACON"
+        "DiarioOficialUniao",
+        "MinisterioFazenda"
       ]
     }
   ]
