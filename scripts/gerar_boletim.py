@@ -731,6 +731,27 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
         else:
             url_fallback = ""
             pular_firecrawl = False
+            if nome == "Destaques do D.O.U." and all(coleta_dou.credenciais_inlabs()):
+                dia_dou = edicao_dou or hoje
+                if dia_dou.weekday() >= 5:
+                    registro.update(
+                        estruturado=True, metodo_usado="inlabs", publicacoes=[], publicacoes_listadas=0,
+                        aviso_coleta="Sem edição regular do DOU no fim de semana.",
+                    )
+                else:
+                    try:
+                        res_dest = coleta_dou.coletar_destaques_inlabs(dia_dou)
+                        if res_dest["publicacoes"]:
+                            registro.update(
+                                estruturado=True, metodo_usado="inlabs",
+                                publicacoes=res_dest["publicacoes"],
+                                publicacoes_listadas=res_dest["listadas"],
+                                pagina=res_dest["texto"],
+                                chars_pagina=len(res_dest["texto"]),
+                            )
+                    except Exception as erro:
+                        registro.update(queda_firecrawl=True, motivo_queda=erro_resumo(erro, 240))
+                        print(f"::warning title=Queda do INLABS para Firecrawl::{nome}: {registro['motivo_queda']}")
         if not registro["estruturado"] and not pular_firecrawl and metodo not in ("email", "mme_consultas"):
             url_coleta = url_fallback or fonte["url"]
             registro["metodo_usado"] = "firecrawl"

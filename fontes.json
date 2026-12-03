@@ -145,7 +145,7 @@
     "categoria": "Energia e Recursos",
     "url": "https://www.ons.org.br/paginas/imprensa/noticias",
     "ativo": true,
-    "coleta": "firecrawl"
+    "coleta": "ons"
   },
   {
     "fonte": "ANEEL | Últimas Notícias",

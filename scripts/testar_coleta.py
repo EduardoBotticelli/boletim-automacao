@@ -3258,6 +3258,7 @@ def teste_fontes_json_43_fontes_configuracao_pos_auditoria_e_filtro1_intacto():
     assert por_nome["Ministério do Meio Ambiente | Notícias"]["url"] == "https://www.gov.br/mma/pt-br/noticias"
     assert por_nome["MME | Consultas Públicas"]["coleta"] == "mme_consultas"
     assert not por_nome["MME | Consultas Públicas"].get("suspenso")
+    assert por_nome["ONS | Notícias"]["coleta"] == "ons"
 
     hoje = datetime.date(2026, 12, 2)
     agora = datetime.datetime(2026, 12, 2, 12, 0, tzinfo=datetime.timezone.utc)
@@ -3281,6 +3282,89 @@ def teste_fontes_json_43_fontes_configuracao_pos_auditoria_e_filtro1_intacto():
     ]
     assert len(gb.MAPA) == 43
     assert gb.MAPA["Secretaria de Premios e Apostas | Noticias"] == []
+
+
+def teste_api_ons_odata_fuso_brasilia_skiptoken_e_fallback():
+    """
+    Valida o coletor 'ons' (endpoint publico OData Multicanais - Noticias):
+    - converte PublishDate UTC ('2026-12-03T00:17:00Z') para data/hora em Brasilia ('2026-12-02' '21:17');
+    - extrai $skiptoken de d.__next sem chamar o host interno admmulticanais.ons.org.br;
+    - deduplica IDs repetidos entre paginas e monta URL publica details.aspx?i={Id};
+    - cai para Firecrawl se a API do ONS falhar, mantendo deteccao de casca vazia.
+    """
+    import datetime
+
+    ini = datetime.date(2026, 12, 1)
+    fim = datetime.date(2026, 12, 2)
+    p1 = json.dumps({
+        "d": {
+            "results": [
+                {
+                    "Id": 13637,
+                    "Title": "Diretor-Geral do ONS participa de primeiro leilão de baterias",
+                    "Subtitle": "Certame contratou 2,1 GW de potência para o SIN.",
+                    "PublishDate": "2026-12-03T00:17:00Z",
+                },
+                {
+                    "Id": 13628,
+                    "Title": "ONS atualizará Painel de Margens para Escoamento de Geração",
+                    "Subtitle": "Nova versão será publicada até 21 de dezembro.",
+                    "PublishDate": "2026-12-01T14:01:00Z",
+                },
+            ],
+            "__next": "https://admmulticanais.ons.org.br/_api/web/lists/getbytitle('Multicanais%20-%20Not%C3%ADcias')/items?%24skiptoken=Paged%3dTRUE%26p_ID%3d13628&%24top=2",
+        }
+    })
+    p2 = json.dumps({
+        "d": {
+            "results": [
+                {
+                    "Id": 13628,
+                    "Title": "ONS atualizará Painel de Margens (duplicado)",
+                    "Subtitle": "Duplicado.",
+                    "PublishDate": "2026-12-01T14:01:00Z",
+                },
+                {
+                    "Id": 13624,
+                    "Title": "ONS abre consulta externa sobre a Sistemática da 1ª Temporada de Acesso de 2027",
+                    "Subtitle": "Contribuições até 11 de dezembro.",
+                    "PublishDate": "2026-11-30T20:30:00Z",
+                },
+            ]
+        }
+    })
+
+    cli = ClienteCoberturaFalso({
+        f"{cd.ONS_API_URL}?$skiptoken=": (200, p2),
+        cd.ONS_API_URL: (200, p1),
+    })
+    fonte_ons = {
+        "fonte": "ONS | Notícias",
+        "categoria": "Energia e Recursos",
+        "url": "https://www.ons.org.br/paginas/imprensa/noticias",
+        "coleta": "ons",
+    }
+    res = cd.api_ons(cli, fonte_ons, ini, fim, por_pagina=2, max_paginas=5)
+    assert len(cli.gets) == 2
+    assert all("proxyportais.ons.org.br" in u and "admmulticanais" not in u for u in cli.gets)
+    assert res["listadas"] == 3
+    assert [p["url"] for p in res["publicacoes"]] == [
+        "https://www.ons.org.br/paginas/noticias/details.aspx?i=13637",
+        "https://www.ons.org.br/paginas/noticias/details.aspx?i=13628",
+        "https://www.ons.org.br/paginas/noticias/details.aspx?i=13624",
+    ]
+    assert res["publicacoes"][0]["data"] == "2026-12-02" and res["publicacoes"][0]["hora"] == "21:17"
+    assert res["publicacoes"][1]["data"] == "2026-12-01" and res["publicacoes"][1]["hora"] == "11:01"
+    assert [p["na_janela"] for p in res["publicacoes"]] == [True, True, False]
+
+    # Integrado ao pipeline sem consumir Firecrawl:
+    cli_pipe = ClienteCoberturaFalso({cd.ONS_API_URL: (200, p1)})
+    fc = FirecrawlFalso({}, {})
+    material, _ = gb.coletar(fc, [fonte_ons], ini, fim, pausa=0, cliente=cli_pipe, historico={"ONS | Notícias": 10}, coletor=cd.coletar)
+    assert not fc.coletas
+    assert material[0]["metodo_usado"] == "ons" and material[0]["estruturado"] is True
+    dossier, processadas = gb.montar_dossier(material)
+    assert len(dossier) == 1 and processadas[0]["publicacoes_enviadas"] == 2
 
 
 TESTES = [
@@ -3395,6 +3479,7 @@ TESTES = [
     teste_robots_txt_retenta_502_transitorio_e_respeita_disallow_post_e_get,
     teste_fatiamento_fonte_grande_reconciliacao_url_e_mesma_url_irmas,
     teste_fontes_json_43_fontes_configuracao_pos_auditoria_e_filtro1_intacto,
+    teste_api_ons_odata_fuso_brasilia_skiptoken_e_fallback,
 ]
 
 

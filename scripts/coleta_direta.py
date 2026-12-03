@@ -46,7 +46,7 @@ import zlib
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import parse_qs, urlencode, urljoin, urlparse
+from urllib.parse import parse_qs, quote, urlencode, urljoin, urlparse
 from zoneinfo import ZoneInfo
 
 FUSO = ZoneInfo("America/Sao_Paulo")
@@ -1820,8 +1820,99 @@ def coleta_mme_consultas(cliente, fonte, inicio, fim):
     return {"publicacoes": publicacoes, "listadas": total_listadas, "texto": ""}
 
 
+ONS_API_URL = (
+    "https://proxyportais.ons.org.br/ons.portalempregado.proxy/attachment/"
+    "_api/web/lists/getbytitle('Multicanais%20-%20Not%C3%ADcias')/items"
+)
+ONS_TERMO_SITE = "902c3577-c4b1-4d76-9780-bcb001c0e0c3"
+ONS_DETALHE_URL = "https://www.ons.org.br/paginas/noticias/details.aspx?i={id}"
+
+
+def _extrair_skiptoken_ons(proximo):
+    if not proximo or "?" not in str(proximo):
+        return ""
+    qs = parse_qs(urlparse(str(proximo)).query)
+    valores = qs.get("$skiptoken") or qs.get("skiptoken") or []
+    return valores[0] if valores else ""
+
+
+def api_ons(cliente, fonte, inicio, fim, por_pagina=30, max_paginas=5):
+    """
+    Consulta o endpoint público OData ('Multicanais - Notícias') consumido pelo
+    front-end oficial de www.ons.org.br/paginas/imprensa/noticias (wp_noticias.js),
+    sem necessidade de autenticação ou token.
+    """
+    filtro = quote(
+        f"PublishStatus eq 'Aprovado' and TaxCatchAll/IdForTerm eq '{ONS_TERMO_SITE}'"
+    )
+    cabecalhos = {
+        "Content-Type": "application/json;odata=verbose",
+        "odata-version": "3.0",
+        "CacheLevel": "User",
+        "Origin": "https://www.ons.org.br",
+        "Referer": "https://www.ons.org.br/paginas/imprensa/noticias",
+    }
+    publicacoes, textos, vistos = [], [], set()
+    skiptoken = ""
+    for _ in range(max_paginas):
+        extra_skip = f"$skiptoken={quote(skiptoken)}&" if skiptoken else ""
+        url = (
+            f"{ONS_API_URL}?{extra_skip}$select=Id,Title,Subtitle,PublishDate"
+            f"&$filter={filtro}&$orderby=PublishDate%20desc,Title%20asc&$top={por_pagina}"
+        )
+        registro = _exigir(
+            cliente.baixar(url, aceitar="application/json;odata=verbose", extras=cabecalhos),
+            "API do ONS",
+        )
+        dados = _json(registro, "API do ONS")
+        envelope = dados.get("d") if isinstance(dados, dict) else None
+        lote = envelope.get("results") if isinstance(envelope, dict) else None
+        if not isinstance(lote, list):
+            raise FalhaColeta("API do ONS: resposta sem lista 'd.results'")
+        novos = 0
+        for bruto in lote:
+            if not isinstance(bruto, dict):
+                continue
+            ident = bruto.get("Id")
+            titulo = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", str(bruto.get("Title") or ""))).split())[:200]
+            if not titulo:
+                continue
+            subtitulo = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", str(bruto.get("Subtitle") or ""))).split())[:300]
+            campo_data = str(bruto.get("PublishDate") or "")
+            data = data_de_campo(campo_data)
+            hora = _hora_de_campo(campo_data) if data else ""
+            url_item = ONS_DETALHE_URL.format(id=ident) if ident is not None and str(ident).strip() else fonte["url"]
+            chave = str(ident) if ident is not None and str(ident).strip() else f"{url_item}|{titulo}"
+            if chave in vistos:
+                continue
+            vistos.add(chave)
+            pub = {
+                "titulo": titulo,
+                "url": url_item,
+                "data": data.isoformat() if data else "",
+                "hora": hora,
+                "descricao": subtitulo,
+                "na_janela": bool(data and inicio <= data <= fim),
+            }
+            publicacoes.append(pub)
+            textos.append(f"{pub['data']} {pub['hora']} | {pub['titulo']} | {pub['url']} | {pub['descricao']}".strip())
+            novos += 1
+        skiptoken = _extrair_skiptoken_ons(envelope.get("__next"))
+        datas = [p["data"] for p in publicacoes if p.get("data")]
+        if (
+            not lote
+            or novos == 0
+            or len(lote) < por_pagina
+            or not skiptoken
+            or (datas and min(datas) < inicio.isoformat())
+        ):
+            break
+    return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": "\n".join(textos)}
+
+
 METODOS = {
     "mme_consultas": coleta_mme_consultas,
+    "ons": api_ons,
     "email": coleta_email,
     "html": listagem_html,
     "volto": api_volto,

@@ -562,10 +562,113 @@ def teste_leitura_com_bloqueio_waf_informa_causa():
     raise AssertionError("WAF deveria falhar com FalhaDou")
 
 
+def _criar_zip_inlabs(artigos_xml):
+    import io
+    import zipfile
+
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        for idx, xml_str in enumerate(artigos_xml, 1):
+            zf.writestr(f"2026-12-02-DO_{idx:03d}.xml", xml_str.encode("utf-8"))
+    return buf.getvalue()
+
+
+def teste_inlabs_xml_coleta_dou1_dou3_e_destaques_sem_firecrawl_e_fallback():
+    """
+    Valida a integracao oficial INLABS em coleta_dou.py e gerar_boletim.py:
+    - extrai <Identifica>, <Ementa>, <Texto>, hierarquia de orgao, pagina e URL;
+    - aplica integralmente o filtro deterministico de dou.json (CADE, unidades
+      centrais da Receita, Mais Medicos na Secao 3) com 0 creditos Firecrawl;
+    - extrai Destaques do D.O.U. marcados com highlightType no XML;
+    - cai automaticamente para Firecrawl se o pacote INLABS falhar.
+    """
+    import os
+
+    dia = datetime.date(2026, 12, 2)
+    xml_cade = """<?xml version="1.0" encoding="UTF-8"?>
+    <xml><article name="DESPACHO CADE 55" artType="Despacho"
+      artCategory="Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica"
+      numberPage="42" editionNumber="231" pubDate="02/12/2026"
+      urlTitle="despacho-decisorio-cade-55" highlightType="Destaque">
+      <body>
+        <Identifica>DESPACHO DECISÓRIO Nº 55/2026/SG/CADE</Identifica>
+        <Ementa>Aprova sem restrições ato de concentração societária no setor elétrico.</Ementa>
+        <Texto>DESPACHO DECISÓRIO Nº 55/2026/SG/CADE Aprova sem restrições ato de concentração societária no setor elétrico. O SUPERINTENDENTE-GERAL DO CADE decide aprovar a operação nos termos do parecer.</Texto>
+      </body>
+    </article></xml>"""
+    xml_alfandega = """<?xml version="1.0" encoding="UTF-8"?>
+    <xml><article name="ADE ALF 12" artType="Ato Declaratório Executivo"
+      artCategory="Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Alfândega da Receita Federal do Brasil em Santos"
+      numberPage="18" editionNumber="231" pubDate="02/12/2026">
+      <body>
+        <Identifica>ATO DECLARATÓRIO EXECUTIVO Nº 12</Identifica>
+        <Ementa>Dispõe sobre tributação aduaneira de importação e imposto de importação.</Ementa>
+        <Texto>Texto integral da alfândega local.</Texto>
+      </body>
+    </article></xml>"""
+    xml_dou3_saude = """<?xml version="1.0" encoding="UTF-8"?>
+    <xml><article name="EDITAL MAIS MEDICOS 19" artType="Edital"
+      artCategory="Ministério da Saúde/Secretaria de Gestão do Trabalho e da Educação na Saúde"
+      numberPage="115" editionNumber="231" pubDate="02/12/2026"
+      pdfPage="https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&amp;jornal=530&amp;pagina=115">
+      <body>
+        <Identifica>EDITAL SGTES/MS Nº 19/2026</Identifica>
+        <Ementa> Adesão de municípios ao Programa Mais Médicos para o Brasil.</Ementa>
+        <Texto>O SECRETÁRIO torna pública a chamada do Programa Mais Médicos.</Texto>
+      </body>
+    </article></xml>"""
+
+    pacotes = {
+        "dou1": _criar_zip_inlabs([xml_cade, xml_alfandega]),
+        "dou3": _criar_zip_inlabs([xml_dou3_saude]),
+    }
+
+    fc_nunca = FirecrawlFalso(falhas=["in.gov.br"])
+    res = cd.coletar(
+        fc_nunca, ["dou1", "dou3"], dia, CONFIG, lambda: None, TERMOS,
+        baixador_inlabs=lambda secao, _dt: pacotes[secao],
+    )
+    assert fc_nunca.pedidos == [], "INLABS saudavel nao deve chamar Firecrawl"
+    assert res["creditos"] == 0 and res["origem"] == "inlabs"
+    assert res["secoes"]["dou1"]["listados"] == 2 and res["secoes"]["dou1"]["selecionados"] == 1
+    assert sum(res["secoes"]["dou1"]["excluidos"].values()) == 1, "Alfandega local excluida"
+    assert res["secoes"]["dou3"]["selecionados"] == 1
+    ato_cade = res["secoes"]["dou1"]["atos"][0]
+    assert ato_cade["aberto"] is True
+    assert "ato de concentração" in ato_cade["resumo"]
+    assert "SUPERINTENDENTE-GERAL" in ato_cade["trecho"]
+
+    # Destaques do D.O.U. via INLABS:
+    dest = cd.coletar_destaques_inlabs(dia, baixador_inlabs=lambda secao, _dt: pacotes[secao], secoes=("dou1", "dou3"))
+    assert len(dest["publicacoes"]) == 1
+    assert "DESPACHO DECISÓRIO Nº 55/2026/SG/CADE" in dest["publicacoes"][0]["titulo"]
+
+    # Queda automatica para Firecrawl quando INLABS falha e Firecrawl esta disponivel:
+    fc_ok = FirecrawlFalso(PAGINAS)
+    res_queda = cd.coletar(
+        fc_ok, ["dou1"], EDICAO, CONFIG, lambda: None, TERMOS,
+        baixador_inlabs=lambda _s, _d: (_ for _ in ()).throw(cd.FalhaDou("INLABS indisponível")),
+    )
+    assert res_queda["secoes"]["dou1"]["origem"] == "firecrawl"
+    assert "Queda do INLABS para Firecrawl" in res_queda["secoes"]["dou1"]["aviso"]
+    assert res_queda["creditos"] > 0
+
+    # Sem credenciais INLABS configuradas, credenciais_inlabs devolve vazio:
+    ant_e, ant_s = os.environ.pop("INLABS_EMAIL", None), os.environ.pop("INLABS_SENHA", None)
+    try:
+        assert cd.credenciais_inlabs() == ("", "")
+    finally:
+        if ant_e is not None:
+            os.environ["INLABS_EMAIL"] = ant_e
+        if ant_s is not None:
+            os.environ["INLABS_SENHA"] = ant_s
+
+
 TESTES = [
     teste_leitura_traz_todos_os_atos_com_os_campos,
     teste_leitura_sem_json_e_falha,
     teste_leitura_com_bloqueio_waf_informa_causa,
+    teste_inlabs_xml_coleta_dou1_dou3_e_destaques_sem_firecrawl_e_fallback,
     teste_regulatorio_segue_o_documento_na_secao_1,
     teste_secao_3_so_cade_e_mais_medicos_do_mec_ou_da_saude,
     teste_secao_1_e_fonte_dos_nove_radares,
