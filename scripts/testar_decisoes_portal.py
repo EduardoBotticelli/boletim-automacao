@@ -2189,6 +2189,105 @@ def teste_duas_noticias_distintas_com_mesma_url_sao_preservadas_no_email_final()
     assert item_b["titulo"] in html_trib, "segunda noticia com URL compartilhada sumiu"
 
 
+def teste_colisao_dupla_url_e_titulo_em_atos_distintos_do_dou():
+    """
+    Reproduz o bloqueio real de 03/12/2026: dois atos distintos da ANM no DOU
+    compartilham a URL da pagina 170, enquanto um terceiro ato na pagina 168
+    compartilha a mesma fonte e titulo normalizado ('DESPACHO (ANM)').
+    localizar_decisao() deve desempatar por url+fonte+titulo sem perder nenhum
+    item, e remover_duplicados() deve continuar eliminando duplicata exata
+    (mesma URL + mesmo titulo, ex.: RESOLUCAO ANA nº 315 em Destaques e DOU 1).
+    """
+    url_p168 = "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=168"
+    url_p170 = "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=170"
+    fonte_dou1 = "Diário Oficial da União | Seção 1"
+
+    itens_anm = [
+        {
+            "fonte": fonte_dou1,
+            "categoria": "Diário Oficial da União",
+            "titulo": "Despacho (Agência Nacional de Mineração)",
+            "data_publicacao": "2026-12-03",
+            "resumo": "Relação nº 640/2026",
+            "boletins_confirmados": ["regulatorio-oleo-gas"],
+            "boletins_rejeitados": [],
+            "url": url_p168,
+            "boletins": ["regulatorio-oleo-gas"],
+        },
+        {
+            "fonte": fonte_dou1,
+            "categoria": "Diário Oficial da União",
+            "titulo": "Agência Nacional de Mineração: 2 despachos de mesmo teor",
+            "data_publicacao": "2026-12-03",
+            "resumo": "Relação nº 642/2026",
+            "boletins_confirmados": ["direito-tributario"],
+            "boletins_rejeitados": [],
+            "url": url_p170,
+            "boletins": ["direito-tributario"],
+        },
+        {
+            "fonte": fonte_dou1,
+            "categoria": "Diário Oficial da União",
+            "titulo": "DESPACHO (Agência Nacional de Mineração)",
+            "data_publicacao": "2026-12-03",
+            "resumo": "Relação nº 645/2026",
+            "boletins_confirmados": ["regulatorio-oleo-gas"],
+            "boletins_rejeitados": [],
+            "url": url_p170,
+            "boletins": ["regulatorio-oleo-gas"],
+        },
+    ]
+
+    decisoes_lista = [
+        {
+            "id": "it-8a5fe74f",
+            "fonte": fonte_dou1,
+            "titulo": "Despacho (Agência Nacional de Mineração)",
+            "url": url_p168,
+            "status": "aprovado",
+            "radares_finais": ["regulatorio-oleo-gas"],
+            "boletins": ["regulatorio-oleo-gas"],
+        },
+        {
+            "id": "it-8c5dabde",
+            "fonte": fonte_dou1,
+            "titulo": "Agência Nacional de Mineração: 2 despachos de mesmo teor",
+            "url": url_p170,
+            "status": "aprovado",
+            "radares_finais": ["direito-tributario"],
+            "boletins": ["direito-tributario"],
+        },
+        {
+            "id": "it-8c5dabde-2",
+            "fonte": fonte_dou1,
+            "titulo": "DESPACHO (Agência Nacional de Mineração)",
+            "url": url_p170,
+            "status": "aprovado",
+            "radares_finais": ["regulatorio-oleo-gas"],
+            "boletins": ["regulatorio-oleo-gas"],
+        },
+    ]
+
+    aprov, manuais, rej, sem_dec, nao_casadas = gerador_final.aplicar_decisoes(itens_anm, decisoes_lista)
+    assert len(aprov) == 3 and manuais == 0 and not rej, (len(aprov), manuais, rej)
+    assert sem_dec == [] and nao_casadas == [], (sem_dec, nao_casadas)
+
+    boletim = boletim_exemplo()
+    boletim["itens"] = itens_anm
+    r = executar(boletim, payload(decisoes_lista))
+    assert r.codigo == 0, f"esperava sucesso, saida:\n{r.saida}"
+    assert r.resumo["total_aprovados"] == 3, r.resumo
+    assert "Relação nº 642/2026" in r.emails["direito-tributario"]
+    assert "Relação nº 640/2026" in r.emails["regulatorio-oleo-gas"]
+    assert "Relação nº 645/2026" in r.emails["regulatorio-oleo-gas"]
+
+    # Duplicata exata (mesma URL + mesmo titulo em fontes diferentes) segue eliminada.
+    url_ana = "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=515&pagina=151"
+    ana_dest = {"fonte": "Destaques do D.O.U.", "titulo": "RESOLUÇÃO ANA Nº 315", "url": url_ana}
+    ana_dou1 = {"fonte": fonte_dou1, "titulo": "RESOLUÇÃO ANA Nº 315", "url": url_ana}
+    assert gerador_final.remover_duplicados([ana_dest, ana_dou1]) == [ana_dest]
+
+
 TESTES = [
     teste_fluxo_completo,
     teste_atos_dou_do_regulatorio_entram_nas_secoes_cade_mec_mdic,
@@ -2222,6 +2321,7 @@ TESTES = [
     teste_o_que_fica_fora_do_email_vai_para_o_resumo_com_o_motivo,
     teste_mme_decisoes_nao_misturam_e_geracao_final_preserva_242_e_243,
     teste_duas_noticias_distintas_com_mesma_url_sao_preservadas_no_email_final,
+    teste_colisao_dupla_url_e_titulo_em_atos_distintos_do_dou,
 ]
 
 
