@@ -46,7 +46,7 @@ import zlib
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import parse_qs, urlencode, urljoin, urlparse
+from urllib.parse import parse_qs, quote, urlencode, urljoin, urlparse
 from zoneinfo import ZoneInfo
 
 FUSO = ZoneInfo("America/Sao_Paulo")
@@ -470,7 +470,7 @@ def _limpar_descricao(trecho):
 
 
 LINHA_ROTULO_DATA = re.compile(
-    r"publicad[oa] em|publica[cç][aã]o\s*:|atualizad[oa] em|[uú]ltima modifica[cç][aã]o|"
+    r"publicad[oa] em|publica[cç][aã]o(?:\s+em|\s*:)|atualizad[oa] em|[uú]ltima modifica[cç][aã]o|"
     r"consulta(?:\s+e\s+audi[eê]ncia)?\s+p[uú]blica\s*:|audi[eê]ncia\s+p[uú]blica\s*:|"
     r"tomada\s+de\s+subs[ií]dios\s*:|data\s*:|^\s*de\s+\d{1,2}/\d{1,2}/\d{4}\b",
     re.I,
@@ -521,19 +521,64 @@ def escolher_data_publicacao(trecho, titulo=""):
     return achadas_titulo[0] if achadas_titulo else None
 
 
-def publicacoes_da_listagem(texto, base, inicio, fim, minimo_titulo=15):
+DOCUMENTO_EXT = re.compile(r"\.(?:pdf|docx?|xlsx?|odt|zip)(?:$|\?)", re.I)
+TITULO_NAVEGACAO_CURTO = re.compile(
+    r"^(?:\d+|pr[oó]xim[oa]s?\b.*|«?\s*anterior\b.*|filtrar|buscar|pesquisar|voltar|topo|in[ií]cio|english|espa[ñn]ol|portugu[eê]s|"
+    # Widget de compartilhamento do gov.br: aponta para a própria página, não é publicação.
+    r"(?:link para )?copiar para [aá]rea de transfer[eê]ncia)$",
+    re.I,
+)
+CABECALHO_CONTEXTO_DOC = re.compile(
+    r"(?:^|\n)\s*[-•*]?\s*((?:Reuni[aã]o(?:\s+de\s+Diretoria)?(?:\s+Extraordin[aá]ria)?|"
+    r"Sess[aã]o|Consulta\s+P[uú]blica|Audi[eê]ncia\s+P[uú]blica|Tomada\s+de\s+Subs[ií]dios)\s+[^\n:]{1,90})",
+    re.I,
+)
+
+
+def _tem_rotulo_data(trecho):
+    for linha in (trecho or "").splitlines():
+        limpa = " ".join(LINK_MD.sub(" ", linha).split())
+        if limpa and LINHA_ROTULO_DATA.search(limpa) and datas_em(limpa):
+            return True
+    return False
+
+
+def _contextualizar_titulo_documento(texto, pos_inicio, titulo):
+    """Em índices de documentos (ex.: Pautas e Atas da ANP), prefixa a reunião a rótulos curtos como 'Pauta' ou 'Ata'."""
+    if re.search(r"\bn[ºo°]\s*[\d.]+", titulo, re.I):
+        return titulo
+    janela = texto[max(0, pos_inicio - 900):pos_inicio]
+    achados = list(CABECALHO_CONTEXTO_DOC.finditer(janela))
+    if not achados:
+        return titulo
+    contexto = " ".join(achados[-1].group(1).split())
+    contexto = re.sub(r"\s*(?:[-–—]|\bde\b|\bem\b)\s*\d{1,2}/\d{1,2}/\d{2,4}\b.*$", "", contexto, flags=re.I)
+    contexto = contexto.rstrip(" -–—:;,.")
+    if not contexto or contexto.lower() in titulo.lower():
+        return titulo
+    return f"{contexto} — {titulo}"
+
+
+def publicacoes_da_listagem(texto, base, inicio, fim, minimo_titulo=15, indice_documentos=False):
     """
     Publicacoes de uma listagem, com a data que as acompanha.
 
     A data de cada publicacao fica no trecho entre o link dela e o link da
     proxima. Em algumas listagens a data vem antes do titulo; o lado usado
-    e o que deixa mais publicacoes com data, decidido pagina a pagina.
+    e o que deixa mais publicacoes com data, decidido pagina a pagina, dando
+    prioridade a rotulos explicitos de publicacao logo apos o link.
     """
     candidatos = []
     for m in LINK_MD.finditer(texto):
         titulo, url = " ".join(m.group(1).split()), m.group(2)
-        if len(titulo) < minimo_titulo or not parece_publicacao(url, base):
+        if not parece_publicacao(url, base) or TITULO_NAVEGACAO_CURTO.match(titulo):
             continue
+        eh_doc = bool(DOCUMENTO_EXT.search(urlparse(url).path))
+        minimo_efetivo = 3 if (eh_doc or (indice_documentos and len(titulo) >= 3)) else minimo_titulo
+        if len(titulo) < minimo_efetivo:
+            continue
+        if eh_doc and len(titulo) < 40:
+            titulo = _contextualizar_titulo_documento(texto, m.start(), titulo)
         chave = url.split("#")[0].rstrip("/").lower()
         if candidatos and candidatos[-1]["chave"] == chave:
             if len(titulo) > len(candidatos[-1]["titulo"]):
@@ -554,18 +599,30 @@ def publicacoes_da_listagem(texto, base, inicio, fim, minimo_titulo=15):
         anterior = candidatos[i - 1]["fim"] if i else max(0, c["inicio"] - 300)
         c["depois"] = texto[c["fim"]:proximo]
         c["antes"] = texto[anterior:c["inicio"]]
+        if indice_documentos:
+            # Em índices de documentos, a data da próxima reunião/sessão não
+            # pertence ao documento anterior: corta o trecho no cabeçalho seguinte.
+            corte = CABECALHO_CONTEXTO_DOC.search(c["depois"])
+            if corte:
+                c["depois"] = c["depois"][:corte.start()]
 
+    rotulo_depois = sum(1 for c in candidatos if _tem_rotulo_data(c["depois"]))
+    rotulo_antes = sum(1 for c in candidatos if _tem_rotulo_data(c["antes"]))
     depois = sum(1 for c in candidatos if escolher_data_publicacao(c["depois"], c["titulo"]))
     antes = sum(1 for c in candidatos if escolher_data_publicacao(c["antes"], c["titulo"]))
-    lado = "depois" if depois >= antes else "antes"
+    if rotulo_depois != rotulo_antes:
+        lado = "depois" if rotulo_depois > rotulo_antes else "antes"
+    else:
+        lado = "depois" if depois >= antes else "antes"
 
     vistos, publicacoes = set(), []
     for c in candidatos:
         if c["chave"] in vistos:
             continue
         vistos.add(c["chave"])
-        data = escolher_data_publicacao(c[lado], c["titulo"])
-        hora = HORA.search(c[lado]) if data else None
+        trecho_data = c["depois"] if (_tem_rotulo_data(c["depois"]) and not _tem_rotulo_data(c["antes"])) else c[lado]
+        data = escolher_data_publicacao(trecho_data, c["titulo"])
+        hora = HORA.search(trecho_data) if data else None
         publicacoes.append({
             "titulo": c["titulo"][:200],
             "url": c["url"],
@@ -621,16 +678,33 @@ def ler_feed(corpo, inicio, fim):
     return publicacoes
 
 
+def _hora_de_campo(valor):
+    texto = str(valor or "").strip()
+    if not texto or "T" not in texto or texto.startswith(("1969", "1000", "2499", "None")):
+        return ""
+    try:
+        instante = datetime.datetime.fromisoformat(texto.replace("Z", "+00:00"))
+        if instante.tzinfo:
+            instante = instante.astimezone(FUSO)
+        if instante.hour == 0 and instante.minute == 0 and instante.second == 0:
+            return ""
+        return instante.strftime("%H:%M")
+    except ValueError:
+        return ""
+
+
 def itens_plone(dados, inicio, fim):
     publicacoes = []
     for x in dados.get("items") or []:
         if not isinstance(x, dict) or x.get("@type") in ("Image",):
             continue
-        data = data_de_campo(x.get("effective")) or data_de_campo(x.get("created"))
+        campo_data = x.get("effective") if data_de_campo(x.get("effective")) else x.get("created")
+        data = data_de_campo(campo_data)
         publicacoes.append({
             "titulo": " ".join(str(x.get("title") or "").split())[:200],
             "url": x.get("@id", ""),
             "data": data.isoformat() if data else "",
+            "hora": _hora_de_campo(campo_data) if data else "",
             "descricao": " ".join(str(x.get("description") or "").split())[:300],
             "na_janela": bool(data and inicio <= data <= fim),
             "tipo": x.get("@type", ""),
@@ -714,8 +788,8 @@ class Cliente:
             endereco = f"{p.scheme}://{p.netloc}/robots.txt"
             leitor = urllib.robotparser.RobotFileParser(endereco)
             resposta = self._baixar(endereco, respeitar_robots=False)
-            if resposta["status"] is None:
-                # Falha de rede, nao resposta do site: uma segunda tentativa.
+            if resposta["status"] is None or resposta["status"] in (500, 502, 503, 504):
+                # Falha transitoria de rede ou 5xx no robots.txt: uma segunda tentativa.
                 time.sleep(5)
                 resposta = self._baixar(endereco, respeitar_robots=False)
             info = {"url": endereco, "status": resposta["status"], "crawl_delay": None,
@@ -743,6 +817,64 @@ class Cliente:
 
     def baixar(self, url, aceitar=None, extras=None):
         return self._baixar(url, aceitar=aceitar, respeitar_robots=True, extras=extras)
+
+    def post_json(self, url, payload, extras=None):
+        host = urlparse(url).netloc.lower()
+        registro = {"url": url, "status": None, "erro": "", "tipo": "", "bytes": 0, "ms": 0,
+                    "url_final": url, "texto": "", "corpo": b"", "bloqueio": ""}
+        leitor, info = self.regras(url)
+        if not leitor.can_fetch(AGENTE, url):
+            registro["status"] = "robots"
+            registro["erro"] = "robots.txt nao permite"
+            return registro
+        atraso = max(INTERVALO_HOST, float(info.get("crawl_delay") or 0))
+        self._esperar(host, atraso)
+        dados_bytes = json.dumps(payload).encode("utf-8") if not isinstance(payload, (bytes, bytearray)) else bytes(payload)
+        pedido = urllib.request.Request(url, data=dados_bytes, method="POST", headers={
+            "User-Agent": self.agente,
+            "Accept": "application/json",
+            "Content-Type": "application/json; charset=UTF-8",
+            "Accept-Language": "pt-BR,pt;q=0.9",
+            "Accept-Encoding": "gzip, deflate",
+            **(extras or {}),
+        })
+        comeco = time.monotonic()
+        corpo, cabecalhos = b"", None
+        try:
+            with self.abridor.open(pedido, timeout=TIMEOUT) as resposta:
+                corpo = resposta.read(LIMITE_BYTES + 1)
+                registro["status"] = resposta.status
+                registro["url_final"] = resposta.geturl()
+                cabecalhos = resposta.headers
+        except urllib.error.HTTPError as erro:
+            registro["status"] = erro.code
+            registro["erro"] = f"HTTP {erro.code}"
+            cabecalhos = erro.headers
+            try:
+                corpo = erro.read(300_000)
+            except Exception:
+                corpo = b""
+        except Exception as erro:
+            registro["erro"] = " ".join(str(erro).split())[:200]
+        registro["ms"] = int((time.monotonic() - comeco) * 1000)
+        self.requisicoes += 1
+        charset = None
+        if cabecalhos is not None:
+            registro["tipo"] = cabecalhos.get("Content-Type", "")
+            codificacao = (cabecalhos.get("Content-Encoding") or "").lower()
+            try:
+                if "gzip" in codificacao:
+                    corpo = gzip.decompress(corpo)
+                elif "deflate" in codificacao:
+                    corpo = zlib.decompress(corpo)
+            except Exception:
+                pass
+            charset = cabecalhos.get_content_charset()
+        registro["bytes"] = len(corpo)
+        registro["corpo"] = corpo
+        registro["texto"] = _decodificar(corpo, charset)
+        registro["bloqueio"] = _bloqueio(registro["status"], registro["texto"])
+        return registro
 
     def _baixar(self, url, aceitar=None, respeitar_robots=True, extras=None):
         host = urlparse(url).netloc.lower()
@@ -878,7 +1010,7 @@ MARCAS_ERRO_ORIGEM = (
 )
 
 
-def detectar_falha_conteudo(conteudo, publicacoes=None):
+def detectar_falha_conteudo(conteudo, publicacoes=None, url=""):
     """
     Identifica paginas de erro, bloqueio WAF/Cloudflare ou listagens dinamicas
     nao carregadas no HTML/Markdown.
@@ -903,8 +1035,10 @@ def detectar_falha_conteudo(conteudo, publicacoes=None):
         or (("pesquisar notícias" in t or "pesquisar noticias" in t) and "carregando" in t)
     ):
         return "conteudo_nao_extraido", "Listagem dinâmica não carregada no HTML (Carregando)."
-    if sem_links and "nenhum item encontrado" in t and "{{" in t and "}}" in t:
-        return "conteudo_nao_extraido", "Listagem dinâmica não renderizada (template JS vazio)."
+    if sem_links and "nenhum item encontrado" in t:
+        tem_filtro_data_url = bool(re.search(r"[?&](?:dtini|dt_inicio|datainicio|datainiciobusca|after)=", (url or "").lower()))
+        if ("{{" in t and "}}" in t) or (not tem_filtro_data_url and not datas_em(conteudo)):
+            return "conteudo_nao_extraido", "Listagem dinâmica não renderizada (Nenhum item encontrado)."
     return "", ""
 
 
@@ -966,36 +1100,124 @@ def _sem_navegacao(publicacoes):
     return publicacoes
 
 
-def listagem_html(cliente, fonte, inicio, fim):
+def _url_paginada_plone(base_url, offset):
+    sep = "&" if "?" in base_url else "?"
+    if "b_start:int=" in base_url:
+        return re.sub(r"b_start:int=\d+", f"b_start:int={offset}", base_url)
+    return f"{base_url}{sep}b_start:int={offset}"
+
+
+def listagem_html(cliente, fonte, inicio, fim, max_paginas=4):
     registro = _exigir(cliente.baixar(fonte["url"]), "listagem")
     base = registro["url_final"]
+    eh_indice = fonte.get("tipo_coleta") == "indice_documentos"
     regiao = _regiao_de_conteudo(registro["texto"])
     trecho = regiao if regiao else registro["texto"]
     texto = ler_html(trecho, base).texto()
-    categoria, motivo = detectar_falha_conteudo(texto)
+    categoria, motivo = detectar_falha_conteudo(texto, url=base)
     if categoria == "erro_conteudo_origem":
         raise FalhaColeta(motivo, tipo="erro_conteudo_origem", pular_firecrawl=True)
-    publicacoes = publicacoes_da_listagem(texto, base, inicio, fim)
+    publicacoes = publicacoes_da_listagem(texto, base, inicio, fim, indice_documentos=eh_indice)
     if fonte.get("padrao_link"):
         publicacoes = [p for p in publicacoes if fonte["padrao_link"] in p["url"]]
     publicacoes = _sem_navegacao(publicacoes)
-    categoria, motivo = detectar_falha_conteudo(texto, publicacoes)
+    categoria, motivo = detectar_falha_conteudo(texto, publicacoes, url=base)
     if categoria:
         raise FalhaColeta(motivo, tipo=categoria, pular_firecrawl=(categoria == "erro_conteudo_origem"))
-    return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": texto}
+
+    # Paginacao Plone (?b_start:int=30): segue enquanto toda a pagina atual
+    # ainda estiver dentro/apos 'inicio' e houver link de proxima pagina.
+    textos = [texto]
+    tem_paginacao_plone = "b_start:int=" in registro["texto"]
+    passo = len(publicacoes) if len(publicacoes) >= 10 else 30
+    vistos = {p["url"].split("#")[0].rstrip("/").lower() for p in publicacoes}
+    for pagina in range(1, max_paginas):
+        datas = [p["data"] for p in publicacoes if p.get("data")]
+        if not tem_paginacao_plone or len(publicacoes) < 10 or not datas or min(datas) < inicio.isoformat():
+            break
+        url_pag = _url_paginada_plone(base, pagina * passo)
+        reg_pag = cliente.baixar(url_pag)
+        if reg_pag["status"] != 200 or reg_pag["bloqueio"]:
+            break
+        trecho_pag = _regiao_de_conteudo(reg_pag["texto"]) or reg_pag["texto"]
+        texto_pag = ler_html(trecho_pag, base).texto()
+        novas = publicacoes_da_listagem(texto_pag, base, inicio, fim, indice_documentos=eh_indice)
+        if fonte.get("padrao_link"):
+            novas = [p for p in novas if fonte["padrao_link"] in p["url"]]
+        novas = _sem_navegacao(novas)
+        adicionadas = 0
+        for p in novas:
+            chave = p["url"].split("#")[0].rstrip("/").lower()
+            if chave not in vistos:
+                vistos.add(chave)
+                publicacoes.append(p)
+                adicionadas += 1
+        if not adicionadas:
+            break
+        textos.append(texto_pag)
+
+    return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": "\n\n".join(textos)}
 
 
-def api_volto(cliente, fonte, inicio, fim):
-    p = urlparse(fonte["url"])
+def _caminho_volto(url):
+    p = urlparse(url)
     partes = [x for x in p.path.split("/") if x]
-    site, caminho = partes[0], "/".join(partes[1:])
-    url = (f"{p.scheme}://{p.netloc}/{site}/++api++/{caminho}/@search?portal_type=News%20Item"
-           "&sort_on=effective&sort_order=descending&b_size=30"
-           "&metadata_fields=effective&metadata_fields=created&metadata_fields=Description")
-    dados = _json(_exigir(cliente.baixar(url, aceitar="application/json"), "API do Volto"), "API do Volto")
-    publicacoes = itens_plone(dados, inicio, fim)
-    for publicacao in publicacoes:
-        publicacao["url"] = publicacao["url"].replace("/++api++", "")
+    if len(partes) < 2:
+        raise FalhaColeta(f"API do Volto: caminho inválido em {url}")
+    return p.scheme, p.netloc, partes[0], "/".join(partes[1:])
+
+
+def api_volto(cliente, fonte, inicio, fim, b_size=30, max_paginas=5):
+    scheme, netloc, site, caminho = _caminho_volto(fonte["url"])
+
+    def montar_url_busca(s, n, st, cam, offset=0):
+        extra = f"&b_start={offset}" if offset > 0 else ""
+        return (
+            f"{s}://{n}/{st}/++api++/{cam}/@search?portal_type=News%20Item"
+            f"&sort_on=effective&sort_order=descending&b_size={b_size}{extra}"
+            "&metadata_fields=effective&metadata_fields=created&metadata_fields=Description"
+        )
+
+    url_busca = montar_url_busca(scheme, netloc, site, caminho, 0)
+    primeiro = cliente.baixar(url_busca, aceitar="application/json")
+    if primeiro["status"] == 404:
+        # Segue eventual redirecionamento da listagem publica (ex.: /noticias -> /central-de-conteudos/noticias).
+        redirecionado = cliente.baixar(fonte["url"])
+        if redirecionado["status"] == 200 and redirecionado["url_final"] != fonte["url"]:
+            scheme, netloc, site, caminho = _caminho_volto(redirecionado["url_final"])
+            url_busca = montar_url_busca(scheme, netloc, site, caminho, 0)
+            primeiro = cliente.baixar(url_busca, aceitar="application/json")
+
+    dados = _json(_exigir(primeiro, "API do Volto"), "API do Volto")
+    publicacoes = []
+    vistos = set()
+    for pagina in range(max_paginas):
+        if pagina > 0:
+            url_pag = montar_url_busca(scheme, netloc, site, caminho, pagina * b_size)
+            reg_pag = cliente.baixar(url_pag, aceitar="application/json")
+            if reg_pag["status"] != 200 or reg_pag["bloqueio"]:
+                break
+            dados = _json(reg_pag, "API do Volto")
+        lote = itens_plone(dados, inicio, fim)
+        novos = 0
+        for pub in lote:
+            pub["url"] = pub["url"].replace("/++api++", "")
+            chave = pub["url"].rstrip("/").lower()
+            if chave and chave not in vistos:
+                vistos.add(chave)
+                publicacoes.append(pub)
+                novos += 1
+        datas = [p["data"] for p in lote if p.get("data")]
+        total_disp = dados.get("items_total")
+        if (
+            len(lote) < b_size
+            or novos == 0
+            or not datas
+            or min(datas) < inicio.isoformat()
+            or (isinstance(total_disp, int) and (pagina + 1) * b_size >= total_disp)
+        ):
+            break
+
     texto = "\n".join(f"{p['data']} | {p['titulo']} | {p['url']} | {p['descricao']}" for p in publicacoes)
     return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": texto}
 
@@ -1008,10 +1230,33 @@ def _url_bcb(item):
     return _campo(item, "link", "url", "path")
 
 
-def api_bcb(cliente, fonte, inicio, fim):
+def api_bcb(cliente, fonte, inicio, fim, max_paginas=5):
     filtro = f"&refinementfilters=Data:range(datetime({inicio.isoformat()}),datetime({(fim + datetime.timedelta(days=1)).isoformat()}))"
-    dados = _json(_exigir(cliente.baixar(BCB_BUSCA.format(linhas=100, filtro=filtro), aceitar="application/json"), "API do BC"), "API do BC")
-    publicacoes = itens_json_generico(primeira_lista_de_objetos(dados), inicio, fim, montar_url=_url_bcb)
+    publicacoes, vistos = [], set()
+    for pagina in range(max_paginas):
+        url_busca = BCB_BUSCA.format(linhas=100, filtro=filtro)
+        if pagina > 0:
+            url_busca = url_busca.replace("&startrow=0", f"&startrow={pagina * 100}")
+        dados = _json(_exigir(cliente.baixar(url_busca, aceitar="application/json"), "API do BC"), "API do BC")
+        lote = itens_json_generico(primeira_lista_de_objetos(dados), inicio, fim, montar_url=_url_bcb)
+        novos = 0
+        for pub in lote:
+            chave = (pub.get("url") or pub.get("titulo") or "").lower()
+            if chave not in vistos:
+                vistos.add(chave)
+                publicacoes.append(pub)
+                novos += 1
+        total_rows = dados.get("TotalRows") if isinstance(dados, dict) else None
+        datas = [p["data"] for p in lote if p.get("data")]
+        if (
+            len(lote) < 100
+            or novos == 0
+            or not datas
+            or min(datas) < inicio.isoformat()
+            or (isinstance(total_rows, int) and (pagina + 1) * 100 >= total_rows)
+        ):
+            break
+
     listadas = len(publicacoes)
     if not publicacoes:
         # Janela sem normativo acontece; confere se a API continua respondendo.
@@ -1061,6 +1306,18 @@ def ler_linhas_receita(html_texto, url_padrao=""):
     return publicacoes
 
 
+def _raizes_orgao(orgao):
+    """
+    Extrai as siglas-raiz de um campo de orgao da Receita.
+
+    - 'ALF/BSB' ou 'Disit/SRRF08' (sem espacos) e unidade subordinada -> ['ALF'] / ['Disit'].
+    - 'RFB / CGIBS' ou 'PGFN / RFB' (separados por ' / ') sao coautores -> ['RFB', 'CGIBS'].
+    - 'RFB/PGFN' continua tendo 'RFB' na primeira posicao -> ['RFB'].
+    """
+    partes = [p.strip() for p in str(orgao or "").split(" / ") if p.strip()]
+    return [p.split("/")[0].strip() for p in partes if p.split("/")[0].strip()]
+
+
 def filtrar_por_orgao(publicacoes, orgaos):
     """
     So os atos dos orgaos da lista vao ao Gemini. Na Receita, a lista traz os
@@ -1069,8 +1326,8 @@ def filtrar_por_orgao(publicacoes, orgaos):
     IRF/SLS, SRRF08) ficam de fora. Em 30/09 eram 39 dos 52 atos da janela.
 
     O orgao vale pela parte antes da barra: 'ALF/BSB' e a alfandega de
-    Brasilia, 'RFB/PGFN' e ato conjunto da RFB. Ato sem orgao informado
-    continua indo, porque nao da para saber de onde e.
+    Brasilia, 'RFB/PGFN' ou 'PGFN / RFB' e ato conjunto da RFB. Ato sem orgao
+    informado continua indo, porque nao da para saber de onde e.
 
     Nada some: o ato excluido fica na coleta com 'enviar' falso e o motivo,
     e vai assim para o dossier guardado. Devolve a contagem por orgao.
@@ -1079,37 +1336,158 @@ def filtrar_por_orgao(publicacoes, orgaos):
     excluidos = Counter()
     for publicacao in publicacoes:
         orgao = (publicacao.get("orgao") or "").strip()
-        raiz = orgao.split("/")[0].strip()
-        if not publicacao.get("enviar") or not raiz or sem_acento(raiz).lower() in aceitos:
+        raizes = _raizes_orgao(orgao)
+        if not publicacao.get("enviar") or not raizes or any(sem_acento(r).lower() in aceitos for r in raizes):
             continue
         publicacao["enviar"] = False
         publicacao["excluida_pelo_filtro"] = f"Órgão {orgao} fora da lista de órgãos da fonte."
-        excluidos[raiz] += 1
+        excluidos[raizes[0]] += 1
     return dict(excluidos.most_common())
+
+
+RECEITA_API_URL = "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
+
+
+def _payload_receita(inicio=None, fim=None, pagina=1, quantidade=100):
+    return {
+        "tipoPesquisa": "formulario" if (inicio or fim) else "atosDia",
+        "termo": "",
+        "tipoData": "dataPublicacao",
+        "dataInicio": inicio.strftime("%d/%m/%Y") if inicio else "",
+        "dataFim": fim.strftime("%d/%m/%Y") if fim else "",
+        "anoAto": "",
+        "numeroAto": "",
+        "apenasAtosVigentes": False,
+        "apenasAtosInternos": False,
+        "publicado": True,
+        "internet": True,
+        "orgaosSelecionados": "",
+        "tiposAtosSelecionados": "",
+        "refino": {"tipoAtoFacet": "", "siglaOrgaoFacet": "", "anoAtoFacet": "", "idTipoAtoFacet": ""},
+        "ordenacaoColuna": "publicacao",
+        "ordenacaoDirecao": "desc",
+        "paginacaoPaginaAtual": pagina,
+        "paginacaoQuantidadePorPagina": quantidade,
+        "skipAggregations": True,
+    }
+
+
+def _converter_ato_api_receita(ato):
+    if not isinstance(ato, dict):
+        return None
+    id_ato = ato.get("idAto")
+    tipo_obj = ato.get("tipoAto") if isinstance(ato.get("tipoAto"), dict) else {}
+    tipo = " ".join(str(tipo_obj.get("nomeTipoAto") or "").split())
+    numero = " ".join(str(ato.get("numeroAto") or "").split())
+    orgaos_lista = [
+        " ".join(str(o.get("siglaOrgao") or "").split())
+        for o in (ato.get("orgaos") or [])
+        if isinstance(o, dict) and str(o.get("siglaOrgao") or "").strip()
+    ]
+    orgao = " / ".join(orgaos_lista)
+    datas = datas_em(str(ato.get("dataPublicacao") or ato.get("dataAto") or ""))
+    url = str(ato.get("urlVisualizacao") or "").strip()
+    if not url and id_ato:
+        url = f"https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/{id_ato}"
+    ementa = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", str(ato.get("ementa") or ""))).split())
+    partes_titulo = [x for x in (tipo, orgao) if x]
+    prefixo = " ".join(partes_titulo) or "Ato Normativo"
+    titulo = f"{prefixo} nº {numero}" if numero else prefixo
+    return {
+        "titulo": " ".join(titulo.split())[:200],
+        "url": url,
+        "data": datas[0].isoformat() if datas else "",
+        "descricao": ementa[:400],
+        "orgao": orgao,
+    }
+
+
+def api_receita(cliente, fonte, inicio, fim, paginas=6, por_pagina=100):
+    """Consulta a API pública oficial do portal Normas da Receita Federal."""
+    p = urlparse(fonte.get("url") or RECEITA_API_URL)
+    origem = f"{p.scheme or 'https'}://{p.netloc}" if p.netloc else "https://normas.receita.fazenda.gov.br"
+    if origem.startswith("http://normas.receita.fazenda.gov.br"):
+        origem = "https://normas.receita.fazenda.gov.br"
+    url_api = f"{origem}/api/indexacao/ato/pesquisar"
+    cabecalhos = {"Origin": origem, "Referer": f"{origem}/pesquisa"}
+
+    publicacoes, textos, vistos = [], [], set()
+    aviso = ""
+    for pagina in range(1, paginas + 1):
+        corpo = _payload_receita(inicio, fim, pagina=pagina, quantidade=por_pagina)
+        registro = _exigir(cliente.post_json(url_api, corpo, extras=cabecalhos), "API da Receita")
+        dados = _json(registro, "API da Receita")
+        if not isinstance(dados, dict) or not isinstance(dados.get("atos"), list):
+            raise FalhaColeta("API da Receita: resposta sem lista 'atos'")
+        lote = dados["atos"]
+        novos = 0
+        for bruto in lote:
+            convertido = _converter_ato_api_receita(bruto)
+            if not convertido:
+                continue
+            chave = convertido["url"] or f"{convertido['titulo']}|{convertido['data']}"
+            if chave in vistos:
+                continue
+            vistos.add(chave)
+            publicacoes.append(convertido)
+            textos.append(f"{convertido['data']} | {convertido['titulo']} | {convertido['url']} | {convertido['descricao']}")
+            novos += 1
+        qtd_paginas = dados.get("quantidadePaginas")
+        datas = [x["data"] for x in publicacoes if x.get("data")]
+        if (
+            not lote
+            or novos == 0
+            or len(lote) < por_pagina
+            or (isinstance(qtd_paginas, int) and pagina >= qtd_paginas)
+            or (datas and min(datas) < inicio.isoformat())
+        ):
+            break
+    else:
+        aviso = f"Limite de {paginas} páginas atingido na API da Receita ({len(publicacoes)} atos coletados)."
+
+    listadas = len(publicacoes)
+    if not publicacoes:
+        # Janela sem ato publicado: verifica se o indice da API responde (evita
+        # falso positivo de 'zero publicacoes listadas' em manhas sem edicao).
+        sonda = dict(_payload_receita(None, None, pagina=1, quantidade=5), tipoPesquisa="formulario")
+        reg_sonda = _exigir(cliente.post_json(url_api, sonda, extras=cabecalhos), "API da Receita")
+        dados_sonda = _json(reg_sonda, "API da Receita")
+        atos_sonda = dados_sonda.get("atos") if isinstance(dados_sonda, dict) else None
+        if isinstance(atos_sonda, list):
+            listadas = len(atos_sonda)
+
+    return {"publicacoes": publicacoes, "listadas": listadas, "texto": "\n".join(textos), "aviso": aviso}
 
 
 def tabela_receita(cliente, fonte, inicio, fim, paginas=6):
     """
-    A consulta do SIJUT ja filtrada pela data de publicacao da janela
-    (tipoData=2, dt_inicio, dt_fim), em ordem de publicacao, seguindo a
-    paginacao ate acabar. Sem o filtro, a pagina 1 traz os 24 atos mais
-    recentes e a paginacao volta vazia.
+    Coleta normas da Receita Federal:
+    - usa a API JSON oficial do portal Angular ('/api/indexacao/ato/pesquisar')
+      quando configurada para '/pesquisa' (ou quando 'consulta.action' já migrou
+      para o SPA Angular sem tabela HTML);
+    - preserva compatibilidade com tabelas HTML legadas ('consulta.action') em
+      fixtures/mocks de teste.
     """
+    url_cfg = fonte.get("url") or ""
+    suporta_post = hasattr(cliente, "post_json")
+    if suporta_post and "consulta.action" not in url_cfg:
+        return api_receita(cliente, fonte, inicio, fim, paginas=paginas)
+
     publicacoes, textos, aviso = [], [], ""
     filtro = f"&dt_inicio={inicio.strftime('%d/%m/%Y')}&dt_fim={fim.strftime('%d/%m/%Y')}".replace("/", "%2F")
-    base = fonte["url"] if "dt_inicio=" in fonte["url"] else fonte["url"] + filtro
+    base = url_cfg if "dt_inicio=" in url_cfg else url_cfg + filtro
     for pagina in range(1, paginas + 1):
         url = re.sub(r"([?&])p=\d+", rf"\g<1>p={pagina}", base)
         registro = _exigir(cliente.baixar(url), "tabela da Receita")
         linhas = ler_linhas_receita(registro["texto"], url_padrao=url)
+        if pagina == 1 and not linhas and suporta_post and "<table" not in (registro["texto"] or "").lower():
+            return api_receita(cliente, fonte, inicio, fim, paginas=paginas)
         if pagina == 2 and not linhas and len(publicacoes) >= 100:
-            # Com o filtro da janela, pagina 2 vazia quer dizer que acabou. So
-            # desconfia quando a primeira veio grande a ponto de parecer corte.
             aviso = f"A página 1 trouxe {len(publicacoes)} atos e a página 2 veio vazia: pode haver atos da janela fora da coleta."
         publicacoes.extend(linhas)
         textos.extend(f"{p['data']} | {p['titulo']} | {p['url']} | {p['descricao']}" for p in linhas)
         datas = [p["data"] for p in linhas if p["data"]]
-        if not linhas or not datas or min(datas) < inicio.isoformat() or url == fonte["url"] and "p=" not in url:
+        if not linhas or not datas or min(datas) < inicio.isoformat() or url == url_cfg and "p=" not in url:
             break
     return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": "\n".join(textos), "aviso": aviso}
 
@@ -1161,17 +1539,18 @@ def pagina_do_ano(cliente, fonte, inicio, fim):
             raise
         achou_pagina = True
         base = registro["url_final"].rstrip("/")
+        eh_indice = fonte.get("tipo_coleta") == "indice_documentos"
         trecho = _regiao_de_conteudo(registro["texto"]) or registro["texto"]
         texto = ler_html(trecho, base).texto()
-        categoria, motivo = detectar_falha_conteudo(texto)
+        categoria, motivo = detectar_falha_conteudo(texto, url=base)
         if categoria == "erro_conteudo_origem":
             raise FalhaColeta(motivo, tipo=categoria, url_fallback=url, pular_firecrawl=True)
         textos.append(texto)
         encontradas = [
-            p for p in publicacoes_da_listagem(texto, base, inicio, fim)
+            p for p in publicacoes_da_listagem(texto, base, inicio, fim, indice_documentos=eh_indice)
             if urlparse(p["url"]).path.rstrip("/").lower().startswith(urlparse(base).path.lower() + "/")
         ]
-        categoria, motivo = detectar_falha_conteudo(texto, encontradas)
+        categoria, motivo = detectar_falha_conteudo(texto, encontradas, url=base)
         if categoria:
             raise FalhaColeta(motivo, tipo=categoria, url_fallback=url)
         publicacoes.extend(encontradas)
@@ -1180,17 +1559,36 @@ def pagina_do_ano(cliente, fonte, inicio, fim):
     return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": "\n\n".join(textos)}
 
 
-def wordpress(cliente, fonte, inicio, fim):
+def wordpress(cliente, fonte, inicio, fim, per_page=50, max_paginas=5):
     """A listagem da fonte mais as postagens do site na janela, pela API."""
     listagem = listagem_html(cliente, fonte, inicio, fim)
     p = urlparse(fonte["url"])
-    api = (f"{p.scheme}://{p.netloc}/wp-json/wp/v2/posts?per_page=20&_fields=date,link,title,excerpt"
-           f"&after={inicio.isoformat()}T00:00:00")
-    dados = _json(_exigir(cliente.baixar(api, aceitar="application/json"), "API do WordPress"), "API do WordPress")
-    postagens = itens_json_generico(dados if isinstance(dados, list) else [], inicio, fim)
+    postagens = []
+    for pagina in range(1, max_paginas + 1):
+        extra = f"&page={pagina}" if pagina > 1 else ""
+        api = (
+            f"{p.scheme}://{p.netloc}/wp-json/wp/v2/posts?per_page={per_page}{extra}"
+            f"&_fields=date,link,title,excerpt&after={inicio.isoformat()}T00:00:00"
+        )
+        reg = cliente.baixar(api, aceitar="application/json")
+        if pagina > 1 and reg["status"] in (400, 404):
+            break
+        dados = _json(_exigir(reg, "API do WordPress"), "API do WordPress")
+        lote = itens_json_generico(dados if isinstance(dados, list) else [], inicio, fim)
+        postagens.extend(lote)
+        datas = [x["data"] for x in lote if x.get("data")]
+        if len(lote) < per_page or not datas or min(datas) < inicio.isoformat():
+            break
+
+    combinadas, vistos = [], set()
+    for item in listagem["publicacoes"] + postagens:
+        chave = (item.get("url") or "").split("#")[0].rstrip("/").lower() or item.get("titulo", "").lower()
+        if chave and chave not in vistos:
+            vistos.add(chave)
+            combinadas.append(item)
     return {
-        "publicacoes": listagem["publicacoes"] + postagens,
-        "listadas": listagem["listadas"] + len(postagens),
+        "publicacoes": combinadas,
+        "listadas": len(combinadas),
         "texto": listagem["texto"],
     }
 
@@ -1422,8 +1820,99 @@ def coleta_mme_consultas(cliente, fonte, inicio, fim):
     return {"publicacoes": publicacoes, "listadas": total_listadas, "texto": ""}
 
 
+ONS_API_URL = (
+    "https://proxyportais.ons.org.br/ons.portalempregado.proxy/attachment/"
+    "_api/web/lists/getbytitle('Multicanais%20-%20Not%C3%ADcias')/items"
+)
+ONS_TERMO_SITE = "902c3577-c4b1-4d76-9780-bcb001c0e0c3"
+ONS_DETALHE_URL = "https://www.ons.org.br/paginas/noticias/details.aspx?i={id}"
+
+
+def _extrair_skiptoken_ons(proximo):
+    if not proximo or "?" not in str(proximo):
+        return ""
+    qs = parse_qs(urlparse(str(proximo)).query)
+    valores = qs.get("$skiptoken") or qs.get("skiptoken") or []
+    return valores[0] if valores else ""
+
+
+def api_ons(cliente, fonte, inicio, fim, por_pagina=30, max_paginas=5):
+    """
+    Consulta o endpoint público OData ('Multicanais - Notícias') consumido pelo
+    front-end oficial de www.ons.org.br/paginas/imprensa/noticias (wp_noticias.js),
+    sem necessidade de autenticação ou token.
+    """
+    filtro = quote(
+        f"PublishStatus eq 'Aprovado' and TaxCatchAll/IdForTerm eq '{ONS_TERMO_SITE}'"
+    )
+    cabecalhos = {
+        "Content-Type": "application/json;odata=verbose",
+        "odata-version": "3.0",
+        "CacheLevel": "User",
+        "Origin": "https://www.ons.org.br",
+        "Referer": "https://www.ons.org.br/paginas/imprensa/noticias",
+    }
+    publicacoes, textos, vistos = [], [], set()
+    skiptoken = ""
+    for _ in range(max_paginas):
+        extra_skip = f"$skiptoken={quote(skiptoken)}&" if skiptoken else ""
+        url = (
+            f"{ONS_API_URL}?{extra_skip}$select=Id,Title,Subtitle,PublishDate"
+            f"&$filter={filtro}&$orderby=PublishDate%20desc,Title%20asc&$top={por_pagina}"
+        )
+        registro = _exigir(
+            cliente.baixar(url, aceitar="application/json;odata=verbose", extras=cabecalhos),
+            "API do ONS",
+        )
+        dados = _json(registro, "API do ONS")
+        envelope = dados.get("d") if isinstance(dados, dict) else None
+        lote = envelope.get("results") if isinstance(envelope, dict) else None
+        if not isinstance(lote, list):
+            raise FalhaColeta("API do ONS: resposta sem lista 'd.results'")
+        novos = 0
+        for bruto in lote:
+            if not isinstance(bruto, dict):
+                continue
+            ident = bruto.get("Id")
+            titulo = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", str(bruto.get("Title") or ""))).split())[:200]
+            if not titulo:
+                continue
+            subtitulo = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", str(bruto.get("Subtitle") or ""))).split())[:300]
+            campo_data = str(bruto.get("PublishDate") or "")
+            data = data_de_campo(campo_data)
+            hora = _hora_de_campo(campo_data) if data else ""
+            url_item = ONS_DETALHE_URL.format(id=ident) if ident is not None and str(ident).strip() else fonte["url"]
+            chave = str(ident) if ident is not None and str(ident).strip() else f"{url_item}|{titulo}"
+            if chave in vistos:
+                continue
+            vistos.add(chave)
+            pub = {
+                "titulo": titulo,
+                "url": url_item,
+                "data": data.isoformat() if data else "",
+                "hora": hora,
+                "descricao": subtitulo,
+                "na_janela": bool(data and inicio <= data <= fim),
+            }
+            publicacoes.append(pub)
+            textos.append(f"{pub['data']} {pub['hora']} | {pub['titulo']} | {pub['url']} | {pub['descricao']}".strip())
+            novos += 1
+        skiptoken = _extrair_skiptoken_ons(envelope.get("__next"))
+        datas = [p["data"] for p in publicacoes if p.get("data")]
+        if (
+            not lote
+            or novos == 0
+            or len(lote) < por_pagina
+            or not skiptoken
+            or (datas and min(datas) < inicio.isoformat())
+        ):
+            break
+    return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": "\n".join(textos)}
+
+
 METODOS = {
     "mme_consultas": coleta_mme_consultas,
+    "ons": api_ons,
     "email": coleta_email,
     "html": listagem_html,
     "volto": api_volto,

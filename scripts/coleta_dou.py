@@ -27,11 +27,18 @@ Nenhuma IA: os Radares vem do filtro, e o resumo e o trecho, do proprio ato.
 """
 
 import datetime
+import http.cookiejar
 import html
+import io
 import json
+import os
 import re
 import time
 import unicodedata
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+import zipfile
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -39,6 +46,11 @@ BASE = Path(__file__).resolve().parent.parent
 CONFIG = BASE / "dou.json"
 LEITURA = "https://www.in.gov.br/leiturajornal?secao={secao}&data={data}"
 ATO = "https://www.in.gov.br/web/dou/-/{endereco}"
+INLABS_LOGIN_URL = "https://inlabs.in.gov.br/logar.php"
+INLABS_DOWNLOAD_URL = "https://inlabs.in.gov.br/index.php?p={dia}&dl={arquivo}"
+INLABS_ORIGEM_HEADER = {"origem": "736372697074"}
+CODIGOS_INLABS = {"dou1": "DO1", "dou2": "DO2", "dou3": "DO3"}
+JORNAIS_PESQUISA = {"dou1": 515, "dou2": 529, "dou3": 530}
 TAMANHO_RESUMO = 320
 # Ordem para abrir quando o teto aperta: o que e norma vem antes do que e
 # expediente. Tipo fora da lista vai para o fim, na ordem da edicao.
@@ -450,6 +462,227 @@ def resumo_e_trecho(lido, tamanho_trecho):
 
 
 # ---------------------------------------------------------------------------
+# INLABS (canal estruturado oficial da Imprensa Nacional em XML)
+# ---------------------------------------------------------------------------
+
+_CACHE_PACOTES_INLABS = {}
+_SESSOES_INLABS = {}
+
+
+def credenciais_inlabs(credenciais=None):
+    """Retorna (email, senha) se ambos estiverem configurados, ou ('', '')."""
+    if credenciais is not None:
+        email, senha = credenciais
+        return (str(email or "").strip(), str(senha or "").strip())
+    return (os.getenv("INLABS_EMAIL", "").strip(), os.getenv("INLABS_SENHA", "").strip())
+
+
+def limpar_cache_inlabs():
+    _CACHE_PACOTES_INLABS.clear()
+    _SESSOES_INLABS.clear()
+
+
+def url_visualizador_dou(data, secao, pagina):
+    jornal = JORNAIS_PESQUISA.get(secao, 515)
+    pag = pagina if isinstance(pagina, int) and pagina > 0 else 1
+    return (
+        f"https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?"
+        f"data={data.strftime('%d/%m/%Y')}&jornal={jornal}&pagina={pag}"
+    )
+
+
+def _remover_prefixo_repetido(texto, prefixo):
+    if prefixo and texto.startswith(prefixo):
+        return texto[len(prefixo):].strip(" -–—:.;,")
+    return texto
+
+
+def ler_pacote_inlabs(conteudo_zip, secao, data_padrao=None):
+    """
+    Extrai os atos estruturados de um pacote diario ZIP/XML do INLABS
+    (ex.: '2026-12-02-DO1.zip' ou '2026-12-02-DO3.zip').
+
+    Como o XML oficial do INLABS ja traz <Identifica>, <Ementa> e <Texto>
+    integrais de cada materia, o resumo e o trecho ficam prontos sem precisar
+    abrir paginas individuais em www.in.gov.br.
+    """
+    if not isinstance(conteudo_zip, (bytes, bytearray)) or not bytes(conteudo_zip).startswith(b"PK"):
+        raise FalhaDou("pacote INLABS inválido (não é arquivo ZIP)")
+    try:
+        pacote = zipfile.ZipFile(io.BytesIO(conteudo_zip))
+    except zipfile.BadZipFile as erro:
+        raise FalhaDou(f"pacote ZIP corrompido no INLABS: {erro}") from None
+
+    atos = []
+    posicao = 0
+    with pacote:
+        nomes_xml = sorted(
+            n for n in pacote.namelist()
+            if n.lower().endswith(".xml") and not n.startswith("__MACOSX")
+        )
+        for nome in nomes_xml:
+            bruto_xml = pacote.read(nome)
+            try:
+                raiz = ET.fromstring(bruto_xml)
+            except ET.ParseError:
+                # Alguns XMLs antigos trazem caracteres de controle invalidos.
+                limpo_xml = re.sub(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]", b" ", bruto_xml)
+                raiz = ET.fromstring(limpo_xml)
+            artigos = [raiz] if raiz.tag.lower().endswith("article") else raiz.findall(".//article")
+            for artigo in artigos:
+                corpo = artigo.find("body")
+                campo = (lambda tag: (corpo.findtext(tag) or "") if corpo is not None else "")
+                identifica = _limpo(campo("Identifica"))
+                titulo = identifica or _limpo(artigo.get("name"))
+                ementa = _limpo(campo("Ementa"))
+                texto_bruto = _limpo(campo("Texto"))
+                sem_titulo = _remover_prefixo_repetido(texto_bruto, titulo)
+                corpo_pos_ementa = _remover_prefixo_repetido(sem_titulo, ementa)
+                inicio = (f"{ementa} {corpo_pos_ementa}".strip() if ementa else sem_titulo)[:600]
+
+                orgao = _limpo(artigo.get("artCategory") or artigo.get("hierarchyStr"))
+                niveis = [_limpo(n) for n in orgao.split("/") if _limpo(n)]
+                pagina = int(re.sub(r"\D", "", str(artigo.get("numberPage") or "")) or 0)
+                edicao = str(artigo.get("editionNumber") or "")
+                data_str = data_iso(artigo.get("pubDate")) or (data_padrao.isoformat() if data_padrao else "")
+                data_ref = data_padrao or (datetime.date.fromisoformat(data_str) if data_str else datetime.date.today())
+
+                url_title = str(artigo.get("urlTitle") or "").strip()
+                pdf_page = str(artigo.get("pdfPage") or "").strip()
+                if url_title:
+                    url = ATO.format(endereco=url_title)
+                elif pdf_page:
+                    url = pdf_page
+                else:
+                    url = url_visualizador_dou(data_ref, secao, pagina)
+
+                destaque_bruto = " ".join(
+                    str(x or "").strip()
+                    for x in (
+                        artigo.get("highlightType"),
+                        artigo.get("highlightPriority"),
+                        artigo.get("highlight"),
+                        campo("Destaque"),
+                    )
+                    if str(x or "").strip()
+                )
+                eh_destaque = bool(destaque_bruto)
+                resumo_xml = ementa or cortar(sem_titulo, TAMANHO_RESUMO)
+
+                atos.append({
+                    "secao": secao,
+                    "posicao": posicao,
+                    "titulo": titulo,
+                    "identificacao": identifica or titulo,
+                    "tipo": _limpo(artigo.get("artType")),
+                    "orgao": orgao,
+                    "niveis": niveis,
+                    "url": url,
+                    "pagina": pagina,
+                    "edicao": edicao,
+                    "data": data_str,
+                    "inicio_do_texto": inicio,
+                    "ementa_da_leitura": ementa or ementa_da_leitura(inicio),
+                    "destaque": eh_destaque,
+                    "destaque_tipo": _limpo(artigo.get("highlightType") or ""),
+                    "_origem_inlabs": True,
+                    "_resumo_xml": resumo_xml,
+                    "_corpo_xml": corpo_pos_ementa if ementa else sem_titulo[len(resumo_xml.rstrip(" [...]")):].strip(),
+                })
+                posicao += 1
+    return atos
+
+
+def _sessao_inlabs(email, senha):
+    import coleta_direta
+
+    chave = (email, senha)
+    if chave in _SESSOES_INLABS:
+        return _SESSOES_INLABS[chave]
+    abridor = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    dados_login = urllib.parse.urlencode({"email": email, "password": senha}).encode("utf-8")
+    pedido = urllib.request.Request(
+        INLABS_LOGIN_URL,
+        data=dados_login,
+        headers={
+            "User-Agent": coleta_direta.USER_AGENT,
+            "Content-Type": "application/x-www-form-urlencoded",
+        },
+    )
+    with abridor.open(pedido, timeout=60) as resposta:
+        resposta.read(200_000)
+    _SESSOES_INLABS[chave] = abridor
+    return abridor
+
+
+def baixar_pacote_inlabs(secao, data, email, senha):
+    """Autentica no INLABS (reaproveitando sessao) e baixa o pacote ZIP da secao."""
+    import coleta_direta
+
+    codigo = CODIGOS_INLABS.get(secao)
+    if not codigo:
+        raise FalhaDou(f"seção INLABS desconhecida: {secao}")
+    chave_cache = (data.isoformat(), codigo, email)
+    if chave_cache in _CACHE_PACOTES_INLABS:
+        return _CACHE_PACOTES_INLABS[chave_cache]
+
+    abridor = _sessao_inlabs(email, senha)
+    dia = data.isoformat()
+    nome_zip = f"{dia}-{codigo}.zip"
+    url = INLABS_DOWNLOAD_URL.format(dia=dia, arquivo=nome_zip)
+    pedido = urllib.request.Request(
+        url,
+        headers={"User-Agent": coleta_direta.USER_AGENT, **INLABS_ORIGEM_HEADER},
+    )
+    with abridor.open(pedido, timeout=120) as resposta:
+        conteudo = resposta.read(200_000_000)
+    if not conteudo.startswith(b"PK"):
+        raise FalhaDou(
+            f"INLABS não devolveu pacote ZIP para {nome_zip} (credenciais recusadas ou edição ainda indisponível)"
+        )
+    _CACHE_PACOTES_INLABS[chave_cache] = conteudo
+    return conteudo
+
+
+def coletar_destaques_inlabs(data, credenciais=None, baixador_inlabs=None, secoes=("dou1", "dou2", "dou3")):
+    """
+    Extrai as matérias marcadas como Destaque oficial nos pacotes XML do INLABS,
+    no formato estruturado esperado por gerar_boletim.py (sem Firecrawl).
+    """
+    email, senha = credenciais_inlabs(credenciais)
+    if baixador_inlabs is None and not (email and senha):
+        raise FalhaDou("INLABS_EMAIL e INLABS_SENHA não configurados")
+    baixar_zip = baixador_inlabs or (lambda sec, dt: baixar_pacote_inlabs(sec, dt, email, senha))
+    destaques = []
+    total_listados = 0
+    for secao in secoes:
+        try:
+            pacote = baixar_zip(secao, data)
+        except Exception:
+            if secao == "dou1":
+                raise
+            continue
+        atos = ler_pacote_inlabs(pacote, secao, data_padrao=data)
+        total_listados += len(atos)
+        for ato in atos:
+            if not ato.get("destaque"):
+                continue
+            orgao = orgao_curto(ato)
+            titulo = f"{ato['titulo']} ({orgao})" if orgao and orgao not in ato["titulo"] else ato["titulo"]
+            destaques.append({
+                "titulo": titulo[:200],
+                "url": ato["url"],
+                "data": ato["data"] or data.isoformat(),
+                "hora": "",
+                "descricao": (ato.get("_resumo_xml") or ato.get("ementa_da_leitura") or "")[:320],
+                "na_janela": True,
+                "enviar": True,
+            })
+    texto = "\n".join(f"{p['data']} | {p['titulo']} | {p['url']} | {p['descricao']}" for p in destaques)
+    return {"publicacoes": destaques, "listadas": total_listados, "texto": texto}
+
+
+# ---------------------------------------------------------------------------
 # Coleta
 # ---------------------------------------------------------------------------
 
@@ -475,37 +708,65 @@ def orgao_curto(ato):
     return niveis[0]
 
 
-def coletar(fc, secoes, data, config=None, esperar=None, termos=None):
+def coletar(fc, secoes, data, config=None, esperar=None, termos=None, credenciais=None, baixador_inlabs=None):
     """
     Coleta as secoes pedidas da edicao de 'data' (datetime.date).
 
-    'secoes' e uma lista de codigos ('dou1', 'dou3'); 'esperar' e chamada
-    antes de cada pedido ao Firecrawl (o intervalo entre pedidos do
-    gerar_boletim); 'termos' sao as palavras-chave de cada Radar (do
-    prompt.md, se nao vierem). Devolve um registro por secao e o total:
-
-        {"secoes": {secao: {"listados", "selecionados", "abertos", "creditos",
-                            "atos", "erro", "aviso"}},
-         "grupos": [...], "creditos": n, "limite_atos_abertos": n}
+    Prioriza o canal estruturado oficial INLABS (XML em ZIP diario, 0 creditos
+    Firecrawl e imune ao bloqueio WAF de www.in.gov.br) quando INLABS_EMAIL e
+    INLABS_SENHA estao configurados ou 'baixador_inlabs' e fornecido; caso
+    contrario (ou se o INLABS falhar e 'fc' estiver disponivel), utiliza a
+    leitura do jornal via Firecrawl.
     """
     config = config or carregar_config()
     esperar = esperar or (lambda: None)
     termos = termos if termos is not None else termos_dos_radares()
-    resultado = {"edicao": data.isoformat(), "secoes": {}, "grupos": [], "creditos": 0, "limite_atos_abertos": config.get("limite_atos_abertos", 20)}
+    email_inlabs, senha_inlabs = credenciais_inlabs(credenciais)
+    usar_inlabs = baixador_inlabs is not None or bool(email_inlabs and senha_inlabs)
+    baixar_zip = baixador_inlabs or (lambda sec, dt: baixar_pacote_inlabs(sec, dt, email_inlabs, senha_inlabs))
+
+    resultado = {
+        "edicao": data.isoformat(),
+        "origem": "inlabs" if usar_inlabs else "firecrawl",
+        "secoes": {},
+        "grupos": [],
+        "creditos": 0,
+        "limite_atos_abertos": config.get("limite_atos_abertos", 20),
+    }
     todos = []
     for secao in secoes:
         filtro = Filtro(config, secao, termos)
-        registro = {"listados": 0, "selecionados": 0, "excluidos": {}, "abertos": 0, "creditos": 0, "atos": [], "erro": "", "aviso": ""}
+        registro = {
+            "listados": 0, "selecionados": 0, "excluidos": {}, "abertos": 0,
+            "creditos": 0, "atos": [], "erro": "", "aviso": "", "origem": "",
+        }
         resultado["secoes"][secao] = registro
-        esperar()
-        try:
-            bruto, creditos = _baixar(fc, LEITURA.format(secao=secao, data=data.strftime("%d-%m-%Y")), max_age=0)
-            registro["creditos"] += creditos
-            atos = ler_leitura(bruto, secao)
-        except Exception as erro:  # a secao fica com erro registrado e a coleta segue
-            registro["creditos"] += 1
-            registro["erro"] = f"{type(erro).__name__}: {erro}"[:300]
-            continue
+        atos = None
+        erro_inlabs = ""
+        if usar_inlabs:
+            try:
+                pacote = baixar_zip(secao, data)
+                atos = ler_pacote_inlabs(pacote, secao, data_padrao=data)
+                registro["origem"] = "inlabs"
+            except Exception as erro:
+                erro_inlabs = f"{type(erro).__name__}: {erro}"[:240]
+                if fc is None:
+                    registro["erro"] = erro_inlabs
+                    continue
+        if atos is None:
+            esperar()
+            try:
+                bruto, creditos = _baixar(fc, LEITURA.format(secao=secao, data=data.strftime("%d-%m-%Y")), max_age=0)
+                registro["creditos"] += creditos
+                atos = ler_leitura(bruto, secao)
+                registro["origem"] = "firecrawl"
+                if erro_inlabs:
+                    registro["aviso"] = f"Queda do INLABS para Firecrawl ({erro_inlabs})."
+            except Exception as erro:  # a secao fica com erro registrado e a coleta segue
+                registro["creditos"] += 1
+                detalhe_fc = f"{type(erro).__name__}: {erro}"[:240]
+                registro["erro"] = f"INLABS ({erro_inlabs}); Firecrawl ({detalhe_fc})"[:300] if erro_inlabs else detalhe_fc
+                continue
         registro["listados"] = len(atos)
         if not atos:
             registro["aviso"] = (f"A leitura do jornal de {data:%d/%m/%Y} veio sem atos: feriado, "
@@ -515,22 +776,40 @@ def coletar(fc, secoes, data, config=None, esperar=None, termos=None):
         registro["excluidos"] = dict(filtro.excluidos)
         todos.extend(registro["atos"])
 
-    resultado["grupos"] = agrupar(todos, config)
     tamanho = config.get("tamanho_trecho", 900)
-    for ato in escolher_para_abrir(resultado["grupos"], resultado["limite_atos_abertos"]):
-        registro = resultado["secoes"][ato["secao"]]
-        esperar()
-        try:
-            bruto, creditos = _baixar(fc, ato["url"])
-            registro["creditos"] += creditos
-            lido = ler_ato(bruto)
-        except Exception as erro:  # o ato entra com o comeco do texto da leitura
-            registro["creditos"] += 1
-            ato["nao_aberto"] = f"falha ao abrir: {type(erro).__name__}: {erro}"[:240]
-            continue
-        resumo, trecho = resumo_e_trecho(lido, tamanho)
-        ato.update(aberto=True, resumo=resumo, trecho=trecho, identificacao=lido["identifica"])
-        registro["abertos"] += 1
+    # Atos vindos do XML do INLABS ja trazem ementa e texto integrais sem Firecrawl.
+    for ato in todos:
+        if ato.pop("_origem_inlabs", False):
+            resumo_xml = ato.pop("_resumo_xml", "") or cortar(ato["inicio_do_texto"], TAMANHO_RESUMO)
+            corpo_xml = ato.pop("_corpo_xml", "")
+            ato.update(
+                aberto=True,
+                resumo=resumo_xml,
+                trecho=cortar(corpo_xml, tamanho) if corpo_xml else "",
+                identificacao=ato.get("identificacao") or ato["titulo"],
+            )
+            resultado["secoes"][ato["secao"]]["abertos"] += 1
+
+    pendentes_abertura = [a for a in todos if not a.get("aberto")]
+    resultado["grupos"] = agrupar(todos, config)
+    if pendentes_abertura:
+        grupos_pendentes = [g for g in resultado["grupos"] if any(not a.get("aberto") for a in g["atos"])]
+        for ato in escolher_para_abrir(grupos_pendentes, resultado["limite_atos_abertos"]):
+            if ato.get("aberto"):
+                continue
+            registro = resultado["secoes"][ato["secao"]]
+            esperar()
+            try:
+                bruto, creditos = _baixar(fc, ato["url"])
+                registro["creditos"] += creditos
+                lido = ler_ato(bruto)
+            except Exception as erro:  # o ato entra com o comeco do texto da leitura
+                registro["creditos"] += 1
+                ato["nao_aberto"] = f"falha ao abrir: {type(erro).__name__}: {erro}"[:240]
+                continue
+            resumo, trecho = resumo_e_trecho(lido, tamanho)
+            ato.update(aberto=True, resumo=resumo, trecho=trecho, identificacao=lido["identifica"])
+            registro["abertos"] += 1
 
     for ato in todos:
         if not ato.get("aberto"):

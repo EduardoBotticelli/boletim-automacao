@@ -2121,6 +2121,74 @@ def teste_mme_decisoes_nao_misturam_e_geracao_final_preserva_242_e_243():
     assert r.resumo["total_aprovados"] == 2, r.resumo
 
 
+def teste_duas_noticias_distintas_com_mesma_url_sao_preservadas_no_email_final():
+    """
+    Duas publicacoes distintas que compartilham a mesma URL (ex.: edicao unica
+    de newsletter ou pagina coletiva de atos) nao podem colidir na deduplicacao
+    final quando aprovadas na curadoria; duplicatas exatas continuam removidas.
+    """
+    url_comum = "https://tributario.com.br/boletim/edicao-2026-12-02"
+    item_a = {
+        "fonte": "Tributário.com",
+        "categoria": "Tributário",
+        "titulo": "CONFAZ regulamenta manutenção de incentivos de ICMS na transição",
+        "data_publicacao": "2026-12-02",
+        "resumo": "Convênio define cronograma de convalidação.",
+        "motivo_filtragem": "Ato normativo tributário.",
+        "palavras_chave_detectadas": ["ICMS"],
+        "boletins_confirmados": ["direito-tributario"],
+        "boletins_rejeitados": [],
+        "url": url_comum,
+        "boletins": ["direito-tributario"],
+    }
+    item_b = {
+        "fonte": "Tributário.com",
+        "categoria": "Tributário",
+        "titulo": "Reforma tributária exige revisão imediata de contratos para absorver CBS e IBS",
+        "data_publicacao": "2026-12-02",
+        "resumo": "Cláusulas de repasse tributário demandam adequação contratual.",
+        "motivo_filtragem": "Impacto tributário empresarial.",
+        "palavras_chave_detectadas": ["CBS", "IBS"],
+        "boletins_confirmados": ["direito-tributario"],
+        "boletins_rejeitados": [],
+        "url": url_comum,
+        "boletins": ["direito-tributario"],
+    }
+
+    # Duplicata exata (mesma URL + mesmo titulo) continua sendo eliminada,
+    # mas os dois titulos distintos na mesma URL permanecem.
+    dedup = gerador_final.remover_duplicados([item_a, dict(item_a), item_b])
+    assert [i["titulo"] for i in dedup] == [item_a["titulo"], item_b["titulo"]], dedup
+
+    boletim = boletim_exemplo()
+    boletim["itens"] = [item_a, item_b]
+    decisoes = payload(
+        [
+            decisao(
+                item_a["titulo"],
+                url_comum,
+                "Tributário.com",
+                "aprovado",
+                ["direito-tributario"],
+            ),
+            decisao(
+                item_b["titulo"],
+                url_comum,
+                "Tributário.com",
+                "aprovado",
+                ["direito-tributario"],
+            ),
+        ]
+    )
+
+    r = executar(boletim, decisoes)
+    assert r.codigo == 0, f"esperava sucesso, saida:\n{r.saida}"
+    assert r.resumo["total_aprovados"] == 2, r.resumo
+    html_trib = r.emails["direito-tributario"]
+    assert item_a["titulo"] in html_trib, "primeira noticia com URL compartilhada sumiu"
+    assert item_b["titulo"] in html_trib, "segunda noticia com URL compartilhada sumiu"
+
+
 TESTES = [
     teste_fluxo_completo,
     teste_atos_dou_do_regulatorio_entram_nas_secoes_cade_mec_mdic,
@@ -2153,6 +2221,7 @@ TESTES = [
     teste_todas_as_fontes_do_filtro1_tem_destino,
     teste_o_que_fica_fora_do_email_vai_para_o_resumo_com_o_motivo,
     teste_mme_decisoes_nao_misturam_e_geracao_final_preserva_242_e_243,
+    teste_duas_noticias_distintas_com_mesma_url_sao_preservadas_no_email_final,
 ]
 
 
