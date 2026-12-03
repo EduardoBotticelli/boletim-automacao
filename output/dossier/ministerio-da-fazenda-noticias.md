@@ -49,6 +49,148 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+AGRICULTURA FAMILIAR
+
+[Tesouro divulga artigo sobre financiamentos do Pronaf e destaca protagonismo das mulheres no programa](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-divulga-artigo-sobre-financiamentos-do-pronaf-e-destaca-protagonismo-das-mulheres-no-programa)
+
+02/12/2026
+
+-
+Mulheres responderam por mais de metade dos financiamentos do Pronaf em 2025 nas regiões Norte e Sudeste; estudo mostra forte participação feminina na agricultura familiar e grande expansão do programa
+
+Tags:
+
+[TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL)
+
+[PRONAF](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRONAF)
+
+[PROTAGONISMO FEMININO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROTAGONISMO%20FEMININO)
+
+TRIBUTAÇÃO
+
+[Fazenda e CGIBS aperfeiçoam regulamento da CBS e do IBS para facilitar implementação da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria)
+
+02/12/2026
+
+-
+Alterações trazem mais segurança jurídica, esclarecem regras operacionais e preparam sistemas para a implementação do novo modelo tributário
+
+Tags:
+
+[REGULAMENTAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REGULAMENTA%C3%87%C3%83O)
+
+[SEGURANÇA JURÍDICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEGURAN%C3%87A%20JUR%C3%8DDICA)
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+DEBATES
+
+[Seminário organizado pelo Pnuma discute redução da dependência de combustíveis fósseis](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/seminario-organizado-pelo-pnuma-discute-reducao-da-dependencia-de-combustiveis-fosseis)
+
+02/12/2026
+
+-
+Subsecretária de Transformação Ecológica, Carolina Grottera, destacou no encontro a elaboração do Mapa do Caminho Nacional para a redução gradual da dependência de combustíveis fósseis no país
+
+Tags:
+
+[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
+
+[COMBUSTÍVEIS FÓSSEIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMBUST%C3%8DVEIS%20F%C3%93SSEIS)
+
+[MAPA DO CAMINHO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MAPA%20DO%20CAMINHO%20NACIONAL)
+
+[COP-32](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COP-32)
+
+ATO CONJUNTO
+
+[Programa de conformidade reconhece boa-fé do contribuinte na transição da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria)
+
+02/12/2026
+
+-
+Ato Conjunto da Receita Federal e do Comitê Gestor do IBS regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé
+
+Tags:
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+[PROGRAMA DE CONFORMIDADE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROGRAMA%20DE%20CONFORMIDADE)
+
+[IBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS)
+
+[CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
+
+PGFN
+
+[Novas regras do programa Comprei começam a valer](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/novas-regras-do-programa-comprei-comecam-a-valer)
+
+02/12/2026
+
+-
+Mudanças publicadas em outubro começaram a valer a partir de dezembro
+
+Tags:
+
+[CONFORMIDADE FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONFORMIDADE%20FISCAL)
+
+[ALIENAÇÃO E AQUISIÇÃO DE BENS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ALIENA%C3%87%C3%83O%20E%20AQUISI%C3%87%C3%83O%20DE%20BENS)
+
+[PGFN](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGFN)
+
+DEBATES
+
+[PGFN participa do IV Seminário Nacional de Tributação do Agronegócio](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-participa-do-iv-seminario-nacional-de-tributacao-do-agronegocio)
+
+02/12/2026
+
+-
+Procuradora-geral da Fazenda Nacional destacou desafios do contencioso no setor com a reforma tributária
+
+Tags:
+
+[AGRONEGÓCIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AGRONEG%C3%93CIO)
+
+[TRIBUTAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRIBUTA%C3%87%C3%83O)
+
+[LITÍGIOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LIT%C3%8DGIOS)
+
+TECNOLOGIA
+
+[Receita Federal apresenta ferramenta de inteligência artificial generativa para orientar cidadãos sobre compras internacionais em linguagem simples](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apresenta-ferramenta-de-inteligencia-artificial-generativa-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples)
+
+02/12/2026
+
+-
+A nova IA Compras Internacionais responde livremente a dúvidas, explica cenários e orienta passo a passo com base direta nas normas e manuais oficiais do órgão
+
+Tags:
+
+[INTELIGÊNCIA ARTIFICIAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INTELIG%C3%8ANCIA%20ARTIFICIAL)
+
+[COMPRAS INTERNACIONAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMPRAS%20INTERNACIONAIS)
+
+[INOVAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INOVA%C3%87%C3%83O)
+
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
+
+COOPERAÇÃO
+
+[Receita Federal inaugura nova Aduana da Ponte Internacional Tancredo Neves](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-inaugura-nova-aduana-da-ponte-internacional-tancredo-neves)
+
+02/12/2026
+
+-
+As novas instalações permitirão o aprimoramento e a modernização dos procedimentos aduaneiros na fronteira entre Brasil e Argentina
+
+Tags:
+
+[ADUANEIRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ADUANEIRA)
+
+[COOPERAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COOPERA%C3%87%C3%83O)
+
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
+
 REFORMA TRIBUTÁRIA
 
 [Receita abre consulta pública sobre produtos da Zona Franca e alíquotas do IPI a partir de 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-abre-consulta-publica-sobre-produtos-da-zona-franca-e-aliquotas-do-ipi-a-partir-de-2027)
@@ -430,154 +572,6 @@ Tags:
 [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
 
 [SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL)
-
-AJUDA AO RS
-
-[PGFN prorroga vencimentos de dívidas e suspende cobranças em Tupanciretã/RS por calamidade pública](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pgfn-prorroga-vencimentos-de-dividas-e-suspende-cobrancas-em-tupancireta-rs-por-calamidade-publica)
-
-25/11/2026
-
--
-Medidas valem para contribuintes domiciliados no município gaúcho e incluem adiamento de parcelas para 2027 e suspensão de protestos por 90 dias
-
-Tags:
-
-[PARCELAMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PARCELAMENTO)
-
-[PACOTE FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PACOTE%20FISCAL)
-
-[CALAMIDADE PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CALAMIDADE%20P%C3%9ABLICA)
-
-[VENDAVAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=VENDAVAL)
-
-COOPERAÇÃO INTERNACIONAL
-
-[Receita Federal do Brasil e Receita e Alfândega do Reino Unido, assinam novo acordo de cooperação aduaneira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-do-brasil-e-receita-e-alfandega-do-reino-unido-assinam-novo-acordo-de-cooperacao-aduaneira)
-
-25/11/2026
-
--
-Iniciativa fortalece a parceria estratégica entre os dois países, amplia a troca de informações e reforça o combate a fraudes e ilícitos no comércio internacional
-
-Tags:
-
-[COOPERAÇÃO ADUANEIRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COOPERA%C3%87%C3%83O%20ADUANEIRA)
-
-[OEA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OEA)
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-[REINO UNIDO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REINO%20UNIDO)
-
-ARRECADAÇÃO
-
-[Arrecadação das receitas federais em outubro soma R$ 293,975 bilhões](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/arrecadacao-das-receitas-federais-em-outubro-soma-r-293-975-bilhoes)
-
-25/11/2026
-
--
-Resultado representa alta nominal de 12,24% e real de 7,28% na comparação com o mesmo mês de 2025
-
-Tags:
-
-[ARRECADAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ARRECADA%C3%87%C3%83O)
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-CONTAS PÚBLICAS
-
-[Secretaria de Política Econômica projeta crescimento de 1,9% para o PIB em 2026 e de 1,8% em 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/secretaria-de-politica-economica-projeta-crescimento-de-1-9-para-o-pib-em-2026-e-de-1-8-em-2027)
-
-24/11/2026
-
--
-Estimativas constam do Boletim MacroFiscal do mês de novembro, divulgado na segunda-feira (23/11)
-
-Tags:
-
-[BOLETIM MACROFISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BOLETIM%20MACROFISCAL)
-
-[PRODUTO INTERNO BRUTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRODUTO%20INTERNO%20BRUTO)
-
-[SERVIÇOS E INDÚSTRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SERVI%C3%87OS%20E%20IND%C3%9ASTRIA)
-
-[INFLAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INFLA%C3%87%C3%83O)
-
-CONCURSO
-
-[Receita Federal avança na contratação da FGV para organização do concurso da Carreira Tributária e Aduaneira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-avanca-na-contratacao-da-fgv-para-organizacao-do-concurso-da-carreira-tributaria-e-aduaneira)
-
-24/11/2026
-
--
-Publicação de ato no Portal Nacional de Contratações Públicas autoriza a contratação direta da Fundação Getúlio Vargas e marca mais uma etapa do processo que antecede a divulgação do edital
-
-Tags:
-
-[CONCURSO PÚBLICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONCURSO%20P%C3%9ABLICO)
-
-[FGV](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FGV)
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-[ANALISTA TRIBUTÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ANALISTA%20TRIBUT%C3%81RIO)
-
-[AUDITOR FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AUDITOR%20FISCAL)
-
-PUBLICAÇÃO
-
-[PromEC publica documento técnico em inglês sobre inclusão de gênero na Economia Circular](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/promec-publica-documento-tecnico-em-ingles-sobre-inclusao-de-genero-na-economia-circular)
-
-24/11/2026
-
--
-Publicação foi produzida em razão do Fórum Mundial de Economia Circular, realizado em 2026 na Índia, e com vistas ao mesmo evento que será realizado nos Estados Unidos, em 2027
-
-Tags:
-
-[ECONOMIA CIRCULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ECONOMIA%20CIRCULAR)
-
-[INCLUSÃO DE GÊNERO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INCLUS%C3%83O%20DE%20G%C3%8ANERO)
-
-[ÍNDIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=%C3%8DNDIA)
-
-[PUBLICAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PUBLICA%C3%87%C3%83O)
-
-TRIBUTAÇÃO
-
-[Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria)
-
-24/11/2026
-
--
-Mudanças envolvem procedimentos de declaração, apuração de receitas, repartição dos tributos e adaptações necessárias para a transição ao novo modelo tributário
-
-Tags:
-
-[SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL)
-
-[IBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS)
-
-[CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-[COMITÊ GESTOR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMIT%C3%8A%20GESTOR)
-
-SERVIÇOS
-
-[Mensagens atingidas por falha em Caixa Postal da Receita Federal serão reenviadas](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/mensagens-atingidas-por-falha-em-caixa-postal-da-receita-federal-serao-reenviadas)
-
-24/11/2026
-
--
-Problema foi identificado entre 9 e 11 de novembro; demais comunicações não foram afetadas
-
-Tags:
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-[CAIXA POSTAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CAIXA%20POSTAL)
 
 «
 Anterior

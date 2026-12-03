@@ -1,5 +1,37 @@
 id="content-core">
 
+INOVAÇÃO
+
+[Governo Federal propõe mecanismo inédito para impedir que organizações criminosas tenham acesso a recursos públicos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/governo-federal-propoe-mecanismo-inedito-para-impedir-que-organizacoes-criminosas-tenham-acesso-a-recursos-publicos)
+
+Projeto de Lei cria processo administrativo conduzido pela CGU para identificar vínculos com o crime organizado e impedir o acesso a contratos, benefícios e recursos públicos; decisões alcançarão contratos e licitações em todos os entes da Federação
+
+publicado
+
+02/12/2026
+
+16h06
+
+Notícia
+
+INTERNACIONAL
+
+[Brasil sedia evento para construção de estratégia regional anticorrupção com países andinos e amazônicos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/brasil-sedia-evento-para-construcao-de-estrategia-regional-anticorrupcao-com-paises-andinos-e-amazonicos)
+
+Iniciativa da CGU e do Coaf reúne representantes de cinco países em Brasília (DF); trabalho é realizado em parceria com a União Europeia
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+02/12/2026
+
+15h27
+
+Notícia
+
 UM ANO DE TIME BRASIL
 
 [Municípios de três regiões do Brasil adotam ferramentas da CGU para aprimorar corregedorias](https://www.gov.br/cgu/pt-br/assuntos/noticias/municipios-de-tres-regioes-do-brasil-adotam-ferramentas-da-cgu-para-aprimorar-corregedorias)
@@ -517,44 +549,6 @@ publicado
 18/11/2026
 
 15h28
-
-Notícia
-
-TRAJETÓRIA DE EVOLUÇÃO
-
-[Lei de Acesso à Informação completa 15 anos com avanços históricos em transparência e abertura de dados](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/lei-de-acesso-a-informacao-completa-15-anos-com-avancos-historicos-em-transparencia-e-abertura-de-dados)
-
-Marco da democracia brasileira, a LAI consolidou o acesso à informação como direito do cidadão; CGU atua para aprofundar prerrogativa por meio de novas ferramentas e ações de fomento ao tema
-
-publicado
-
-18/11/2026
-
-11h34
-
-Notícia
-
-LANÇAMENTO
-
-[CGU lança 10ª edição dos Cadernos Técnicos com reflexões sobre os três anos do SITAI](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-lanca-10a-edicao-dos-cadernos-tecnicos-com-reflexoes-sobre-os-tres-anos-do-sitai)
-
-Publicação reúne dez artigos sobre os avanços e desafios da integridade pública no Brasil, com experiências da União, de estados e de municípios
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-[Cadernos Técnicos](https://www.gov.br/cgu/@@search?SearchableText=Cadernos%20Técnicos)
-
-[Sitai](https://www.gov.br/cgu/@@search?SearchableText=Sitai)
-
-publicado
-
-17/11/2026
-
-18h46
 
 Notícia
 

@@ -49,6 +49,15 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+CONCESSÕES
+
+[ANTT destaca 11 leilões previstos para 2027 e expectativa de alcançar 50% da malha federal concedida até 2030](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-destaca-11-leiloes-previstos-para-2027-e-expectativa-de-alcancar-50-da-malha-federal-concedida-ate-2030)
+
+02/12/2026
+
+-
+Diretor Felipe Queiroz participou do EXAME Fórum de Infraestrutura, em São Paulo, e abordou a expansão das concessões e a modernização regulatória do setor
+
 ÉTICA E INTEGRIDADE
 
 [Comissão de Ética da ANTT registra 331 manifestações em 2026 e reforça atuação preventiva](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/comissao-de-etica-da-antt-registra-331-manifestacoes-em-2026-e-reforca-atuacao-preventiva)
@@ -309,15 +318,6 @@ FREE FLOW
 
 -
 ANTT orienta motoristas sobre pagamento de tarifas pendentes, comprovantes e direitos dos usuários; fim do período excepcional não impede a regularização dos débitos
-
-FISCALIZAÇÃO
-
-[Operação Cerrado: ANTT apreende 23 veículos durante feriado e intensifica combate ao transporte clandestino em Goiás](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/operacao-cerrado-antt-apreende-23-veiculos-durante-feriado-e-intensifica-combate-ao-transporte-clandestino-em-goias)
-
-23/11/2026
-
--
-Fiscalização percorreu mais de 3.500 quilômetros entre 16 e 23 de novembro, identificou irregularidades que colocam a vida de passageiros em risco
 
 «
 Anterior

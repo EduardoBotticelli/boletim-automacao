@@ -49,6 +49,12 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+NOTA À IMPRENSA
+
+[Arábia Saudita – Investigação antidumping sobre as importações de carne de frango](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/arabia-saudita-2013-investigacao-antidumping-sobre-as-importacoes-de-carne-de-frango)
+
+02/12/2026
+
 AGRONEGÓCIO
 
 [Ministro André de Paula participa da abertura do Encontro Nacional do Agro e dos Adidos Agrícolas 2026](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-abertura-do-encontro-nacional-do-agro-e-dos-adidos-agricolas-2026)
@@ -424,12 +430,6 @@ INTEGRAÇÃO
 
 -
 Primeira edição do programa, realizado pelo Mapa, reuniu profissionais da Argentina, do Chile e do Equador em uma imersão de quatro dias na cadeia produtiva do café brasileiro
-
-NOTA OFICIAL
-
-[Mapa manifesta preocupação com adiamento de votação da União Europeia sobre exportações brasileiras de carne de aves e mel](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-manifesta-preocupacao-com-adiamento-de-votacao-da-uniao-europeia-sobre-exportacoes-brasileiras-de-carne-de-aves-e-mel)
-
-17/11/2026
 
 «
 Anterior

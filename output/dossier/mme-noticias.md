@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+LRCAP 2026 – ARMAZENAMENTO NACIONAL
+
+[Leilão inédito de baterias contrata 2 GW para modernizar o setor elétrico](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/leilao-inedito-de-baterias-contrata-para-modernizar-o-setor-eletrico)
+
+02/12/2026
+
+-
+Com regras de conteúdo nacional certificadas pelo BNDES, o certame integra o Novo PAC. A tecnologia amplia o aproveitamento de fontes renováveis a partir de 2028
+
+Energia, Minerais e Combustíveis
+
+[MME participa de encontro do MERCOSUL sobre mineração e geologia](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-participa-de-encontro-do-mercosul-sobre-mineracao-e-geologia)
+
+02/12/2026
+
+-
+Reunião em Montevidéu contou com autoridades de países sul-americanos e marcou a assinatura de declaração para fortalecer a cooperação regional no setor mineral
+
 AVISO DE PAUTA
 
 [Alexandre Silveira participa, em São Paulo, do primeiro leilão de baterias da história do Brasil](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/alexandre-silveira-participa-em-sao-paulo-do-primeiro-leilao-de-baterias-da-historia-do-brasil)
@@ -300,24 +318,6 @@ TRANSIÇÃO ENERGÉTICA
 
 -
 Reunião estabelece ações para definir as prioridades de 2027 a 2029, incluindo novas diretrizes regulatórias e medidas para impulsionar o setor no Brasil
-
-Transição Energética
-
-[Ministério de Minas e Energia defende, na COP31, diálogo com os estados para avançar na transição energética](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/ministerio-de-minas-e-energia-defende-na-cop31-dialogo-com-os-estados-para-avancar-na-transicao-energetica)
-
-13/11/2026
-
--
-Em painel do ABEMA Day, a secretária Nacional de Transição Energética e Planejamento destacou diagnóstico e diálogo como pilares da atuação do Ministério junto aos governos estaduais
-
-Energia elétrica
-
-[Leilões de Energia Existente A-1, A-2 e A-3 movimentam cerca de R$ 14,25 bi e reforçam a atratividade do setor elétrico](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/leiloes-de-energia-existente-a-1-a-2-e-a-3-movimentam-cerca-de-r-14-25-bi-e-reforcam-a-atratividade-do-setor-eletrico)
-
-13/11/2026
-
--
-O objetivo dos certames foi garantir o suprimento adequado de energia elétrica no Brasil, promovendo a contratação de energia de maneira eficiente e econômica, a fim de atender às necessidades do mercado regulado
 
 «
 Anterior

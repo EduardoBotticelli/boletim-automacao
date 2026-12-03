@@ -1,5 +1,35 @@
 id="content-core">
 
+[INPI divulga nova página de legislação de patentes](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-nova-pagina-de-legislacao-de-patentes)
+
+tags:
+
+[patentes](https://www.gov.br/inpi/@@search?SearchableText=patentes)
+
+[legislação](https://www.gov.br/inpi/@@search?SearchableText=legislação)
+
+publicado
+
+02/12/2026
+
+15h12
+
+Notícia
+
+[INPI apresenta novo Fale Conosco em encontro com usuários](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-apresenta-novo-fale-conosco-em-encontro-com-usuarios)
+
+tags:
+
+[Fale conosco](https://www.gov.br/inpi/@@search?SearchableText=Fale%20conosco)
+
+publicado
+
+02/12/2026
+
+14h07
+
+Notícia
+
 [INPI participa do lançamento do Fórum Origens Pernambuco e entrega certificados de Indicações Geográficas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-participa-do-lancamento-do-forum-origens-pernambuco-e-entrega-certificados-de-indicacoes-geograficas)
 
 tags:
@@ -453,40 +483,6 @@ publicado
 18/11/2026
 
 17h05
-
-Notícia
-
-[Renovação de pesquisa sobre inteligência estratégica em inovação](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/renovacao-de-pesquisa-sobre-inteligencia-estrategica-em-inovacao)
-
-tags:
-
-[bolsista](https://www.gov.br/inpi/@@search?SearchableText=bolsista)
-
-[pesquisa](https://www.gov.br/inpi/@@search?SearchableText=pesquisa)
-
-[PDPI](https://www.gov.br/inpi/@@search?SearchableText=PDPI)
-
-publicado
-
-17/11/2026
-
-11h27
-
-Notícia
-
-[INPI destaca avanços em IA e cooperação internacional em evento da América Latina](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-destaca-avancos-em-ia-e-cooperacao-internacional-em-evento-na-america-latina)
-
-tags:
-
-[cooperação internacional](https://www.gov.br/inpi/@@search?SearchableText=cooperação%20internacional)
-
-[inteligência artificial](https://www.gov.br/inpi/@@search?SearchableText=inteligência%20artificial)
-
-publicado
-
-17/11/2026
-
-08h35
 
 Notícia
 

@@ -1,251 +1,30 @@
-![](https://www.ons.org.br/Style%20Library/custom/img/favicon.ico?rev=44)
-
-[Ativar o modo mais acessível](https://www.ons.org.br/paginas/imprensa/noticias#)
-
-[Desativar o modo mais acessível](https://www.ons.org.br/paginas/imprensa/noticias#)
-
-Comando para Ignorar Faixa de Opções
-
-
-Ir para o conteúdo principal
-
-
-[Desligar Animações](https://www.ons.org.br/paginas/imprensa/noticias#)
-
-[Ligar Animações](https://www.ons.org.br/paginas/imprensa/noticias#)
-
-Imprensa
-
-# Notícias
-
-Nenhum item encontrado
-
-- [Protocolo ONS](https://www.ons.org.br/topo/protocolo-ons)
-- [SINtegre](https://www.ons.org.br/topo/acesso-restrito)
-- [onstec](https://onstec.ons.org.br/)
-- [Trabalhe no ONS](https://www.ons.org.br/paginas/sobre-o-ons/trabalhe-no-ons/oportunidades)
-- [Visite o ONS](https://www.ons.org.br/topo/visite-o-ons)
-- [Fale Conosco](https://www.ons.org.br/topo/fale-conosco)
-- [Fornecedores](http://www.ons.org.br/Paginas/topo/portal-de-fornecedores.aspx)
-
-Os websites do ONS podem usar cookies e outras tecnologias para permitir funcionalidades como: melhorar o funcionamento técnico das páginas, mensurar a audiência do website e apresentar conteúdos relevantes, oferecendo uma melhor experiência baseada em suas preferências. Ao acessar, você concorda com essas condições.
-
-
-
-
-
-
-
-
-
-
-[Conheça nossa Política de Proteção de Dados Pessoais e Privacidade.](https://admwww.ons.org.br/AcervoDigitalDocumentosEPublicacoes/POL.PRV_Prote%C3%A7%C3%A3o-de-Dados-Pessoais-e-Privacidade.pdf)
-
-Concordo
-
-
-
-
-
-
-
-
-
-
-
-
-Os websites do ONS podem usar cookies e outras tecnologias para permitir funcionalidades como: melhorar o funcionamento técnico das páginas, mensurar a audiência do website e apresentar conteúdos relevantes, oferecendo uma melhor experiência baseada em suas preferências. Ao acessar, você concorda com essas condições.
-
-
-
-
-
-
-
-
-
-[Conheça nossa Política de Proteção de Dados Pessoais e Privacidade.](https://admwww.ons.org.br/AcervoDigitalDocumentosEPublicacoes/POL.PRV_Prote%C3%A7%C3%A3o-de-Dados-Pessoais-e-Privacidade.pdf)
-
-Concordo
-
-
-
-
-
-
-
-
-
-
-
-Dom
-
-Seg
-
-Ter
-
-Qua
-
-Qui
-
-Sex
-
-Sab
-
-29
-
-30
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-14
-
-15
-
-16
-
-17
-
-18
-
-19
-
-20
-
-21
-
-22
-
-23
-
-24
-
-25
-
-26
-
-27
-
-28
-
-29
-
-30
-
-31
-
-1
-
-2
-
-Dom
-
-Seg
-
-Ter
-
-Qua
-
-Qui
-
-Sex
-
-Sab
-
-29
-
-30
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-14
-
-15
-
-16
-
-17
-
-18
-
-19
-
-20
-
-21
-
-22
-
-23
-
-24
-
-25
-
-26
-
-27
-
-28
-
-29
-
-30
-
-31
-
-1
-
-2
-
-Recursos Assistivos
-
-Acessível em Libras
+2026-12-02 21:17 | Diretor-Geral do ONS participa de primeiro leilão de baterias e destaca preparação do setor para o futuro | https://www.ons.org.br/paginas/noticias/details.aspx?i=13637 | Certame, que contratou 2,1GW de potência e R$ 14,9 bilhões de investimento, deve ampliar a flexibilidade e a confiabilidade do Sistema Interligado Nacional (SIN)
+2026-12-01 11:01 | ONS atualizará Painel de Margens para Escoamento de Geração | https://www.ons.org.br/paginas/noticias/details.aspx?i=13628 | Nova versão será publicada até 21 de dezembro com resultados revisados para o escoamento de geração
+2026-11-30 17:30 | ONS abre consulta externa sobre a Sistemática da 1ª Temporada de Acesso de 2027 | https://www.ons.org.br/paginas/noticias/details.aspx?i=13624 | Agentes poderão enviar contribuições até 11 de dezembro
+2026-11-30 16:05 | ONS amplia informações sobre curtailment | https://www.ons.org.br/paginas/noticias/details.aspx?i=13622 | Seção no site foi reestruturada, reforçando a transparência e atendendo a uma demanda apresentada por agentes do setor em diálogo com o Operador
+2026-11-27 17:36 | ONS prevê crescimento da carga no SIN e em todos os subsistemas ao final de dezembro | https://www.ons.org.br/paginas/noticias/details.aspx?i=13612 | Nordeste registra a maior projeção de aumento de carga com 12,1%
+2026-11-27 17:05 | ONS abre período para envio de ofertas do 2º Mecanismo Competitivo de Serviço Ancilar para Suporte de Potência Reativa | https://www.ons.org.br/paginas/noticias/details.aspx?i=13610 | Agentes poderão submeter propostas entre 30 de novembro e 8 de dezembro para prestação do serviço em áreas de interesse
+2026-11-27 09:30 | ONS indica como média a probabilidade de acionamento do Plano de Gestão de Excedentes de Energia em 29 de novembro de 2026 | https://www.ons.org.br/paginas/noticias/details.aspx?i=13600 | Equipe técnica continuará monitorando as condições para garantir a adequada operação do SIN durante os períodos de carga reduzida
+2026-11-26 21:57 | ONS confirma restabelecimento total das cargas no Amazonas e em Roraima | https://www.ons.org.br/paginas/noticias/details.aspx?i=13599 | Às 20h33 desta quinta-feira (26/11) todas as cargas dos estados do Amazonas, de Roraima e do Pará estavam totalmente restabelecidas
+2026-11-26 19:34 | Nota sobre Ocorrência em Manaus e Roraima - 26.11.2026 - Atualização às 19h17m | https://www.ons.org.br/paginas/noticias/details.aspx?i=13598 | O ONS confirma que, às 16h35 desta quinta-feira, 26 de novembro, houve o desligamento das linhas de transmissão de 500 kV Jurupari/Oriximiná C1 e C2
+2026-11-26 18:03 | Nota sobre Ocorrência em Manaus e Roraima - 26.11.2026 | https://www.ons.org.br/paginas/noticias/details.aspx?i=13597 | O ONS confirma que, às 16h35 desta quinta-feira, 26 de novembro, houve o desligamento das linhas de transmissão de 500 kV Jurupari/Oriximiná C1 e C2
+2026-11-25 16:00 | ONS renova certificação internacional de qualidade da Auditoria Interna | https://www.ons.org.br/paginas/noticias/details.aspx?i=13586 | Reconhecimento do IIA Brasil reafirma aderência do Operador às melhores práticas globais de governança e auditoria
+2026-11-24 15:35 | ONS promove treinamento para as concessionárias e permissionárias de distribuição sobre a utilização do novo SGIntegração | https://www.ons.org.br/paginas/noticias/details.aspx?i=13578 | Encontro presencial será realizado no dia 9 de dezembro, no Rio de Janeiro
+2026-11-19 18:06 | ONS: projeções de afluências seguem acima da Média de Longo Termo em dois subsistemas ao final do mês | https://www.ons.org.br/paginas/noticias/details.aspx?i=13566 | Sul registra a maior projeção de ENA, com 301% da MLT; Sudeste/Centro-Oeste deve atingir 149%
+2026-11-19 17:48 | ONS aponta como média a probabilidade de acionamento do Plano de Gestão de Excedentes de Energia em 22 de novembro de 2026 | https://www.ons.org.br/paginas/noticias/details.aspx?i=13565 | Para o dia 20 de novembro não haverá acionamento do Plano
+2026-11-19 15:22 | ONS apresenta cronograma da 1ª Temporada de Acesso de 2027 da PNAST | https://www.ons.org.br/paginas/noticias/details.aspx?i=13561 | Em evento online, Operador informou que nova janela de cadastramento começa em janeiro e terá novas rotas que ampliam sua previsibilidade
+2026-11-18 17:42 | Carga de energia no Sistema Interligado Nacional registra avanço de 4,3%, em setembro | https://www.ons.org.br/paginas/noticias/details.aspx?i=13555 | No acumulado dos últimos 12 meses, o comportamento foi de crescimento de 3,0% em relação ao período anterior
+2026-11-16 17:46 | ONS, CCEE e EPE lançam portal do Novo Modelo computacional do setor elétrico brasileiro | https://www.ons.org.br/paginas/noticias/details.aspx?i=13545 | Site reúne informações sobre ferramenta, construída em código aberto e que terá a participação dos agentes em sua validação e aprimoramento
+2026-11-16 16:30 | ONS realiza consulta externa sobre Sandbox Regulatório de Suporte de Potência Reativa para Controle de Tensão | https://www.ons.org.br/paginas/noticias/details.aspx?i=13544 | Contribuições podem ser enviadas até 18 de novembro. Workshop ONS/CCEE, em 24 de novembro, apresentará os encaminhamentos da consulta e a plataforma para envio de ofertas dos agentes
+2026-11-13 18:43 | ONS: subsistema Sudeste/Centro-Oeste tem previsão de Energia Armazenada de 58,6% ao final de novembro | https://www.ons.org.br/paginas/noticias/details.aspx?i=13535 | Cenário favorável reforça a segurança energética no período úmido
+2026-11-13 17:28 | ONS indica como média a probabilidade de acionamento do Plano de Gestão de Excedentes de Energia em 15 de novembro de 2026 | https://www.ons.org.br/paginas/noticias/details.aspx?i=13534 | Equipe técnica continuará monitorando as condições para garantir a adequada operação do SIN durante os períodos de carga reduzida
+2026-11-12 10:00 | ONS informa novas regras nos Procedimentos de Rede para cadastro de agentes e representantes | https://www.ons.org.br/paginas/noticias/details.aspx?i=13521 | Submódulo 1.4 entra em vigor em 1º de janeiro de 2027 e fortalece a gestão das informações cadastrais
+2026-11-10 17:50 | Diretor-geral do ONS assume presidência do GO15, principal fórum global de operadores de sistemas elétricos | https://www.ons.org.br/paginas/noticias/details.aspx?i=13515 | Atualmente na vice-presidência, Marcio Rea presidirá o grupo em 2027, consolidando o protagonismo brasileiro no setor energético mundial
+2026-11-10 15:00 | ONS realizará webinar para apresentar a 1ª Temporada de Acesso de 2027 | https://www.ons.org.br/paginas/noticias/details.aspx?i=13508 | Evento reunirá agentes do setor elétrico para apresentar avanços e detalhar o cronograma previsto
+2026-11-06 17:28 | ONS: Projeções de afluências ficam acima da Média de Longo Termo em dois subsistemas ao final do mês | https://www.ons.org.br/paginas/noticias/details.aspx?i=13497 | Sul registra a maior projeção de ENA para o fim de novembro, com 247% da MLT; Sudeste/Centro-Oeste deve atingir 138%
+2026-11-06 17:00 | ONS indica como média a probabilidade de acionamento do Plano de Gestão de Excedentes de Energia em 8 de novembro de 2026 | https://www.ons.org.br/paginas/noticias/details.aspx?i=13496 | Equipe técnica continuará monitorando as condições para garantir a adequada operação do SIN durante os períodos de carga reduzida
+2026-11-06 12:35 | ONS apresenta ao CMSE projeções até o mês de abril de 2027 | https://www.ons.org.br/paginas/noticias/details.aspx?i=13495 | Sudeste/Centro-Oeste e Nordeste têm indicação de melhora de precipitação ao longo do período
+2026-11-03 17:00 | ONS disponibiliza FAQ com orientações sobre Sistemas de Armazenamento de Energia e LRCAP | https://www.ons.org.br/paginas/noticias/details.aspx?i=13478 | Documento esclarece requisitos de acesso, conexão, operação e habilitação de empreendimentos no SIN, com caráter exclusivamente informativo
+2026-10-30 18:12 | ONS projeta aumento da demanda de carga no SIN de 6,4%, em novembro | https://www.ons.org.br/paginas/noticias/details.aspx?i=13469 | Operador também indica ENAs acima de Média de Longo Termo (MLT) no Sul e no Sudeste/Centro-Oeste: 201% da MLT e 145% da MLT, respectivamente
+2026-10-29 16:45 | ONS indica como baixa a probabilidade de acionamento do Plano de Gestão de Excedentes de Energia nos dias 1º e 2 de novembro de 2026 | https://www.ons.org.br/paginas/noticias/details.aspx?i=13459 | Equipe técnica continuará monitorando as condições para garantir a adequada operação do SIN durante os períodos de carga reduzida
+2026-10-29 13:00 | ONS lança Rede Potências para fortalecer a participação étnico-racial no setor energético | https://www.ons.org.br/paginas/noticias/details.aspx?i=13454 | Evento, em Brasília, reunirá diversas entidades do setor energético brasileiro

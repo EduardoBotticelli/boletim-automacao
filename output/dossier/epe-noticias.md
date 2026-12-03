@@ -64,6 +64,29 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[EPE apresenta metodologia para avaliação da flexibilidade operativa do SIN](https://www.epe.gov.br/pt/imprensa/noticias/epe-apresenta-metodologia-para-avaliacao-da-flexibilidade-operativa-do-sin)
+
+02/12/2026 -
+A EPE elaborou uma proposta de metodologia e métricas para a avaliação da flexibilidade operativa do SIN. O trabalho foi submetido à Consulta Pública pelo MME, com prazo para envio de contribuições até 11 de janeiro de 2027.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[EPE e MME concluem Programa de Formação em Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/epe-e-mme-concluem-programa-de-formacao-em-planejamento-energetico)
+
+02/12/2026 -
+A EPE e o MME concluíram o Programa de Formação em Planejamento Energético e Atuação da EPE, iniciativa voltada ao intercâmbio de conhecimentos e ao aprimoramento das capacidades técnicas relacionadas ao planejamento e à formulação da política energética brasileira.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+
+[EPE conquista Selo Diamante de Transparência Pública pelo segundo ano consecutivo](https://www.epe.gov.br/pt/imprensa/noticias/epe-conquista-selo-diamante-de-transparencia-publica-pelo-segundo-ano-consecutivo)
+
+02/12/2026 -
+A Empresa de Pesquisa Energética (EPE) conquistou, pelo segundo ano consecutivo, o Selo Diamante do Programa Nacional de Transparência Pública (PNTP), que avalia a transparência ativa prevista na Lei de Acesso à Informação.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+
 [Pobreza Energética é tema de encontro promovido pela EPE, MME e Cepal](https://www.epe.gov.br/pt/imprensa/noticias/pobreza-energetica-e-tema-de-encontro-promovido-pela-epe-mme-e-cepal)
 
 01/12/2026 -
@@ -126,26 +149,6 @@ Embaixadores da Empresa de Pesquisa Energética (EPE) estiveram na terça-feira,
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
 [Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-
-[Na COP31, EPE apresenta estudos, ferramenta interativa e avanços regulatórios sobre armazenamento hidráulico, biodiversidade e captura de carbono](https://www.epe.gov.br/pt/imprensa/noticias/na-cop31-epe-apresenta-estudos-ferramenta-interativa-e-avancos-regulatorios-sobre-armazenamento-hidraulico-biodiversidade-e-captura-de-carbono)
-
-26/11/2026 -
-Entre 9 e 20 de novembro, a Empresa de Pesquisa Energética (EPE) esteve na 31ª Conferência das Partes da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (COP31), que reuniu líderes de quase 200 países em Antália, na Turquia, para debates sobre o enfrentamento à mudança do clima.
-
-[EPE prestigia lançamento do livro “10 Anos da Lei das Estatais”](https://www.epe.gov.br/pt/imprensa/noticias/epe-prestigia-lancamento-do-livro-10-anos-da-lei-das-estatais-)
-
-26/11/2026 -
-A Empresa de Pesquisa Energética (EPE) marcou presença, em 24 de novembro, no lançamento do livro 10 Anos da Lei das Estatais, iniciativa da Companhia Energética de Minas Gerais (Cemig) e da Ordem dos Advogados do Brasil de Minas Gerais (OAB-MG), realizada na Biblioteca do Supremo Tribunal Federal (STF), em Brasília (DF).
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-
-[EPE destaca o papel estratégico da geração hidrelétrica no futuro do setor elétrico brasileiro em evento da Abragel](https://www.epe.gov.br/pt/imprensa/noticias/epe-destaca-o-papel-estrategico-da-geracao-hidreletrica-no-futuro-do-setor-eletrico-brasileiro-em-evento-da-abragel)
-
-25/11/2026 -
-A Empresa de Pesquisa Energética (EPE) participou, nesta quarta-feira, 25, do painel “Desafios para o Setor Elétrico e Hidrelétrico após a Lei nº 15.269/2025", promovido pela Associação Brasileira de Geração de Energia Limpa (Abragel). Durante sua participação, o Diretor de Estudos de Energia Elétrica da EPE, Reinaldo Garcia, destacou as transformações pelas quais passa o setor elétrico brasileiro e a necessidade de evolução do planejamento da expansão.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
 
 «
 

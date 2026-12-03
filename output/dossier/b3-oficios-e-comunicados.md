@@ -1,35 +1,129 @@
-You
+[Ir conteúdo](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#conteudo-principal)
+[Ir menu](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#cabecalho)
+[Ir rodapé](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#rodape)
 
-### Browser
+Campo de busca
 
-Working
+pt_BR
 
-Ashburn
+[en_US](https://www.b3.com.br/main.jsp?lumPageId=8A6A8E065D08B255015D08F33AF5331E&lumA=1&lumII=2C9FBE63638E2581016397967C5F034B&locale=en_US&doui_processActionId=setLocaleProcessAction)
 
-### [Cloudflare](https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_520&utm_campaign=www.b3.com.br)
+[es](https://www.b3.com.br/main.jsp?lumPageId=8A6A8E065D08B255015D08F33AF5331E&lumA=1&lumII=2C9FBE63638E2581016397967C5F034B&locale=es&doui_processActionId=setLocaleProcessAction)
 
-Working
+Voltar
 
-www.b3.com.br
+Ofícios e comunicados
 
-### Host
+[Home](https://www.b3.com.br/)
 
-Error
+[Regulação](https://www.b3.com.br/pt_br/regulacao/)
 
-## What happened?
+Ofícios e comunicados
 
-There is an unknown connection issue between Cloudflare and the origin web server. As a result, the web page can not be displayed.
+Ofícios e comunicados
 
-## What can I do?
+A pesquisa nessa página é feita por palavra-chave dentro do conteúdo dos documentos, além de período de divulgação. No campo palavra-chave, por exemplo, você pode buscar por tipo de segmento, nome de produto, serviço, plataforma, data de versão ou normativo relacionado.
 
-### If you are a visitor of this website:
+Para otimizar a busca, digite a palavra-chave desejada com a grafia e acentuação correta ou o código do documento no formato XXX-AAAA-SIGLA.
 
-Please try again in a few minutes.
+Palavras-chave
 
-### If you are the owner of this website:
+Período
 
-There is an issue between Cloudflare's cache and your origin web server. Cloudflare monitors for these errors and automatically investigates the cause. To help support the investigation, you can pull the corresponding error log from your web server and submit it our support team. Please include the Ray ID (which is at the bottom of this error page). [Additional troubleshooting resources](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/).
+Pesquisar por vínculo com normativo:
 
-Cloudflare Ray ID: **a63b2c8bfaacffbc**•
-Your IP:
-Click to reveal195.64.124.22•Performance & security by [Cloudflare](https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_520&utm_campaign=www.b3.com.br)
+Pesquisar
+
+[01/12/26 079-2026-VPC-Ofício Circular Programa de Qualificação Operacional (PQO) – Abertura da audiência restrita da nova minuta do roteiro](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel0a)
+
+Abertura da audiência restrita para minuta do roteiro do PQO, vigência 2027.
+
+[Download do Documento](https://www.b3.com.br/data/files/A0/A3/25/8E/86332A100E75222AAC094EA8/OC%20079-2026-VPC%20PROGRAMA%20DE%20QUALIFICACAO%20OPERACIONAL%20PQO%20ABERTURA%20DA%20AUDIENCIA%20RESTRITA%20DA%20NOVA%20MINUTA%20DO%20ROTEIRO.pdf)
+
+[01/12/26 051-2026-PRE-Ofício Circular Prorrogação do Programa de Incentivo Tarifário para Operações de Box 3 pontas em Opções de Ações e ETFs](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel1a)
+
+O programa será prorrogado até 31/03/2027
+
+[Download do Documento](https://www.b3.com.br/data/files/31/B7/85/2E/51232A100E75222AAC094EA8/OC%20051-2026%20PRE%20PRORROGACAO%20DO%20PROGRAMA%20DE%20INCENTIVO%20TARIFARIO%20PARA%20OPERACOES%20DE%20BOX%203%20PONTAS%20EM%20OPCOES%20DE%20ACOES%20E%20ETFS%20(PT%29.pdf)
+
+[26/11/26 063-2026-VNC-Comunicado Externo Retorno dos parâmetros dos túneis de negociação aos valores usuais](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel2a)
+
+Os parâmetros usuais serão restabelecidos a partir de 01/12/2026.
+
+[Download do Documento](https://www.b3.com.br/data/files/35/32/D9/3F/F7812A10CD54902AAC094EA8/CE%20063-2026-VNC%20RETORNO%20DOS%20PARAMETROS%20DOS%20TUNEIS%20DE%20NEGOCIACAO%20AOS%20VALORES%20USUAIS_PT.pdf)
+
+[25/11/26 061-2026-VNC-Ofício Circular Realocação de limites entre mercados - BEEF3.](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel3a)
+
+Os limites de concentração de posição em aberto nos mercados de opções listadas, futuros, contratos a termo, empréstimos de ativos e opções flexíveis referenciados em BEEF3 (Minerva Foods S.A.) serão realocados. Os novos limites passam a vigorar a partir de 26/11/2026.
+
+[Download do Documento](https://www.b3.com.br/data/files/F1/22/06/CC/40512A10CD54902AAC094EA8/OC%20061-2026-VNC%20REALOCACAO%20DE%20LIMITES%20ENTRE%20MERCADOS%20BEEF3_PT.pdf)
+
+[24/11/26 060-2026-VNC-Ofício Circular Alteração no Manual de Administração de Risco da Câmara B3 – Tratamento de opções com fluxos de caixa independentes dos cenários de risco na subcarteira 2](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel4a)
+
+Em 30/11/2026, entrará em vigor o ajuste no procedimento de subcarteira 2 do modelo de risco CORE para desconsiderar posições em opções com fluxos de caixa independentes dos cenários de risco.
+
+[Download do Documento](https://www.b3.com.br/data/files/39/44/62/45/86F02A10CD54902AAC094EA8/OC%20060-2026-VNC%20TRATAMENTO%20DE%20OPCOES%20COM%20FLUXOS%20DE%20CAIXA%20INDEPENDENTES%20DOS%20CENARIOS%20DE%20RISCO%20NA%20SUBCARTEIRA%202_PT.pdf)
+
+[24/11/26 059-2026-VNC-Ofício Circular Alteração no Manual de Administração de Risco da Câmara B3 – Margem mínima para opções](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel5a)
+
+Em 30/11/2026, entrará em vigor o novo modelo de margem mínima para opções no sistema Close-Out Risk Evaluation (CORE).
+
+[Download do Documento](https://www.b3.com.br/data/files/41/41/51/3B/66F02A10CD54902AAC094EA8/OC%20059-2026-VNC%20ALTERACAO%20NO%20MANUAL%20DE%20ADMINISTRACAO%20DE%20RISCO%20DA%20CAMARA%20B3%20MARGEM%20MINIMA%20PARA%20OPCOES_PT.pdf)
+
+[24/11/26 027-2026-VPE-Ofício Circular Inclusão de sociedade de crédito, financiamento e investimento para requerer autorização de acesso para negociação no grupo de mercados Câmbio](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel6a)
+
+As alterações entrarão em vigor dia 30/11/2026.
+
+[Download do Documento](https://www.b3.com.br/data/files/23/11/B1/E9/60F02A10CD54902AAC094EA8/OC%20027-2026-VPE%20INCLUSAO%20DE%20SCFI%20PARA%20AUTORIZAÇÃO%20NO%20GRUPO%20DE%20MERCADOS%20CAMBIO_PT.pdf)
+
+[23/11/26 026-2026-VPE-Ofício Circular Procedimento Especial de Liquidação e de Administração de Risco](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel7a)
+
+Suspensão da negociação e liquidação de posições das empresas Ambipar Participações e Empreendimentos S.A. - Em Recuperação Judicial ("AMBIPAR") e BRB - Banco de Brasília S.A. ("BRB").
+
+[Download do Documento](https://www.b3.com.br/data/files/43/65/75/EA/B8A02A10CD54902AAC094EA8/OC%20026-2026-VPE%20PROCEDIMENTO%20ESPECIAL%20DE%20LIQUIDAÇÃO%20E%20DE%20ADMINISTRAÇÃO%20DE%20RISCO_PT.pdf)
+
+[19/11/26 078-2026-VPC-Ofício Circular Atualização da lista de ativos do mercado à vista disponíveis na oferta Retail Liquidity Provider (RLP)](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel8a)
+
+Inclusão do ativo ANTH34 na oferta Retail Liquidity Provider (RLP).
+
+[Download do Documento](https://www.b3.com.br/data/files/15/D4/0E/10/AC5F1A108E6A2C1AAC094EA8/OC%20078-2026-VPC%20Atualização%20da%20lista%20de%20ativos%20do%20mercado%20à%20vista%20disponíveis%20na%20oferta%20Retail%20Liquidity%20Provider%20(RLP%29.pdf)
+
+[19/11/26 077-2026-VPC-Ofício Circular Lançamento do Índice B3 Brasil Setores Estratégicos](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel9a)
+
+A publicação do Índice começará a partir de 19/11/2026.
+
+[Download do Documento](https://www.b3.com.br/data/files/36/65/EE/F0/A24F1A108E6A2C1AAC094EA8/OC%20077-2026-VPC%20LANCAMENTO%20DO%20ÍNDICE%20BRASIL%20SETORES%20ESTRATEGICOS%20B3_PT.pdf)
+
+«
+
+1
+
+2
+
+3
+
+4
+
+5
+
+»
+
+A divulgação de Ofícios Circulares e Comunicados Externos em arquivos que permitem a busca de conteúdo foi implementada em 28/03/2016.
+
+Ofícios revogados
+
+Todos os Ofícios Circulares revogados pela B3 recebem a indicação de revogação tanto em sua descrição do site B3 quanto em seu texto original.
+
+Para obter cópias dos Ofícios Circulares publicados antes de 2003 que não estejam publicados no site B3, envie um e-mail para [(email protected)](https://www.b3.com.br/cdn-cgi/l/email-protection#375e5951587755041954585a195545) indicando o número do ofício desejado.
+
+Cadastre-se
+
+Envie um e-mail para [(email protected)](https://www.b3.com.br/cdn-cgi/l/email-protection#5d323b343e34322e383e32302833343e3c39322e1d3f6e733e3230733f2f) e receba as comunicações de Ofícios Circulares e Comunicados Externos.
+
+Documentos históricos
+
+Confira os Ofícios e Comunicados da BM&FBOVESPA e Cetip publicados até o dia 14 de junho de 2017, data da mudança da razão social para B3 S. A. – Bolsa, Brasil Balcão.
+
+[BM&FBOVESPA](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/bm-fbovespa/)
+
+[CETIP](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/cetip/)
