@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T08:06:33-03:00",
+  "atualizado_em": "2026-12-04T01:12:49-03:00",
   "itens": [
     {
       "fonte": "RC Ambiental",
@@ -1799,6 +1799,125 @@
       "url": "https://info.tributario.com.br/gw/c/v2.k1.T7sEVPKkIe4CG2AyIrnlRSslXnBdC6qIrWg9E7cbai4IDRe3MX6KihEplpMVsL_4B1B1I-LwiAU1KDX5bS42rvu7WwmBGJ-RoZ9GU1Ck_1D0vRwY8NiE51JcUCGUM-6293bc0S3zYE_8mcLQGAEIqqTXzUmtDV6Cwzr50iq-FfNveqmFAtfQayqKkrnmAF5LwiLgpiEMPJrMmcpy2iFI8b4k9QJdkCCTa2aR_LEJBQp9tDnULM83Bm4-pRTTwcQJq3TKq5wQb1lqy5TgnQ7Z3b0wjrs2pEItDXs64oVgbBbKW6iJ93zeDlNqjtN463Nl7YJyAW3nyQTYlgoH9OrS8rm9FeHrswT5UXvLHXTN0bBBxV9n8HKmNtPacnuy-HuJCrysU4J2YoXQFDogkbxNShiVv3jM3o3VhyP8rVW0Ugh5L5BNCx8QloScl2VuW0d9sust6C_ElFQD4p_D01xjZDeue0I3UKTZTeSF7BTjupeKOXoqsRGJt0_Pv9Nwe9m1G5xI9g1eA_D6Z__m7pAc-yXyCGkb08JsTqpSyvul2F_qtH_7",
       "data": "2026-12-03",
       "descricao": "A corte superior confirmou a utilização do preço informado na negociação imobiliária como parâmetro para incidência do imposto de transmissão de bens imóveis."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Regras para testes e operação comercial de ativos de energia",
+      "url": "https://us.list-manage.com/KdXsE1kPeMi?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "A ANEEL publicou a Resolução Normativa 1.180/2026 modificando diretrizes para homologação de funcionamento em teste e comercial de projetos voltados à geração elétrica e armazenamento, fixando prazo limite de dez dias para posicionamento do ONS e das empresas de distribuição, além de viabilizar o início da atividade comercial com restrição de capacidade."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Autorização para importação de energia elétrica do Paraguai",
+      "url": "https://us.list-manage.com/ryIikNLJuGw?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "Por meio da Portaria 3.269/2026, a Secretaria Nacional de Transição Energética e Planejamento, vinculada ao MME, permitiu que a Nova Energia Comercializadora traga eletricidade paraguaia ao mercado livre mediante infraestrutura conectada à subestação Margem Direita, associada à usina hidrelétrica de Itaipu."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Homologação de repasses e diferenças da Tarifa Social",
+      "url": "https://us.list-manage.com/GJPBcrGzQ0_?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "O Despacho ANEEL 4.537/2026 validou os desníveis mensais de faturamento provocados pela Tarifa Social de Energia Elétrica, juntamente com as transferências financeiras da CDE às companhias distribuidoras relativas ao mês de outubro de 2026 e saldos remanescentes."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Modificação nas regras de acesso aos serviços de transmissão",
+      "url": "https://us.list-manage.com/ejEE91kFDdO?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "A ANEEL editou a Resolução Normativa 1.179/2026 para validar a sexta rodada de alterações no Módulo 5 das normativas de transmissão de energia, com foco nas disposições de acesso à rede."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Extinção de processo sobre repasses da CCC para a Amazonas Energia",
+      "url": "https://us.list-manage.com/wclNELkhCZ6?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "O Despacho ANEEL 4.496/2026 determinou o encerramento e arquivamento de procedimento movido pela Eletronorte (atualmente Axia Energia Norte) referente ao repasse de verbas da CCC para cobrir custos de excesso involuntário de contratação da Amazonas Energia (agora Âmbar Energia Amazonas), motivado pela cessão integral de créditos detidos perante a distribuidora."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Indeferimento de transferência de titularidade de UTE nos sistemas isolados",
+      "url": "https://us.list-manage.com/ekzXAnvhrBX?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "O Despacho ANEEL 4.517/2026 rejeitou a mudança de controle da UTE BBF Água Branca, anteriormente pertencente à Brasil Biofuels Pará II e destinada à Tecnogera, em virtude da recusa do pleito de revisão tarifária do contrato de suprimento em áreas isoladas."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Tramitação de projeto sobre micro e minigeração solar fotovoltaica",
+      "url": "https://us.list-manage.com/ea5WTnbNQLB?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "Na Câmara dos Deputados, o PL 5.198/2026 recebeu a designação do deputado Gabriel Mota como relator na CME para tratar da dispensa de licenciamento ambiental em instalações de micro e minigeração distribuída solar de baixo impacto."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Relatoria para proposta do Programa Nacional de Energia Solar em Escolas",
+      "url": "https://us.list-manage.com/s7rW3HjC7Rc?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "O PL 4.947/2026, que institui o Pronesp, teve o deputado Lafayette de Andrada indicado como relator na Comissão de Minas e Energia da Câmara."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Designação de relatoria para projeto de transparência em bombas de combustíveis",
+      "url": "https://us.list-manage.com/OYyl9P_WXI2?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "O deputado Julio Lopes assumiu como relator na CICS o PL 2.578/2026, que obriga a exibição clara do fluxo de combustíveis em equipamentos de abastecimento veicular."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Adiantamento de votação sobre quarentena para agências reguladoras",
+      "url": "https://us.list-manage.com/IpAzmF3xyHf?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "O Senado remarcou da data original para quarta-feira a apreciação do PL 2.896/2022, cujo objetivo é suprimir o prazo de impedimento de 36 meses exigido para nomeação de agentes políticos em cargos de direção nas agências, em virtude de luto oficial decretado pelo Congresso."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "STF mantém obrigação de custeio de leilão de baterias por geradores",
+      "url": "https://us.list-manage.com/7hr49ZiGh0B?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "O Supremo Tribunal Federal rejeitou pedido de liminar ajuizado pela Abeeólica contra a regra que direciona os custos de contratação do leilão de armazenamento exclusivamente aos agentes geradores, entendendo o relator Cristiano Zanin que não há prejuízo irreparável."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Comissão aprova tarifa social de eletricidade para idosos sem CadÚnico",
+      "url": "https://us.list-manage.com/13Dm7eJSFmg?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "Proposta aprovada estende o benefício tarifário a indivíduos com idade igual ou superior a 60 anos e rendimentos de até um salário mínimo desprovidos de cadastro único, com encaminhamento posterior para apreciação do Plenário da Câmara."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Comerc cede ativos eólicos à Casa dos Ventos",
+      "url": "https://us.list-manage.com/tOf_r8Tx4vc?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "A empresa Comerc firmou transação de R$ 622,4 milhões para alienar participações acionárias em complexos de energia eólica, incluindo Babilônia Sul e Rio do Vento, para a companhia Casa dos Ventos."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Neoenergia aporta recursos em fundo focado em inovação energética",
+      "url": "https://us.list-manage.com/zRZLsk5HkdZ?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "O fundo Fip Trends, voltado ao financiamento de startups e pequenas e médias empresas tecnológicas na área de transição para novas matrizes, recebeu injeção financeira de R$ 55 milhões por parte da Neoenergia, contando também com a Petrobras como investidora principal."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Transpetro planeja infraestrutura logística no Centro-Oeste e na Margem Equatorial",
+      "url": "https://us.list-manage.com/gtTMIBsIN6A?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "A subsidiária de transporte da Petrobras estuda a implementação de um novo terminal voltado ao setor agrícola no Mato Grosso e avalia suporte às operações na Margem Equatorial, visando atender à demanda por derivados."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Judicialização paralisa transferência de participação em distribuidora de gás na Bahia",
+      "url": "https://us.list-manage.com/TsBv75ykTzC?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "Decisão judicial concedeu liminar para barrar a venda de ações de estatal gasífera baiana para o grupo Mitsui, em transação estimada em R$ 1,3 bilhão, após contestações apresentadas por entidade sindical."
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Raízen desinveste no Paraguai por valor milionário",
+      "url": "https://us.list-manage.com/5W5nfYL5tpf?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-01",
+      "descricao": "A Raízen concretizou a alienação total de sua fatia de 27,4% na subsidiária Raízen Paraguay S.A. para os acionistas locais Miguel Ángel Ortega Echeverría e Luis Ortega Echeverría pelo montante de US$ 60 milhões."
     }
   ]
 }
