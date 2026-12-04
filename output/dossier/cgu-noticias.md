@@ -1,5 +1,139 @@
 id="content-core">
 
+INVESTIGAÇÃO
+
+[CGU e PF investigam suspeita de fraudes no programa Farmácia Popular em município de MG](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg)
+
+Operação Red Friday apura prejuízo estimado em cerca de R$ 1,5 milhão
+
+publicado
+
+04/12/2026
+
+09h08
+
+Notícia
+
+INTERNACIONAL
+
+[CGU apresenta experiência brasileira no combate à corrupção em evento internacional no Marrocos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-apresenta-experiencia-brasileira-no-combate-a-corrupcao-em-evento-internacional-no-marrocos)
+
+Instituição que promoveu o encontro reúne mais de 190 autoridades anticorrupção, e recebeu cerca de 300 delegados; Controladoria foi único órgão do Governo do Brasil a participar
+
+publicado
+
+03/12/2026
+
+18h03
+
+Notícia
+
+UM ANO DE TIME BRASIL
+
+[Time Brasil impulsiona programas de integridade e Lei Anticorrupção em quatro regiões do Brasil](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/time-brasil-impulsiona-programas-de-integridade-e-lei-anticorrupcao-em-quatro-regioes-do-brasil)
+
+Ações desenvolvidas em Garuva (SC) e no Estado do Rio de Janeiro aprimoram mecanismos de prevenção de irregularidades e de responsabilização de empresas por atos lesivos à administração pública. Palmas (TO) e Recife (PE) também registraram avanços.
+
+tags:
+
+[Um ano de Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Um%20ano%20de%20Time%20Brasil)
+
+[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+publicado
+
+03/12/2026
+
+17h29
+
+Notícia
+
+ASSEMBLEIA GERAL
+
+[Rede Nacional de Integridade Pública realiza primeira Assembleia Geral e aprova Regimento Interno](https://www.gov.br/cgu/pt-br/assuntos/noticias/rede-nacional-de-integridade-publica-realiza-primeira-assembleia-geral-e-aprova-regimento-interno)
+
+Encontro marca uma nova etapa na estruturação da Rede, que já reúne 104 instituições de diferentes Poderes e esferas de governo
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+[Rede Nacional de Integridade Pública](https://www.gov.br/cgu/@@search?SearchableText=Rede%20Nacional%20de%20Integridade%20Pública)
+
+publicado
+
+03/12/2026
+
+12h36
+
+Notícia
+
+CHAMADA DE TRABALHOS
+
+[CGU abre chamada de trabalhos para publicação comemorativa dos 10 anos da Lei de Defesa dos Usuários de Serviços Públicos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-abre-chamada-de-trabalhos-para-publicacao-comemorativa-dos-10-anos-da-lei-de-defesa-dos-usuarios-de-servicos-publicos)
+
+Cadernos Técnicos da CGU receberão contribuições sobre os avanços da lei e os desafios para o fortalecimento das ouvidorias e da qualidade dos serviços públicos. Prazo para submissão vai até 28 de fevereiro de 2027.
+
+publicado
+
+03/12/2026
+
+12h17
+
+Notícia
+
+Evento
+
+[Ministério da Agricultura e Pecuária lança Plano de Integridade 2027-2028 com participação da CGU](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ministerio-da-agricultura-e-pecuaria-lanca-plano-de-integridade-2027-2028-com-participacao-da-cgu)
+
+Novo documento reúne 138 ações voltadas ao fortalecimento da transparência, da governança e da prevenção de riscos à integridade, com meta de avançar no Modelo de Maturidade em Integridade Pública
+
+tags:
+
+[MAPA](https://www.gov.br/cgu/@@search?SearchableText=MAPA)
+
+[Integridade Pública](https://www.gov.br/cgu/@@search?SearchableText=Integridade%20Pública)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+03/12/2026
+
+12h04
+
+Notícia
+
+UM ANO DE TIME BRASIL
+
+[Ações do Time Brasil fortalecem a transparência e ampliam o acesso à informação em cidades de três regiões do país](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/acoes-do-time-brasil-fortalecem-a-transparencia-e-ampliam-o-acesso-a-informacao-em-cidades-de-tres-regioes-do-pais)
+
+Iniciativas apoiadas pela CGU aprimoram a aplicação da Lei de Acesso à Informação, com definição de procedimentos, prazos e responsabilidades para garantir respostas à população
+
+tags:
+
+[Um ano de Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Um%20ano%20de%20Time%20Brasil)
+
+[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+publicado
+
+03/12/2026
+
+11h51
+
+Notícia
+
 INOVAÇÃO
 
 [Governo Federal propõe mecanismo inédito para impedir que organizações criminosas tenham acesso a recursos públicos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/governo-federal-propoe-mecanismo-inedito-para-impedir-que-organizacoes-criminosas-tenham-acesso-a-recursos-publicos)
@@ -23,6 +157,10 @@ Iniciativa da CGU e do Coaf reúne representantes de cinco países em Brasília 
 tags:
 
 [CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[EL PACCTO](https://www.gov.br/cgu/@@search?SearchableText=EL%20PACCTO)
+
+[G20](https://www.gov.br/cgu/@@search?SearchableText=G20)
 
 publicado
 
@@ -427,128 +565,6 @@ publicado
 23/11/2026
 
 16h48
-
-Notícia
-
-Encontro de Dirigentes
-
-[Encontro de Dirigentes da CGU promove balanço da gestão e debate prioridades para 2027](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/encontro-de-dirigentes-da-cgu-promove-balanco-da-gestao-e-debate-prioridades-para-2027)
-
-Inteligência artificial, integridade, transparência e planejamento estão entre os temas do Encontro dos Dirigentes 2026, que reúne representantes das unidades da CGU
-
-tags:
-
-[Encontro de Dirigentes](https://www.gov.br/cgu/@@search?SearchableText=Encontro%20de%20Dirigentes)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-23/11/2026
-
-12h17
-
-Notícia
-
-Dados Abertos
-
-[CGU apresenta novo Plano de Dados Abertos para o período de 2026 a 2028](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-apresenta-novo-plano-de-dados-abertos-para-o-periodo-de-2026-a-2028)
-
-Documento prevê a disponibilização de cinco novos conjuntos de dados e reforça o compromisso com a transparência pública, a participação social e o acesso à informação.
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-19/11/2026
-
-18h09
-
-Notícia
-
-DIÁLOGO INTERSETORIAL
-
-[Semana Dados BR reúne especialistas no tema de todos os setores e diversos países](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/semana-dados-br-reune-especialistas-no-tema-de-todos-os-setores-e-diversos-paises)
-
-Ministro da CGU, Vinicius Marques de Carvalho participa da abertura do evento, na segunda-feira (23/11)
-
-publicado
-
-19/11/2026
-
-17h48
-
-Notícia
-
-INTEGRIDADE NO SETOR PRIVADO
-
-[CGU defende integridade como compromisso conjunto entre governo e empresas nas contratações públicas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-defende-integridade-como-compromisso-conjunto-entre-governo-e-empresas-nas-contratacoes-publicas)
-
-Durante workshop sobre infraestrutura, ministro Vinícius Marques de Carvalho ressaltou que a prevenção da corrupção exige responsabilidade compartilhada e destacou incentivos para empresas que adotam boas práticas
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-19/11/2026
-
-15h57
-
-Notícia
-
-INVESTIGAÇÃO
-
-[CGU e PF realizam operação contra fraudes em benefícios assistenciais na Paraíba](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-e-pf-realizam-operacao-contra-fraudes-em-beneficios-assistenciais-na-paraiba)
-
-Há suspeitas de que agentes públicos e privados estariam atuando em articulação para viabilizar pagamentos irregulares
-
-publicado
-
-19/11/2026
-
-08h42
-
-Notícia
-
-NOTA DE ESCLARECIMENTO
-
-[Governo federal amplia a transparência e atende mais pedidos pela LAI](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/governo-federal-amplia-a-transparencia-e-atende-mais-pedidos-pela-lai)
-
-tags:
-
-[Nota de Esclarecimento](https://www.gov.br/cgu/@@search?SearchableText=Nota%20de%20Esclarecimento)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=%20CGU)
-
-publicado
-
-18/11/2026
-
-17h50
-
-Notícia
-
-DIÁLOGO INTERSETORIAL
-
-[CGU destaca importância da participação social no combate à corrupção em evento com a sociedade civil](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-destaca-importancia-da-participacao-social-no-combate-a-corrupcao-em-evento-com-a-sociedade-civil)
-
-Em encontro promovido pela Transparência Internacional Brasil, órgão apresentou experiência de diálogo da pasta que contribuiu para a elaboração do Plano de Integridade e Combate à Corrupção 2025–2027
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[ITGP](https://www.gov.br/cgu/@@search?SearchableText=ITGP)
-
-publicado
-
-18/11/2026
-
-15h28
 
 Notícia
 

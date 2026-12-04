@@ -49,6 +49,21 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+SIMPLES NACIONAL
+
+[Receita Disponibiliza módulo de Receitas Anteriores do PGDAS-D](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-disponibiliza-modulo-de-receitas-anteriores-do-pgdas-d)
+
+03/12/2026
+
+-
+Ferramenta reúne informações de períodos anteriores à opção pelo regime e auxilia na definição da alíquota efetiva das empresas optantes
+
+Tags:
+
+[PGDAS-D](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGDAS-D)
+
+[SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL%20)
+
 AGRICULTURA FAMILIAR
 
 [Tesouro divulga artigo sobre financiamentos do Pronaf e destaca protagonismo das mulheres no programa](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-divulga-artigo-sobre-financiamentos-do-pronaf-e-destaca-protagonismo-das-mulheres-no-programa)
@@ -553,25 +568,6 @@ Tags:
 [FÓRUM NORDESTE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=F%C3%93RUM%20NORDESTE)
 
 [DEMO DAY](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DEMO%20DAY)
-
-REFORMA TRIBUTÁRIA
-
-[Receita Federal realiza live sobre o novo Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS) no contexto da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-realiza-live-sobre-o-novo-programa-gerador-do-documento-de-arrecadacao-do-simples-nacional-pgdas-no-contexto-da-reforma-tributaria)
-
-25/11/2026
-
--
-Transmissão ao vivo abordará a implementação do sistema, os impactos para optantes pelo Simples Nacional e as adequações necessárias nos sistemas contábeis e fiscais
-
-Tags:
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-[PGDAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGDAS)
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-[SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL)
 
 «
 Anterior

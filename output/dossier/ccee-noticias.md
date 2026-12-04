@@ -1,70 +1,46 @@
-id="content">
+## busca-ccee
 
-CCEEBusca
+## CCEEBusca
 
 RESULTADO DA BUSCA - Veja abaixo a lista de itens encontrados com o termo
 
-Busca Avançada
+### Busca Avançada
 
-Notícias
+## Notícias
 
-Comercialização (2)
+Comercialização (0)
 
-Consumo (2)
+Consumo (0)
 
-Distribuição (2)
+Distribuição (0)
 
-Geração (2)
+Geração (0)
 
-Mercado (2)
+Mercado (0)
 
-3 Documentos listados
+0 Documentos listados
 
 Ordenados por
 
-Mais recentes
-
-Mais relevantes
+- Mais recentes
+- Mais relevantes
 
 Resultados por página
 
-10
+- 10
+- 50
+- 100
 
-50
+Nenhum resultado foi encontrado, por favor verifique o termo digitado e refaça a busca
 
-100
 
-NOTICIAS
-
-[Leilão de Sistemas de Armazenamento negocia mais de 2,17 mil MW em baterias para reforçar o abastecimento de energia no Brasil](https://www.ccee.org.br/-/leilao-de-sistemas-de-armazenamento-negocia-mais-de-2-17-mil-mw-em-baterias-para-reforcar-o-abastecimento-de-energia-no-brasil)
-
-Certame realizado nesta quarta-feira (02) foi organizado por ANEEL, CCEE, com base em diretrizes do MME e dos estudos de planejamento da EPE
-
-Publicado em: 03/12/2026
-
-NOTICIAS
-
-[CCEE Academy promove Workshop sobre processo de comercialização de I-RECs de ITAIPU](https://www.ccee.org.br/-/ccee-academy-promove-workshop-sobre-processo-de-comercializacao-de-i-recs-de-itaipu)
-
-Encontro on-line no Portal do Aluno da CCEE Academy, dia 3 de dezembro, apresentará o edital e orientará os interessados sobre as etapas de participação
-
-Publicado em: 02/12/2026
-
-NOTICIAS
-
-[Confira a apresentação e a gravação da edição especial do Encontro do PLD](https://www.ccee.org.br/-/confira-a-apresentacao-e-a-gravacao-da-edicao-especial-do-encontro-do-pld)
-
-Evento reuniu discussões sobre os aprimoramentos e estudos relacionados à formação de preços no mercado de energia
-
-Publicado em: 02/12/2026
-
-1 de 1
+1 de 1
 
 Loading...
 
-[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=02%2F12%2F2026&dtFim=03%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
+[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=03%2F12%2F2026&dtFim=04%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes#)
 
-Menu de Navegação
+## Menu de Navegação
 
 a ccee
 
@@ -83,3 +59,15 @@ mercado
 CCEE Academy
 
 documentos
+
+[Fale conosco](https://www.ccee.org.br/ajuda/fale-conosco)
+
+[Ajuda](https://www.ccee.org.br/ajuda/faq)
+
+Fechar
+
+![CCEE](https://www.ccee.org.br/documents/20121/80354/CCEE_azul_positivo_rgb.png/2edd0967-c209-f5fe-0182-693850f20086?t=1678805129998)
+
+Ao clicar em ‘Aceitar todos os Cookies’, você concorda com o armazenamento de cookies pela CCEE e por parceiros, com o objetivo de melhorar a experiência de navegação no site e a interação do usuário com o conteúdo, ajudando-nos a entender melhor a eficácia das informações oferecidas, de acordo com a [Política de Privacidade da CCEE.](https://www.ccee.org.br/ajuda/politica-de-privacidade) Caso queira desativar os cookies permanentemente, [siga as instruções](https://www.ccee.org.br/web/guest/ajuda/gestao-de-cookies) para o seu navegador.
+
+Aceitar cookies

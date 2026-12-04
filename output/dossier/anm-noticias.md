@@ -1,5 +1,99 @@
 id="content-core">
 
+[Sistema Integrado de Gestão de Barragens de Mineração (SIGBM) volta a operar](https://www.gov.br/anm/pt-br/assuntos/noticias/sistema-integrado-de-gestao-de-barragens-de-mineracao-sigbm-volta-a-operar)
+
+Empreendedores não serão penalizados por atrasos ocorridos no período de indisponibilidade e já podem cumprir obrigações pela plataforma.
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[Noticias_Sistemas](https://www.gov.br/anm/@@search?SearchableText=Noticias_Sistemas)
+
+publicado
+
+04/12/2026
+
+10h01
+
+Notícia
+
+[Balanço de gestão mostra avanços na regulação mineral de 2023 a 2026](https://www.gov.br/anm/pt-br/assuntos/noticias/balanco-de-gestao-mostra-avancos-na-regulacao-mineral-de-2023-a-2026)
+
+Em oito capítulos, publicação lançada em Brasília registra a recomposição das equipes, a revisão de normas e a ampliação do acesso a serviços e dados públicos
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[Análise de Impacto Regulatório (AIR)](https://www.gov.br/anm/@@search?SearchableText=Análise%20de%20Impacto%20Regulatório%20(AIR%29)
+
+publicado
+
+03/12/2026
+
+16h21
+
+Notícia
+
+[Prêmio destaca parceria tecnológica na mineração](https://www.gov.br/anm/pt-br/assuntos/noticias/premio-destaca-parceria-tecnologica-na-mineracao)
+
+Plataforma desenvolvida pela Agência Nacional de Mineração e pelo Serpro permite pagar royalties via Pix e cruzar declarações com notas fiscais eletrônicas
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+03/12/2026
+
+15h13
+
+Notícia
+
+[Agência disponibiliza novos instrumentos para fortalecer a qualidade regulatória](https://www.gov.br/anm/pt-br/assuntos/noticias/agencia-disponibiliza-novos-instrumentos-para-fortalecer-a-qualidade-regulatoria)
+
+Modelo de Relatório de Análise de Impacto Regulatório e guia orientativo para apoiar a elaboração de análises mais consistentes e transparentes são as publicações
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[Análise de Impacto Regulatório (AIR)](https://www.gov.br/anm/@@search?SearchableText=Análise%20de%20Impacto%20Regulatório%20(AIR%29)
+
+publicado
+
+03/12/2026
+
+10h16
+
+Notícia
+
 [Atualização do SEI para a versão 5.0 suspende serviços digitais neste fim de semana](https://www.gov.br/anm/pt-br/assuntos/noticias/atualizacao-do-sei-para-a-versao-5-0-suspende-servicos-digitais-neste-fim-de-semana)
 
 Protocolo Digital, REPEM e peticionamento eletrônico ficarão fora do ar entre 4 e 7 de dezembro; usuários devem antecipar demandas.
@@ -603,100 +697,6 @@ publicado
 05/11/2026
 
 18h40
-
-Notícia
-
-[Novo Mineracast debate os desafios e o futuro da fiscalização mineral](https://www.gov.br/anm/pt-br/assuntos/noticias/novo-mineracast-debate-os-desafios-e-o-futuro-da-fiscalizacao-mineral)
-
-Terceiro episódio do podcast recebe o superintendente de Fiscalização, Fernando Alves Drummond, que analisa o processo de modernização do setor
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Spotify](https://www.gov.br/anm/@@search?SearchableText=Spotify)
-
-publicado
-
-05/11/2026
-
-16h48
-
-Notícia
-
-[Plataforma de royalties da mineração chega à final de prêmio de inovação](https://www.gov.br/anm/pt-br/assuntos/noticias/plataforma-de-royalties-da-mineracao-chega-a-final-de-premio-de-inovacao)
-
-Lançada em julho, a nova Plataforma de Gestão de Recursos Minerais revoluciona a arrecadação e distribuição dos royalties da mineração no país
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-04/11/2026
-
-13h01
-
-Notícia
-
-[Atendimento presencial na Gerência da Bahia está temporariamente suspenso; serviços continuam online](https://www.gov.br/anm/pt-br/assuntos/noticias/atendimento-presencial-na-gerencia-da-bahia-esta-temporariamente-suspenso-servicos-continuam-online)
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-03/11/2026
-
-11h51
-
-Notícia
-
-[Aberta consulta pública sobre novas regras para fechamento de minas](https://www.gov.br/anm/pt-br/assuntos/noticias/aberta-consulta-publica-sobre-novas-regras-para-fechamento-de-minas)
-
-Sociedade pode opinar sobre proposta que prevê proporcionalidade nas regras para executar as medidas de encerramento das minas
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[PPCS](https://www.gov.br/anm/@@search?SearchableText=PPCS)
-
-[Participação Social](https://www.gov.br/anm/@@search?SearchableText=Participação%20Social)
-
-[Consulta Pública](https://www.gov.br/anm/@@search?SearchableText=Consulta%20Pública)
-
-publicado
-
-30/10/2026
-
-02h33
 
 Notícia
 

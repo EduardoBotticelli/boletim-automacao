@@ -49,6 +49,15 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+ACT
+
+[Mapa e Embrapa Agricultura Digital firmam parceria para modernizar Catálogo Nacional de Bioinsumos](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-embrapa-agricultura-digital-firmam-parceria-para-modernizar-catalogo-nacional-de-bioinsumos)
+
+03/12/2026
+
+-
+Acordo de Cooperação Técnica prevê o aprimoramento de plataforma digital para ampliar o acesso a informações sobre bioinsumos e fortalecer a inovação e a sustentabilidade na agropecuária brasileira
+
 NOTA À IMPRENSA
 
 [Arábia Saudita – Investigação antidumping sobre as importações de carne de frango](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/arabia-saudita-2013-investigacao-antidumping-sobre-as-importacoes-de-carne-de-frango)
@@ -421,15 +430,6 @@ ZARC
 
 -
 Portarias publicadas nesta terça-feira (17) estabelecem recomendações para o cultivo do melão tropical e subtropical, com foco na redução dos riscos de perdas por adversidades climáticas
-
-INTEGRAÇÃO
-
-[Agro Brasil Experience aproxima profissionais latino-americanos da realidade do agronegócio brasileiro](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/agro-brasil-experience-aproxima-profissionais-latino-americanos-da-realidade-do-agronegocio-brasileiro)
-
-17/11/2026
-
--
-Primeira edição do programa, realizado pelo Mapa, reuniu profissionais da Argentina, do Chile e do Equador em uma imersão de quatro dias na cadeia produtiva do café brasileiro
 
 «
 Anterior

@@ -49,6 +49,42 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+ADAPTAÇÃO
+
+[Encontro Nacional do AdaptaCidades destaca avanços da agenda de adaptação climática no Brasil e protagonismo internacional](https://www.gov.br/mma/pt-br/noticias/encontro-nacional-do-adaptacidades-destaca-avancos-da-agenda-de-adaptacao-climatica-no-brasil-e-protagonismo-internacional)
+
+03/12/2026
+
+-
+Evento apresentou resultados da iniciativa, discutiu o fortalecimento da governança climática e debateu estratégias para ampliar o financiamento de ações de adaptação nos territórios; Capobianco destacou compromisso do governo brasileiro em implementar políticas públicas para a área
+
+SUSTENTABILIDADE
+
+[Com apoio do MMA, unidade de beneficiamento na Ilha do Marajó fortalece a cadeia do caranguejo-uçá](https://www.gov.br/mma/pt-br/noticias/com-apoio-do-mma-unidade-de-beneficiamento-na-ilha-do-marajo-fortalece-a-cadeia-do-caranguejo-uca)
+
+03/12/2026
+
+-
+Revitalização da Casa do Ucides vai beneficiar cerca de 100 famílias extrativistas da Reserva Extrativista Marinha de Soure, na ilha do Marajó, no Pará
+
+RESILIÊNCIA CLIMÁTICA
+
+[MMA anuncia cidades brasileiras em desafio global contra calor extremo e lança guia de soluções baseadas na natureza](https://www.gov.br/mma/pt-br/noticias/mma-anuncia-cidades-brasileiras-em-desafio-global-contra-calor-extremo-e-lanca-guia-de-solucoes-baseadas-na-natureza)
+
+03/12/2026
+
+-
+Anúncios ocorreram no 3º Encontro Nacional da Iniciativa AdaptaCidades, em Brasília, e reforçam o apoio do Governo Federal aos municípios na adaptação à mudança do clima
+
+CIÊNCIA E TECNOLOGIA
+
+[MMA participa de entrega do 10º Prêmio em Estudos de Economia e Mercado Florestal](https://www.gov.br/mma/pt-br/noticias/mma-participa-de-entrega-do-10o-premio-em-estudos-de-economia-e-mercado-florestal)
+
+03/12/2026
+
+-
+O ministro João Paulo Capobianco participou da cerimônia com premiados; cinco trabalhos foram reconhecidos por aplicarem ativos florestais em diferentes áreas
+
 BIOECONOMIA
 
 [PSA Pirarucu destina R$ 4 milhões a 46 organizações comunitárias no Amazonas](https://www.gov.br/mma/pt-br/noticias/psa-pirarucu-destina-r-4-milhoes-a-46-organizacoes-comunitarias-no-amazonas)
@@ -282,42 +318,6 @@ CONSERVAÇÃO
 
 -
 Instrumentos estabelecem medidas para nove espécies, com ações de proteção, ordenamento, fiscalização e monitoramento das populações. Até a publicação das normas de ordenamento, permanecem vigentes as regras atuais, incluindo defesos e restrições por espécie
-
-BIODIVERSIDADE
-
-[Capobianco participa de celebração pelo nascimento de ararinha-azul no Zoológico de São Paulo](https://www.gov.br/mma/pt-br/noticias/capobianco-participa-de-celebracao-pelo-nascimento-de-ararinha-azul-no-zoologico-de-sao-paulo)
-
-24/11/2026
-
--
-Filhote é o primeiro da espécie registrado em um zoológico brasileiro e faz parte de programa coordenado pelo Governo Federal, por meio do ICMBio. A ave está extinta na natureza desde 2000
-
-EDUCAÇÃO AMBIENTAL
-
-[MMA defende fortalecimento da política nacional de educação ambiental durante fórum em Brasília](https://www.gov.br/mma/pt-br/noticias/mma-defende-fortalecimento-da-politica-nacional-de-educacao-ambiental-durante-forum-em-brasilia)
-
-24/11/2026
-
--
-X Fórum Brasileiro de Educação Ambiental reúne mais de 400 atividades até sábado (28), com debates, conferências, minicursos e lançamentos
-
-GESTÃO AMBIENTAL
-
-[Gestão ambiental está presente em 98,4% dos municípios brasileiros, aponta IBGE](https://www.gov.br/mma/pt-br/noticias/gestao-ambiental-esta-presente-em-98-4-dos-municipios-brasileiros-aponta-ibge)
-
-24/11/2026
-
--
-Levantamento mostra avanço dos conselhos municipais de meio ambiente, que passaram de 80% para 86,5% entre 2020 e 2025
-
-AVISO DE PAUTA
-
-[Secretária-executiva do MMA participa da abertura do X Fórum Brasileiro de Educação Ambiental nesta segunda (23), em Brasília](https://www.gov.br/mma/pt-br/noticias/secretaria-executiva-do-mma-participa-da-abertura-do-x-forum-brasileiro-de-educacao-ambiental-nesta-segunda-23-em-brasilia)
-
-23/11/2026
-
--
-Cerimônia será realizada às 19h, na Universidade de Brasília, e terá o lançamento da Rede de Educação Ambiental do Distrito Federal
 
 «
 Anterior

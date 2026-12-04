@@ -1,5 +1,39 @@
 id="content-core">
 
+[Brasil e Uruguai assinam acordo inédito para criar Procedimento Acelerado de Tramitação de Marcas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/brasil-e-uruguai-assinam-acordo-inedito-para-criar-procedimento-acelerado-de-tramitacao-de-marcas)
+
+tags:
+
+[cooperação internacional](https://www.gov.br/inpi/@@search?SearchableText=cooperação%20internacional)
+
+[Uruguai](https://www.gov.br/inpi/@@search?SearchableText=Uruguai)
+
+[marcas](https://www.gov.br/inpi/@@search?SearchableText=marcas)
+
+publicado
+
+03/12/2026
+
+17h57
+
+Notícia
+
+[INPI participa de encontro do Mercosul sobre cooperação em propriedade intelectual](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-participa-de-encontro-do-mercosul-sobre-cooperacao-em-propriedade-intelectual)
+
+tags:
+
+[Propriedade Intelectual](https://www.gov.br/inpi/@@search?SearchableText=Propriedade%20Intelectual)
+
+[Mercosul](https://www.gov.br/inpi/@@search?SearchableText=Mercosul)
+
+publicado
+
+03/12/2026
+
+13h15
+
+Notícia
+
 [INPI divulga nova página de legislação de patentes](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-nova-pagina-de-legislacao-de-patentes)
 
 tags:
@@ -451,38 +485,6 @@ publicado
 19/11/2026
 
 17h22
-
-Notícia
-
-[INPI e CropLife Brasil assinam acordo para impulsionar a inovação no agronegócio](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-croplife-brasil-assinam-acordo-para-impulsionar-a-inovacao-no-agronegocio)
-
-tags:
-
-[inovação](https://www.gov.br/inpi/@@search?SearchableText=inovação)
-
-[agronegócio](https://www.gov.br/inpi/@@search?SearchableText=agronegócio)
-
-publicado
-
-19/11/2026
-
-17h08
-
-Notícia
-
-[INPI realiza último encontro com as partes interessadas de marcas em 2026](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-realiza-ultimo-encontro-com-as-partes-interessadas-de-marcas-em-2026)
-
-tags:
-
-[encontro com as partes interessadas](https://www.gov.br/inpi/@@search?SearchableText=encontro%20com%20as%20partes%20interessadas)
-
-[marcas](https://www.gov.br/inpi/@@search?SearchableText=marcas)
-
-publicado
-
-18/11/2026
-
-17h05
 
 Notícia
 

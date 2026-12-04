@@ -2,6 +2,30 @@ id="content-core">
 
 CONSUMIDOR
 
+[Dia Nacional de Combate à Pirataria: CNCP amplia ações contra o mercado ilegal em 2026](https://www.gov.br/mj/pt-br/assuntos/noticias/dia-nacional-de-combate-a-pirataria-cncp-amplia-acoes-contra-o-mercado-ilegal-em-2026)
+
+Ao longo do ano, o Conselho atuou em operações de fiscalização, rastreabilidade e comércio eletrônico e criou comissão para discutir novas medidas de enfrentamento aos produtos ilícitos nas plataformas digitais
+
+tags:
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[CNCP](https://www.gov.br/mj/@@search?SearchableText=CNCP)
+
+[PIRATARIA](https://www.gov.br/mj/@@search?SearchableText=PIRATARIA)
+
+[COMÉRCIO ELETRÔNICO](https://www.gov.br/mj/@@search?SearchableText=COMÉRCIO%20ELETRÔNICO)
+
+publicado
+
+03/12/2026
+
+13h24
+
+Notícia
+
+CONSUMIDOR
+
 [Senacon participa de encontro sobre integração entre órgãos de defesa do consumidor no Espírito Santo](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-participa-de-encontro-sobre-integracao-entre-orgaos-de-defesa-do-consumidor-no-espirito-santo-1)
 
 Evento promovido pelo Procon-ES debateu fraudes bancárias, superendividamento, apostas, fiscalização e boas práticas
@@ -687,30 +711,6 @@ publicado
 09/10/2026
 
 16h56
-
-Notícia
-
-CONSUMIDOR
-
-[Senacon realiza oficina de fiscalização de bets durante Encontro Técnico de Defesa do Consumidor em Minas Gerais](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-realiza-oficina-de-fiscalizacao-de-bets-durante-encontro-tecnico-de-defesa-do-consumidor-em-minas-gerais)
-
-Evento abordou ludopatia, publicidade, responsabilidades e proteção do consumidor após mudanças no cenário jurídico das apostas
-
-tags:
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[PROCON](https://www.gov.br/mj/@@search?SearchableText=PROCON)
-
-[BETS](https://www.gov.br/mj/@@search?SearchableText=BETS)
-
-[SNDC](https://www.gov.br/mj/@@search?SearchableText=SNDC)
-
-publicado
-
-07/10/2026
-
-20h53
 
 Notícia
 

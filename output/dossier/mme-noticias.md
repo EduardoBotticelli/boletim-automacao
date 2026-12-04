@@ -49,6 +49,42 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+Energia, Minerais e Combustíveis
+
+[MME debate licenciamento ambiental para viabilizar sistemas de armazenamento hidráulico no país](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-debate-licenciamento-ambiental-para-viabilizar-sistemas-de-armazenamento-hidraulico-no-pais)
+
+03/12/2026
+
+-
+Em workshop no Rio de Janeiro promovido pela IHA e pelo BNDES, ministério defende harmonização de critérios ambientais e regulatórios para impulsionar a tecnologia
+
+Energia, Minerais e Combustíveis
+
+[Brasil compartilha experiências em transição energética com países da América Latina e do Caribe](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/brasil-compartilha-experiencias-em-transicao-energetica-com-paises-da-america-latina-e-do-caribe)
+
+03/12/2026
+
+-
+Em evento promovido em parceria com a Cepal e a EPE, MME apresentou políticas públicas que conciliam segurança energética, descarbonização, desenvolvimento econômico e inclusão social
+
+Energia, Minerais e Combustíveis
+
+[Primeiro leilão de baterias do Brasil impulsiona a indústria nacional com R$ 14,9 bilhões em investimentos](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/primeiro-leilao-de-baterias-do-brasil-impulsiona-a-industria-nacional-com-r-14-9-bilhoes-em-investimentos)
+
+03/12/2026
+
+-
+Com exigência de montagem, testes e engenharia no país, certame contratou 69 projetos de 17 empresas em nove estados, com forte concorrência, deságio médio de 53,58% e economia de R$ 33,57 bilhões para os consumidores
+
+Energia, Minerais e Combustíveis
+
+[Brasil e Países Baixos ampliam agenda de cooperação bilateral em energia e minerais](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/brasil-e-paises-baixos-ampliam-agenda-de-cooperacao-bilateral-em-energia-e-minerais)
+
+03/12/2026
+
+-
+Parceria entre os países busca aproximar cadeias produtivas, incentivar o desenvolvimento de novas tecnologias e ampliar oportunidades de investimentos
+
 LRCAP 2026 – ARMAZENAMENTO NACIONAL
 
 [Leilão inédito de baterias contrata 2 GW para modernizar o setor elétrico](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/leilao-inedito-de-baterias-contrata-para-modernizar-o-setor-eletrico)
@@ -282,42 +318,6 @@ PDE 2036
 
 -
 Caderno de Gás Natural projeta R$ 15,9 bilhões em obras e maior protagonismo do Nordeste, com destaque para o projeto Sergipe Águas Profundas (SEAP), previsto para 2030
-
-SUSTENTABILIDADE
-
-[MME apresenta diretrizes para aprimorar a gestão socioambiental dos setores energético e mineral](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-apresenta-diretrizes-para-aprimorar-a-gestao-socioambiental-dos-setores-energetico-e-mineral)
-
-16/11/2026
-
--
-Workshop detalhou critérios para avaliar o desempenho das empresas, reduzir impactos e reconhecer boas práticas nos dois segmentos
-
-Transição Energética
-
-[Frota de veículos leves eletrificados poderá alcançar 9,7 milhões de unidades no Brasil em 2036, projeta PDE](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/frota-de-veiculos-leves-eletrificados-podera-alcancar-9-7-milhoes-de-unidades-no-brasil-em-2036-projeta-pde)
-
-16/11/2026
-
--
-Caderno de Eletromobilidade do PDE 2036 analisa a expansão dos veículos eletrificados no País e seus impactos
-
-Bacia do Rio Doce
-
-[Polícia Federal recebe 30 novas viaturas para combater a mineração ilegal em Minas Gerais](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/policia-federal-recebe-30-novas-viaturas-a-policia-federal-para-combater-a-mineracao-ilegal-em-minas-gerais)
-
-16/11/2026
-
--
-Recursos para a compra dos veículos foram viabilizados em julho pelo ministro de Minas e Energia, Alexandre Silveira, por meio do Novo Acordo do Rio Doce
-
-TRANSIÇÃO ENERGÉTICA
-
-[MME retoma atividades do Comitê Gestor do Programa Nacional do Hidrogênio e define próximos passos](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-retoma-atividades-do-comite-gestor-do-programa-nacional-do-hidrogenio-e-define-proximos-passos)
-
-13/11/2026
-
--
-Reunião estabelece ações para definir as prioridades de 2027 a 2029, incluindo novas diretrizes regulatórias e medidas para impulsionar o setor no Brasil
 
 «
 Anterior

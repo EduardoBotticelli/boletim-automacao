@@ -1,5 +1,33 @@
 id="content-core">
 
+[Consulta e Audiência Públicas nº 30/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-30-2026)
+
+Objetivo: Obtenção de subsídios sobre a minuta de resolução que revisa a Resolução ANP nº 806, de 2020, normativo que regulamenta os procedimentos para controle de queima e perda de petróleo e de gás natural, tendo em vista as diretrizes de promoção da descarbonização previstas na Resolução do Conselho Nacional de Política Energética (CNPE) n° 8, de 26 de agosto de 2024, conforme Ação Regulatória nº 1.6 da Agenda Regulatória da ANP do Biênio 2025-2026.
+
+Consulta Pública: 04/12/2026 a 01/02/2027
+Audiência Pública: 25/02/2027
+
+[Consulta e Audiência Públicas nº 29/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-29-2026)
+
+Objetivo: obtenção de subsídios sobre a minuta de resolução que regulamenta a Plataforma Integrada de Supervisão e Transparência do Abastecimento de Combustíveis (PISTA), no âmbito da Ação Regulatória nº 4.5 da Agenda Regulatória da ANP 2025–2026.
+
+Consulta Pública: 04/12/2026 a 17/01/2027
+Audiência Pública: 27/01/2027
+
+[Consulta e Audiência Públicas nº 28/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-28-2026)
+
+Objetivo: obter subsídios sobre a minuta de resolução que visa a modernização da Resolução ANP nº 52/2015 e estabelece os requisitos de outorga de autorização para instalações de movimentação dos produtos regulados pela ANP.
+
+Consulta pública: 04/12/2026 a 17/01/2027
+Audiência Pública : 17/02/2027
+
+[Consulta e Audiência Públicas nº 27/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-27-2026)
+
+Objetivo: Atualização dos modelos de seguro garantia adotados nos editais de licitações da Oferta Permanente de Concessão e da Oferta Permanente de Partilha de Produção, em decorrência da entrada em vigor da Lei nº 15.040/2024.
+
+Consulta pública: 4/12/2026 a 18/1/2027
+Audiência pública: 2/2/2027
+
 [Consulta e Audiência Públicas nº 26/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-26-2026)
 
 Objetivo: receber contribuições sobre p roposta de resolução que dispõe sobre os requisitos e procedimentos para a apuração de excedentes de conteúdo local nas unidades estacionárias de produção, nos termos previstos na Lei nº 15.075, de 26 de dezembro de 2024, e para a sua transferência para contratos de exploração e produção de petróleo e gás natural.

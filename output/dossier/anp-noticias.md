@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+Prêmio ANP
+
+[Conheça os vencedores do Prêmio ANP de Inovação Tecnológica 2026](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/conheca-os-vencedores-do-premio-anp-de-inovacao-tecnologica-2026)
+
+03/12/2026
+
+-
+Cerimônia de premiação aconteceu no Rio de Janeiro e gravação pode ser vista no YouTube.
+
+Energia, Minerais e Combustíveis
+
+[ANP publica versão 2.0 do Manual para Solicitação de Autorizações de hidrogênio de baixa emissão de carbono](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-publica-versao-2-0-do-manual-para-solicitacao-de-autorizacoes-de-hidrogenio-de-baixa-emissao-de-carbono)
+
+03/12/2026
+
+-
+Edição incorpora o decreto regulamentador e cria registro para produtores dispensados de autorização
+
 Energia, Minerais e Combustíveis
 
 [ANP prorroga até 11/12 a consulta prévia sobre a Agenda Regulatória 2027-2028](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-prorroga-ate-11-12-a-consulta-previa-sobre-a-agenda-regulatoria-2027-2028)
@@ -258,24 +276,6 @@ Energia, Minerais e Combustíveis
 
 -
 Proposta adequa normas da Agência ao Código de Defesa do Contribuinte
-
-Energia, Minerais e Combustíveis
-
-[Revisão de regras do RenovaBio para novos distribuidores é tema de audiência pública](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/revisao-de-regras-do-renovabio-para-novos-distribuidores-e-tema-de-audiencia-publica)
-
-10/11/2026
-
--
-Proposta atualiza critérios para definição e comprovação das metas de redução de emissões nos dois primeiros anos de atuação dos distribuidores de combustíveis
-
-Energia, Minerais e Combustíveis
-
-[Gás natural: ANP suspende temporariamente terceira fase da revisão tarifária do transporte](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/gas-natural-anp-suspende-temporariamente-terceira-fase-da-revisao-tarifaria-do-transporte)
-
-09/11/2026
-
--
-Agência também avaliará possibilidade de soluções consensuais entre carregadores e transportadoras
 
 «
 Anterior

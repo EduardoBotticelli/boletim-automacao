@@ -64,6 +64,32 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[EPE publica estudos complementares para a implantação do Bipolo Nordeste II](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-estudos-complementares-para-a-implantacao-do-bipolo-nordeste-ii)
+
+04/12/2026 -
+Empresa de Pesquisa Energética (EPE) publica a primeira revisão do Relatório R1 e os Relatórios R2 (Partes I e II), referentes ao Estudo de Expansão das Interligações Regionais – Parte III, que recomendou a implantação do Bipolo Nordeste II.
+
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[EPE apresenta o OBEPE e lições internacionais no segundo dia do I Diálogo Regional de Pobreza Energética](https://www.epe.gov.br/pt/imprensa/noticias/epe-apresenta-o-obepe-e-licoes-internacionais-no-segundo-dia-do-i-dialogo-regional-de-pobreza-energetica)
+
+04/12/2026 -
+A EPE teve participação de destaque no segundo dia do I Diálogo Regional de Pobreza Energética, na terça-feira, 1º de dezembro, no Hotel Pestana Rio Atlântica, no Rio de Janeiro. Promovido pela Comissão Econômica para a América Latina e o Caribe (CEPAL).
+
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+
+[Brasil realiza o primeiro leilão de armazenamento de energia em baterias](https://www.epe.gov.br/pt/imprensa/noticias/brasil-realiza-primeiro-leilao-de-armazenamento-de-energia-em-baterias-2026)
+
+03/12/2026 -
+A realização do LRCAP Armazenamento 2026 é resultado de uma trajetória construída ao longo dos últimos anos, com destacada participação da EPE no desenvolvimento de estudos e avaliações sobre o papel dos sistemas de armazenamento no planejamento energético nacional.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Leilões](https://www.epe.gov.br/pt/imprensa/noticias/area-2)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
 [EPE apresenta metodologia para avaliação da flexibilidade operativa do SIN](https://www.epe.gov.br/pt/imprensa/noticias/epe-apresenta-metodologia-para-avaliacao-da-flexibilidade-operativa-do-sin)
 
 02/12/2026 -
@@ -121,34 +147,6 @@ O desenvolvimento de um mercado de hidrogênio de baixa emissão de carbono traz
 
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
-
-[PDE 2036 prevê R$ 127 bilhões em investimentos na transmissão de energia e ampliação da rede elétrica até 2036](https://www.epe.gov.br/pt/imprensa/noticias/pde-2036-preve-r-127-bilhoes-em-investimentos-na-transmissao-de-energia-e-ampliacao-da-rede-eletrica-ate-2036)
-
-27/11/2026 -
-O MME e a EPE publicaram o Caderno de Transmissão de Energia Elétrica do PDE 2036. A publicação apresenta estudos de planejamento para diferentes regiões do País e analisa soluções para atender às transformações do sistema elétrico, como o crescimento das fontes renováveis, a conexão de novas cargas e a necessidade de ampliar a segurança e a resiliência da rede.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[Um Quarto do Século XXI: EPE publica versão comemorativa do Balanço Energético Nacional](https://www.epe.gov.br/pt/imprensa/noticias/um-quarto-do-seculo-xxi-epe-publica-versao-comemorativa-do-balanco-energetico-nacional)
-
-27/11/2026 -
-A Empresa de Pesquisa Energética (EPE) publica no dia 27 de novembro de 2026 uma versão especial do Balanço Energético Nacional (BEN)​, contemplando as estatísticas energéticas de 2001 a 2025: “Um Quarto do Século XXI: 25 Anos de Estatísticas Energéticas no Brasil". Esta publicação histórica aborda a produção primária, a transformação e o consumo final de energia no Brasil, além das emissões e dos movimentos de transição energética, refletindo mudanças sociais e políticas públicas implementadas ao longo do período.
-
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[Projeto EPE nas Escolas leva informações sobre o planejamento energético para escolas públicas](https://www.epe.gov.br/pt/imprensa/noticias/projeto-epe-nas-escolas-leva-informacoes-sobre-o-planejamento-energetico-para-escolas-publicas)
-
-26/11/2026 -
-Embaixadores da Empresa de Pesquisa Energética (EPE) estiveram na terça-feira, 24 de novembro, na Escola Municipal Orsina da Fonseca, na Tijuca, e no Colégio Estadual México, em Botafogo, com o projeto EPE nas Escolas. Com linguagem simples e exemplos do cotidiano, o projeto ajuda a transformar a curiosidade sobre energia em aprendizado e a ampliar o acesso da sociedade a informações de qualidade sobre temas de energia e a atuação da empresa.​
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
 
 «
 

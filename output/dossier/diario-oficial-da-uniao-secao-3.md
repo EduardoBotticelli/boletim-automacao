@@ -1,7 +1,0 @@
-- EDITAL Nº 923, DE 1º DE DEZEMBRO DE 2026
-  Órgão: Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Superintendência-Geral
-  Tipo: Edital | Página 154 | aberto
-  Radares: regulatorio-oleo-gas (órgão Conselho Administrativo de Defesa Econômica)
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03/12/2026&jornal=530&pagina=154
-  Resumo: Nos termos do art. 53, § 2º, da Lei nº 12.529/2011, dá-se publicidade ao Ato de Concentração nº 08700.011631/2026-16. Partes: OPEG Fundo de Investimento Financeiro em Ações - Responsabilidade Limitada, Gera Capital IV Fundo de Investimento em Participações Multiestratégia. [...]
-  Trecho: . Advogados: Barbara Rosenberg, Marcos Exposto, Julia Krein, Clara Lim e Luiza Ardachnikoff. Natureza da operação: aquisição de participação societária. Setor econômico envolvido: educação básica e soluções extracurriculares (CNAE 8511-2/00). Alden Caribé de Souza Superintendente-Adjunto substituto EDITAL Nº 924, DE 1º DE DEZEMBRO DE 2026 Nos termos do art. 53, § 2º, da Lei nº 12.529/2011, dá-se publicidade ao Ato de Concentração nº 08700.011641/2026-51. Partes: Banco ABC Brasil S.A. e Angá Controle Holding Ltda. Advogados: Eduardo Caminati, Marcio Bueno, Guilherme Misale, Matheus Carvalho, Joyce Honda, Mayara Lins Ogea e Andressa Teixeira. Natureza da operação: aquisição de controle. Setor econômico envolvido: atividades de administração de fundos por contrato ou comissão (CNAE 6630-4/00). [...]

@@ -49,6 +49,69 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+ENGENHARIA E MOBILIDADE
+
+[Nova Serra das Araras conclui fabricação de 565 vigas para os 24 novos viadutos da Dutra](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/nova-serra-das-araras-conclui-fabricacao-de-565-vigas-para-os-24-novos-viadutos-da-dutra)
+
+04/12/2026
+
+-
+Etapa concluída após 756 dias de trabalho mobilizou 220 profissionais e marca o avanço de uma das maiores obras rodoviárias do país, prevista no contrato de concessão regulado e fiscalizado pela ANTT
+
+MANUTENÇÃO PROGRAMADA
+
+[ANTT realizará manutenção programada em sistemas digitais entre os dias 4 e 6 de dezembro](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-realizara-manutencao-programada-em-sistemas-digitais-entre-os-dias-4-e-6-de-dezembro)
+
+04/12/2026
+
+-
+Serviços relacionados ao transporte de cargas, de passageiros e outros sistemas da Agência ficarão temporariamente indisponíveis durante o fim de semana. Usuários devem antecipar consultas e operações
+
+TRANSPORTE DE PASSAGEIROS
+
+[Decisão do TCU preserva todas as linhas de ônibus em operação; ANTT vai apresentar estudos ao Tribunal](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/decisao-do-tcu-preserva-todas-as-linhas-de-onibus-em-operacao-antt-vai-apresentar-estudos-ao-tribunal)
+
+03/12/2026
+
+-
+Vai viajar de ônibus no fim de ano? As linhas interestaduais seguem normais. A ANTT reforça que a ampliação do transporte interestadual deve avançar com segurança para quem viaja e para quem presta o serviço
+
+CONCESSÕES QUE TRANSFORMAM
+
+[Com R$ 16 bilhões em investimentos, rodovias do Paraná avançam em infraestrutura e segurança viária](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/com-r-16-bilhoes-em-investimentos-rodovias-do-parana-avancam-em-infraestrutura-e-seguranca-viaria)
+
+03/12/2026
+
+-
+Sob fiscalização da ANTT, concessão da Motiva Paraná reúne grandes obras, tecnologias de monitoramento e uma ampla estrutura de atendimento 24 horas para oferecer mais segurança e qualidade nas viagens
+
+SEGURANÇA VIÁRIA
+
+[ANTT garante estrutura de resgate de animais nas rodovias concedidas para prevenir acidentes e salvar vidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-garante-estrutura-de-resgate-de-animais-nas-rodovias-concedidas-para-prevenir-acidentes-e-salvar-vidas)
+
+03/12/2026
+
+-
+Obrigação prevista nos contratos de concessão e fiscalizada pela Agência, serviço permanente de atendimento a animais nas pistas registrou mais de 800 ocorrências em apenas nove meses no Lote 1 do Paraná
+
+GESTÃO E GOVERNANÇA
+
+[ANTT apresenta experiência de Planejamento Estratégico Participativo no VitrineGov 2026](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-apresenta-experiencia-de-planejamento-estrategico-participativo-no-vitrinegov-2026)
+
+03/12/2026
+
+-
+Iniciativa da Agência, que integra a plataforma desde 2025, foi destaque em encontro virtual dedicado ao compartilhamento de boas práticas e soluções inovadoras na gestão pública
+
+PARTICIPAÇÃO SOCIAL
+
+[ANTT abre prazo para contribuições sobre a prorrogação da concessão da Ferrovia Transnordestina](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-abre-prazo-para-contribuicoes-sobre-a-prorrogacao-da-concessao-da-ferrovia-transnordestina)
+
+03/12/2026
+
+-
+Sociedade poderá enviar sugestões até 15 de janeiro de 2027; Agência também realizará quatro sessões públicas em Brasília e no Nordeste
+
 CONCESSÕES
 
 [ANTT destaca 11 leilões previstos para 2027 e expectativa de alcançar 50% da malha federal concedida até 2030](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-destaca-11-leiloes-previstos-para-2027-e-expectativa-de-alcancar-50-da-malha-federal-concedida-ate-2030)
@@ -255,69 +318,6 @@ PARTICIPAÇÃO SOCIAL
 
 -
 Encontros em Teresina, Brasília, São Luís e Fortaleza tiveram a programação alterada; contribuições à proposta poderão ser enviadas a partir de 2 de dezembro
-
-CONCESSÕES QUE TRANSFORMAM
-
-[Além do pedágio: atendimento 24 horas e resposta rápida fazem a diferença nas rodovias concedidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/alem-do-pedagio-atendimento-24-horas-e-resposta-rapida-fazem-a-diferenca-nas-rodovias-concedidas)
-
-24/11/2026
-
--
-Após grave acidente na BR-101/RJ, em Niterói, atuação integrada das concessionárias Arteris Fluminense e Ecovias Ponte mobilizou recursos, equipamentos e mais de 20 profissionais para socorrer vítimas, garantir a segurança dos usuários e restabelecer o tráfego
-
-INOVAÇÃO
-
-[Rodovias brasileiras concedidas devem receber mais de 50 novas balanças de pesagem em movimento nos próximos anos](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/rodovias-brasileiras-concedidas-devem-receber-mais-de-50-novas-balancas-de-pesagem-em-movimento-nos-proximos-anos)
-
-24/11/2026
-
--
-Tecnologia testada pela ANTT reduziu em 50% os casos de excesso de peso e proporcionou economia de até uma hora no tempo de viagem de caminhões, sem a necessidade de paradas para fiscalização
-
-SUSTENTABILIDADE
-
-[ANTT apresenta, pela primeira vez, classificação de concessionárias pelo PSI no InfraESG Talks](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-apresenta-pela-primeira-vez-classificacao-de-concessionarias-pelo-psi-no-infraesg-talks)
-
-24/11/2026
-
--
-Iniciativa reconhece o desempenho das empresas aderentes ao Programa de Sustentabilidade para Infraestrutura e reforça o avanço da agenda ESG no setor de transportes
-
-CONCESSÕES QUE TRANSFORMAM
-
-[BR-050 se destaca entre as melhores rodovias do Brasil com 436,6 quilômetros duplicados e novos investimentos](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/br-050-se-destaca-entre-as-melhores-rodovias-do-brasil-com-436-6-quilometros-duplicados-e-novos-investimentos)
-
-24/11/2026
-
--
-Concessão garantiu a duplicação de 218,5 quilômetros em Goiás, modernizou a travessia urbana de Catalão e avança com melhorias de infraestrutura e conectividade. Dois trechos estão entre os dez mais bem avaliados do país na Pesquisa CNT de Rodovias 2026
-
-CONCESSÕES
-
-[ANTT avança nos procedimentos para transferência do controle da Autopista Régis Bittencourt à EPR](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-avanca-nos-procedimentos-para-transferencia-do-controle-da-autopista-regis-bittencourt-a-epr)
-
-24/11/2026
-
--
-Proposta reconhece o cumprimento das condições exigidas da compradora e estabelece prazo de sete dias para que a Arteris, atual controladora da concessão, apresente a documentação necessária à continuidade do processo
-
-PARTICIPAÇÃO SOCIAL
-
-[ANTT aprova abertura de audiência pública sobre prorrogação da concessão da Ferrovia Transnordestina](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-aprova-abertura-de-audiencia-publica-sobre-prorrogacao-da-concessao-da-ferrovia-transnordestina)
-
-24/11/2026
-
--
-Proposta prevê R$ 5,6 bilhões em investimentos para modernização, recuperação e ampliação da malha ferroviária no Nordeste
-
-FREE FLOW
-
-[Perdeu o prazo para pagar o Free Flow? Saiba como regularizar e contestar cobranças indevidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/perdeu-o-prazo-para-pagar-o-free-flow-saiba-como-regularizar-e-contestar-cobrancas-indevidas)
-
-23/11/2026
-
--
-ANTT orienta motoristas sobre pagamento de tarifas pendentes, comprovantes e direitos dos usuários; fim do período excepcional não impede a regularização dos débitos
 
 «
 Anterior

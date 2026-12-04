@@ -10,12 +10,16 @@ Fechamento de pauta: 11 de dezembro, sexta-feira, 9h.
 - Reunião de Diretoria nº 1.196: 4 de dezembro, sexta-feira, 9h.
 Fechamento de pauta: 27 de novembro , 30 de novembro, segunda-feira, 9h. (nova data)
 
+[Assista à Reunião de Diretoria nº 1.196 pelo Teams](https://teams.microsoft.com/meet/281691460033831?p=0KYb6QLiBED47Rcd13)
+
 [Pauta](https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1196.pdf)(publicação em 30/11/2026)
 
 Novembro
 
 - Reunião de Diretoria nº 1.195: 27 de novembro, sexta-feira, 9h.
 Fechamento de pauta: 20 de novembro 23 de novembro, segunda-feira, 9h. (nova data)
+
+[Gravação da Reunião de Diretoria nº 1.195](https://www.youtube.com/watch?v=NHxFCv4dVLQ)
 
 [Pauta](https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1195.pdf)(publicação em 23/11/2026)
 
