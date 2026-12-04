@@ -464,7 +464,34 @@ def chaves_decisao(decisao):
     return chaves
 
 
-def localizar_decisao(item, indice):
+def fnv1a_32(texto):
+    hash_val = 0x811C9DC5
+    for ch in texto:
+        hash_val ^= ord(ch)
+        hash_val = (hash_val * 0x01000193) & 0xFFFFFFFF
+    return f"{hash_val:08x}"
+
+
+def chave_canonica_portal(url, fonte, titulo):
+    url_limpa = (url or "").strip().rstrip("/")
+    if re.match(r"^https?://", url_limpa, re.IGNORECASE):
+        return "url:" + url_limpa.lower()
+    return "fonte_titulo:" + normalizar_texto(fonte) + "||" + normalizar_texto(titulo)
+
+
+def _desempatar_por_id_esperado(candidatos, id_esperado):
+    if len(candidatos) == 1:
+        return candidatos[0]
+    if len(candidatos) > 1 and id_esperado:
+        por_id = [
+            d for d in candidatos if texto_limpo(d.get("id")) == id_esperado
+        ]
+        if len(por_id) == 1:
+            return por_id[0]
+    return None
+
+
+def localizar_decisao(item, indice, id_esperado=None, diagnostico=None):
     id_mme = identificador_mme(item)
     if id_mme is not None:
         correspondencias = indice.get(f"mme:{id_mme}", [])
@@ -526,8 +553,18 @@ def localizar_decisao(item, indice):
             and fonte_decisao(decisao) == fonte
             and titulo_decisao(decisao) == titulo
         ]
-        if len(correspondencias) == 1:
-            return correspondencias[0]
+        if correspondencias:
+            achado = _desempatar_por_id_esperado(correspondencias, id_esperado)
+            if achado is not None:
+                return achado
+            if len(correspondencias) > 1:
+                if diagnostico is not None:
+                    ids_cand = [texto_limpo(d.get("id")) or "<sem-id>" for d in correspondencias]
+                    diagnostico["motivo"] = (
+                        "Ambiguidade real: múltiplos candidatos indistinguíveis "
+                        f"(candidatos: {', '.join(ids_cand)})"
+                    )
+                return None
 
         correspondencias = [
             decisao
@@ -535,8 +572,18 @@ def localizar_decisao(item, indice):
             if url_decisao(decisao) == url_item
             and titulo_decisao(decisao) == titulo
         ]
-        if len(correspondencias) == 1:
-            return correspondencias[0]
+        if correspondencias:
+            achado = _desempatar_por_id_esperado(correspondencias, id_esperado)
+            if achado is not None:
+                return achado
+            if len(correspondencias) > 1:
+                if diagnostico is not None:
+                    ids_cand = [texto_limpo(d.get("id")) or "<sem-id>" for d in correspondencias]
+                    diagnostico["motivo"] = (
+                        "Ambiguidade real: múltiplos candidatos indistinguíveis "
+                        f"(candidatos: {', '.join(ids_cand)})"
+                    )
+                return None
 
     if url_item:
         correspondencias = [
@@ -554,7 +601,16 @@ def localizar_decisao(item, indice):
         and titulo_decisao(decisao) == titulo
     ]
 
-    return correspondencias[0] if len(correspondencias) == 1 else None
+    achado = _desempatar_por_id_esperado(correspondencias, id_esperado)
+    if achado is not None:
+        return achado
+    if len(correspondencias) > 1 and diagnostico is not None:
+        ids_cand = [texto_limpo(d.get("id")) or "<sem-id>" for d in correspondencias]
+        diagnostico["motivo"] = (
+            "Ambiguidade real: múltiplos candidatos indistinguíveis "
+            f"(candidatos: {', '.join(ids_cand)})"
+        )
+    return None
 
 
 def primeiro_valor(registro, campos):
@@ -713,11 +769,26 @@ def aplicar_decisoes(itens_originais, decisoes):
     decisoes_sem_item = set(range(len(decisoes)))
     mapa_indices = {id(decisao): posicao for posicao, decisao in enumerate(decisoes)}
 
+    contagem_portal = defaultdict(int)
+
     for item in itens_originais:
-        decisao = localizar_decisao(item, indice)
+        chave_portal = chave_canonica_portal(
+            item.get("url") or item.get("link") or "",
+            item.get("fonte") or "",
+            item.get("titulo") or "",
+        )
+        id_base = f"it-{fnv1a_32(chave_portal)}"
+        contagem_portal[id_base] += 1
+        ocorrencia = contagem_portal[id_base]
+        id_esperado = id_base if ocorrencia == 1 else f"{id_base}-{ocorrencia}"
+
+        diagnostico = {}
+        decisao = localizar_decisao(
+            item, indice, id_esperado=id_esperado, diagnostico=diagnostico
+        )
 
         if decisao is None:
-            sem_decisao.append(resumo_do_item(item))
+            sem_decisao.append(resumo_do_item(item, diagnostico.get("motivo")))
             continue
 
         decisoes_sem_item.discard(mapa_indices[id(decisao)])
