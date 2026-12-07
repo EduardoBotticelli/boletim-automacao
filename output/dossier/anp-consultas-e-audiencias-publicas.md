@@ -1,5 +1,12 @@
 id="content-core">
 
+[Consulta e Audiência Públicas nº 31/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-31-2026)
+
+Objetivo: Obtenção de subsídios sobre a minuta de Resolução que altera a Resolução da ANP nº 948/2023 no que se refere ao tratamento da fidelidade à bandeira por revendedores de combustíveis.
+
+Consulta Pública: 07/12/2026 a 21/12/2026
+Audiência Pública: 12/01/2027
+
 [Consulta e Audiência Públicas nº 30/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-30-2026)
 
 Objetivo: Obtenção de subsídios sobre a minuta de resolução que revisa a Resolução ANP nº 806, de 2020, normativo que regulamenta os procedimentos para controle de queima e perda de petróleo e de gás natural, tendo em vista as diretrizes de promoção da descarbonização previstas na Resolução do Conselho Nacional de Política Energética (CNPE) n° 8, de 26 de agosto de 2024, conforme Ação Regulatória nº 1.6 da Agenda Regulatória da ANP do Biênio 2025-2026.

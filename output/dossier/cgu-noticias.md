@@ -1,5 +1,47 @@
 id="content-core">
 
+[CGU institui política de governança para soluções de inteligência artificial e ciência de dados](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-institui-politica-de-governanca-para-solucoes-de-inteligencia-artificial-e-ciencia-de-dados-1)
+
+Norma estabelece diretrizes para garantir transparência, segurança e supervisão humana no uso de tecnologias em atividades da Controladoria
+
+publicado
+
+04/12/2026
+
+18h00
+
+Notícia
+
+[CGU apresenta balanço de 12 anos da Lei Anticorrupção em seminário da OAB/DF](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-apresenta-balanco-de-12-anos-da-lei-anticorrupcao-em-seminario-da-oab-df-1)
+
+Balanço apontou R$ 4 bi em multas, R$ 21 bi em acordos de leniência e novo projeto de lei que barra contratos públicos a empresas ligadas a facções
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+04/12/2026
+
+15h00
+
+Notícia
+
+AVALIAÇÃO
+
+[CGU avalia cumprimento da Lei de Acesso à Informação em 816 entes na Escala Brasil Transparente 2025/2026](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-avalia-cumprimento-da-lei-de-acesso-a-informacao-em-816-entes-na-escala-brasil-transparente-2025-2026-1)
+
+Iniciativa analisou transparência ativa e passiva em todos os estados, no DF, nos municípios com mais de 50 mil habitantes e naqueles que preencheram autoavaliação proposta pela Controladoria
+
+publicado
+
+04/12/2026
+
+12h49
+
+Notícia
+
 INVESTIGAÇÃO
 
 [CGU e PF investigam suspeita de fraudes no programa Farmácia Popular em município de MG](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg)
@@ -519,52 +561,6 @@ publicado
 24/11/2026
 
 12h14
-
-Notícia
-
-INVESTIGAÇÃO
-
-[CGU e PF apuram suspeitas de desvio de recursos da educação em Alagoas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-e-pf-apuram-suspeitas-de-desvio-de-recursos-da-educacao-em-alagoas)
-
-Operação Substrato investiga supostas irregularidades envolvendo recursos do Fundeb aplicados em obra pública; fraudes teriam ocorrido nas fases de licitação e execução do contrato
-
-publicado
-
-24/11/2026
-
-08h36
-
-Notícia
-
-DADOS PÚBLICOS
-
-[Produção e uso de dados públicos pela soberania e desenvolvimento do país é destaque na Semana Dados BR](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/producao-e-uso-de-dados-publicos-pela-soberania-e-desenvolvimento-do-pais-e-destaque-na-semana-dados-br)
-
-Ministro Vinicius Marques de Carvalho defendeu protagonismo brasileiro na governança digital internacional; ministra do MGI, Esther Dweck, destacou que Governo do Brasil hoje consegue antecipar as necessidades da população estruturando e analisando dados públicos
-
-publicado
-
-23/11/2026
-
-19h04
-
-Notícia
-
-[Secretária-executiva Eveline Martins Brito destaca papel das relações humanas na promoção da integridade durante seminário da AGU](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/secretaria-executiva-eveline-martins-brito-destaca-papel-das-relacoes-humanas-na-promocao-da-integridade-durante-seminario-da-agu)
-
-Promovido pela Escola Superior da Advocacia-Geral da União, o seminário ocorre em 23 e 24 de novembro, com debates sobre ética, integridade, tecnologia, inteligência artificial, relações de trabalho e saúde mental
-
-tags:
-
-[AGU](https://www.gov.br/cgu/@@search?SearchableText=AGU)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-23/11/2026
-
-16h48
 
 Notícia
 

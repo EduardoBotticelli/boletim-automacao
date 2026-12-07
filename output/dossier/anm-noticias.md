@@ -1,5 +1,51 @@
 id="content-core">
 
+[Transformação digital na mineração conquista Prêmio Revelação 2026](https://www.gov.br/anm/pt-br/assuntos/noticias/transformacao-digital-na-mineracao-conquista-premio-revelacao-2026)
+
+Secretaria de Governo Digital premiou a Agência Nacional de Mineração durante fórum em Brasília.
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+04/12/2026
+
+16h38
+
+Notícia
+
+[Nível de preservação e diversidade de fósseis faz do Araripe tesouro nacional](https://www.gov.br/anm/pt-br/assuntos/noticias/nivel-de-preservacao-e-diversidade-de-fosseis-faz-do-araripe-tesouro-nacional)
+
+Considerada um dos principais sítios paleontológicos do planeta, bacia reúne dinossauros, aves, peixes, insetos e vegetais de mais de 120 milhões de anos
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[Ceará](https://www.gov.br/anm/@@search?SearchableText=Ceará)
+
+publicado
+
+04/12/2026
+
+14h26
+
+Notícia
+
 [Sistema Integrado de Gestão de Barragens de Mineração (SIGBM) volta a operar](https://www.gov.br/anm/pt-br/assuntos/noticias/sistema-integrado-de-gestao-de-barragens-de-mineracao-sigbm-volta-a-operar)
 
 Empreendedores não serão penalizados por atrasos ocorridos no período de indisponibilidade e já podem cumprir obrigações pela plataforma.
@@ -653,50 +699,6 @@ publicado
 10/11/2026
 
 14h08
-
-Notícia
-
-[Mineração e judiciário buscam rotas alternativas para desenvolver setor](https://www.gov.br/anm/pt-br/assuntos/noticias/mineracao-e-judiciario-buscam-rotas-alternativas-para-desenvolver-setor)
-
-Evento reúne representantes de ANM, PGF e AGU para debater desafios, conciliar interesses e viabilizar caminhos para exploração responsável dos recursos
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-09/11/2026
-
-15h28
-
-Notícia
-
-[Onze anos após Mariana, segurança de barragens de mineração registra avanços no Brasil](https://www.gov.br/anm/pt-br/assuntos/noticias/onze-anos-apos-mariana-seguranca-de-barragens-de-mineracao-registra-avancos-no-brasil)
-
-Fortalecimento da fiscalização, aprimoramento regulatório e investimentos em tecnologia contribuem para a redução de estruturas em situação de emergência e alerta
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-05/11/2026
-
-18h40
 
 Notícia
 

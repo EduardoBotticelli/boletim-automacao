@@ -49,6 +49,110 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+TRIBUTAÇÃO
+
+[Ambiente de produção (Beta) da DeRE passou a receber nesta sexta-feira (4/12) os eventos mensais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passou-a-receber-nesta-sexta-feira-4-12-os-eventos-mensais)
+
+04/12/2026
+
+-
+Os contribuintes já podem transmitir, desde as 9h, os eventos relativos a novembro de 2026, com entrega até 15 de dezembro
+
+Tags:
+
+[DERE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DERE)
+
+[IBS E CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS%20E%20CBS)
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+TRIBUTAÇÃO
+
+[Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria)
+
+04/12/2026
+
+-
+Atualização das regras da Nota Fiscal eletrônica visa permitir que sistemas se adaptem gradualmente antes da entrada em vigor das validações mais rigorosas
+
+MERCADO DE CARBONO
+
+[Fazenda assina acordos e detalha infraestrutura do mercado regulado de carbono em evento na B3](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-assina-acordos-e-detalha-infraestrutura-do-mercado-regulado-de-carbono-em-evento-na-b3)
+
+04/12/2026
+
+-
+Parcerias com B3, CVM e CDSC e o avanço do Registro Central com o Serpro marcam a preparação da base tecnológica e regulatória do SBCE
+
+Tags:
+
+[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
+
+[B3](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=B3)
+
+[CVM](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CVM)
+
+[CDSC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CDSC)
+
+[SERPRO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SERPRO)
+
+MERCADO DE CARBONO
+
+[Sistema Brasileiro de Comércio de Emissões é política de Estado, diz secretária extraordinária do Mercado de Carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/sistema-brasileiro-de-comercio-de-emissoes-e-politica-de-estado-diz-secretaria-extraordinaria-do-mercado-de-carbono)
+
+04/12/2026
+
+-
+Secretária extraordinária do Mercado de Carbono, Cristina Reis, participou de seminário na Câmara dos Deputados
+
+Tags:
+
+[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
+
+[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
+
+[CÂMARA DOS DEPUTADOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=C%C3%82MARA%20DOS%20DEPUTADOS)
+
+[SEMINÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEMIN%C3%81RIO)
+
+DÍVIDA ATIVA DA UNIÃO
+
+[PGFN encerra 145 mil ações de cobrança de dívidas da União na Justiça Estadual](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual)
+
+04/12/2026
+
+-
+Medida definida pela Portaria PGFN/MF nº 3.546/2026 agiliza o fim de processos sem perspectiva de recuperação
+
+Tags:
+
+[EXECUÇÕES FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EXECU%C3%87%C3%95ES%20FISCAIS)
+
+[RECUPERAÇÃO DE RECURSOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECUPERA%C3%87%C3%83O%20DE%20RECURSOS)
+
+[TRIBUNAIS ESTADUAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRIBUNAIS%20ESTADUAIS)
+
+[PORTAL REGULARIZE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PORTAL%20REGULARIZE)
+
+EDUCAÇÃO FINANCEIRA
+
+[Programa TD Impacta, iniciativa do Tesouro, anuncia seis soluções para ampliar educação financeira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/programa-td-impacta-iniciativa-do-tesouro-anuncia-seis-solucoes-para-ampliar-educacao-financeira)
+
+04/12/2026
+
+-
+Lançado em 2024, plataforma já destinou cerca de R$ 13 milhões em apoio para mais de 50 soluções de impacto em todo o país
+
+Tags:
+
+[TD IMPACTA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TD%20IMPACTA)
+
+[EMPREENDEDORES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMPREENDEDORES)
+
+[B3](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=B3)
+
+[OLITEF](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OLITEF)
+
 SIMPLES NACIONAL
 
 [Receita Disponibiliza módulo de Receitas Anteriores do PGDAS-D](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-disponibiliza-modulo-de-receitas-anteriores-do-pgdas-d)
@@ -468,106 +572,6 @@ Tags:
 [DOCUMENTOS FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DOCUMENTOS%20FISCAIS)
 
 [EMISSÃO SIMPLIFICADA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMISS%C3%83O%20SIMPLIFICADA)
-
-GUIA DO VIAJANTE
-
-[Receita Federal publica quadro de bagagem e de limite de compras para o Guia do Viajante](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-quadro-de-bagagem-e-de-limite-de-compras-para-o-guia-do-viajante)
-
-27/11/2026
-
--
-Atualização do Guia do Viajante traz passo a passo para todas as situações com bagagens, consolida regras para equipamentos de mobilidade e embarcações recreativas, renova a versão em inglês (Traveller's Guide) e anuncia futura Inteligência Artificial
-
-Tags:
-
-[GUIA DO VIAJANTE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GUIA%20DO%20VIAJANTE)
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-TÍTULOS PÚBLICOS
-
-[Investimentos no Tesouro Direto somam R$ 10,56 bilhões em outubro, aponta balanço divulgado nesta sexta, 27/11](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/investimentos-no-tesouro-direto-somam-r-10-56-bilhoes-em-outubro-aponta-balanco-divulgado-nesta-sexta-feira)
-
-27/11/2026
-
--
-Aplicações de até R$ 1 mil representaram 58,4% das operações de investimento no mês
-
-Tags:
-
-[TESOURO DIRETO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20DIRETO)
-
-[INVESTIMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INVESTIMENTO)
-
-[TAXA SELIC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TAXA%20SELIC)
-
-[RECOMPRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECOMPRA)
-
-BRAZIL MACRO MONITOR
-
-[Monitor Macroeconômico, editado pela Fazenda, destaca relações econômicas entre Brasil e ASEAN](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/monitor-macroeconomico-editado-pela-fazenda-destaca-relacoes-economicas-entre-brasil-e-asean)
-
-26/11/2026
-
--
-Documento dirigido ao público internacional está em sua 9ª edição e é produzido pela Secretaria de Assuntos Internacionais
-
-Tags:
-
-[MONITOR MACROECONÔMICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MONITOR%20MACROECON%C3%94MICO)
-
-[INTERNACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INTERNACIONAL)
-
-PRÊMIOS E APOSTAS
-
-[Atuação da SPA/MF subsidia operação contra esquema financeiro ligado a apostas ilegais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/atuacao-da-spa-mf-subsidia-operacao-contra-esquema-financeiro-ligado-a-apostas-ilegais)
-
-26/11/2026
-
--
-Investigação do Ministério Público de São Paulo cumpre mandados de busca e apreensão na capital paulista, em São Bernardo do Campo e em Santa Catarina
-
-Tags:
-
-[INVESTIGAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INVESTIGA%C3%87%C3%83O)
-
-[APOSTAS ILEGAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=APOSTAS%20ILEGAIS)
-
-ECONOMIA CIRCULAR
-
-[Consulta pública da Taxonomia Sustentável recebe contribuições sobre economia circular até 18 de dezembro](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/consulta-publica-da-taxonomia-sustentavel-recebe-contribuicoes-sobre-economia-circular-ate-18-de-dezembro)
-
-26/11/2026
-
--
-Sociedade pode comentar critérios e atividades econômicas propostas para promover a circularidade em diferentes setores da economia
-
-Tags:
-
-[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
-
-[BRASIL PARTICIPATIVO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BRASIL%20PARTICIPATIVO)
-
-[ATIVIDADES CIRCULARES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATIVIDADES%20CIRCULARES)
-
-ECONOMIA CIRCULAR
-
-[PromEC finaliza mentorias com empresas circulares do Ceará](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/promec-finaliza-mentorias-com-empresas-circulares-do-ceara)
-
-26/11/2026
-
--
-Dez negócios circulares do estado do Ceará concluíram uma jornada de oito meses, com 20 encontros e mais de 40 horas de mentoria
-
-Tags:
-
-[PROMEC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROMEC)
-
-[ECONOMIA CIRCULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ECONOMIA%20CIRCULAR)
-
-[FÓRUM NORDESTE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=F%C3%93RUM%20NORDESTE)
-
-[DEMO DAY](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DEMO%20DAY)
 
 «
 Anterior

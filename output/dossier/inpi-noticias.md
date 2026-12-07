@@ -1,5 +1,21 @@
 id="content-core">
 
+[INPI lança versão beta da RPI Online para consulta das publicações da revista](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-lanca-versao-beta-da-rpi-online)
+
+tags:
+
+[Revista da Propriedade Industrial](https://www.gov.br/inpi/@@search?SearchableText=Revista%20da%20Propriedade%20Industrial)
+
+[Projeto](https://www.gov.br/inpi/@@search?SearchableText=Projeto)
+
+publicado
+
+04/12/2026
+
+13h44
+
+Notícia
+
 [Brasil e Uruguai assinam acordo inédito para criar Procedimento Acelerado de Tramitação de Marcas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/brasil-e-uruguai-assinam-acordo-inedito-para-criar-procedimento-acelerado-de-tramitacao-de-marcas)
 
 tags:
@@ -469,22 +485,6 @@ publicado
 23/11/2026
 
 09h54
-
-Notícia
-
-[INPI apresenta avanços institucionais e uso da IA em evento na Fiesp](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-apresenta-avancos-institucionais-e-uso-da-ia-em-evento-na-fiesp)
-
-tags:
-
-[gestão](https://www.gov.br/inpi/@@search?SearchableText=gestão)
-
-[inteligência artificial](https://www.gov.br/inpi/@@search?SearchableText=inteligência%20artificial)
-
-publicado
-
-19/11/2026
-
-17h22
 
 Notícia
 

@@ -49,6 +49,42 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+REUNIÃO
+
+[Ministro André de Paula recebe Conselho Diretor da Abiove e ouve prioridades da indústria para 2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-recebe-conselho-diretor-da-abiove-e-ouve-prioridades-da-industria-para-2027)
+
+04/12/2026
+
+-
+Reunião abordou desafios das cadeias da soja e do biodiesel, processamento nacional e propostas para ampliar a produção de biocombustíveis
+
+Tags:
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+AVISO DE PAUTA
+
+[Ministro André de Paula realiza visita técnica à Embrapa Semiárido em Petrolina (PE)](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-realiza-visita-tecnica-a-embrapa-semiarido-em-petrolina-pe)
+
+04/12/2026
+
+-
+Agenda integra a programação do Encontro Nacional do Agro e dos Adidos Agrícolas 2026
+
+Tags:
+
+[Pernambuco](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Pernambuco)
+
+NOTA CONJUNTA MAPA/MRE/MDIC
+
+[I Reunião do Conselho de Comércio do Acordo Provisório de Comércio MERCOSUL-União Europeia](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/i-reuniao-do-conselho-de-comercio-do-acordo-provisorio-de-comercio-mercosul-uniao-europeia)
+
+04/12/2026
+
+Tags:
+
+[NOTA CONJUNTA](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=NOTA%20CONJUNTA)
+
 ACT
 
 [Mapa e Embrapa Agricultura Digital firmam parceria para modernizar Catálogo Nacional de Bioinsumos](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-embrapa-agricultura-digital-firmam-parceria-para-modernizar-catalogo-nacional-de-bioinsumos)
@@ -403,33 +439,6 @@ AVISO DE PAUTA
 
 -
 Cerimônia será realizada nesta quinta-feira (19), em Porto Alegre (RS). Ao todo, 327 equipamentos beneficiarão 255 municípios gaúchos
-
-RELAÇÕES EXTERIORES
-
-[Etiópia recebe carne bovina brasileira após abertura de mercado](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/etiopia-recebe-carne-bovina-brasileira-apos-abertura-de-mercado)
-
-18/11/2026
-
--
-Importação marca nova etapa nas relações comerciais entre Brasil e Etiópia
-
-COMÉRCIO INTERNACIONAL
-
-[Jornada Exportadora busca ampliar presença de produtos brasileiros no mercado canadense](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/jornada-exportadora-busca-ampliar-presenca-de-produtos-brasileiros-no-mercado-canadense)
-
-18/11/2026
-
--
-Promovida pela ApexBrasil, com participação do Mapa, iniciativa reuniu empresas brasileiras e representantes do varejo canadense em Toronto para identificar novas oportunidades de negócios
-
-ZARC
-
-[Mapa publica zoneamento agrícola de risco climático para o cultivo do melão](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-publica-zoneamento-agricola-de-risco-climatico-para-o-cultivo-do-melao)
-
-17/11/2026
-
--
-Portarias publicadas nesta terça-feira (17) estabelecem recomendações para o cultivo do melão tropical e subtropical, com foco na redução dos riscos de perdas por adversidades climáticas
 
 «
 Anterior

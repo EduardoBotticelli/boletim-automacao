@@ -1,46 +1,54 @@
-## busca-ccee
+id="content">
 
-## CCEEBusca
+CCEEBusca
 
 RESULTADO DA BUSCA - Veja abaixo a lista de itens encontrados com o termo
 
-### Busca Avançada
+Busca Avançada
 
-## Notícias
+Notícias
 
-Comercialização (0)
+Comercialização (1)
 
-Consumo (0)
+Consumo (1)
 
-Distribuição (0)
+Distribuição (1)
 
-Geração (0)
+Geração (1)
 
-Mercado (0)
+Mercado (1)
 
-0 Documentos listados
+1 Documentos listados
 
 Ordenados por
 
-- Mais recentes
-- Mais relevantes
+Mais recentes
+
+Mais relevantes
 
 Resultados por página
 
-- 10
-- 50
-- 100
+10
 
-Nenhum resultado foi encontrado, por favor verifique o termo digitado e refaça a busca
+50
 
+100
 
-1 de 1
+NOTICIAS
+
+[7º Leilão de Reserva de Capacidade contrata 824 MW em baterias e prevê R$ 5,51 bilhões em investimentos](https://www.ccee.org.br/-/7-leilao-de-reserva-de-capacidade-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos)
+
+Realizado pela ANEEL e pela CCEE, com base em diretrizes do MME e no planejamento da EPE, certame negociou 24 empreendimentos em sete estados
+
+Publicado em: 04/12/2026
+
+1 de 1
 
 Loading...
 
-[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=03%2F12%2F2026&dtFim=04%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes#)
+[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=04%2F12%2F2026&dtFim=07%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
 
-## Menu de Navegação
+Menu de Navegação
 
 a ccee
 
@@ -59,15 +67,3 @@ mercado
 CCEE Academy
 
 documentos
-
-[Fale conosco](https://www.ccee.org.br/ajuda/fale-conosco)
-
-[Ajuda](https://www.ccee.org.br/ajuda/faq)
-
-Fechar
-
-![CCEE](https://www.ccee.org.br/documents/20121/80354/CCEE_azul_positivo_rgb.png/2edd0967-c209-f5fe-0182-693850f20086?t=1678805129998)
-
-Ao clicar em ‘Aceitar todos os Cookies’, você concorda com o armazenamento de cookies pela CCEE e por parceiros, com o objetivo de melhorar a experiência de navegação no site e a interação do usuário com o conteúdo, ajudando-nos a entender melhor a eficácia das informações oferecidas, de acordo com a [Política de Privacidade da CCEE.](https://www.ccee.org.br/ajuda/politica-de-privacidade) Caso queira desativar os cookies permanentemente, [siga as instruções](https://www.ccee.org.br/web/guest/ajuda/gestao-de-cookies) para o seu navegador.
-
-Aceitar cookies

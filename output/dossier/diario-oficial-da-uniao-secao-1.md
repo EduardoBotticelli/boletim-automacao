@@ -1,322 +1,524 @@
-- Despacho
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Mineração/Gerência Regional da ANM no Estado de Minas Gerais
-  Tipo: Despacho | Página 73 | aberto
-  Radares: imobiliario-infraestrutura (palavras-chave 'concessão', 'mineração')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=73
-  Resumo: Relação nº 686/2026 Fase de Autorização de Pesquisa Determina cumprimento de exigência - Prazo 60 dias (250) 830.033/2021-GIBEGRAM MINERACAO LTDA-OF. N°65961/2026/DIVFIS-MG/ANM Fase de Concessão de Lavra Determina cumprimento de exigência - Prazo 60 dias (470) 003.671/1960-EXTRATIVA MINERAL S/A-OF. [...]
+- ATOS DE 3 DE DEZEMBRO DE 2026
+  Órgão: Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados do Amazonas, Acre, Rondônia e Roraima
+  Tipo: Ato | Página 18 | aberto
+  Radares: direito-tributario (palavras-chave 'exportação', 'importação')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=18
+  Resumo: Expede autorização para explorar Serviços de Telecomunicações de Interesse Restrito, por prazo indeterminado, sem caráter de exclusividade, e tendo como área de prestação de serviço todo o território nacional as entidades s seguir relacionadas: Nº 14.901 - Processo: 53578.002190/2026-79. [...]
   Trecho: 
-- Despacho
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Mineração/Gerência Regional da ANM no Estado do Mato Grosso
-  Tipo: Despacho | Página 73 | aberto
-  Radares: imobiliario-infraestrutura (palavras-chave 'concessão', 'mineração')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=73
-  Resumo: Relação nº 378/2026 Fase de Concessão de Lavra Autoriza a suspensão temporária dos trabalhos de lavra (445) 866.353/2003-FIDES GOLD MINERADORA S.A.- Início:16/06/2026-Término:16/06/2029 Concede prévia anuência e autoriza averbação da transferência da Concessão de Lavra ANM (2199) 866.353/2003-FIDES GOLD MINERADORA [...]
+- Portaria Nº 1.057, DE 1º DE dezembro DE 2026
+  Órgão: Ministério dos Transportes/Secretaria Executiva
+  Tipo: Portaria | Página 360 | aberto | serie dou1-2 (2 atos)
+  Radares: regulatorio-oleo-gas (palavras-chave 'transporte ferroviário')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=360
+  Resumo: Aprova o enquadramento, para fins de habilitação no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura - REIDI, do projeto de investimento em infraestrutura no setor de transporte ferroviário proposto pela empresa MRS Logística S/A.
+  Trecho: O SECRETÁRIO EXECUTIVO DO MINISTÉRIO DOS TRANSPORTES, no uso da competência que lhe foi delegada no art. 17, inciso V, da Portaria nº 860, de 29 de agosto de 2023, e tendo em vista o disposto na Lei nº 11.488, de 15 de junho de 2007, no Decreto nº 6.144, de 3 de julho de 2007, na Portaria GM/MInfra nº 105, de 19 de agosto de 2021, e o que consta no Processo nº 50000.050808/2026-53, resolve: Art. 1º Aprovar o enquadramento, para fins de habilitação no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura - REIDI, do projeto de investimento em infraestrutura no setor de transporte ferroviário proposto pela empresa MRS Logística S/A, CNPJ nº 01.417.222/0001-77, denominado "Caderno de Obrigações da Malha Ferroviária Sudeste - Apêndice A do Anexo 1 do 4º Termo Aditivo", que tem por objeto os ajustes de escopo e de cronograma pactuados no âmbito do 7º Termo Aditivo, que [...]
+- Portaria SDIC/MDIC Nº 357, DE 3 DE dezembro DE 2026
+  Órgão: Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços
+  Tipo: Portaria | Página 65 | aberto
+  Radares: regulatorio-oleo-gas (órgão Ministério do Desenvolvimento, Indústria, Comércio e Serviços)
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=65
+  Resumo: Habilitação do Programa Mobilidade Verde e Inovação - MOVER.
+  Trecho: O SECRETÁRIO DE DESENVOLVIMENTO INDUSTRIAL, INOVAÇÃO, COMÉRCIO E SERVIÇOS, DO MINISTÉRIO DO DESENVOLVIMENTO, INDÚSTRIA, COMÉRCIO E SERVIÇOS, no uso da atribuição que lhe foi conferida pelo art. 12 da Portaria MDIC nº 68, de 17 de março de 2026, e tendo vista o disposto no art. 13, § 2º, I, da Lei nº 14.902, de 27 de junho de 2024, resolve: Art. 1º Habilitar, nos termos do inciso I, do art. 13, da Lei nº 14.902, de 27 de junho de 2024, a empresa SANY BRASIL MANUFACTURING LTDA. (CNPJ nº 67.143.157/0001-47), conforme processo nº 19687.012765/2026-96, de 19 de novembro de 2026. Art. 2º A habilitação de que trata o art. 1º tem vigência a partir de 1º de novembro de 2026 até 31 de janeiro de 2029. Art. 3º A empresa habilitada está sujeita à verificação do cumprimento do compromisso assumido na solicitação de habilitação, bem como às sanções administrativas previstas nos arts. [...]
+- DESPACHO
+  Órgão: Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços
+  Tipo: Despacho | Página 66 | aberto | lote dou1-4 (8 atos)
+  Radares: regulatorio-oleo-gas (órgão Ministério do Desenvolvimento, Indústria, Comércio e Serviços)
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=66
+  Resumo: O SECRETÁRIO DE DESENVOLVIMENTO INDUSTRIAL, INOVAÇÃO, COMÉRCIO E SERVIÇOS, DO MINISTÉRIO DO DESENVOLVIMENTO, INDÚSTRIA, COMÉRCIO E SERVIÇOS, no uso da atribuição de que trata o art. [...]
   Trecho: 
-- DECISÕES
-  Órgão: Atos do Poder Judiciário/Supremo Tribunal Federal/Plenário
-  Tipo: Ação Direta de Inconstitucionalidade e Ação Declaratória de Constitucionalidade | Página 1 | aberto
-  Radares: contencioso-civel (palavras-chave 'ADI' (reforço: Supremo Tribunal Federal))
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=1
-  Resumo: Ação Direta de Inconstitucionalidade e Ação Declaratória de Constitucionalidade (PUBLICAÇÃO DETERMINADA PELA LEI Nº 9.868, DE 10.11.1999) ADI 7717 Mérito Relator(a):Min. [...]
+- DESPACHO
+  Órgão: Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços
+  Tipo: Despacho | Página 66 | aberto | lote dou1-4 (8 atos)
+  Radares: regulatorio-oleo-gas (órgão Ministério do Desenvolvimento, Indústria, Comércio e Serviços)
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=66
+  Resumo: O SECRETÁRIO DE DESENVOLVIMENTO INDUSTRIAL, INOVAÇÃO, COMÉRCIO E SERVIÇOS, DO MINISTÉRIO DO DESENVOLVIMENTO, INDÚSTRIA, COMÉRCIO E SERVIÇOS, no uso da atribuição de que trata o art. [...]
   Trecho: 
-- PORTARIA CGAUT/SUSEP nº 283, de 2 De DEZEMBRO de 2026
-  Órgão: Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações
-  Tipo: Portaria | Página 67 | aberto
+- DESPACHO
+  Órgão: Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços
+  Tipo: Despacho | Página 66 | aberto | lote dou1-4 (8 atos)
+  Radares: regulatorio-oleo-gas (órgão Ministério do Desenvolvimento, Indústria, Comércio e Serviços)
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=66
+  Resumo: O SECRETÁRIO DE DESENVOLVIMENTO INDUSTRIAL, INOVAÇÃO, COMÉRCIO E SERVIÇOS, DO MINISTÉRIO DO DESENVOLVIMENTO, INDÚSTRIA, COMÉRCIO E SERVIÇOS, no uso da atribuição de que trata o art. [...]
+  Trecho: 
+- DESPACHO
+  Órgão: Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços
+  Tipo: Despacho | Página 66 | aberto | lote dou1-4 (8 atos)
+  Radares: regulatorio-oleo-gas (órgão Ministério do Desenvolvimento, Indústria, Comércio e Serviços)
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=66
+  Resumo: O SECRETÁRIO DE DESENVOLVIMENTO INDUSTRIAL, INOVAÇÃO, COMÉRCIO E SERVIÇOS, DO MINISTÉRIO DO DESENVOLVIMENTO, INDÚSTRIA, COMÉRCIO E SERVIÇOS, no uso da atribuição de que trata o art. [...]
+  Trecho: 
+- DESPACHO
+  Órgão: Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços
+  Tipo: Despacho | Página 66 | aberto | lote dou1-4 (8 atos)
+  Radares: regulatorio-oleo-gas (órgão Ministério do Desenvolvimento, Indústria, Comércio e Serviços)
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=66
+  Resumo: O SECRETÁRIO DE DESENVOLVIMENTO INDUSTRIAL, INOVAÇÃO, COMÉRCIO E SERVIÇOS, DO MINISTÉRIO DO DESENVOLVIMENTO, INDÚSTRIA, COMÉRCIO E SERVIÇOS, no uso da atribuição de que trata o art. [...]
+  Trecho: 
+- DESPACHO
+  Órgão: Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços
+  Tipo: Despacho | Página 66 | aberto | lote dou1-4 (8 atos)
+  Radares: regulatorio-oleo-gas (órgão Ministério do Desenvolvimento, Indústria, Comércio e Serviços)
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=66
+  Resumo: O SECRETÁRIO DE DESENVOLVIMENTO INDUSTRIAL, INOVAÇÃO, COMÉRCIO E SERVIÇOS, DO MINISTÉRIO DO DESENVOLVIMENTO, INDÚSTRIA, COMÉRCIO E SERVIÇOS, no uso da atribuição de que trata o art. [...]
+  Trecho: 
+- DESPACHO
+  Órgão: Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços
+  Tipo: Despacho | Página 66 | aberto | lote dou1-4 (8 atos)
+  Radares: regulatorio-oleo-gas (órgão Ministério do Desenvolvimento, Indústria, Comércio e Serviços)
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=66
+  Resumo: O SECRETÁRIO DE DESENVOLVIMENTO INDUSTRIAL, INOVAÇÃO, COMÉRCIO E SERVIÇOS, DO MINISTÉRIO DO DESENVOLVIMENTO, INDÚSTRIA, COMÉRCIO E SERVIÇOS, no uso da atribuição de que trata o art. [...]
+  Trecho: 
+- DESPACHO
+  Órgão: Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços
+  Tipo: Despacho | Página 66 | aberto | lote dou1-4 (8 atos)
+  Radares: regulatorio-oleo-gas (órgão Ministério do Desenvolvimento, Indústria, Comércio e Serviços)
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=66
+  Resumo: O SECRETÁRIO DE DESENVOLVIMENTO INDUSTRIAL, INOVAÇÃO, COMÉRCIO E SERVIÇOS, DO MINISTÉRIO DO DESENVOLVIMENTO, INDÚSTRIA, COMÉRCIO E SERVIÇOS, no uso da atribuição de que trata o art. [...]
+  Trecho: 
+- Despacho dE 4 de dezembro de 2023
+  Órgão: Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos
+  Tipo: Despacho | Página 360 | aberto
+  Radares: trabalhista-empresarial, regulatorio-oleo-gas (palavras-chave 'MTE' (reforço: Ministério do Trabalho e Emprego); palavras-chave 'auto de infração')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=360
+  Resumo: A Coordenadora-Geral de Recursos da Secretaria de Inspeção do Trabalho/MTE, no uso de sua competência, prevista no Art. 32, inciso I, alíneas "a", "b" e "f", anexo IX, da Portaria Nº 1.153, de 30 de outubro de 2017, com Amparo no Art. [...]
+  Trecho: 
+- ATO DO PRESIDENTE Nº 1.397, DE 4 DE DEZEMBRO DE 2026
+  Órgão: Banco Central do Brasil
+  Tipo: Ato | Página 365 | aberto
+  Radares: mercado-capitais-fundos (palavras-chave 'instituição de pagamento')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=365
+  Resumo: Decreta a liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.
+  Trecho: O Presidente do Banco Central do Brasil, no uso das atribuições que lhe confere o art. 12, caput, inciso XI, alínea "a", do Regimento Interno do Banco Central do Brasil, anexo à Resolução BCB nº 340, de 21 de setembro de 2023, com fundamento no art. 13 da Lei nº 12.865, de 9 de outubro de 2013, combinado com os arts. 15, caput, inciso I, alíneas "a" e "b", e 16 da Lei nº 6.024, de 13 de março de 1974, e considerando o grave comprometimento da situação econômico-financeira e as graves violações às normas legais que disciplinam a atividade da instituição, conforme consta no PE 290158, resolve: Art. 1º Fica decretada a liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda., CNPJ 12.473.687/0001-61, com sede em Barueri (SP). Art. [...]
+- RESOLUÇÃO BCB Nº 612, DE 3 DE DEZEMBRO DE 2026
+  Órgão: Banco Central do Brasil/Diretoria Colegiada
+  Tipo: Resolução | Página 365 | aberto
+  Radares: mercado-capitais-fundos (palavras-chave 'BCB', 'Banco Central')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=365
+  Resumo: Divulga alterações no Regimento Interno do Banco Central do Brasil.
+  Trecho: A Diretoria Colegiada do Banco Central do Brasil, no uso de suas atribuições, com fundamento no art. 143 do Regimento Interno, anexo à Resolução BCB nº 340, de 21 de setembro de 2023, tendo em vista o disposto no art. 10, caput, inciso XIV, da Lei nº 4.595, de 31 de dezembro de 1964, e no Voto 165/2026-BCB, de 3 de dezembro de 2026, resolve: Art. 1º O Regimento Interno do Banco Central do Brasil, anexo à Resolução BCB nº 340, de 21 de setembro de 2023, publicada no Diário Oficial da União de 25 de setembro de 2023, passa a vigorar com as seguintes alterações: "Art. 16. .................................................................................... I - responder pelos assuntos relativos à área de fiscalização e de auditoria de observância; .........................................................................................." (NR) "Art. 21. [...]
+- RESOLUÇÕES CAS-SUFRAMA DE 26 DE NOVEMBRO DE 2026
+  Órgão: Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus
+  Tipo: Resolução | Página 66 | aberto
+  Radares: regulatorio-oleo-gas (órgão Ministério do Desenvolvimento, Indústria, Comércio e Serviços)
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=66
+  Resumo: O SUPERINTENDENTE DA SUPERINTENDÊNCIA DA ZONA FRANCA DE MANAUS - SUFRAMA, nos termos do art. 13 do Regimento Interno do Conselho de Administração da Superintendência da Zona Franca de Manaus, aprovado pela Resolução CAS-SUFRAMA nº 285, de 1º de março de 2024, torna públicas as seguintes Resoluções, que formalizam as [...]
+  Trecho: 
+- RETIFICAÇÃO
+  Órgão: Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento
+  Tipo: Retificação | Página 125 | aberto
+  Radares: imobiliario-infraestrutura (palavras-chave 'MME', 'PMI', 'biomassa', 'energia')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=125
+  Resumo: Nos Anexos III, IV, V e VI da Portaria SNTEP/MME nº 3.239, de 29 de setembro de 2026, publicada no Diário Oficial da União nº 186-C, de 1º de outubro de 2026, Seção 1 - Extra C, página 11, onde se lê: ANEXO III Revisão da Garantia Física de Energia das Usinas Termelétricas a Biomassa com CVU nulo com Base na Geração [...]
+  Trecho: 
+- Retificacao_SNTEP 3.239_002
+  Órgão: Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento
+  Tipo: Retificação | Página 127 | aberto
+  Radares: imobiliario-infraestrutura (palavras-chave 'biomassa', 'energia')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=127
+  Resumo: ANEXO VI Disponibilidade mensal de energia das Usinas Termelétricas a Biomassa com CVU nulo - Determinadas no PC Usina CEG Disponibilidade mensal de energia (MWh) jan (MWh) fev (MWh) mar (MWh) abr (MWh) mai (MWh) jun (MWh) jul (MWh) ago (MWh) set (MWh) out (MWh) nov (MWh) dez (MWh) Agropéu UTE.AI.MG.032677-1.01 0 0 0 [...]
+  Trecho: 
+- Retificacao_SNTEP 3.239_003
+  Órgão: Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento
+  Tipo: Retificação | Página 129 | aberto
+  Radares: imobiliario-infraestrutura (palavras-chave 'biomassa', 'energia')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=129
+  Resumo: ANEXO V Revisão da Garantia Física de Energia das Usinas Termelétricas a Biomassa com CVU nulo com Base na Geração Média de Energia Elétrica - Determinadas no PC Usina CEG Garantia Física de Energia (MW médio) Agropéu UTE.AI.MG.032677-1.01 4,7 Agrovale UTE.AI.BA.028696-6.01 0,7 Alcon UTE.AI.ES.029150-1.01 15,9 [...]
+  Trecho: 
+- PORTARIA CGCCR/SUSEP nº 75, de 1º de DEZEMBRO de 2026
+  Órgão: Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Credenciamentos, Cadastros e Regimes Especiais
+  Tipo: Portaria | Página 116 | aberto | lote dou1-12 (6 atos)
   Radares: mercado-capitais-fundos (palavras-chave 'SUSEP' (reforço: Superintendência de Seguros Privados))
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=67
-  Resumo: O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência subdelegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no inciso I do artigo 36 do Decreto-Lei nº 73, de 21 de novembro de [...]
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=116
+  Resumo: O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE CREDENCIAMENTOS, CADASTROS E REGIMES ESPECIAIS DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria Susep nº 8.186, de 21 de julho de 2023, c/c a Resolução CNSP n° 490, de 12 de março de 2026 [...]
+  Trecho: 
+- Despacho Decisório nº 34.126/2026 - SR(22)AL-D2/INCRA
+  Órgão: Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional em Alagoas
+  Tipo: Despacho | Página 65 | aberto
+  Radares: imobiliario-infraestrutura (palavras-chave 'INCRA' (reforço: Instituto Nacional de Colonização e Reforma Agrária))
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=65
+  Resumo: O SUPERINTENDENTE REGIONAL DO INCRA NO ESTADO DE ALAGOAS - SR(22)AL, no uso das atribuições que lhe são conferidas pelo art. 135 do Regimento Interno desta Autarquia Federal, aprovado pela Portaria nº 520, de 29 de setembro de 2026, publicada no Diário Oficial da União de 30 de setembro de 2026, resolve: 1. [...]
+  Trecho: 
+- PORTARIA CGCCR/SUSEP nº 76, de 1º de DEZEMBRO de 2026
+  Órgão: Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Credenciamentos, Cadastros e Regimes Especiais
+  Tipo: Portaria | Página 116 | aberto | lote dou1-12 (6 atos)
+  Radares: mercado-capitais-fundos (palavras-chave 'SUSEP' (reforço: Superintendência de Seguros Privados))
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=116
+  Resumo: O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE CREDENCIAMENTOS, CADASTROS E REGIMES ESPECIAIS DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria Susep nº 8.186, de 21 de julho de 2023 c/c a RESOLUÇÃO CNSP nº 490, de 12 de março de 2026 [...]
+  Trecho: 
+- CONSULTA PÚBLICA Nº 55, DE 30 DE NOVEMBRO DE 2026
+  Órgão: Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Outorga e Recursos à Prestação/Gerência de Espectro, Órbita e Radiodifusão/Coordenação de Processo de Administração de Planos Básicos de Radiodifusão
+  Tipo: Ato | Página 19 | aberto
+  Radares: regulatorio-oleo-gas (palavras-chave 'consulta pública')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=19
+  Resumo: O SUPERINTENDENTE DE OUTORGA E RECURSOS À PRESTAÇÃO DA AGÊNCIA NACIONAL DE TELECOMUNICAÇÕES, no uso das atribuições que lhe foram conferidas pelo art. 156 do Regimento Interno, aprovado pela Resolução nº 612, de 29 de abril de 2013, e pelo art. [...]
+  Trecho: 
+- DECISÃO SUROC Nº 714, DE 27 DE NOVEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário e Multimodal de Cargas
+  Tipo: Decisão | Página 364 | aberto | lote dou1-15 (12 atos)
+  Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte rodoviário')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=364
+  Resumo: O Superintendente de Serviços de Transporte Rodoviário e Multimodal de Cargas da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com a Resolução nº 5.818, de 3 de maio de 2018, e nos termos do que consta no processo nº 50505.188448/2026-81, decide: Art. [...]
+  Trecho: 
+- DECISÃO SUROC Nº 722, DE 2 DE DEZEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário e Multimodal de Cargas
+  Tipo: Decisão | Página 365 | aberto | lote dou1-15 (12 atos)
+  Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte rodoviário')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=365
+  Resumo: O Superintendente de Serviços de Transporte Rodoviário e Multimodal de Cargas da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com a Resolução nº 5.818, de 3 de maio de 2018, e nos termos do que consta no processo nº 50505.200690/2026-30, decide: Art. [...]
+  Trecho: 
+- DECISÃO SUFER Nº 151, DE 25 DE NOVEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Transporte Ferroviário
+  Tipo: Decisão | Página 361 | aberto | serie dou1-16 (2 atos)
+  Radares: regulatorio-oleo-gas, imobiliario-infraestrutura (palavras-chave 'ANTT', 'Resolução', 'transporte ferroviário'; palavras-chave 'concessão', 'contrato de concessão')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=361
+  Resumo: O Superintendente de Transporte Ferroviário da Agência Nacional de Transportes Terrestres - ANTT, com amparo na delegação de competência expressa no artigo 7º, inciso XX da Resolução nº 5.818, de 3 de maio de 2018, e segundo o que consta no processo 50500.068071/2026-94, decide: Art. [...]
+  Trecho: 
+- DECISÃO SUFER Nº 152, DE 25 DE NOVEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Transporte Ferroviário
+  Tipo: Decisão | Página 362 | aberto | serie dou1-16 (2 atos)
+  Radares: regulatorio-oleo-gas, imobiliario-infraestrutura (palavras-chave 'ANTT', 'Resolução', 'transporte ferroviário'; palavras-chave 'concessão', 'contrato de concessão')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=362
+  Resumo: O Superintendente de Transporte Ferroviário da Agência Nacional de Transportes Terrestres - ANTT, com amparo na delegação de competência expressa no artigo 7º, inciso XX da Resolução nº 5.818, de 3 de maio de 2018, e segundo o que consta no processo 50500.068073/2026-83, decide: Art. [...]
+  Trecho: 
+- DECISÃO SUFER Nº 153, DE 20 DE NOVEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Transporte Ferroviário
+  Tipo: Decisão | Página 362 | aberto | lote dou1-15 (12 atos)
+  Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte ferroviário')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=362
+  Resumo: O Superintendente de Transporte Ferroviário da Agência Nacional de Transportes Terrestres - ANTT, no uso da atribuição que lhe confere o art. 7º, inciso VI, do Anexo à Resolução nº 5.818, de 3 de maio de 2018, e tendo em vista o que consta no Processo Administrativo nº 50505.162642/2026-36, decide: Art. [...]
+  Trecho: 
+- DECISÃO SUPAS Nº 1.603, DE 30 DE NOVEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros
+  Tipo: Decisão | Página 364 | aberto | lote dou1-15 (12 atos)
+  Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte rodoviário')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=364
+  Resumo: O Superintendente de Serviços de Transporte Rodoviário de Passageiros Substituto da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com o art. 3º e o inciso X do art. 8º, ambos do Anexo da Resolução nº 5.818, de 3 de maio de 2018; com o inciso IV do art. [...]
+  Trecho: 
+- DECISÃO SUPAS Nº 1.608, DE 30 DE NOVEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros
+  Tipo: Decisão | Página 364 | aberto | lote dou1-15 (12 atos)
+  Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte rodoviário')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=364
+  Resumo: O Superintendente de Serviços de Transporte Rodoviário de Passageiros Substituto da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com o art. 3º e o inciso X do art. 8º, ambos do Anexo da Resolução nº 5.818, de 3 de maio de 2018; com o inciso IV do art. [...]
+  Trecho: 
+- DECISÃO SUPAS Nº 1.602, DE 30 DE NOVEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros
+  Tipo: Decisão | Página 364 | aberto | lote dou1-15 (12 atos)
+  Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte rodoviário')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=364
+  Resumo: O Superintendente de Serviços de Transporte Rodoviário de Passageiros Substituto da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com o art. 3º e o inciso X do art. 8º, ambos do Anexo da Resolução nº 5.818, de 3 de maio de 2018, e com o inciso IV do art. [...]
+  Trecho: 
+- DECISÃO SUPAS Nº 1604, DE 30 DE NOVEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros
+  Tipo: Decisão | Página 364 | aberto | lote dou1-15 (12 atos)
+  Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte rodoviário')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=364
+  Resumo: O Superintendente de Serviços de Transporte Rodoviário de Passageiros Substituto da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com o art. 3º e o inciso X do art. 8º, ambos do Anexo da Resolução nº 5.818, de 3 de maio de 2018, e com o inciso IV do art. [...]
+  Trecho: 
+- DECISÃO SUPAS Nº 1.606, DE 30 DE NOVEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros
+  Tipo: Decisão | Página 364 | aberto | lote dou1-15 (12 atos)
+  Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte rodoviário')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=364
+  Resumo: O Superintendente de Serviços de Transporte Rodoviário de Passageiros Substituto da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com o art. 3º e o inciso X do art. 8º, ambos do Anexo da Resolução nº 5.818, de 3 de maio de 2018; com o inciso IV do art. [...]
+  Trecho: 
+- DECISÃO SUPAS Nº 1.607, DE 30 DE NOVEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros
+  Tipo: Decisão | Página 364 | aberto | lote dou1-15 (12 atos)
+  Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte rodoviário')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=364
+  Resumo: O Superintendente de Serviços de Transporte Rodoviário de Passageiros Substituto da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com o art. 3º e o inciso X do art. 8º, ambos do Anexo da Resolução nº 5.818, de 3 de maio de 2018; com o inciso IV do art. [...]
+  Trecho: 
+- DECISÃO SUPAS Nº 1.609, DE 01 DE DEZEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros
+  Tipo: Decisão | Página 364 | aberto | lote dou1-15 (12 atos)
+  Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte rodoviário')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=364
+  Resumo: O Superintendente de Serviços de Transporte Rodoviário de Passageiros Substituto da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com os arts. 17 a 19, da Resolução nº 6.087, de 14 de agosto de 2026, e com o art. 3º e o inciso III do art. [...]
+  Trecho: 
+- PORTARIA CGCCR/SUSEP nº 78, de 3 de DEZEMBRO de 2026
+  Órgão: Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Credenciamentos, Cadastros e Regimes Especiais
+  Tipo: Portaria | Página 116 | aberto | lote dou1-12 (6 atos)
+  Radares: mercado-capitais-fundos (palavras-chave 'SUSEP' (reforço: Superintendência de Seguros Privados))
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=116
+  Resumo: O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE CREDENCIAMENTOS, CADASTROS E REGIMES ESPECIAIS DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria Susep nº 8.186, de 21 de julho de 2023, c/c a RESOLUÇÃO CNSP N° 490, de 12 de março de 2026 [...]
   Trecho: 
 - RETIFICAÇÃO
   Órgão: Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos
-  Tipo: Retificação | Página 94 | aberto
+  Tipo: Retificação | Página 360 | aberto
   Radares: trabalhista-empresarial (palavras-chave 'MTE' (reforço: Ministério do Trabalho e Emprego))
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=94
-  Resumo: No despacho do Coordenador-Geral de Recursos da Secretaria de Inspeção do Trabalho/MTE de 21 de dezembro de 2023, publicado no Diário Oficial da União nº 221, seção I, de 25 de novembro de 2023, página nº 207, onde se lê: 3- Arquivamento: 3.1 - Incidência da prescrição prevista no art. [...]
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=360
+  Resumo: No despacho da Coordenadora-Geral de Recursos da Secretaria de Inspeção do Trabalho/MTE de 03 de dezembro de 2026, publicado no Diário Oficial da União nº 227, seção I, página nº 241, "onde se lê: "onde se lê: Paulo Silas de Freitas Pinheiro Leia-se Hélida Alves Girão"
   Trecho: 
-- Despacho dE 3 de dezembro de 2026
-  Órgão: Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos
-  Tipo: Despacho | Página 94 | aberto
-  Radares: trabalhista-empresarial, regulatorio-oleo-gas (palavras-chave 'MTE' (reforço: Ministério do Trabalho e Emprego); palavras-chave 'auto de infração')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=94
-  Resumo: A Coordenadora-Geral de Recursos da Secretaria de Inspeção do Trabalho/MTE, no uso de sua competência, prevista no Art. 32, inciso I, alíneas "a", "b" e "f", anexo IX, da Portaria Nº 1.153, de 30 de outubro de 2017, com Amparo no Art. [...]
-  Trecho: 
-- Portaria Nº 69, DE 1º DE DEZEMBRO DE 2026
-  Órgão: Ministério da Educação/Secretaria de Educação Profissional e Tecnológica
-  Tipo: Portaria | Página 61 | aberto
-  Radares: regulatorio-oleo-gas (órgão Ministério da Educação)
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61
-  Resumo: Dispõe sobre o empenho, a liquidação e o pagamento de recursos orçamentários e financeiros para os parceiros ofertantes de cursos de qualificação profissional, no âmbito da Bolsa-Formação - Pronatec, para a oferta de vagas em curso de qualificação profissional no Programa Mulheres Mil.
-  Trecho: O SECRETÁRIO DE EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA DO MINISTÉRIO DA EDUCAÇÃO, no uso das atribuições que lhe conferem o Decreto nº 12.769, de 5 de dezembro de 2025, a Lei nº 12.513, de 26 de outubro de 2011, a Portaria nº 1.042, de 21 de dezembro de 2021, a Portaria nº 725, de 13 de abril de 2023, e o contido no Processo nº 23000.010693/2025-19, resolve: Art. 1º Autorizar o Fundo Nacional de Desenvolvimento da Educação - FNDE a realizar o empenho, a liquidação e o pagamento de recursos orçamentários e financeiros, conforme quadro abaixo, à instituição de ensino que teve suas propostas aprovadas, no âmbito da Bolsa-Formação - Pronatec, prevista na Lei nº 12.513, de 26 de outubro de 2011, para oferta de cursos de qualificação profissional do Programa Mulheres Mil, previsto na Portaria nº 725 de 13 de abril de 2023. [...]
-- Despacho
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Mineração/Gerência Regional da ANM no Estado do Paraná
-  Tipo: Despacho | Página 74 | aberto
-  Radares: regulatorio-oleo-gas (palavras-chave 'ANM', 'Resolução')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=74
-  Resumo: Relação nº 165/2026 Fase de Concessão de Lavra, decide: A classificação da água, estabelecendo as informações para rotulagem - Resolução ANM 157/2024 (2786) 826.046/2006-AGUA MINERAL CRISTAL AZUL LTDA- Decisão nº 757/2026 - FONTE SANTA FÉ. Processo ANM 48413.826046/2006-20. [...]
-  Trecho: 
-- PORTARIA MEC Nº 839, DE 3 DE DEZEMBRO DE 2026
-  Órgão: Ministério da Educação/Gabinete do Ministro
-  Tipo: Portaria | Página 61 | aberto
-  Radares: regulatorio-oleo-gas (órgão Ministério da Educação)
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61
-  Resumo: O MINISTRO DE ESTADO DA EDUCAÇÃO, no uso das atribuições que lhe conferem o art. 2º da Lei nº 9.131, de 24 de novembro de 1995, o Decreto nº 9.235, de 15 de dezembro de 2017, e tendo em vista o disposto na Portaria Normativa MEC nº 1, de 3 de janeiro de 2017, e no Parecer Referencial nº 00003/2025/CONJUR-MEC/CGU/AGU [...]
-  Trecho: 
-- RESOLUÇÃO SUSEP Nº 106, DE 30 DE NOVEMBRO DE 2026
-  Órgão: Ministério da Fazenda/Superintendência de Seguros Privados
-  Tipo: Resolução | Página 67 | aberto
+- PORTARIA CGAUT/SUSEP nº 284, de 4 De DEZEMBRO de 2026
+  Órgão: Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações
+  Tipo: Portaria | Página 115 | aberto | lote dou1-12 (6 atos)
   Radares: mercado-capitais-fundos (palavras-chave 'SUSEP' (reforço: Superintendência de Seguros Privados))
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=67
-  Resumo: Revoga as Circulares Susep n° 645, de 18 de outubro de 2021, e n° 547, de 23 de fevereiro de 2017.
-  Trecho: O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, torna público que Conselho Diretor desta Autarquia, em reunião extraordinária realizada em 26 de novembro de 2026, no uso das atribuições que lhe confere o art. 36, inciso II, do Decreto-Lei n° 73, de 21 de novembro de 1966; considerando a Resolução CNSP nº 498, de 13 de novembro de 2026; e o que consta no Processo Susep n° 15414.605560/2025-27, resolve: Art. 1° Ficam revogadas: I - a Circular Susep n° 645, de 18 de outubro de 2021; e II - a Circular Susep n° 547, de 23 de fevereiro de 2017. Art. 2° Esta Resolução entra em vigor em 1º de janeiro de 2027. ALESSANDRO SERAFIN OCTAVIANI LUIS
-- DECISÃO SUPAS Nº 1.601, DE 27 DE NOVEMBRO DE 2026
-  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros
-  Tipo: Decisão | Página 99 | aberto
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=115
+  Resumo: O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no inciso I do artigo 36 do Decreto-Lei nº 73, de 21 de novembro de [...]
+  Trecho: 
+- PORTARIA CGAUT/SUSEP nº 285, de 4 De DEZEMBRO de 2026
+  Órgão: Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações
+  Tipo: Portaria | Página 115 | aberto | lote dou1-12 (6 atos)
+  Radares: mercado-capitais-fundos (palavras-chave 'SUSEP' (reforço: Superintendência de Seguros Privados))
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=115
+  Resumo: O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no inciso I do artigo 36 do Decreto-Lei nº 73, de 21 de novembro de [...]
+  Trecho: 
+- PORTARIA CGAUT/SUSEP nº 286, de 4 De DEZEMBRO de 2026
+  Órgão: Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações
+  Tipo: Portaria | Página 115 | aberto | lote dou1-12 (6 atos)
+  Radares: mercado-capitais-fundos (palavras-chave 'SUSEP' (reforço: Superintendência de Seguros Privados))
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=115
+  Resumo: O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no inciso I do artigo 36 do Decreto-Lei nº 73, de 21 de novembro de [...]
+  Trecho: 
+- DECISÃO SUROC Nº 713, DE 26 DE NOVEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário e Multimodal de Cargas
+  Tipo: Decisão | Página 364 | aberto | lote dou1-15 (12 atos)
   Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte rodoviário')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=99
-  Resumo: O Superintendente de Serviços de Transporte Rodoviário de Passageiros da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com o art. 3º e o inciso X do art. 8º, ambos do Anexo da Resolução nº 5.818, de 3 de maio de 2018, e com o inciso IV do art. 29, e inciso VIII do art. [...]
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=364
+  Resumo: O Superintendente de Serviços de Transporte Rodoviário e Multimodal de Cargas da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com a Resolução nº 5.818, de 03 de maio de 2018, e nos termos do que consta no processo nº 50505.201641/2026-14, decide: Art. [...]
   Trecho: 
-- PORTARIA SUPAS Nº 5, DE 27 DE NOVEMBRO DE 2026
-  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros
-  Tipo: Portaria | Página 100 | aberto
+- DECISÃO SUROC Nº 715, DE 30 DE NOVEMBRO DE 2026
+  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário e Multimodal de Cargas
+  Tipo: Decisão | Página 365 | aberto | lote dou1-15 (12 atos)
   Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte rodoviário')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=100
-  Resumo: O Superintendente de Serviços de Transporte Rodoviário de Passageiros da Agência Nacional de Transportes Terrestres - ANTT, no uso da atribuição que lhe confere o inc. VII, art. 8º da Resolução ANTT nº 5.818, de 3 de maio de 2018, e tendo em vista o que consta do Processo nº 50500.069076/2026-34, resolve: Art. [...]
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=365
+  Resumo: O Superintendente de Serviços de Transporte Rodoviário e Multimodal de Cargas da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, em conformidade com a Resolução nº 5.818, de 03 de maio de 2018, e nos termos do que consta no processo nº 50505.206560/2026-19, decide: Art. [...]
   Trecho: 
-- PORTARIA NORMATIVA SE/ CGU Nº 303, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Controladoria-Geral da União/Secretaria Executiva
-  Tipo: Portaria | Página 100 | aberto
-  Radares: propriedade-intelectual (palavras-chave 'inteligência artificial')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=100
-  Resumo: Institui a Política de Ciência de Dados e de Inteligência Artificial no âmbito da Controladoria-Geral da União.
-  Trecho: A SECRETÁRIA-EXECUTIVA DA CONTROLADORIA-GERAL DA UNIÃO, no exercício das atribuições previstas no art. 8º do Anexo I ao Decreto nº 11.330, de 1º de janeiro de 2023, no art. 8º do Anexo I à Portaria Normativa CGU nº 38, de 16 de dezembro de 2022, e no art. 5º, caput, inciso II, da Portaria Normativa CGU nº 164, de 30 de agosto de 2024, e tendo em vista o disposto na Portaria Normativa CGU nº 179, de 24 de outubro de 2024, e na Portaria Normativa CGU nº 193, de 6 de janeiro de 2025, bem como com base no Processo Administrativo nº 00190.111153/2025-58, resolve: CAPÍTULO I DISPOSIÇÕES GERAIS Art. 1º Fica instituída a Política de Ciência de Dados e de Inteligência Artificial no âmbito da Controladoria-Geral da União, que estabelece a governança e as diretrizes obrigatórias para o uso ético, transparente e responsável de Ciência de Dados e de Inteligência Artificial. Parágrafo único. [...]
-- PORTARIA SDA/MAPA Nº 1.704, DE 2 DE DEZEMBRODE 2026
-  Órgão: Ministério da Agricultura e Pecuária/Secretaria de Defesa Agropecuária
-  Tipo: Portaria | Página 39 | aberto
-  Radares: regulatorio-oleo-gas (palavras-chave 'MAPA', 'instrução normativa')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=39
-  Resumo: Altera a Instrução Normativa Conjunta nº 2, de 12 de julho de 2013, que estabelece as especificações de referência de produtos fitossanitários com uso aprovado para a agricultura orgânica.
-  Trecho: O SECRETÁRIO DE DEFESA AGROPECUÁRIA, DO MINISTÉRIO DA AGRICULTURA E PECUÁRIA, no uso das atribuições que lhe conferem os arts. 23 e 48 do Anexo I do Decreto nº 12.642, de 1º de outubro de 2025, e tendo em vista o disposto na Lei nº 14.785, de 27 de dezembro de 2023, na Lei nº 10.831, de 23 de dezembro de 2003, no Decreto nº 4.074, de 4 de janeiro de 2002, no Decreto nº 6.323, de 27 de dezembro de 2007, no art. 7º do Anexo I da Instrução Normativa Conjunta SDA/SDC/MAPA/IBAMA/ANVISA nº 1, de 24 de maio de 2011, e o que consta do Processo SEI nº 21000.072962/2025-05, resolve: Art. [...]
-- PORTARIA Nº 335 - EMA, de 30 DE NOVEMBRO DE 2026
-  Órgão: Ministério da Defesa/Comando da Marinha/Estado-Maior da Armada
-  Tipo: Ato | Página 61 | aberto
-  Radares: propriedade-intelectual (palavras-chave 'dados pessoais', 'encarregado')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61
-  Resumo: Designação do Encarregado pelo Tratamento de Dados Pessoais (ETDP) no âmbito da Marinha do Brasil.
-  Trecho: O CHEFE DO ESTADO-MAIOR DA ARMADA, no uso de suas atribuições que lhe são conferidas pelo inciso XXVIII, art. 1°, Anexo A, da Port nº 99 MB/MD/2021, do Comandante da Marinha, resolve: Art. 1º Designar o Contra-Almirante (FN) 86.6327.79 HENRIQUE DE CASTRO PINTO HOMEM como o Encarregado pelo Tratamento de Dados Pessoais (ETDP), nos termos do art. 41 da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais - LGPD). Art. 2º Compete ao ETDP, as seguintes atribuições: I - aceitar reclamações e comunicações dos titulares, prestar esclarecimentos e adotar as providências cabíveis; II - receber comunicações da Agência Nacional de Proteção de Dados (ANPD) e adotar providências; III - orientar as Organizações Militares a respeito das práticas a serem tomadas em relação à proteção de dados pessoais; e IV - executar as demais atribuições determinadas pelo controlador ou [...]
-- Ato Declaratório CVM Nº 26.186, de 1º de dezembro de 2026
-  Órgão: Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Normas Contábeis e de Auditoria
-  Tipo: Ato Declaratório | Página 67 | aberto
-  Radares: mercado-capitais-fundos (palavras-chave 'CVM', 'valores mobiliários')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=67
-  Resumo: O Superintendente Substituto de Normas Contábeis e de Auditoria da Comissão de Valores Mobiliários, no uso da competência que lhe foi delegada através da Deliberação CVM Nº 176, de 03 de fevereiro de 1995, e tendo em vista o disposto no Art. [...]
+- Portaria ICMBio Nº 5.407, de 30 de novembro de 2026
+  Órgão: Ministério do Meio Ambiente e Mudança do Clima/Instituto Chico Mendes de Conservação da Biodiversidade
+  Tipo: Portaria | Página 124 | aberto
+  Radares: ambiental-esg (palavras-chave 'ICMBio' (reforço: Ministério do Meio Ambiente e Mudança do Clima))
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=124
+  Resumo: O PRESIDENTE DO INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE - ICMBio, nomeado pela Portaria de Pessoal nº 2.464 da Casa Civil, de 16 de maio de 2023, publicada no Diário Oficial da União de 17 de maio de 2023, no uso das competências atribuídas pelo art. [...]
   Trecho: 
-- Portaria Nº 71, DE 2 DE dezembro DE 2026
-  Órgão: Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Superintendência Regional em São Paulo
-  Tipo: Portaria | Página 61 | aberto
-  Radares: societario-ma, imobiliario-infraestrutura (palavras-chave 'aquisição', 'incorporação'; palavras-chave 'imóvel rural')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=61
-  Resumo: Aquisição, por compra e venda, do imóvel rural denominado Fazenda Água Limpa, com área registrada total de 1.265,2917 hectares, localizado nos municípios de Quatá, João Ramalho e Rancharia, no Estado de São Paulo, para fins de incorporação ao Programa Nacional de Reforma Agrária.
-  Trecho: O SUPERINTENDENTE REGIONAL DO INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRIA NO ESTADO DE SÃO PAULO - SR(08)SP, nomeado pela Portaria de Pessoal nº 7, de 5 de janeiro de 2026, publicada no Diário Oficial da União em 6 de janeiro de 2026, no uso das atribuições que lhe foram conferidas pelo Regimento Interno do Instituto Nacional de Colonização e Reforma Agrária - INCRA, aprovado pela Portaria nº 925, de 30 de dezembro de 2024, e Considerando o Decreto nº 433, de 24 de janeiro de 1992, e suas alterações, que dispõe sobre a aquisição de imóveis rurais para fins de reforma agrária; Considerando o Decreto nº 11.995, de 15 de abril de 2024, que instituiu o Programa Terra da Gente e disciplinou as formas de incorporação de imóveis rurais ao Programa Nacional de Reforma Agrária; Considerando a Instrução Normativa INCRA nº 147, de 18 de dezembro de 2024, que estabelece os procedimentos [...]
-- Portaria SERES/MEC Nº 643, DE 3 DE DEZEMBRO DE 2026
-  Órgão: Ministério da Educação/Secretaria de Regulação e Supervisão da Educação Superior
-  Tipo: Portaria | Página 62 | aberto
-  Radares: regulatorio-oleo-gas (órgão Ministério da Educação)
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=62
-  Resumo: A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR, no uso da atribuição que lhe confere o Decreto nº 12.769, de 5 de dezembro de 2025, Art. 33, inciso X, e considerando os fundamentos constantes da Nota Técnica nº 127/2026/CGCEBAS/DPR/SERES/SERES, exarada nos autos do Processo SEI nº 23000.001549/2013-40 [...]
+- PT SAES NA 5321._002
+  Órgão: Ministério da Saúde/Secretaria de Atenção Especializada à Saúde
+  Tipo: Portaria | Página 155 | aberto
+  Radares: contencioso-civel (palavras-chave 'ação coletiva')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=155
+  Resumo: ANEXO IIPROCEDIEMENTOS ALTERADOS PROCEDIMENTO ATRIBUTOS ALTERADOS 01.01.02.001-5 AÇÃO COLETIVA DE APLICAÇÃO TÓPICA DE FLÚOR GEL Inclui o instrumento de registro: 10 - e-SUS APS (Atenção Primária à Saúde) 01.01.02.002-3 AÇÃO COLETIVA DE BOCHECHO FLUORADO Inclui o instrumento de registro: 10 - e-SUS APS (Atenção [...]
   Trecho: 
-- Despacho Nº 657/2026
-  Órgão: Ministério da Justiça e Segurança Pública/Secretaria Nacional do Consumidor/Departamento de Proteção e Defesa do Consumidor
-  Tipo: Despacho | Página 70 | aberto
-  Radares: contencioso-civel (palavras-chave 'direito do consumidor')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=70
-  Resumo: Assunto: Defesa do Consumidor: Normas, Regulamentos e Diretrizes. Direito do Consumidor. Copa do Mundo Feminina da FIFA 2027. Comercialização de ingressos. Lei nº 15.421, de 1º de junho de 2026. [...]
+- Portaria SAES/MS Nº 5.474, DE 2 DE dezembro DE 2026
+  Órgão: Ministério da Saúde/Secretaria de Atenção Especializada à Saúde
+  Tipo: Portaria | Página 160 | aberto
+  Radares: contencioso-civel (palavras-chave 'prestação de serviços')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=160
+  Resumo: Habilita estabelecimento para prestação de serviços especializados em saúde no âmbito do componente créditos financeiros do Programa Agora Tem Especialistas.
+  Trecho: O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve: Art. 1º Fica habilitado, para prestação de serviços especializados em saúde no âmbito do componente créditos financeiros do Programa Agora Tem Especialistas, o estabelecimento a seguir descrito: UF MUNICÍPIO ESTABELECIMENTO CNES CNPJ DESCRIÇÃO E CÓDIGO DE HABILITAÇÃO PE RECIFE INSTITUTO DE MEDICINA INTEGRAL PROFESSOR FERNANDO FIGUEIRA - IMIP 0000434 10.988.301/0001-29 38.05 - AGORA TEM ESPECIALISTAS- COMPONENTE DE CRÉDITOS FINANCEIROS Art. [...]
+- Resolução ANM Nº 258, DE 2 DE dezembro DE 2026
+  Órgão: Ministério de Minas e Energia/Agência Nacional de Mineração
+  Tipo: Resolução | Página 124 | aberto
+  Radares: regulatorio-oleo-gas (palavras-chave 'ANM', 'Resolução')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=124
+  Resumo: Dispõe sobre os critérios para disponibilização, utilização, gestão e controle dos serviços de telefonia móvel institucional e dos respectivos aparelhos celulares no âmbito da Agência Nacional de Mineração - ANM.
+  Trecho: A DIRETORIA DA AGÊNCIA NACIONAL DE MINERAÇÃO - ANM, no uso da competência que lhe é conferida pelo art. 85, inciso II, do seu Regimento Interno, com fundamento no § 1º art. 11, da Lei nº 13.575, de 2017, considerando o que consta do Processo nº 48051.012970/2026-26, e o que foi deliberado por ocasião da Decisão em Circuito Deliberativo nº 166/2026, resolve: CAPÍTULO I DAS DISPOSIÇÕES GERAIS Art. 1º Esta Resolução estabelece os critérios e procedimentos para disponibilização, utilização, gestão e controle dos serviços de telefonia móvel institucional e dos respectivos aparelhos celulares no âmbito da Agência Nacional de Mineração - ANM. Art. 2º A disponibilização de aparelhos celulares e linhas móveis institucionais destina-se ao atendimento das necessidades do serviço público, observados os princípios da legalidade, eficiência, economicidade e interesse público. Parágrafo único. [...]
+- ATO Nº 14.769, DE 1º DE DEZEMBRO DE 2026
+  Órgão: Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados de Goiás, Mato Grosso, Mato Grosso do Sul e Tocantins
+  Tipo: Ato | Página 18 | aberto
+  Radares: regulatorio-oleo-gas (palavras-chave 'outorga', 'telecomunicações')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=18
+  Resumo: Processo nº 53548.002430/2026-92. Outorga autorização para uso de radiofreqüência(s) a GREENPLAC TECNOLOGIA INDUSTRIAL LTDA, CNPJ nº 03.801.905/0005-82, associada à autorização para execução do Serviço Limitado Privado. [...]
   Trecho: 
-- ATA DA 405ª REUNIÃO ORDINÁRIA REALIZADA EM 19 DE NOVEMBRO DE 2026
-  Órgão: Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Conselho de Administração
-  Tipo: Ata | Página 60 | aberto
-  Radares: societario-ma (palavras-chave 'conselho de administração')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=60
-  Resumo: Aos dezenove dias do mês de novembro do ano de dois mil e vinte e seis, às oito horas e quinze minutos, reuniu-se ordinariamente, de forma presencial e por videoconferência o Conselho de Administração da IMBEL, sob a presidência do Senhor HERTZ Pires do Nascimento doravante denominado "Presidente", com a presença dos [...]
+- ReTIFICAÇÃO
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/3ª Diretoria/Gerência-Geral de Registro e Fiscalização de Produtos Fumígenos Derivados ou Não do Tabaco
+  Tipo: Resolução | Página 206 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'exportação', 'importação')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=206
+  Resumo: Na Resolução - RE nº 4.558, de 19 de novembro de 2026, publicada no Diário Oficial da União nº 219, de 23 de novembro de 2026, seção 1, pág. 191, Onde se lê: BMCS COMERCIO IMPORTACAO E EXPORTACAO LTDA - ME CNPJ: 24.259.866/0001-80 Marca: OLIVA SERIE V MELANIO Nº4 (charuto-(114 x 55)mm), embalagem primária caixa com 20 [...]
   Trecho: 
-- RESOLUÇÃO NORMATIVA Nº 1.184, DE 1º DE DEZEMEBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada
-  Tipo: Resolução | Página 75 | aberto
-  Radares: regulatorio-oleo-gas (palavras-chave 'ANEEL', 'Resolução')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=75
-  Resumo: Altera o Módulo 4 dos Procedimentos do Programa de Pesquisa, Desenvolvimento e Inovação - PROPDI e o Plano Estratégico Quinquenal de Inovação - PEQuI 2024-2028, aprovados pelas Resoluções Normativas ANEEL nº 1.074, de 19 de setembro de 2023, e nº 1.118, de 15 de abril de 2025, para alterar a periodicidade do Prêmio ANEEL de Inovação.
-  Trecho: A DIRETORA-GERAL SUBSTITUTA DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, conforme a Portaria nº 160, de 23 de maio de 2025, no uso de suas atribuições regimentais, de acordo com a deliberação da Diretoria, tendo em vista o disposto no art. 2º da Lei nº 9.427, de 26 de dezembro de 1996, nos incisos IV e XXIII do art. 4º. do Anexo I do Decreto nº 2.335, de 6 de outubro de 1997, na Lei nº 9.991, de 24 de julho de 2000, e no que consta do Processo nº 48500.017275/2026-15, resolve: Art. 1º Alterar a alínea "c" do item 58 do Módulo 4 dos Procedimentos do Programa de Pesquisa, Desenvolvimento e Inovação - PROPDI, aprovado pela Resolução Normativa ANEEL nº 1.074, de 19 de setembro de 2023, que passa a vigorar com a seguinte redação: "58. ................................................................................................. [...]
-- DESPACHO Nº 4.612, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica
-  Tipo: Despacho | Página 78 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'CCEE', 'distribuição', 'energia')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=78
-  Resumo: Processo nº 48500.901063/2016-44. Interessados: Concessionárias e Permissionárias de Distribuição de Energia Elétrica e Consumidores do Sistema Interligado Nacional. [...]
+- DESPACHO DO SUPERINTENDENTE-geral
+  Órgão: Ministério da Justiça e Segurança Pública/Conselho Administrativo de Defesa Econômica/Superintendência-Geral
+  Tipo: Despacho | Página 123 | aberto
+  Radares: societario-ma, regulatorio-oleo-gas (palavras-chave 'ato de concentração'; órgão Conselho Administrativo de Defesa Econômica)
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=123
+  Resumo: Em 4 de dezembro de 2026 Nº 1.555/2026 Ato de Concentração nº 08700.010884/2026-72. Requerentes: Itaú Unibanco S.A. e NeoSpace A.I. Technologies Ltda. Advogados: José Carlos Berardo, Stephanie Penereiro, Camilla Paoletti, Lea Jenner de Faria e João Pedro Novazzi. Decido pela aprovação sem restrições. [...]
   Trecho: 
-- DESPACHO Nº 4.635, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica
-  Tipo: Despacho | Página 78 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'TUSD', 'energia')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=78
-  Resumo: Processo nº: 48500.030944/2025-63. Interessado: Equatorial Maranhão Distribuidora de Energia S.A (CNPJ: 06.272.793/0001-84). Decisão: Incluir, na Tabela 4, percentuais de desconto aplicados na TUSD e TE para estabelecimento da tarifa de aplicação utilizada no faturamento da energia compensada associado ao SCEE para o [...]
-  Trecho: 
-- CONSULTA PÚBLICA SCTIE/MS Nº 111, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Ministério da Saúde/Secretaria de Ciência, Tecnologia e Inovação em Saúde
-  Tipo: Aviso de Consulta Pública | Página 89 | aberto | serie dou1-23 (2 atos)
-  Radares: regulatorio-oleo-gas (palavras-chave 'consulta pública')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=89
-  Resumo: A SECRETÁRIA DE CIÊNCIA, TECNOLOGIA E INOVAÇÃO EM SAÚDE DO MINISTÉRIO DA SAÚDE torna pública, nos termos do inciso III do art. 19-R da Lei n.º 8.080, de 19 de setembro de 1990, e do caput do art. [...]
-  Trecho: 
-- CONSULTA PÚBLICA SCTIE/MS Nº 112, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Ministério da Saúde/Secretaria de Ciência, Tecnologia e Inovação em Saúde
-  Tipo: Aviso de Consulta Pública | Página 89 | aberto | serie dou1-23 (2 atos)
-  Radares: regulatorio-oleo-gas (palavras-chave 'consulta pública')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=89
-  Resumo: A SECRETÁRIA DE CIÊNCIA, TECNOLOGIA E INOVAÇÃO EM SAÚDE DO MINISTÉRIO DA SAÚDE torna pública, nos termos do inciso III do art. 19-R da Lei n.º 8.080, de 19 de setembro de 1990, e do caput do art. [...]
-  Trecho: 
-- CONSULTA PÚBLICA SCTIE/MS Nº 113, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Ministério da Saúde/Secretaria de Ciência, Tecnologia e Inovação em Saúde
-  Tipo: Aviso de Consulta Pública | Página 89 | aberto
-  Radares: regulatorio-oleo-gas (palavras-chave 'consulta pública')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=89
-  Resumo: A SECRETÁRIA DE CIÊNCIA, TECNOLOGIA E INOVAÇÃO EM SAÚDE DO MINISTÉRIO DA SAÚDE, no uso das atribuições que lhe confere o art. 68 do Decreto n.º 11.798, de 28 de novembro de 2023, torna pública, nos termos do inciso III do art. 19-R da Lei n.º 8.080, de 19 de setembro de 1990, e do caput do art. [...]
-  Trecho: 
-- ATOS DECLARATÓRIOS CVM DE 3 DE DEZEMBRO DE 2026
+- ATO DECLARATÓRIO Nº 31, DE 4 DE DEZEMBRO DE 2026
+  Órgão: Ministério da Fazenda/Conselho Nacional de Política Fazendária
+  Tipo: Ato Normativo | Página 104 | aberto
+  Radares: direito-tributario (palavras-chave 'ICMS' (reforço: Conselho Nacional de Política Fazendária))
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=104
+  Resumo: Ratifica Convênios ICMS aprovados na 436ª Reunião Extraordinária do CONFAZ, realizada no dia 17.11.2026 e publicados no DOU de 18.11.2026.
+  Trecho: O Secretário-Executivo da Secretaria-Executiva do Conselho Nacional de Política Fazendária - CONFAZ, com fulcro no art. 5º da Lei Complementar nº 24, de 7 de janeiro de 1975, no uso das atribuições que lhe são conferidas pelo inciso X do art. 5º e pelo parágrafo único do art. 37 do Regimento desse Conselho, declara ratificados os convênios ICMS a seguir identificados, celebrados na 436ª Reunião Extraordinária do CONFAZ, realizada no dia 17 de novembro de 2026: - Convênio ICMS nº 135/26 - Altera o Convênio ICMS nº 87, de 28 de junho de 2002, que concede isenção do ICMS nas operações com fármacos e medicamentos destinados a órgãos da Administração Pública Direta Federal, Estadual e Municipal; - Convênio ICMS nº 136/26 - Altera o Convênio ICMS nº 140, de 19 de dezembro de 2001, que concede isenção do ICMS nas operações com medicamentos; - Convênio ICMS nº 137/26 - Autoriza a concessão, às [...]
+- ATOS DECLARATÓRIOS CVM DE 4 DE DEZEMBRO DE 2026
   Órgão: Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Supervisão de Investidores Institucionais/Gerência de Acompanhamento de Investidores Institucionais
-  Tipo: Ato Declaratório | Página 67 | aberto
+  Tipo: Ato Declaratório | Página 115 | aberto
   Radares: mercado-capitais-fundos (palavras-chave 'CVM', 'valores mobiliários')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=67
-  Resumo: Nº 26.204 - O Gerente de Acompanhamento de Investidores Institucionais da Comissão de Valores Mobiliários, no uso da competência dada pela Resolução CVM nº 24, de 5 de março de 2021, autoriza FABRICIO SILVA ALVES, CPF nº ***.164.681-**, a prestar os serviços de Consultor de Valores Mobiliários, previstos na Resolução [...]
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=115
+  Resumo: Nº 26.215 - O Gerente de Acompanhamento de Investidores Institucionais da Comissão de Valores Mobiliários, no uso da competência dada pela Resolução CVM nº 24, de 5 de março de 2021, cancela, a pedido, a autorização concedida a PRISCILA FERREIRA ROCHA, CPF nº ***.292.636-**, para prestar os serviços de Consultor de [...]
   Trecho: 
-- RESOLUÇÃO ANTT Nº 6.094, DE 3 DE DEZEMBRO DE 2026
-  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Diretoria Colegiada
-  Tipo: Resolução | Página 98 | aberto
-  Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'Resolução')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=98
-  Resumo: Institui o regulamento do Custo Médio Ponderado de Capital regulatório - WACC regulatório aplicável às concessões de infraestrutura rodoviária federal, disciplina a avaliação do nível de risco dos projetos e revoga as Resoluções ANTT nos 6.002, 6.003 e 6.004, de 22 de dezembro de 2022, e a Resolução ANTT nº 6.048, de 5 de setembro de 2024.
-  Trecho: Institui o regulamento do Custo Médio Ponderado de Capital regulatório - WACC regulatório aplicável às concessões de infraestrutura rodoviária federal, disciplina a avaliação do nível de risco dos projetos e revoga as Resoluções ANTT n os 6.002, 6.003 e 6.004, de 22 de dezembro de 2022, e a Resolução ANTT nº 6.048, de 5 de setembro de 2024. A Diretoria Colegiada da Agência Nacional de Transportes Terrestres - ANTT, no uso das atribuições que lhe confere o inciso V do art. 22; incisos II, IV e VII do art. 24; e o art. 60 da Lei nº 10.233, de 5 de junho de 2001, bem como inciso VIII do art. 11 do anexo do Regimento Interno, fundamentada no Voto DLA - 084, de 3 de dezembro de 2026, e no que consta do processo nº 50500.029039/2026-93, resolve: Art. [...]
-- INSTRUÇÃO NORMATIVA MAPA Nº 39, DE 3 DE DEZEMBRO DE 2026
-  Órgão: Ministério da Agricultura e Pecuária/Gabinete do Ministro
-  Tipo: Instrução Normativa | Página 9 | aberto
-  Radares: regulatorio-oleo-gas (palavras-chave 'MAPA', 'instrução normativa')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=9
-  Resumo: Torna pública a atualização da lista de referência de espécies vegetais domesticadas ou cultivadas que foram introduzidas no território nacional.
-  Trecho: O MINISTRO DE ESTADO DA AGRICULTURA E PECUÁRIA, no uso da atribuição que lhe confere o art. 87, parágrafo único, inciso II, da Constituição, e tendo em vista o disposto na Lei nº 13.123, de 20 de maio de 2015, no Decreto nº 8.772, de 11 de maio de 2016, e o que consta do Processo nº 21000.042380/2016-03, resolve: Art. 1º Esta Instrução Normativa torna pública a atualização da lista de referência de espécies vegetais domesticadas ou cultivadas que foram introduzidas no território nacional, na forma do disposto no Anexo e conforme divulgado no sítio eletrônico do Ministério da Agricultura e Pecuária. Parágrafo único. As espécies listadas no Anexo não são consideradas patrimônio genético encontrado em condições in situ no território nacional. Art. [...]
-- Consulta Pública nº 1.440, DE 30 DE NOVEMBRO DE 2026
-  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/2ª Diretoria/Gerência-Geral de Alimentos
-  Tipo: Aviso de Consulta Pública | Página 90 | aberto
-  Radares: regulatorio-oleo-gas (palavras-chave 'consulta pública')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=90
-  Resumo: A GERENTE-GERAL DE ALIMENTOS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no exercício da competência que lhe foi delegada por meio do Despacho nº 73, de 3 de julho de 2025, aliado ao art. [...]
+- Despacho de 4 de dezembro de 2026
+  Órgão: Ministério do Trabalho e Emprego/Secretaria de Relações do Trabalho/Departamento de Relações do Trabalho
+  Tipo: Despacho | Página 360 | aberto
+  Radares: trabalhista-empresarial (palavras-chave 'sindicato' (reforço: Ministério do Trabalho e Emprego))
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=360
+  Resumo: O Diretor do Departamento de Relações do Trabalho da Secretaria de Relações do Trabalho, em cumprimento à decisão de 5 de agosto de 2026 (ID c7d3d21), reiterada em 3 de dezembro de 2026 (ID 9913aa2), no Processo Judicial nº 0001947-69.2025.5.10.0015 (SEI nº 10631786, pp. [...]
   Trecho: 
-- DECISÃO SUPAS Nº 1.611, DE 3 DE DEZEMBRO DE 2026
-  Órgão: Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário de Passageiros
-  Tipo: Decisão | Página 99 | aberto
-  Radares: regulatorio-oleo-gas (palavras-chave 'ANTT', 'transporte rodoviário')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=99
-  Resumo: O Superintendente de Serviços de Transporte Rodoviário de Passageiros Substituto da Agência Nacional de Transportes Terrestres - ANTT, no uso de suas atribuições, com fundamento no art. 3º, caput, e no art. 8º, caput, inciso X, do Anexo à Resolução nº 5.818, de 3 de maio de 2018, e no art. [...]
+- PORTARIA MEC Nº 840, DE 3 DE DEZEMBRO DE 2026
+  Órgão: Ministério da Educação/Gabinete do Ministro
+  Tipo: Portaria | Página 67 | aberto
+  Radares: regulatorio-oleo-gas (órgão Ministério da Educação)
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=67
+  Resumo: Estabelece os projetos e as ações prioritárias, estruturantes e de interesse nacional ou regional, passíveis de financiamento por emendas individuais, de bancada estadual e de comissão, bem como os critérios e as orientações para sua execução no exercício de 2027, no âmbito do Ministério da Educação e de suas entidades vinculadas.
+  Trecho: O MINISTRO DE ESTADO DA EDUCAÇÃO, no uso das atribuições que lhe confere o art. 87, parágrafo único, incisos I e II, da Constituição, e o art. 30 da Lei nº 14.600, de 19 de junho de 2023, e tendo em vista o disposto na Lei Complementar nº 210, de 25 de novembro de 2024, e na Portaria Conjunta MPO/MGI/SRI-PR nº 2, de 15 de janeiro de 2026, alterada pela Portaria Conjunta MPO/MGI/SRI-PR nº 3, de 21 de setembro de 2026, resolve: CAPÍTULO I DISPOSIÇÕES GERAIS Art. [...]
+- ATO Nº 14.883, DE 3 DE DEZEMBRO DE 2026
+  Órgão: Ministério das Comunicações/Agência Nacional de Telecomunicações/Superintendência de Fiscalização/Gerência Regional nos Estados do Pará, Maranhão e Amapá
+  Tipo: Ato | Página 19 | aberto
+  Radares: regulatorio-oleo-gas (palavras-chave 'outorga', 'telecomunicações')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=19
+  Resumo: Processo n° 53572.000264/2026-92. Extingue, por cassação, as autorizações outorgadas às entidades listadas, por intermédio do Ato nº 4337, de 13 de Agosto de 2020, publicado no Boletim de Serviço Eletrônico em 24 de dezembro de 2020 e Ato nº 623, de 29 de janeiro de 2021, publicado no Boletim de Serviço Eletrônico em [...]
   Trecho: 
-- DESPACHO Nº 4.518, DE 27 DE NOVEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'distribuição', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº 48500.903865/2017-70. Interessado: Enel Distribuição Ceará - Enel CE e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Enel Distribuição Ceará - Enel CE, CNPJ nº 07.047.251/0001-70, e as prestadoras de serviços de telecomunicação do Anexo. [...]
+- ATA AGOE 02_2026 IMBEL_002
+  Órgão: Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Assembleia Geral
+  Tipo: Ata | Página 61 | aberto
+  Radares: societario-ma (palavras-chave 'conselho de administração')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=61
+  Resumo: CAPÍTULO IV CONSELHO DE ADMINISTRAÇÃO Seção I Caracterização Art. 47 O Conselho de Administração é órgão de deliberação estratégica e colegiada da Companhia e deve exercer suas atribuições considerando os interesses de longo prazo da Companhia, os impactos decorrentes de suas atividades na sociedade e no meio ambiente [...]
   Trecho: 
-- DESPACHO Nº 4.593, DE 1º DE DEZEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'energia', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº 48500.905617/2017-63 Interessado: Energisa Sul Sudeste - Distribuidora de Energia S.A. e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Energisa Sul Sudeste - Distribuidora de Energia S.A., CNPJ nº 07.282.377/0001-20, e as prestadoras de [...]
+- ATA AGOE 02_2026 IMBEL_003
+  Órgão: Ministério da Defesa/Comando do Exército/Indústria de Material Bélico do Brasil/Assembleia Geral
+  Tipo: Ata | Página 63 | aberto
+  Radares: societario-ma (palavras-chave 'conselho de administração')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=63
+  Resumo: CAPÍTULO VII COMITÊ DE AUDITORIA Seção I Caracterização Art. 85 O Comitê de Auditoria é o órgão de assessoramento ao Conselho de Administração, auxiliando este, entre outros, no monitoramento da qualidade das demonstrações financeiras, dos controles internos, da conformidade, do gerenciamento de riscos e das [...]
   Trecho: 
-- DESPACHO Nº 4.629, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica
-  Tipo: Despacho | Página 76 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'energia', 'servidão')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=76
-  Resumo: Processo nº: 48500.035147/2026-53. Interessado: Equatorial Maranhão Distribuidora de Energia S.A., CNPJ nº 06.272.793/0001-84. Decisão: declarar de utilidade pública, para instituição de servidão administrativa, em favor do Interessado, a área de terra necessária à passagem da LD 69 kV Santa Inês - Pio XII, localizada [...]
+- RETIFICAÇÃO
+  Órgão: Ministério da Saúde/Agência Nacional de Saúde Suplementar
+  Tipo: Retificação | Página 193 | aberto
+  Radares: regulatorio-oleo-gas (palavras-chave 'ANS', 'Resolução')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=193
+  Resumo: Na Resolução Regimental ANS nº 40, de 24 de novembro de 2026, publicada no Diário Oficial da União nº 221, Seção 1, em 25 de novembro de 2026, página 175: No art.7º, inciso VII: Onde se lê: "VII - conversão de 1 (uma) função comissionada executiva - símbolo FCE-2.09 para 1 (uma) função comissionada executiva - símbolo [...]
   Trecho: 
-- DESPACHO Nº 4.632, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'energia', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº 48500.904108/2017-13. Interessado: Energisa Sergipe - Distribuidora de Energia S.A. e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Energisa Sergipe - Distribuidora de Energia S.A., CNPJ nº 13.017.462/0001-63, e as prestadoras de serviços [...]
+- ATO DECLARATÓRIO CVM Nº 26.233, de 4 de dezembro de 2026
+  Órgão: Ministério da Fazenda/Comissão de Valores Mobiliários/Superintendência-Geral/Superintendência de Securitização e Agronegócio/Gerência de Securitização e Agronegócio 4
+  Tipo: Ato Declaratório | Página 115 | aberto
+  Radares: mercado-capitais-fundos (palavras-chave 'CVM', 'securitização')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=115
+  Resumo: O Gerente da Gerência de Securitização e Agronegócio 4, no uso da competência dada pela Resolução CVM nº 24, de 5 de março de 2021, autoriza a BAUEN INVEST PLATAFORMA ELETRÔNICA DE INVESTIMENTOS LTDA. (67.835.054/0001-48) a prestar serviço de Plataforma Eletrônica de Investimento Participativo, nos termos do art. [...]
   Trecho: 
-- DESPACHO Nº 4.633, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'energia', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº 48500.904112/2017-81. Interessado: Energisa Tocantins Distribuidora de Energia S.A e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Energisa Tocantins Distribuidora de Energia S.A, CNPJ nº 25.086.034/0001-71, e as prestadoras de serviços [...]
+- Resolucao_4746_4637511_2026_010
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 251 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=251
+  Resumo: MM COMERCIO DE MEDICAMENTOS LTDA EPP / 27241111000227 25351396751201980 / 7665743 70574 - AFE/AE - Cancelamento de Ofício / 1275028268 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
   Trecho: 
-- DESPACHO Nº 4.634, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'energia', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº 48500.904111/2017-37. Interessado: Energisa Mato Grosso do Sul - Distribuidora de Energia S.A. e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Energisa Mato Grosso do Sul - Distribuidora de Energia S.A., CNPJ nº 15.413.826/0001-50, e as [...]
+- Resolucao_4746_4637511_2026_011
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 253 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=253
+  Resumo: LEADER COMÉRCIO DE PRODUTOS MÉDICO-HOSPITALARES LTDA. / 10656075000189 25351067770201900 / 8181611 70574 - AFE/AE - Cancelamento de Ofício / 1274853265 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
   Trecho: 
-- DESPACHO Nº 4.636, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'energia', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº 48500.901449/2019-07. Interessado: Energisa Rondônia - Distribuidora de Energia S.A. e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Energisa Rondônia - Distribuidora de Energia S.A., CNPJ nº 05.914.650/0001-66, e as prestadoras de [...]
+- Resolucao_4746_4637511_2026_012
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 256 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=256
+  Resumo: ADRIANA C. DO N. CAETANO - DROGARIA - ME / 02216320000109 25351082160201847 / 7567153 70574 - AFE/AE - Cancelamento de Ofício / 1274675260 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
   Trecho: 
-- DESPACHO Nº 4.638, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'distribuição', 'energia', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº 48500.903863/2017-81. Interessado: Companhia Estadual de Distribuição de Energia Elétrica - CEEE-D e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Concessionária - Companhia Estadual de Distribuição de Energia Elétrica - CEEE-D, CNPJ nº [...]
+- Resolucao_4746_4637511_2026_013
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 258 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=258
+  Resumo: A M ROZABONI COMERCIO DE PRODUTOS ODONTOLOGICOS LTDA - ME / 07309667000110 25351108158201698 / 8137795 70574 - AFE/AE - Cancelamento de Ofício / 1274339260 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
   Trecho: 
-- DESPACHO Nº 4.531, DE 27 DE NOVEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'distribuição', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº: 48500.903890/2017-53. Interessado: Eletropaulo Metropolitana Eletricidade de São Paulo S.A. e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Eletropaulo Metropolitana Eletricidade de São Paulo S.A. [...]
+- Resolucao_4746_4637511_2026_014
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 260 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=260
+  Resumo: COSMED INDUSTRIA DE COSMÉTICOS E MEDICAMENTOS S.A. / 61082426001106 25351416633201479 / 8107262 70574 - AFE/AE - Cancelamento de Ofício / 1273871260 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
   Trecho: 
-- DESPACHO Nº 4.533, DE 27 DE NOVEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'distribuição', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº 48500.903998/2017-46. Interessado: Enel Distribuição Rio e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Enel Distribuição Rio, CNPJ nº 33.050.071/0001-58, e as prestadoras de serviços de telecomunicação do Anexo. [...]
+- Resolucao_4746_4637511_2026_015
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 263 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=263
+  Resumo: MEDICAL DO BRASIL - ESPIRITO SANTO LTDA / 15029778000109 25351555967201416 / 8110777 70574 - AFE/AE - Cancelamento de Ofício / 1273964268 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
   Trecho: 
-- DESPACHO Nº 4.534, DE 27 DE NOVEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'distribuição', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº: 48500.903868/2017-11. Interessado: Neoenergia Distribuição Brasília S.A e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Neoenergia Distribuição Brasília S.A., CNPJ nº 07.522.669/0001-92, e as prestadoras de serviços de telecomunicação do [...]
+- Resolucao_4746_4637511_2026_016
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 265 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=265
+  Resumo: SANTOS MENEZES COMERCIO E REPRESENTACOES LTDA - ME / 04245829000105 25351746049201416 / 1131231 70574 - AFE/AE - Cancelamento de Ofício / 1274057264 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
   Trecho: 
-- DESPACHO Nº 4.568, DE 1º DE DEZEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'energia', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº 48500.903864/2017-25. Interessado: Energisa Mato Grosso - Distribuidora de Energia S.A e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Energisa Mato Grosso - Distribuidora de Energia S.A., CNPJ nº 03.467.321/0001-99, e as prestadoras de [...]
+- Resolucao_4746_4637511_2026_017
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 268 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=268
+  Resumo: DROGARIA SHALOM MEDICAMENTOS LTDA ME / 22372342000175 25351327885201527 / 7391658 70574 - AFE/AE - Cancelamento de Ofício / 1274150264 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
   Trecho: 
-- DESPACHO Nº 4.585, DE 1º DE DEZEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'energia', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº 48500.903996/2017-57. Interessado: Concessionária - RGE Sul Distribuidora de Energia S.A. e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Concessionária - RGE Sul Distribuidora de Energia S.A., CNPJ nº 02.016.440/0001-62, e as prestadoras [...]
+- Resolucao_4746_4637511_2026_018
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 270 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=270
+  Resumo: MAYK NEGREIROS CAETANO / 34403760000161 25351505508201969 / 7675935 70574 - AFE/AE - Cancelamento de Ofício / 1275144268 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
   Trecho: 
-- DESPACHO Nº 4.590, DE 1º DE DEZEMBRO DE 2026
-  Órgão: Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica/Gerência de Outorga de Transmissão e Distribuição de Energia Elétrica
-  Tipo: Despacho | Página 77 | aberto | lote dou1-22 (16 atos)
-  Radares: imobiliario-infraestrutura (palavras-chave 'energia', 'infraestrutura')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=77
-  Resumo: Processo nº 48500.903994/2017-68. Interessado: Concessionária - Energisa Paraíba - Distribuidora de Energia S.A. e indicados no Anexo. Decisão: homologar os Contratos de Compartilhamento de Infraestrutura, que entre si celebram a Energisa Paraíba - Distribuidora de Energia S.A., CNPJ nº 09.095.183/0001-40, e as [...]
+- Resolucao_4746_4637511_2026_019
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 273 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=273
+  Resumo: DMTOP COMÉRCIO DE MEDICAMENTOS E COSMÉTICOS LTDA / 06271093014630 25351121322202175 / 7788861 70574 - AFE/AE - Cancelamento de Ofício / 1275597262 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
   Trecho: 
-- SOLUÇÃO DE CONSULTA Nº 225, DE 2 DE DEZEMBRO DE 2026
-  Órgão: Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Coordenação-Geral de Tributação
-  Tipo: Solução de Consulta | Página 64 | aberto
-  Radares: direito-tributario, regulatorio-oleo-gas, propriedade-intelectual, contencioso-civel (palavras-chave 'RFB', 'solução de consulta'; palavras-chave 'instrução normativa'; palavras-chave 'SaaS', 'licenciamento', 'software'; palavras-chave 'prestação de serviços')
-  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=64
-  Resumo: Assunto: Imposto sobre a Renda Retido na Fonte - IRRF PROGRAMAS DE COMPUTADOR. LICENCIAMENTO E DISPONIBILIZAÇÃO REMOTA DE SOFTWARE. SOFTWARE AS A SERVICE (SAAS). ALÍQUOTA DE RETENÇÃO. DEMAIS SERVIÇOS. [...]
+- Resolucao_4746_4637511_2026_002
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 231 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=231
+  Resumo: THAIS ARACELE SOUSA SILVA / 12211502000140 25351080724201483 / 7110293 70574 - AFE/AE - Cancelamento de Ofício / 1273654269 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
   Trecho: 
+- Resolucao_4746_4637511_2026_020
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 275 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=275
+  Resumo: farmacia do trabalhador ltda / 21263183000299 25351635204202140 / 7856716 70574 - AFE/AE - Cancelamento de Ofício / 1275779263 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
+  Trecho: 
+- Resolucao_4746_4637511_2026_021
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 277 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=277
+  Resumo: K & S COMÉRCIO E SERVIÇOS LTDA / 03288019000173 25351699906202151 / 4035334 70574 - AFE/AE - Cancelamento de Ofício / 1275873260 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
+  Trecho: 
+- Resolucao_4746_4637511_2026_022
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 280 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=280
+  Resumo: POSSEBON PHARMA LTDA / 45576871000196 25351321646202292 / 1279500 70574 - AFE/AE - Cancelamento de Ofício / 1275966268 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
+  Trecho: 
+- Resolucao_4746_4637511_2026_023
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 282 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=282
+  Resumo: BIVAQUA-COMERCIO VAREJISTA DE PRODUTOS FARMACEUTICOS / 45832562000130 25351374791202276 / 7934572 70574 - AFE/AE - Cancelamento de Ofício / 1276149263 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
+  Trecho: 
+- Resolucao_4746_4637511_2026_024
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 285 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=285
+  Resumo: G V FERNANDES COMERCIO DE MEDICAMENTOS LTDA / 48098540000186 25351028321202314 / 7958225 70574 - AFE/AE - Cancelamento de Ofício / 1276331266 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. -------------------------------------- I.B. [...]
+  Trecho: 
+- Resolucao_4746_4637511_2026_025
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 287 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=287
+  Resumo: H. T. A. DROGARIA LTDA / 48061961000132 25351031594202346 / 7959112 70574 - AFE/AE - Cancelamento de Ofício / 1276345267 MOTIVO DO CANCELAMENTO: Empresa com situação cadastral baixada junto à Receita Federal do Brasil - RFB. [...]
+  Trecho: 
+- Resolucao_4746_4637511_2026_026
+  Órgão: Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas
+  Tipo: Resolução | Página 290 | aberto | lote dou1-23 (52 atos)
+  Radares: direito-tributario (palavras-chave 'RFB', 'Receita Federal')
+  URL: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=290
+  Resumo: MASTER FORMULA FARMACIA DE MANIPULAÇAO LTDA / 71605265024346 25351516915202205 / 7900676 70574 - AFE/AE - Cancelamento de Ofício / 1276249268 MOTIVO DO CANCE

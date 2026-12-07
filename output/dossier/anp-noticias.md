@@ -49,6 +49,48 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+ABASTECIMENTO
+
+[ANP inicia consulta pública sobre acesso a documentos fiscais eletrônicos de agentes do abastecimento](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-inicia-consulta-publica-sobre-acesso-a-documentos-fiscais-eletronicos-de-agentes-do-abastecimento)
+
+04/12/2026
+
+-
+Ação integra a implantação da Plataforma Integrada de Supervisão e Transparência do Abastecimento de Combustíveis (PISTA).
+
+Energia, Minerais e Combustíveis
+
+[ANP fiscaliza mercado de abastecimento em 14 estados brasileiros](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-fiscaliza-mercado-de-abastecimento-em-14-estados-brasileiros)
+
+04/12/2026
+
+-
+Foram verificados o fornecimento correto e a qualidade dos combustíveis, dentre outras normas da Agência.
+
+Energia, Minerais e Combustíveis
+
+[NAVE: ANP aprova edital da 2ª edição de seu programa de empreendedorismo](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/nave-anp-aprova-edital-da-2a-edicao-de-seu-programa-de-empreendedorismo)
+
+04/12/2026
+
+-
+Nova versão visa aumentar a efetividade, a governança e o alcance dos investimentos
+
+Energia, Minerais e Combustíveis
+
+[ANP propõe aperfeiçoamentos nas regras do Novo Programa de Monitoramento da Qualidade dos Combustíveis](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-propoe-aperfeicoamentos-nas-regras-do-novo-programa-de-monitoramento-da-qualidade-dos-combustiveis)
+
+04/12/2026
+
+Energia, Minerais e Combustíveis
+
+[Combate ao desvio de metanol é tema de workshop da ANP](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/combate-ao-desvio-de-metanol-e-tema-de-workshop-da-anp)
+
+04/12/2026
+
+-
+Encontro reuniu agentes regulados para troca de experiências e estudos de caso
+
 Prêmio ANP
 
 [Conheça os vencedores do Prêmio ANP de Inovação Tecnológica 2026](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/conheca-os-vencedores-do-premio-anp-de-inovacao-tecnologica-2026)
@@ -240,42 +282,6 @@ Energia, Minerais e Combustíveis
 [Participação Especial: valores referentes à produção do terceiro trimestre de 2026 foram distribuídos hoje a estados e municípios](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/participacao-especial-valores-referentes-a-producao-do-terceiro-trimestre-de-2026-foram-distribuidos-hoje-a-estados-e-municipios)
 
 13/11/2026
-
-Energia, Minerais e Combustíveis
-
-[ANP retoma discussão da revisão tarifária das transportadoras de gás natural após fim das negociações entre Petrobras e NTS](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-retoma-discussao-da-revisao-tarifaria-das-transportadoras-de-gas-natural-apos-fim-das-negociacoes-entre-petrobras-e-nts)
-
-12/11/2026
-
-Energia, Minerais e Combustíveis
-
-[Divulgados finalistas do Prêmio ANP de Inovação Tecnológica 2026](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/divulgados-finalistas-do-premio-anp-de-inovacao-tecnologica-2026)
-
-12/11/2026
-
--
-Este ano, além das categorias anteriores de projetos de PD&I, PRH-ANP e personalidades, haverá nova categoria para o NAVE-ANP
-
-Energia, Minerais e Combustíveis
-
-[ANP amplia capacidade de fiscalização da fase de exploração com aquisição de drone](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-amplia-capacidade-de-fiscalizacao-da-fase-de-exploracao-com-aquisicao-de-drone)
-
-12/11/2026
-
-Energia, Minerais e Combustíveis
-
-[ANP encaminha recomendações a distribuidores e importadores sobre comercialização de metanol e outros solventes](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-encaminha-recomendacoes-a-distribuidores-e-importadores-sobre-comercializacao-de-metanol-e-outros-solventes)
-
-12/11/2026
-
-Energia, Minerais e Combustíveis
-
-[Audiência pública debate novas exigências de capital social mínimo para agentes do setor de combustíveis](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/audiencia-publica-debate-novas-exigencias-de-capital-social-minimo-para-agentes-do-setor-de-combustiveis)
-
-11/11/2026
-
--
-Proposta adequa normas da Agência ao Código de Defesa do Contribuinte
 
 «
 Anterior

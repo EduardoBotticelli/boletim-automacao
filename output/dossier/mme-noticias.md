@@ -49,6 +49,42 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+LUZ PARA TODOS
+
+[MME mantém diálogo com povos indígenas do Tapajós-Arapiuns para ampliar acesso à energia elétrica](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-mantem-dialogo-com-povos-indigenas-do-tapajos-arapiuns-para-ampliar-acesso-a-energia-eletrica)
+
+04/12/2026
+
+-
+Levantamento das demandas do território subsidiará o planejamento de novas ligações. Pará tem previsão de R$ 875,6 milhões em investimentos do Luz para Todos em 2027
+
+LRCAP 2026 – ARMAZENAMENTO
+
+[Com alta competitividade, Leilão de Baterias contrata 3 GW e garante R$ 20 bilhões em investimentos](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-alta-competitividade-leilao-de-baterias-contrata-3-gw-e-garante-r-20-bilhoes-em-investimentos)
+
+04/12/2026
+
+-
+Realizado pela ANEEL e pela CCEE, com base em diretrizes do MME e no planejamento da EPE, certame negociou 93 empreendimentos
+
+MINERAIS CRÍTICOS E ESTRATÉGICOS
+
+[Em Lisboa, Alexandre Silveira defende parcerias com a União Europeia para industrializar terras raras no Brasil](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/em-lisboa-alexandre-silveira-defende-parcerias-com-a-uniao-europeia-para-industrializar-terras-raras-no-brasil)
+
+04/12/2026
+
+-
+No Fórum de Integração Brasil-Europa, ministro de Minas e Energia destacou as oportunidades de cooperação em tecnologia e processamento mineral e defendeu a continuidade da política industrial iniciada no terceiro mandato do presidente Lula
+
+PDE 2036
+
+[PDE 2036 projeta expansão superior a 100 GW e reforça o papel da flexibilidade na segurança energética brasileira](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira)
+
+04/12/2026
+
+-
+Caderno de Geração de Energia Elétrica apresenta as perspectivas de expansão da matriz elétrica brasileira e os desafios para assegurar energia, potência, flexibilidade e resiliência climática nos próximos dez anos
+
 Energia, Minerais e Combustíveis
 
 [MME debate licenciamento ambiental para viabilizar sistemas de armazenamento hidráulico no país](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-debate-licenciamento-ambiental-para-viabilizar-sistemas-de-armazenamento-hidraulico-no-pais)
@@ -282,42 +318,6 @@ LUZ PARA TODOS
 
 -
 Desde a retomada do programa, em 2023, foram destinados R$ 12,7 bilhões na ação, que já alcançou 99,8% da população
-
-Energia, Minerais e Combustíveis
-
-[MME promove 5ª Reunião do Ciclo de Eventos "Diálogos Estatais MME"](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-promove-5a-reuniao-do-ciclo-de-eventos-dialogos-estatais-mme)
-
-18/11/2026
-
--
-Encontro reuniu representantes das secretarias e empresas vinculadas à pasta para avaliar a implementação de políticas públicas e fortalecer a governança das estatais
-
-COBEE 2026
-
-[Políticas públicas impulsionam a eficiência energética e a economia de energia no Brasil](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/politicas-publicas-impulsionam-a-eficiencia-energetica-e-a-economia-de-energia-no-brasil)
-
-17/11/2026
-
--
-No Congresso Brasileiro de Eficiência Energética 2026, MME destaca programas e iniciativas para ampliar resultados e alcançar metas de médio e longo prazo
-
-Integridade
-
-[MME alcança Nível 3 Pleno em integridade pública e recebe reconhecimento da CGU](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-alcanca-nivel-3-pleno-em-integridade-publica-e-recebe-reconhecimento-da-cgu)
-
-17/11/2026
-
--
-Resultado marca o cumprimento de meta prevista para 2026
-
-PDE 2036
-
-[Oferta potencial de gás natural no Brasil crescerá mais de 80% nos próximos dez anos, aponta PDE 2036](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/oferta-potencial-de-gas-natural-no-brasil-crescera-mais-de-80-nos-proximos-dez-anos-aponta-pde-2036)
-
-17/11/2026
-
--
-Caderno de Gás Natural projeta R$ 15,9 bilhões em obras e maior protagonismo do Nordeste, com destaque para o projeto Sergipe Águas Profundas (SEAP), previsto para 2030
 
 «
 Anterior

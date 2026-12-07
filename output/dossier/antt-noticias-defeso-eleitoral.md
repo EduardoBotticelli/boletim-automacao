@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+INTEGRAÇÃO INTERNACIONAL
+
+[Em Lisboa, ANTT destaca R$ 310 bilhões em investimentos rodoviários e defende integração logística entre Mercosul e União Europeia](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/em-lisboa-antt-destaca-r-310-bilhoes-em-investimentos-rodoviarios-e-defende-integracao-logistica-entre-mercosul-e-uniao-europeia)
+
+04/12/2026
+
+-
+Diretor-geral Guilherme Theo Sampaio apresenta avanços do modelo brasileiro de concessões, oportunidades para investidores europeus e iniciativas da Agência para modernizar o transporte internacional
+
+PARTICIPAÇÃO SOCIAL
+
+[ANTT divulga local da sessão da Audiência Pública nº 17/2026 em Teresina (PI)](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-divulga-local-da-sessao-da-audiencia-publica-no-17-2026-em-teresina-pi)
+
+04/12/2026
+
+-
+Encontro será realizado em 7 de dezembro, às 14h, e discutirá a proposta de prorrogação do contrato de concessão da Ferrovia Transnordestina Logística
+
 ENGENHARIA E MOBILIDADE
 
 [Nova Serra das Araras conclui fabricação de 565 vigas para os 24 novos viadutos da Dutra](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/nova-serra-das-araras-conclui-fabricacao-de-565-vigas-para-os-24-novos-viadutos-da-dutra)
@@ -300,24 +318,6 @@ INFRAESTRUTURA RODOVIÁRIA
 
 -
 Medida substitui as praças de pedágio convencionais pelo sistema de cobrança eletrônica em livre passagem. Início da cobrança está previsto para 14 de dezembro, condicionado à aprovação da Diretoria Colegiada da Agência.
-
-INFRAESTRUTURA RODOVIÁRIA
-
-[Duplicação do Contorno Norte de Curitiba alcança 80% de execução](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/duplicacao-do-contorno-norte-de-curitiba-alcanca-80-de-execucao)
-
-25/11/2026
-
--
-Com 16,76 quilômetros de extensão e acompanhamento da ANTT, obra na PR-418 entra na reta final e tem conclusão prevista para fevereiro de 2027
-
-PARTICIPAÇÃO SOCIAL
-
-[ANTT atualiza calendário de sessões públicas sobre a prorrogação da concessão da Ferrovia Transnordestina](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-atualiza-calendario-de-sessoes-publicas-sobre-a-prorrogacao-da-concessao-da-ferrovia-transnordestina)
-
-25/11/2026
-
--
-Encontros em Teresina, Brasília, São Luís e Fortaleza tiveram a programação alterada; contribuições à proposta poderão ser enviadas a partir de 2 de dezembro
 
 «
 Anterior

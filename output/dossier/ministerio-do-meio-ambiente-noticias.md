@@ -49,6 +49,48 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+COMBATE A INCÊNDIOS
+
+[Em reunião em Santarém (PA), neste domingo (6/12), representantes do Governo Federal alinham as próximas ações de apoio ao Pará](https://www.gov.br/mma/pt-br/noticias/em-reuniao-em-santarem-pa-neste-domingo-6-12-representantes-do-governo-federal-alinham-as-proximas-acoes-de-apoio-ao-para)
+
+06/12/2026
+
+-
+Representantes de diversas pastas e órgãos coordenaram o planejamento voltado ao combate e à repressão aos incêndios florestais no oeste do Pará. A reunião definiu as próximas etapas da presença federal no território, com a continuidade e intensificação das atividades
+
+INTEGRIDADE EMPRESARIAL
+
+[MMA integra Pacto Brasil pela Integridade Empresarial e incentiva empresas a adotar práticas responsáveis](https://www.gov.br/mma/pt-br/noticias/mma-integra-pacto-brasil-pela-integridade-empresarial-e-incentiva-empresas-a-adotar-praticas-responsaveis)
+
+04/12/2026
+
+-
+Parceria com a Controladoria-Geral da União busca ampliar a divulgação de medidas de integridade e estimular práticas de prevenção à corrupção e de responsabilidade socioambiental
+
+CONAMA
+
+[MMA abre consulta pública sobre proposta para ampliar a transparência do licenciamento ambiental no país](https://www.gov.br/mma/pt-br/noticias/mma-abre-consulta-publica-sobre-proposta-para-ampliar-a-transparencia-do-licenciamento-ambiental-no-pais)
+
+04/12/2026
+
+-
+Proposta de resolução do Conama estabelece requisitos mínimos para a integração e a disponibilização de informações sobre processos de licenciamento ambiental no Portal Nacional de Licenciamento Ambiental (PNLA)
+
+LEGISLATIVO
+
+[Câmara aprova projeto que cria a Política Nacional de Bioeconomia](https://www.gov.br/mma/pt-br/noticias/camara-aprova-projeto-que-cria-a-politica-nacional-de-bioeconomia)
+
+04/12/2026
+
+-
+Proposta prevê recursos de fundos constitucionais para financiar o setor, fortalece a sociobioeconomia e estabelece mecanismos de incentivo à produção sustentável baseada na biodiversidade brasileira; texto segue para análise do Senado
+
+AVISO DE PAUTA
+
+[MMA, ICMBio e Ibama entregam certificados para novas RPPNs em Pirenópolis (GO)](https://www.gov.br/mma/pt-br/noticias/mma-icmbio-e-ibama-entregam-certificados-para-novas-rppns-em-pirenopolis-go)
+
+04/12/2026
+
 ADAPTAÇÃO
 
 [Encontro Nacional do AdaptaCidades destaca avanços da agenda de adaptação climática no Brasil e protagonismo internacional](https://www.gov.br/mma/pt-br/noticias/encontro-nacional-do-adaptacidades-destaca-avancos-da-agenda-de-adaptacao-climatica-no-brasil-e-protagonismo-internacional)
@@ -274,51 +316,6 @@ EDUCAÇÃO AMBIENTAL
 -
 Representantes do MMA, de instituições de ensino e pesquisa e da sociedade defendem maior institucionalização e fortalecimento das políticas públicas do setor
 
-RECIFES DE CORAL
-
-[MMA apresenta resultados de avaliações globais sobre os recifes de coral e discute estratégias de conservação em Tamandaré (PE)](https://www.gov.br/mma/pt-br/noticias/mma-apresenta-resultados-de-avaliacoes-globais-sobre-os-recifes-de-coral-e-discute-estrategias-de-conservacao-em-tamandare-pe)
-
-25/11/2026
-
--
-Evento reuniu imprensa, pesquisadores e instituições parceiras para mostrar a situação dos recifes brasileiros e as ações para protegê-los
-
-AVISO DE PAUTA
-
-[Belém recebe encontro anual dos municípios prioritários para controle do desmatamento e degradação](https://www.gov.br/mma/pt-br/noticias/belem-recebe-encontro-anual-dos-municipios-prioritarios-para-controle-do-desmatamento-e-degradacao)
-
-25/11/2026
-
--
-Evento promovido pelo MMA nos dias 26 e 27 de novembro apresenta os índices de queda do desmatamento e reúne 80 prefeituras, órgãos federais e secretarias estaduais de meio ambiente
-
-COP31
-
-[Brasil defende ampliar participação de povos e comunidades tradicionais durante a COP31](https://www.gov.br/mma/pt-br/noticias/brasil-defende-ampliar-participacao-de-povos-e-comunidades-tradicionais-durante-a-cop31)
-
-25/11/2026
-
--
-Estudo sobre a economia da floresta viva e experiências como o Programa Bolsa Verde integraram os debates sobre proteção dos territórios e acesso ao financiamento climático
-
-AVISO DE PAUTA
-
-[Ministro participa de lançamentos e celebração dos 40 anos de Patrimônio Mundial do Parque Nacional do Iguaçu](https://www.gov.br/mma/pt-br/noticias/ministro-participa-de-lancamentos-e-celebracao-dos-40-anos-de-patrimonio-mundial-do-parque-nacional-do-iguac)
-
-25/11/2026
-
--
-Programação nos dias 27 e 28 de novembro inclui inauguração de Mural da Megafauna Extinta do Parque Nacional do Iguaçu e edição comemorativa de livro de André Rebouças
-
-CONSERVAÇÃO
-
-[MMA divulga planos para recuperar populações de peixes ameaçados de extinção](https://www.gov.br/mma/pt-br/noticias/mma-divulga-planos-para-recuperar-populacoes-de-peixes-ameacados-de-extincao)
-
-25/11/2026
-
--
-Instrumentos estabelecem medidas para nove espécies, com ações de proteção, ordenamento, fiscalização e monitoramento das populações. Até a publicação das normas de ordenamento, permanecem vigentes as regras atuais, incluindo defesos e restrições por espécie
-
 «
 Anterior
 
@@ -338,7 +335,7 @@ Anterior
 
 ...
 
-[60](https://www.gov.br/mma/pt-br/noticias?b_start:int=1770)
+[61](https://www.gov.br/mma/pt-br/noticias?b_start:int=1800)
 
 [Próximo »](https://www.gov.br/mma/pt-br/noticias?b_start:int=30)
 
