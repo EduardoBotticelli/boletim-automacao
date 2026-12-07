@@ -1,101 +1,164 @@
 {
   "status": "sucesso",
-  "data_execucao": "2026-12-04T19:43:32.399368+00:00",
-  "data_edicao": "2026-12-04",
-  "total_itens_boletim": 285,
-  "total_decisoes": 285,
-  "total_aprovados": 165,
+  "data_execucao": "2026-12-07T12:06:21.629296+00:00",
+  "data_edicao": "2026-12-07",
+  "total_itens_boletim": 297,
+  "total_decisoes": 297,
+  "total_aprovados": 159,
   "total_itens_manuais": 0,
-  "total_rejeitados": 120,
+  "total_rejeitados": 138,
   "fora_do_email": [
     {
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.440",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46440",
+      "fonte": "INPI | Notícias",
+      "titulo": "INPI lança versão beta da RPI Online para consulta das publicações da revista",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-lanca-versao-beta-da-rpi-online",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.436",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46436",
+      "titulo": "Comunicado N° 46.447",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46447",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.435",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46435",
+      "titulo": "Comunicado N° 46.446",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46446",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Banco Central | Normas",
-      "titulo": "Resolução BCB N° 612",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolução%20BCB&numero=612",
+      "titulo": "Comunicado N° 46.445",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46445",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.433",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46433",
+      "titulo": "Comunicado N° 46.444",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46444",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.432",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46432",
+      "titulo": "Comunicado N° 46.443",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46443",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.431",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46431",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.428",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46428",
+      "fonte": "CCEE | Noticias",
+      "titulo": "7º Leilão de Reserva de Capacidade contrata 824 MW em baterias e prevê R$ 5,51 bilhões em investimentos",
+      "url": "https://www.ccee.org.br/-/7-leilao-de-reserva-de-capacidade-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Destaques do D.O.U.",
-      "titulo": "PORTARIA Nº 4.223, DE 30 DE NOVEMBRO DE 2026 (Secretaria Nacional de Proteção e Defesa Civil)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=69",
+      "titulo": "LEI Nº 15.569, DE 4 DE DEZEMBRO DE 2026 (Atos do Poder Legislativo)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=4",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Destaques do D.O.U.",
-      "titulo": "LEI Nº 15.564, DE 3 DE DEZEMBRO DE 2026 (Atos do Poder Legislativo)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=1",
+      "titulo": "PORTARIA Nº 4.299, DE 3 DE DEZEMBRO DE 2026 (Secretaria Nacional de Proteção e Defesa Civil)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=118",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Destaques do D.O.U.",
-      "titulo": "EDITAL ENAP Nº 341, DE 3 DE DEZEMBRO DE 2026 (Fundação Escola Nacional de Administração Pública)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=109",
+      "titulo": "Portaria nº 4.249, de 30 de novembro de 2026 (Secretaria Nacional de Proteção e Defesa Civil)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=117",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Destaques do D.O.U.",
-      "titulo": "EDITAL Nº 37/2026 (Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=99",
+      "titulo": "PORTARIA GM/MPO Nº 537, DE 4 DE DEZEMBRO DE 2026 (Ministério do Planejamento e Orçamento)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=140",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Destaques do D.O.U.",
-      "titulo": "Edital Nº 4 - NR-DPU-PB/DAD NR DPU PB, DE 2 DE dezembro DE 2026 (Defensoria Pública da União em João Pessoa-PB)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=154",
+      "titulo": "LEI Nº 15.571, DE 4 DE DEZEMBRO DE 2026 (Atos do Poder Legislativo)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=3",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "LEI Nº 15.572, DE 4 DE DEZEMBRO DE 2026 (Atos do Poder Legislativo)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=3",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "EDITAL Nº 1, DE 4 DE DEZEMBRO DE 2026 (CONSELHO REGIONAL DE CONTABILIDADE EM PERNAMBUCO)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=157",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "EDITAL Nº 50 - PF - POLICIAL, DE 2 DE DEZEMBRO DE 2026 (Polícia Federal)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=99",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "EDITAL Nº 16/2026/SGE/AGU (Advocacia-Geral da União)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=1",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "Ambiente de produção (Beta) da DeRE passou a receber nesta sexta-feira (4/12) os eventos mensais",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passou-a-receber-nesta-sexta-feira-4-12-os-eventos-mensais",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "Sistema Brasileiro de Comércio de Emissões é política de Estado, diz secretária extraordinária do Mercado de Carbono",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/sistema-brasileiro-de-comercio-de-emissoes-e-politica-de-estado-diz-secretaria-extraordinaria-do-mercado-de-carbono",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "PGFN encerra 145 mil ações de cobrança de dívidas da União na Justiça Estadual",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "Programa TD Impacta, iniciativa do Tesouro, anuncia seis soluções para ampliar educação financeira",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/programa-td-impacta-iniciativa-do-tesouro-anuncia-seis-solucoes-para-ampliar-educacao-financeira",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CVM | Notícias",
+      "titulo": "CVM e Ministério da Fazenda assinam Protocolo de Intenções sobre mercado de carbono no Brasil",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-e-ministerio-da-fazenda-assinam-protocolo-de-intencoes-sobre-mercado-de-carbono-no-brasil",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
@@ -107,9 +170,23 @@
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "CVM | Notícias",
-      "titulo": "Após três dias de debates, Otto Lobo avalia Conferência dos 50 anos da CVM: \"Foi um sucesso\"",
-      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/apos-tres-dias-de-debates-otto-lobo-avalia-conferencia-dos-50-anos-da-cvm-foi-um-sucesso",
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU institui política de governança para soluções de inteligência artificial e ciência de dados",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-institui-politica-de-governanca-para-solucoes-de-inteligencia-artificial-e-ciencia-de-dados-1",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU apresenta balanço de 12 anos da Lei Anticorrupção em seminário da OAB/DF",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-apresenta-balanco-de-12-anos-da-lei-anticorrupcao-em-seminario-da-oab-df-1",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU avalia cumprimento da Lei de Acesso à Informação em 816 entes na Escala Brasil Transparente 2025/2026",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-avalia-cumprimento-da-lei-de-acesso-a-informacao-em-816-entes-na-escala-brasil-transparente-2025-2026-1",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
@@ -121,170 +198,149 @@
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "CGU | Notícias",
-      "titulo": "CGU apresenta experiência brasileira no combate à corrupção em evento internacional no Marrocos",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-apresenta-experiencia-brasileira-no-combate-a-corrupcao-em-evento-internacional-no-marrocos",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "CGU | Notícias",
-      "titulo": "Time Brasil impulsiona programas de integridade e Lei Anticorrupção em quatro regiões do Brasil",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/time-brasil-impulsiona-programas-de-integridade-e-lei-anticorrupcao-em-quatro-regioes-do-brasil",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "CGU | Notícias",
-      "titulo": "Rede Nacional de Integridade Pública realiza primeira Assembleia Geral e aprova Regimento Interno",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/rede-nacional-de-integridade-publica-realiza-primeira-assembleia-geral-e-aprova-regimento-interno",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "CGU | Notícias",
-      "titulo": "CGU abre chamada de trabalhos para publicação comemorativa dos 10 anos da Lei de Defesa dos Usuários de Serviços Públicos",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-abre-chamada-de-trabalhos-para-publicacao-comemorativa-dos-10-anos-da-lei-de-defesa-dos-usuarios-de-servicos-publicos",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "CGU | Notícias",
-      "titulo": "Ministério da Agricultura e Pecuária lança Plano de Integridade 2027-2028 com participação da CGU",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ministerio-da-agricultura-e-pecuaria-lanca-plano-de-integridade-2027-2028-com-participacao-da-cgu",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "CGU | Notícias",
-      "titulo": "Ações do Time Brasil fortalecem a transparência e ampliam o acesso à informação em cidades de três regiões do país",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/acoes-do-time-brasil-fortalecem-a-transparencia-e-ampliam-o-acesso-a-informacao-em-cidades-de-tres-regioes-do-pais",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANP | Notícias",
-      "titulo": "Conheça os vencedores do Prêmio ANP de Inovação Tecnológica 2026",
-      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/conheca-os-vencedores-do-premio-anp-de-inovacao-tecnologica-2026",
+      "fonte": "MME | Notícias",
+      "titulo": "MME mantém diálogo com povos indígenas do Tapajós-Arapiuns para ampliar acesso à energia elétrica",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-mantem-dialogo-com-povos-indigenas-do-tapajos-arapiuns-para-ampliar-acesso-a-energia-eletrica",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "MME | Notícias",
-      "titulo": "MME debate licenciamento ambiental para viabilizar sistemas de armazenamento hidráulico no país",
-      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-debate-licenciamento-ambiental-para-viabilizar-sistemas-de-armazenamento-hidraulico-no-pais",
+      "titulo": "Com alta competitividade, Leilão de Baterias contrata 3 GW e garante R$ 20 bilhões em investimentos",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-alta-competitividade-leilao-de-baterias-contrata-3-gw-e-garante-r-20-bilhoes-em-investimentos",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "MME | Notícias",
-      "titulo": "Brasil compartilha experiências em transição energética com países da América Latina e do Caribe",
-      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/brasil-compartilha-experiencias-em-transicao-energetica-com-paises-da-america-latina-e-do-caribe",
+      "titulo": "Em Lisboa, Alexandre Silveira defende parcerias com a União Europeia para industrializar terras raras no Brasil",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/em-lisboa-alexandre-silveira-defende-parcerias-com-a-uniao-europeia-para-industrializar-terras-raras-no-brasil",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "MME | Notícias",
-      "titulo": "Brasil e Países Baixos ampliam agenda de cooperação bilateral em energia e minerais",
-      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/brasil-e-paises-baixos-ampliam-agenda-de-cooperacao-bilateral-em-energia-e-minerais",
+      "titulo": "PDE 2036 projeta expansão superior a 100 GW e reforça o papel da flexibilidade na segurança energética brasileira",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "ONS | Notícias",
-      "titulo": "ONS promoverá webinar sobre propostas de revisão dos Procedimentos de Rede",
-      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13639",
+      "titulo": "ONS e EPE publicam documentos com metodologia, critérios e instruções para a 1ª Temporada de Acesso de 2027",
+      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13658",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "ANEEL | Últimas Notícias",
-      "titulo": "ANEEL recebe homenagens pelos de 30 anos de atuação",
-      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao",
+      "fonte": "ONS | Notícias",
+      "titulo": "ONS: projeções de afluências permanecem superiores à Média de Longo Termo em dois subsistemas ao final de dezembro",
+      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13656",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "Ministério do Meio Ambiente | Notícias",
-      "titulo": "Encontro Nacional do AdaptaCidades destaca avanços da agenda de adaptação climática no Brasil e protagonismo internacional",
-      "url": "https://www.gov.br/mma/pt-br/noticias/encontro-nacional-do-adaptacidades-destaca-avancos-da-agenda-de-adaptacao-climatica-no-brasil-e-protagonismo-internacional",
+      "fonte": "ONS | Notícias",
+      "titulo": "ONS indica como baixa a probabilidade de acionamento do Plano de Gestão de Excedentes de Energia no dia 06 de dezembro de 2026",
+      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13654",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "Ministério do Meio Ambiente | Notícias",
-      "titulo": "Com apoio do MMA, unidade de beneficiamento na Ilha do Marajó fortalece a cadeia do caranguejo-uçá",
-      "url": "https://www.gov.br/mma/pt-br/noticias/com-apoio-do-mma-unidade-de-beneficiamento-na-ilha-do-marajo-fortalece-a-cadeia-do-caranguejo-uca",
+      "fonte": "ONS | Notícias",
+      "titulo": "ONS promove Webinar para apresentar os requisitos das Garantias de Participação (GPT) na 1ª Temporada de Acesso de 2027",
+      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13652",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "Ministério do Meio Ambiente | Notícias",
-      "titulo": "MMA participa de entrega do 10º Prêmio em Estudos de Economia e Mercado Florestal",
-      "url": "https://www.gov.br/mma/pt-br/noticias/mma-participa-de-entrega-do-10o-premio-em-estudos-de-economia-e-mercado-florestal",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "INMET",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inmet/analise-do-tempo-e-clima/previsao-do-tempo",
+      "fonte": "ONS | Notícias",
+      "titulo": "ONS se destaca no MIT-ANPEI Brazil Summit 2026 com iniciativas de inovação reconhecidas nacionalmente",
+      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13648",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "RESPEITAR O PERÍODO DE CARÊNCIA É UMA OBRIGAÇÃO",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/produtos-veterinarios/produtos/documentos-orientativos/cartaz-sobre-periodo-de-carencia-gado-de-leite",
+      "titulo": "Ministro André de Paula recebe Conselho Diretor da Abiove e ouve prioridades da indústria para 2027",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-recebe-conselho-diretor-da-abiove-e-ouve-prioridades-da-industria-para-2027",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "ANVISA | Notícias",
-      "titulo": "Projeto AnvisaEduca leva educação sanitária e cidadania a escolas da Paraíba",
-      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/projeto-anvisaeduca-leva-educacao-sanitaria-e-cidadania-a-escolas-da-paraiba",
+      "fonte": "Ministério da Agricultura | Notícias",
+      "titulo": "Ministro André de Paula realiza visita técnica à Embrapa Semiárido em Petrolina (PE)",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-realiza-visita-tecnica-a-embrapa-semiarido-em-petrolina-pe",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "ANVISA | Notícias",
-      "titulo": "Anvisa promove discussão técnico-científica sobre abordagens in silico na avaliação de agrotóxicos",
-      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/anvisa-promove-discussao-tecnico-cientifica-sobre-abordagens-in-silico-na-avaliacao-de-agrotoxicos",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "INPI | Notícias",
-      "titulo": "INPI participa de encontro do Mercosul sobre cooperação em propriedade intelectual",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-participa-de-encontro-do-mercosul-sobre-cooperacao-em-propriedade-intelectual",
+      "fonte": "Ministério da Agricultura | Notícias",
+      "titulo": "I Reunião do Conselho de Comércio do Acordo Provisório de Comércio MERCOSUL-União Europeia",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/i-reuniao-do-conselho-de-comercio-do-acordo-provisorio-de-comercio-mercosul-uniao-europeia",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "COAF | Notícias",
-      "titulo": "Texas: Coaf participa do 1º Diálogo Estratégico do Gafi sobre Abordagem Baseada em Risco",
-      "url": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/texas-coaf-participa-do-1o-dialogo-estrategico-do-gafi-sobre-abordagem-baseada-em-risco",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "COAF | Notícias",
-      "titulo": "Coaf apresenta avanços institucionais e tecnológicos na Conferência Internacional Anticorrupção",
-      "url": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-apresenta-avancos-institucionais-e-tecnologicos-na-conferencia-internacional-anticorrupcao",
+      "titulo": "Brasil fica entre os três finalistas do prêmio de Melhor Caso do Gafilat",
+      "url": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/brasil-fica-entre-os-tres-finalistas-do-premio-de-melhor-caso-do-gafilat",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "ANM | Notícias",
-      "titulo": "Balanço de gestão mostra avanços na regulação mineral de 2023 a 2026",
-      "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/balanco-de-gestao-mostra-avancos-na-regulacao-mineral-de-2023-a-2026",
+      "titulo": "Transformação digital na mineração conquista Prêmio Revelação 2026",
+      "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/transformacao-digital-na-mineracao-conquista-premio-revelacao-2026",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "ANM | Notícias",
-      "titulo": "Prêmio destaca parceria tecnológica na mineração",
-      "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/premio-destaca-parceria-tecnologica-na-mineracao",
+      "titulo": "Nível de preservação e diversidade de fósseis faz do Araripe tesouro nacional",
+      "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/nivel-de-preservacao-e-diversidade-de-fosseis-faz-do-araripe-tesouro-nacional",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "ANM | Notícias",
+      "titulo": "Sistema Integrado de Gestão de Barragens de Mineração (SIGBM) volta a operar",
+      "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/sistema-integrado-de-gestao-de-barragens-de-mineracao-sigbm-volta-a-operar",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "EPE | Notícias",
+      "titulo": "Brasil inaugura uma nova etapa do setor elétrico com a contratação de 3 GW em sistemas de armazenamento em baterias",
+      "url": "https://www.epe.gov.br/pt/imprensa/noticias/brasil-inaugura-uma-nova-etapa-do-setor-eletrico-com-a-contratacao-de-3-gw-em-sistemas-de-armazenamento-em-baterias",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "EPE | Notícias",
+      "titulo": "EPE e ONS publicam documentos com metodologia, critérios e instruções para a 1ª Temporada de Acesso de 2027",
+      "url": "https://www.epe.gov.br/pt/imprensa/noticias/epe-e-ons-publicam-documentos-com-metodologia-criterios-e-instrucoes-para-a-1-temporada-de-acesso-de-2027",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "EPE | Notícias",
+      "titulo": "Sinergias e Planejamento energético: Workshop entre Instituições NLR, WRI e GEA",
+      "url": "https://www.epe.gov.br/pt/imprensa/noticias/sinergias-e-planejamento-energetico-workshop-entre-instituicoes-nlr-wri-e-gea",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "EPE | Notícias",
+      "titulo": "EPE compartilha perspectivas do planejamento sobre recursos energéticos distribuídos em debate sobre lições da experiência europeia",
+      "url": "https://www.epe.gov.br/pt/imprensa/noticias/epe-compartilha-perspectivas-do-planejamento-sobre-recursos-energeticos-distribuidos-em-debate-sobre-licoes-da-experiencia-europeia",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "EPE | Notícias",
+      "titulo": "EPE publica estudos complementares para a implantação do Bipolo Nordeste II",
+      "url": "https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-estudos-complementares-para-a-implantacao-do-bipolo-nordeste-ii",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
@@ -297,141 +353,50 @@
     },
     {
       "fonte": "ANTAQ | Notícias",
-      "titulo": "Capacitação portuária e intercâmbio técnico aproximam Brasil e Bélgica",
-      "url": "https://www.gov.br/antaq/pt-br/central-de-conteudos/noticias/2026/capacitacao-portuaria-e-intercambio-tecnico-aproximam-brasil-e-belgica",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Kollemata | Decretos",
-      "titulo": "Saiba o que resolver no Cartório sem recorrer à Justiça",
-      "url": "https://sinoreg-es.org.br/saiba-o-que-resolver-no-cartorio-sem-recorrer-a-justica-2/",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Kollemata | Decretos",
-      "titulo": "STJ julga se há prescrição para habilitação de herdeiros em processo",
-      "url": "https://sinoreg-es.org.br/stj-julga-se-ha-prescricao-para-habilitacao-de-herdeiros-em-processo/",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Kollemata | Decretos",
-      "titulo": "ANOREG/BR orienta titulares e interinos sobre a inscrição no CNPJ para fins de IBS e CBS",
-      "url": "https://sinoreg-es.org.br/anoreg-br-orienta-titulares-e-interinos-sobre-a-inscricao-no-cnpj-para-fins-de-ibs-e-cbs/",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Kollemata | Decretos",
-      "titulo": "Registro de Imóveis brasileiro apresenta proposta para ampliar a segurança jurídica do mercado de créditos de carbono em congresso internacional",
-      "url": "https://sinoreg-es.org.br/registro-de-imoveis-brasileiro-apresenta-proposta-para-ampliar-a-seguranca-juridica-do-mercado-de-creditos-de-carbono-em-congresso-internacional/",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Kollemata | Decretos",
-      "titulo": "Registro de Imóveis brasileiro apresenta contribuições sobre transformação digital e governança territorial em congresso internacional",
-      "url": "https://sinoreg-es.org.br/registro-de-imoveis-brasileiro-apresenta-contribuicoes-sobre-transformacao-digital-e-governanca-territorial-em-congresso-internacional/",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Kollemata | Decretos",
-      "titulo": "Saiba o que resolver no Cartório sem recorrer à Justiça",
-      "url": "https://sinoreg-es.org.br/saiba-o-que-resolver-no-cartorio-sem-recorrer-a-justica/",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Kollemata | Decretos",
-      "titulo": "Artigo – Apologia do enotariado. Resenha ao “Direito Notarial Digital”, de Dr. Andrey G. Duarte",
-      "url": "https://sinoreg-es.org.br/artigo-apologia-do-enotariado-resenha-ao-direito-notarial-digital-de-dr-andrey-g-duarte/",
+      "titulo": "Em Londres, ANTAQ participa de debates sobre o futuro sustentável da navegação",
+      "url": "https://www.gov.br/antaq/pt-br/central-de-conteudos/noticias/2026/em-londres-antaq-participa-de-debates-sobre-o-futuro-sustentavel-da-navegacao",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel reforça combate às chamadas massivas e preserva mecanismos de mitigação pelas prestadoras",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-reforca-combate-as-chamadas-massivas",
+      "titulo": "Conselheiros da Anatel completam um ano de atuação no Conselho Diretor",
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/conselheiros-da-anatel-completam-um-ano-de-atuacao-no-conselho-diretor",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "ANATEL | Notícias",
-      "titulo": "Alexandre Freire apresenta balanço de seu mandato em sua primeira reunião como presidente interino da Anatel",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/alexandre-freire-apresenta-balanco-de-seu-mandato-em-sua-primeira-reuniao-como-presidente-interino-da-anatel",
+      "titulo": "Anatel debate criação de estrutura permanente para mediar conflitos",
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-debate-criacao-de-estrutura-permanente-para-mediar-conflitos",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel estabelece cronograma escalonado para implantação da numeração na banda larga fixa",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-estabelece-cronograma-escalonado-para-implantacao-da-numeracao-na-banda-larga-fixa",
+      "titulo": "Anatel define regras para canal oficial de teste da velocidade da banda larga",
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-define-regras-para-canal-oficial-de-teste-da-velocidade-da-banda-larga",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel lança Painel do PERT para ampliar transparência sobre infraestrutura de telecomunicações no País",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-lanca-painel-do-pert-para-ampliar-transparencia-sobre-infraestrutura-de-telecomunicacoes-no-pais",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "CyberPiracy 2026 debate ameaças cibernéticas associadas à pirataria audiovisual",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/cyberpiracy-2026-debate-ameacas-ciberneticas-associadas-a-pirataria-audiovisual",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel atualiza Plano Estratégico 2023–2027 e revisa meta de habilidades digitais",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-atualiza-plano-estrategico-2023-2027-e-revisa-meta-de-habilidades-digitais",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel participa de operação de combate à pirataria digital e bloqueia 327 domínios no Brasil",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-participa-de-operacao-de-combate-a-pirataria-digital-e-bloqueia-327-dominios-no-brasil",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Presidente da Anatel participa de reunião com presidente do TCU e dirigentes de agências reguladoras",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/presidente-da-anatel-participa-de-reuniao-com-presidente-do-tcu-e-dirigentes-de-agencias-reguladoras",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel recebe Ancine e representantes do setor audiovisual para alinhar ofensiva contra a pirataria",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-recebe-ancine-e-representantes-do-setor-audiovisual-para-alinhar-ofensiva-contra-a-pirataria",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel e Cdust impulsionam agenda de proteção ao consumidor e melhorias no atendimento",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-e-cdust-impulsionam-agenda-de-protecao-ao-consumidor-e-melhorias-no-atendimento",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel se destaca em governança de dados e resultados de maturidade em tecnologia da informação",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-destaca-governanca-de-dados-e-resultados-de-maturidade-em-tecnologia-da-informacao",
+      "titulo": "Octavio Pieranti apresenta balanço de atividades com destaque para conectividade, inclusão digital e TV 3.0",
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/octavio-pieranti-apresenta-balanco-de-atividades-com-destaque-para-conectividade-inclusao-digital-e-tv-3.0",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "SUSEP | Notícias",
-      "titulo": "Susep participa de fórum sobre o desenvolvimento do cooperativismo no mercado de seguros",
-      "url": "https://www.gov.br/susep/pt-br/central-de-conteudos/noticias/2026/dezembro/susep-participa-de-forum-sobre-o-desenvolvimento-do-cooperativismo-no-mercado-de-seguros",
+      "titulo": "Auditoria Interna da Susep participa do XXX Congresso Latino-Americano de Auditoria Interna",
+      "url": "https://www.gov.br/susep/pt-br/central-de-conteudos/noticias/2026/dezembro/auditoria-interna-da-susep-participa-do-xxx-congresso-latino-americano-de-auditoria-interna",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "ANTT | Notícias - Defeso Eleitoral",
+      "titulo": "Em Lisboa, ANTT destaca R$ 310 bilhões em investimentos rodoviários e defende integração logística entre Mercosul e União Europeia",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/em-lisboa-antt-destaca-r-310-bilhoes-em-investimentos-rodoviarios-e-defende-integracao-logistica-entre-mercosul-e-uniao-europeia",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
@@ -439,125 +404,6 @@
       "fonte": "ANTT | Notícias - Defeso Eleitoral",
       "titulo": "ANTT realizará manutenção programada em sistemas digitais entre os dias 4 e 6 de dezembro",
       "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-realizara-manutencao-programada-em-sistemas-digitais-entre-os-dias-4-e-6-de-dezembro",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANTT | Notícias - Defeso Eleitoral",
-      "titulo": "Decisão do TCU preserva todas as linhas de ônibus em operação; ANTT vai apresentar estudos ao Tribunal",
-      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/decisao-do-tcu-preserva-todas-as-linhas-de-onibus-em-operacao-antt-vai-apresentar-estudos-ao-tribunal",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANTT | Notícias - Defeso Eleitoral",
-      "titulo": "ANTT garante estrutura de resgate de animais nas rodovias concedidas para prevenir acidentes e salvar vidas",
-      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-garante-estrutura-de-resgate-de-animais-nas-rodovias-concedidas-para-prevenir-acidentes-e-salvar-vidas",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANTT | Notícias - Defeso Eleitoral",
-      "titulo": "ANTT apresenta experiência de Planejamento Estratégico Participativo no VitrineGov 2026",
-      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-apresenta-experiencia-de-planejamento-estrategico-participativo-no-vitrinegov-2026",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANTT | Notícias - Defeso Eleitoral",
-      "titulo": "ANTT abre prazo para contribuições sobre a prorrogação da concessão da Ferrovia Transnordestina",
-      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-abre-prazo-para-contribuicoes-sobre-a-prorrogacao-da-concessao-da-ferrovia-transnordestina",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Latin Lawyer",
-      "titulo": "Lawyers optimistic about Brazil’s investment outlook under Trabuco",
-      "url": "https://spgo.latinlawyer.com/f/a/lGFl4drFmh5R7UTREq6R1Q~~/AABA9hA~/5YmXk3o6aswt44IpbpBVMAh7Ntwkd65VaCUuLQy4pg4Lyk8N1gM6kUCHpQUv_h11hHTDPQnymXJnXII4Fr2YRgTMlAuGwRENAyM9PwsBfJJa4adSyAy7XbzpMIxblNOTdtXmPQep3uYR555opXLUrA~~",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Latin Lawyer",
-      "titulo": "Grau appoints mining partner with DLA Piper hire",
-      "url": "https://spgo.latinlawyer.com/f/a/DhEj-4oIisyvyjdAUlKVPg~~/AABA9hA~/5YmXk3o6aswt44IpbpBVMAh7Ntwkd65VaCUuLQy4pg7Gj61g0rqQNYfB0OTURtEAdIMTt8Sz8hdKjxWiBm61f_ZTvoRX7mH4X6ltBVi_VWniwt8gBhH4o54srFJT6WJZxI2tAGztmtJAdbwKyetfSQ~~",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Latin Lawyer",
-      "titulo": "Von Wobeser expands M&A partnership in Mexico",
-      "url": "https://spgo.latinlawyer.com/f/a/-rfRVrzGZXwuCkCNjq1d1A~~/AABA9hA~/5YmXk3o6aswt44IpbpBVMAh7Ntwkd65VaCUuLQy4pg68G8spnYN6Oizi0oMF138zvmwtaASBmCL2s5rx9VGwrmg2f3KI5esWPLzhJzzAsKGa5B6CvOCAuCYKHgK9BwIgDMn-r6b8vfa9PJoWXeujYg~~",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Latin Lawyer",
-      "titulo": "Fibra Prologis refinances US$1 billion sustainability-linked loan",
-      "url": "https://spgo.latinlawyer.com/f/a/obt-yP7L_s3ImYIQ8ZPHdQ~~/AABA9hA~/5YmXk3o6aswt44IpbpBVMAh7Ntwkd65VaCUuLQy4pg7efSK7xKbOgy0BYiWu_cgJRzRpHQiIxNG4lOHpTGKzczjVH3zvPPZ-qD9fCz9mCz5fnv6uNxpm_FmGXm5PanUYvB29W3XBeP4BeBQHkPoG1A~~",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Latin Lawyer",
-      "titulo": "Grupo Azeta buys Millicom assets in Paraguay",
-      "url": "https://spgo.latinlawyer.com/f/a/L04zMOF1rjWPYY0FUdsdLA~~/AABA9hA~/5YmXk3o6aswt44IpbpBVMAh7Ntwkd65VaCUuLQy4pg7RoaQNXUCaBiuOPdOA6BQexIFnxXEbUyyG8x7qkClKNN_lgtJZaXDuXHQb_zTnXryItiXMNLnonJrBXKNN20VV_oAM2RJs3C6sy_d_rVvExw~~",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Latin Lawyer",
-      "titulo": "Ransa takes full ownership of Peruvian car logisitics business",
-      "url": "https://spgo.latinlawyer.com/f/a/zszTdw4Z4LJCIbCw_7LW5Q~~/AABA9hA~/5YmXk3o6aswt44IpbpBVMAh7Ntwkd65VaCUuLQy4pg7yPotcBCguzsVWjoM2srltNHpFK0oVXP0gXoCwTccgyJ3RbpLRHgXFTaZodCLN92NrFS6RJDuwcRIvxACSZX_ZZVHPZ_2ImgZlfaFRK03GSA~~",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Latin Lawyer",
-      "titulo": "Telecoms operator secures US$122 million loan in Peru",
-      "url": "https://spgo.latinlawyer.com/f/a/Unqv0EyCP67iC7tl-QEWHw~~/AABA9hA~/5YmXk3o6aswt44IpbpBVMAh7Ntwkd65VaCUuLQy4pg7iPOMVeirgdZrKf4BQQYEsjWAdwE1Z2xmct9nnVeGffstT32E0Sad8R_NrititInML6uAFI6fLSFdytG4hGKmzA3ryGzsiNq-n4cbEkI5V8w~~",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Latin Lawyer",
-      "titulo": "Baker McKenzie nabs Galicia’s real estate co-heads",
-      "url": "https://spgo.latinlawyer.com/f/a/Zh_w4aK3e1APzdPqzrCWhg~~/AABA9hA~/5YmXk3o6aswt44IpbpBVMAh7Ntwkd65VaCUuLQy4pg56EDrNJ-6eSV_rDmT27OSo1Md3YBcYjOwNwwaXnO93Hgv2JEBROEdglVLiWdLj8kHutbpDefgnrssQzqnDBMluT_AvvIODlRrpm32-DkkBeQ~~",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Latin Lawyer",
-      "titulo": "Winston Taylor boosts LatAm practice with King & Spalding Miami trio",
-      "url": "https://spgo.latinlawyer.com/f/a/qOdAAVTrAY4wFZy9vlV2Aw~~/AABA9hA~/5YmXk3o6aswt44IpbpBVMAh7Ntwkd65VaCUuLQy4pg6Pg0YS_rM6PxcDwIDGUAoqgfESvgR41wPIiddlDyxHmYtbeteVTN7dZA_lXzrVLa1fmAuNhySqf6FYN8p7XhKAgbLyMkTlEzyVcO44AKNP8A~~",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "PL 2.896/2022",
-      "url": "https://us.list-manage.com/BJtVV8FnJwz?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Comunicado Relevante 10/2026",
-      "url": "https://us.list-manage.com/v28vL7kmawj?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Decreto 13.194/2026",
-      "url": "https://us.list-manage.com/1AtFcStQchL?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Sanepar aprova plano de investimentos de R$ 13,8 bi entre 2027 e 2031",
-      "url": "https://us.list-manage.com/19w5KhfBiU7?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
@@ -646,72 +492,205 @@
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "iNFRA Energia",
-      "titulo": "Governo contrata 2,2 GW em primeiro leilão de baterias, com competição acirrada",
-      "url": "https://us.list-manage.com/XufVwbk8SzM?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "Agência iNFRA",
+      "titulo": "Lideranças avaliam avanço de investimentos e concessões na infraestrutura",
+      "url": "https://mailchi.mp/agenciainfra/agenciainfra-17-07-2017-v1-10297806?e=2b8c68de97",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "iNFRA Energia",
-      "titulo": "Tarifa Social",
-      "url": "https://us.list-manage.com/yRPLAFgA1YM?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "Agência iNFRA",
+      "titulo": "Sem acordo, Senado adia votação do PL das agências reguladoras",
+      "url": "https://us.list-manage.com/mY_CVa6qGwV?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "iNFRA Energia",
-      "titulo": "Amazônia Legal",
-      "url": "https://us.list-manage.com/1C9aPr64pKa?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "Agência iNFRA",
+      "titulo": "ANTT aprova transferência do Morro dos Cavalos e do “Eixão” à Via Costeira",
+      "url": "https://us.list-manage.com/xH1k9x9mp8z?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "iNFRA Energia",
-      "titulo": "Cefonte",
-      "url": "https://us.list-manage.com/RMyY3xoUILS?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "Agência iNFRA",
+      "titulo": "Infra S.A.: consórcio da Ipiranga domina leilão de terminais da FNS",
+      "url": "https://us.list-manage.com/bBoPxP7GHaw?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "iNFRA Energia",
-      "titulo": "PCH Monte Cuco",
-      "url": "https://us.list-manage.com/zkVY_AVF2YK?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "Agência iNFRA",
+      "titulo": "Hidrovia do Paraguai: Brasil quer destravar acordo e negocia tarifas",
+      "url": "https://us.list-manage.com/4P_8JduDrJz?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "iNFRA Energia",
-      "titulo": "Compensação reativa",
-      "url": "https://us.list-manage.com/QFqbJ_a160r?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "Agência iNFRA",
+      "titulo": "Relator do PL das Baterias admite que pode mudar trecho sobre data centers",
+      "url": "https://us.list-manage.com/4Wwyjd_v6Kc?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "iNFRA Energia",
-      "titulo": "CCELP",
-      "url": "https://us.list-manage.com/QbjfjpnOq0T?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "Agência iNFRA",
+      "titulo": "Rui Costa vai comandar Minas e Energia no governo Lula 4, dizem fontes",
+      "url": "https://us.list-manage.com/eEDheiRAWea?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "iNFRA Energia",
-      "titulo": "Gás natural",
-      "url": "https://us.list-manage.com/SQUWS1eUw3m?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "Agência iNFRA",
+      "titulo": "Silveira: ‘Leilão de baterias teve garantias aportadas para mais de 25 GW’",
+      "url": "https://us.list-manage.com/7K3HeU_lpV1?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "iNFRA Energia",
-      "titulo": "Senado adia votação de projeto para acomodar políticos em agências reguladoras",
-      "url": "https://us.list-manage.com/sO1KBUgXvr6?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "Agência iNFRA",
+      "titulo": "Petrobras inicia perfuração do poço Mãe de Ouro, na Margem Equatorial",
+      "url": "https://us.list-manage.com/Ajr2GNMl_pC?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "iNFRA Energia",
-      "titulo": "STF valida dispensa de licenças ambientais para atividades de baixo risco",
-      "url": "https://us.list-manage.com/DovmIHRyb2j?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "fonte": "Agência iNFRA",
+      "titulo": "Entidades defendem manutenção da meta de biometano em 0,5% para 2027",
+      "url": "https://us.list-manage.com/10h2BrBpSW0?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "ANM convoca Fábio Borges e Luiz Paniago como diretores substitutos",
+      "url": "https://us.list-manage.com/Es2xacISF6m?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Cobre e níquel terão mais de 60% do Capex de expansão da Vale",
+      "url": "https://us.list-manage.com/3AcmuE4PQDe?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Carteira de concessões de imóveis da União começa com leilões em 2027",
+      "url": "https://us.list-manage.com/sTkzn5Pqqxb?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Saneamento: SP quer leiloar blocos do Universaliza em ondas",
+      "url": "https://us.list-manage.com/1CANvdqMUIc?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Lula diz que vai começar a escolher ministros na próxima semana",
+      "url": "https://us.list-manage.com/HhJpTO_mkgA?e=2b8c68de97&c2id=859b4d540e7ea4012598becc698e970c",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Com leilões de infraestrutura já realizados, investimentos na área devem superar R$ 192 bi até 2031",
+      "url": "https://us.list-manage.com/J2dQPYYCb1E?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Construtoras freiam lançamentos de imóveis para 2027 com juros altos, câmbio e falta de mão de obra",
+      "url": "https://us.list-manage.com/10wHLmiRiLS?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Descer para praia fica quase 1 hora mais rápido? Free flow pode reduzir viagem em até 45 minutos",
+      "url": "https://us.list-manage.com/vMg1TL9AJ02?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Caminhão a preço de carro zero km? Foton Wonder carrega mais que picape e custa R$ 119.990",
+      "url": "https://us.list-manage.com/S1FDIu2oiNk?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Dezembro terá sequência de leilões de transportes",
+      "url": "https://us.list-manage.com/dt7sP6lcake?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Dispara o número de buracos, erosões e pontes em risco nas estradas brasileiras, diz pesquisa",
+      "url": "https://us.list-manage.com/wX8CKdigLBi?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Lula terá 33 nomes para indicar na diretoria de agências reguladoras só em 2027; Congresso quer reduzir quarentena",
+      "url": "https://us.list-manage.com/ySgERbm_MtI?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Governo publica MP que abre crédito de R$ 3 bilhões para aéreas e adia pagamento de tarifas",
+      "url": "https://us.list-manage.com/5WTiAnQ7qm3?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Passagens aéreas tiveram alta de 3,6% em outubro; preço do combustível de aviação subiu 70%",
+      "url": "https://us.list-manage.com/hvaQgzFeJBy?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Modelo da Embraer é o avião mais voado nos EUA em 2026",
+      "url": "https://us.list-manage.com/8kqQoP3dkVm?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Leilões de terminais portuários têm quatro empresas na disputa",
+      "url": "https://us.list-manage.com/jBWxsrEHH56?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "BYD quer fabricar caminhões no Brasil e estuda local; entenda",
+      "url": "https://us.list-manage.com/riBoSIF20_m?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Linhas apresentam quinta falha em oito dias após Trivia Trens reassumir operação em SP",
+      "url": "https://us.list-manage.com/cyMRayxzeoz?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Sabesp reforça segurança em obra subaquática em Santos",
+      "url": "https://us.list-manage.com/_Op42JvhdIx?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
@@ -845,6 +824,153 @@
       "fonte": "iNFRA Energia",
       "titulo": "Câmara aprova regime de urgência para projeto que transfere subsídios da CDE ao Tesouro",
       "url": "https://us.list-manage.com/HwAmhlp2fRx?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "PL das baterias pode custar R$ 47 bi a consumidores",
+      "url": "https://us.list-manage.com/11gAOBEYQel?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Justiça livra posto de pagar ICMS por distribuidora",
+      "url": "https://us.list-manage.com/M1FAGqwDRLr?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Com mudança climática, país precisa investir meio bilhão de reais na proteção de barragens",
+      "url": "https://us.list-manage.com/SQqNWWBbX5n?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando vale a pena investir",
+      "url": "https://us.list-manage.com/EZwC0b5FGot?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Culpa da conta de luz alta é do sistema que privilegia energia cara, diz relator de PL do leilão das baterias",
+      "url": "https://us.list-manage.com/qzKbkzxikeS?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Distribuidoras defendem métricas para respostas a eventos climáticos",
+      "url": "https://us.list-manage.com/QuC8Tq2btkD?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "1º leilão de baterias contrata 3 GW e tem aportes de R$ 20,4 bi",
+      "url": "https://us.list-manage.com/O94aQrXjr1Q?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Barulho e água não são impasse para data centers no Brasil, diz setor",
+      "url": "https://us.list-manage.com/o7b3ZQgbVrt?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Refinaria da Petrobras em SP eleva produção de diesel e querosene",
+      "url": "https://us.list-manage.com/6JN8TbrVCL0?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Petróleo 'verde' do Brasil será um diferencial, diz conselheira consultiva da Shell",
+      "url": "https://us.list-manage.com/TQROC1h532c?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "2ª fase do leilão de baterias contrata 824 MW e terá aportes de R$ 5,5 bi",
+      "url": "https://us.list-manage.com/osSOAmXhehs?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Comerc, da Vibra, arremata contratos com receita anual de R$ 68,8 milhões no leilão de baterias",
+      "url": "https://us.list-manage.com/H6DuW0XiNwu?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Parceira da Anthropic busca US$ 5 bilhões para construir data centers",
+      "url": "https://us.list-manage.com/3Qt5_6xXdx_?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Lula se reúne com presidente paraguaio e acerta encontro sobre Itaipu",
+      "url": "https://us.list-manage.com/LcDe_kyJQh3?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Governo publica lista de 27 minerais críticos e estratégicos",
+      "url": "https://us.list-manage.com/jEuivsYJvAX?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Goiás cria secretaria para centralizar política de terras-raras",
+      "url": "https://us.list-manage.com/loEydFJDHzo?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Disputa por IA e terras-raras desafia autonomia do Brasil, diz Abin",
+      "url": "https://us.list-manage.com/dePYiDRdmTV?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Cedro, de Lucas Kallas, tiene mina interditada pelo governo",
+      "url": "https://us.list-manage.com/NNfDZZqjtjT?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "PF realiza operação para investigar compra de votos com combustível no Pará",
+      "url": "https://us.list-manage.com/OiyqRs0loun?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Vale negocia com desconto de 35% frente às rivais globais e ganha voto de confiança do BB",
+      "url": "https://us.list-manage.com/O1pACHgOZY1?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Petrobras avança no descomissionamento com leilão das plataformas P-19 e P-26",
+      "url": "https://us.list-manage.com/m2RR4Yw1xXi?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     }
@@ -1047,7 +1173,24 @@
       }
     }
   },
-  "noticias_em_outras_publicacoes": [],
+  "noticias_em_outras_publicacoes": [
+    {
+      "radar": "societario-ma",
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "DESPACHO SG Nº 1.564, de 4 de dezembro de 2026 (Conselho Administrativo de Defesa Econômica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=123",
+      "origem": "scraper",
+      "publicada_em": "OutrasPublicacoes"
+    },
+    {
+      "radar": "societario-ma",
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "DESPACHO DO SUPERINTENDENTE-geral (Conselho Administrativo de Defesa Econômica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=515&pagina=123",
+      "origem": "scraper",
+      "publicada_em": "OutrasPublicacoes"
+    }
+  ],
   "radares_sem_conteudo": {
     "gerados_vazios": [],
     "confirmados_no_portal": [],
@@ -1060,7 +1203,7 @@
       "template": "Template_Radar Trabalhista.msg",
       "arquivo": "email_trabalhista-empresarial.eml",
       "previa": "email_trabalhista-empresarial.html",
-      "total_itens": 2,
+      "total_itens": 3,
       "secoes_publicadas": [
         "DiarioOficialDaUniao"
       ]
@@ -1071,10 +1214,9 @@
       "template": "Template_Radar Tributário.msg",
       "arquivo": "email_direito-tributario.eml",
       "previa": "email_direito-tributario.html",
-      "total_itens": 70,
+      "total_itens": 65,
       "secoes_publicadas": [
         "DiarioOficialUniao",
-        "MinisterioFazenda",
         "PortalReformaTributaria",
         "ReceitaFederal",
         "TributarioCom"
@@ -1086,10 +1228,10 @@
       "template": "Template_Radar Societário_ Fusões e Aquisições.msg",
       "arquivo": "email_societario-ma.eml",
       "previa": "email_societario-ma.html",
-      "total_itens": 3,
+      "total_itens": 4,
       "secoes_publicadas": [
-        "BancoCentral",
-        "DiarioOficial"
+        "DiarioOficial",
+        "OutrasPublicacoes"
       ]
     },
     {
@@ -1098,12 +1240,11 @@
       "template": "Template_Radar Mercado de Capitais e Fundos de Investimento.msg",
       "arquivo": "email_mercado-capitais-fundos.eml",
       "previa": "email_mercado-capitais-fundos.html",
-      "total_itens": 21,
+      "total_itens": 16,
       "secoes_publicadas": [
-        "B3",
         "BancoCentral",
-        "CVM",
-        "DiarioOficialUniao"
+        "DiarioOficialUniao",
+        "MinisterioFazenda"
       ]
     },
     {
@@ -1112,21 +1253,18 @@
       "template": "Template_Radar Regulatório e Óleo e Gás.msg",
       "arquivo": "email_regulatorio-oleo-gas.eml",
       "previa": "email_regulatorio-oleo-gas.html",
-      "total_itens": 52,
+      "total_itens": 55,
       "secoes_publicadas": [
         "ANATEL",
         "ANEEL",
-        "ANM",
         "ANP",
-        "ANTAQ",
         "ANVISA",
         "AgenciaINFRA",
-        "DestaquesDOU",
+        "CADE",
         "DiarioOficialUniao",
-        "EPE",
         "INFRAEnergia",
-        "MEC",
-        "MME"
+        "MDIC",
+        "MEC"
       ]
     },
     {
@@ -1135,19 +1273,10 @@
       "template": "Template_Radar Negócios Imobiliários e Infraestrutura.msg",
       "arquivo": "email_imobiliario-infraestrutura.eml",
       "previa": "email_imobiliario-infraestrutura.html",
-      "total_itens": 19,
+      "total_itens": 9,
       "secoes_publicadas": [
-        "ANEEL",
-        "ANM",
-        "ANP",
-        "ANTAQ",
         "ANTT",
-        "DiarioOficialUniao",
-        "EPE",
-        "INFRAEnergia",
-        "IRIB",
-        "Kollemata",
-        "MME"
+        "DiarioOficialUniao"
       ]
     },
     {
@@ -1156,10 +1285,9 @@
       "template": "Template_Radar Ambiental e ESG.msg",
       "arquivo": "email_ambiental-esg.eml",
       "previa": "email_ambiental-esg.html",
-      "total_itens": 4,
+      "total_itens": 8,
       "secoes_publicadas": [
-        "ANP",
-        "MAPA",
+        "DiarioOficialUniao",
         "MinisterioMeioAmbiente"
       ]
     },
@@ -1169,12 +1297,9 @@
       "template": "Template_Radar Propriedade Intelectual_ Tecnologia e Privacidade.msg",
       "arquivo": "email_propriedade-intelectual.eml",
       "previa": "email_propriedade-intelectual.html",
-      "total_itens": 6,
+      "total_itens": 1,
       "secoes_publicadas": [
-        "ANPD",
-        "DiarioOficialUniao",
-        "INPI",
-        "SENACON"
+        "ANPD"
       ]
     },
     {
@@ -1183,9 +1308,8 @@
       "template": "Template_Radar Solução de Conflitos.msg",
       "arquivo": "email_contencioso-civel.eml",
       "previa": "email_contencioso-civel.html",
-      "total_itens": 4,
+      "total_itens": 2,
       "secoes_publicadas": [
-        "DestaquesDOU",
         "DiarioOficialUniao"
       ]
     }
