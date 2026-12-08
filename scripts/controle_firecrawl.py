@@ -2,6 +2,7 @@
 
 import datetime
 import json
+import os
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -134,11 +135,71 @@ def _host_url(url):
     return urlparse(str(url or "")).netloc.lower()
 
 
-def _extrair_historico_falhas(log_anterior, urls_por_fonte=None):
+def creditos_resposta_firecrawl(resposta, padrao=1):
+    """Extrai credits_used real reportado pelo SDK do Firecrawl, indicando se foi medido ou estimado."""
+    if resposta is None:
+        return max(0, int(padrao)), False
+    candidatos = [resposta]
+    meta = getattr(resposta, "metadata", None)
+    if meta is None and isinstance(resposta, dict):
+        meta = resposta.get("metadata")
+    if meta is not None:
+        candidatos.insert(0, meta)
+    for obj in candidatos:
+        for campo in ("credits_used", "creditsUsed"):
+            val = obj.get(campo) if isinstance(obj, dict) else getattr(obj, campo, None)
+            if isinstance(val, int) and not isinstance(val, bool) and val >= 0:
+                return int(val), True
+    web = getattr(resposta, "web", None)
+    if web is None and isinstance(resposta, dict):
+        web = resposta.get("web")
+    if isinstance(web, list) and web:
+        medidos = []
+        for item in web:
+            for campo in ("credits_used", "creditsUsed"):
+                val = item.get(campo) if isinstance(item, dict) else getattr(item, campo, None)
+                if isinstance(val, int) and not isinstance(val, bool) and val >= 0:
+                    medidos.append(int(val))
+                    break
+        if medidos:
+            return sum(medidos), True
+    return max(0, int(padrao)), False
+
+
+def _extrair_saldo_persistido(log_anterior, hoje=None):
+    """Recupera o saldo conhecido e o periodo de cobranca do ultimo log_execucao.json."""
+    if not isinstance(log_anterior, dict):
+        return None, COTA_MENSAL_PADRAO, None
+    ctrl = log_anterior.get("controle_firecrawl") if isinstance(log_anterior.get("controle_firecrawl"), dict) else {}
+    cred = log_anterior.get("creditos_firecrawl") if isinstance(log_anterior.get("creditos_firecrawl"), dict) else {}
+    periodo = ctrl.get("periodo") if isinstance(ctrl.get("periodo"), dict) else (
+        cred.get("periodo") if isinstance(cred.get("periodo"), dict) else None
+    )
+    plano = ctrl.get("creditos_do_plano") or cred.get("creditos_do_plano") or COTA_MENSAL_PADRAO
+    if not isinstance(plano, int) or isinstance(plano, bool) or plano <= 0:
+        plano = COTA_MENSAL_PADRAO
+    if hoje is not None and isinstance(periodo, dict) and periodo.get("fim"):
+        try:
+            fim_ciclo = datetime.date.fromisoformat(str(periodo["fim"])[:10])
+            if hoje > fim_ciclo:
+                return None, COTA_MENSAL_PADRAO, None
+        except ValueError:
+            pass
+    for candidato in (
+        ctrl.get("saldo_final_real"),
+        cred.get("saldo_restante"),
+        ctrl.get("saldo_estimado_restante"),
+    ):
+        if isinstance(candidato, int) and not isinstance(candidato, bool) and candidato >= 0:
+            return int(candidato), int(plano), periodo
+    return None, int(plano), periodo
+
+
+def _extrair_historico_falhas(log_anterior, urls_por_fonte=None, hoje=None, dias_cooldown=DIAS_COOLDOWN_RECENTE):
     if not isinstance(log_anterior, dict):
         return {}
     urls_por_fonte = urls_por_fonte or {}
-    if "fontes_processadas" not in log_anterior:
+    if "fontes_processadas" not in log_anterior and "controle_firecrawl" not in log_anterior:
         saida = {}
         for fonte, info in log_anterior.items():
             if isinstance(info, dict) and info.get("data"):
@@ -150,10 +211,29 @@ def _extrair_historico_falhas(log_anterior, urls_por_fonte=None):
                 }
         return saida
 
+    falhas = {}
+    ctrl = log_anterior.get("controle_firecrawl") if isinstance(log_anterior.get("controle_firecrawl"), dict) else {}
+    for fonte, info in (ctrl.get("historico_falhas") or {}).items():
+        if not isinstance(info, dict) or not info.get("data"):
+            continue
+        data_txt = str(info["data"])[:10]
+        if hoje is not None:
+            try:
+                dias = (hoje - datetime.date.fromisoformat(data_txt)).days
+                if dias < 0 or dias > dias_cooldown:
+                    continue
+            except ValueError:
+                continue
+        falhas[fonte] = {
+            "data": data_txt,
+            "url": str(info.get("url") or urls_por_fonte.get(fonte) or ""),
+            "status": str(info.get("status") or ""),
+            "erro": str(info.get("erro") or ""),
+        }
+
     data_exec = str(log_anterior.get("data_execucao") or "")[:10]
     if not data_exec:
-        return {}
-    falhas = {}
+        return falhas
     for x in log_anterior.get("fontes_processadas") or []:
         if not isinstance(x, dict):
             continue
@@ -189,21 +269,29 @@ class ControladorFirecrawl:
         reserva_mensal=RESERVA_SEGURANCA_MENSAL,
         limite_quedas_host=LIMITE_QUEDAS_MESMO_HOST,
         dias_cooldown=DIAS_COOLDOWN_RECENTE,
+        origem_saldo_inicial=None,
+        periodo=None,
     ):
         self.hoje = hoje or datetime.date.today()
-        self.saldo_inicial = saldo_inicial if isinstance(saldo_inicial, int) else None
-        self.creditos_plano = creditos_plano if isinstance(creditos_plano, int) else COTA_MENSAL_PADRAO
+        self.saldo_inicial = saldo_inicial if isinstance(saldo_inicial, int) and not isinstance(saldo_inicial, bool) else None
+        self.creditos_plano = creditos_plano if isinstance(creditos_plano, int) and not isinstance(creditos_plano, bool) else COTA_MENSAL_PADRAO
         self.historico_falhas = dict(historico_falhas or {})
         self.teto_diario = int(teto_diario)
         self.teto_emergencia = int(teto_emergencia)
         self.reserva_mensal = int(reserva_mensal)
         self.limite_quedas_host = int(limite_quedas_host)
         self.dias_cooldown = int(dias_cooldown)
+        self.origem_saldo_inicial = origem_saldo_inicial or ("saldo_explicito" if self.saldo_inicial is not None else "indisponivel")
+        self.periodo = dict(periodo) if isinstance(periodo, dict) else None
 
         self.creditos_gastos_execucao = 0
+        self.saldo_final_real = None
         self.cota_esgotada_api = False
         self.creditos_por_fonte = {}
         self.creditos_por_categoria = {"coleta": 0, "fallback": 0, "complemento": 0, "busca": 0, "dou": 0}
+        self.creditos_medidos_resposta = 0
+        self.chamadas_medidas_resposta = 0
+        self.chamadas_estimadas_padrao = 0
         self.quedas_por_host = {}
         self.bloqueios = []
         self.buscas_dispensadas = []
@@ -224,15 +312,41 @@ class ControladorFirecrawl:
     ):
         saldo_inicial = None
         creditos_plano = COTA_MENSAL_PADRAO
+        origem_saldo = "indisponivel"
+        periodo = None
         if isinstance(saldo_api, dict):
-            if isinstance(saldo_api.get("saldo_restante"), int):
-                saldo_inicial = saldo_api["saldo_restante"]
-            if isinstance(saldo_api.get("creditos_do_plano"), int):
-                creditos_plano = saldo_api["creditos_do_plano"]
-        elif isinstance(saldo_api, int):
-            saldo_inicial = saldo_api
+            if isinstance(saldo_api.get("saldo_restante"), int) and not isinstance(saldo_api.get("saldo_restante"), bool):
+                saldo_inicial = int(saldo_api["saldo_restante"])
+                origem_saldo = "api_real"
+            if isinstance(saldo_api.get("creditos_do_plano"), int) and not isinstance(saldo_api.get("creditos_do_plano"), bool):
+                creditos_plano = int(saldo_api["creditos_do_plano"])
+            if isinstance(saldo_api.get("periodo"), dict):
+                periodo = dict(saldo_api["periodo"])
+        elif isinstance(saldo_api, int) and not isinstance(saldo_api, bool):
+            saldo_inicial = int(saldo_api)
+            origem_saldo = "api_real"
 
-        historico_falhas = _extrair_historico_falhas(log_anterior, urls_por_fonte=urls_por_fonte)
+        if saldo_inicial is None:
+            saldo_pers, plano_pers, periodo_pers = _extrair_saldo_persistido(log_anterior, hoje=hoje)
+            if saldo_pers is not None:
+                saldo_inicial = saldo_pers
+                creditos_plano = plano_pers
+                origem_saldo = "persistido_log_anterior"
+            if periodo is None and isinstance(periodo_pers, dict):
+                periodo = dict(periodo_pers)
+
+        teto_exec = str(os.getenv("FIRECRAWL_TETO_EXECUCAO", "")).strip()
+        if teto_exec.isdigit():
+            limite_env = int(teto_exec)
+            teto_diario = min(int(teto_diario), limite_env)
+            teto_emergencia = min(int(teto_emergencia), limite_env)
+
+        historico_falhas = _extrair_historico_falhas(
+            log_anterior,
+            urls_por_fonte=urls_por_fonte,
+            hoje=hoje,
+            dias_cooldown=dias_cooldown,
+        )
         return cls(
             hoje=hoje,
             saldo_inicial=saldo_inicial,
@@ -243,12 +357,29 @@ class ControladorFirecrawl:
             reserva_mensal=reserva_mensal,
             limite_quedas_host=limite_quedas_host,
             dias_cooldown=dias_cooldown,
+            origem_saldo_inicial=origem_saldo,
+            periodo=periodo,
         )
+
+    def consumo_acumulado_conhecido(self):
+        if self.saldo_inicial is None or not isinstance(self.creditos_plano, int):
+            return None
+        return max(0, self.creditos_plano - self.saldo_inicial)
 
     def saldo_estimado_restante(self):
         if self.saldo_inicial is None:
             return None
         return max(0, self.saldo_inicial - self.creditos_gastos_execucao)
+
+    def finalizar_execucao(self, saldo_final_api=None):
+        if isinstance(saldo_final_api, dict):
+            valor = saldo_final_api.get("saldo_restante")
+            if isinstance(valor, int) and not isinstance(valor, bool):
+                self.saldo_final_real = int(valor)
+            if self.periodo is None and isinstance(saldo_final_api.get("periodo"), dict):
+                self.periodo = dict(saldo_final_api["periodo"])
+        elif isinstance(saldo_final_api, int) and not isinstance(saldo_final_api, bool):
+            self.saldo_final_real = int(saldo_final_api)
 
     def prioridade_fonte(self, nome):
         return PRIORIDADE_FONTES.get(nome, "P2")
@@ -388,14 +519,29 @@ class ControladorFirecrawl:
         url="",
         host="",
         eh_fallback=False,
+        creditos_medidos=False,
     ):
         if eh_erro_cota_firecrawl(erro):
             self.cota_esgotada_api = True
             creditos = 0
         custo = max(0, int(creditos or 0))
         self.creditos_gastos_execucao += custo
+        if creditos_medidos:
+            self.chamadas_medidas_resposta += 1
+            self.creditos_medidos_resposta += custo
+        else:
+            self.chamadas_estimadas_padrao += 1
         if fonte:
             self.creditos_por_fonte[fonte] = self.creditos_por_fonte.get(fonte, 0) + custo
+            if sucesso and status == "ok":
+                self.historico_falhas.pop(fonte, None)
+            elif custo > 0 and fonte != "DOU" and (not sucesso or status in ("erro", "erro_conteudo_origem")):
+                self.historico_falhas[fonte] = {
+                    "data": self.hoje.isoformat(),
+                    "url": str(url or ""),
+                    "status": str(status or "erro"),
+                    "erro": str(erro or "")[:240],
+                }
         cat = operacao if operacao in self.creditos_por_categoria else "coleta"
         self.creditos_por_categoria[cat] += custo
         host_alvo = (host or _host_url(url)).lower()
@@ -403,16 +549,33 @@ class ControladorFirecrawl:
             self.quedas_por_host[host_alvo] = self.quedas_por_host.get(host_alvo, 0) + 1
 
     def resumo(self):
+        consumo_real_api = None
+        if (
+            self.origem_saldo_inicial == "api_real"
+            and isinstance(self.saldo_inicial, int)
+            and isinstance(self.saldo_final_real, int)
+        ):
+            consumo_real_api = max(0, self.saldo_inicial - self.saldo_final_real)
         return {
             "saldo_inicial": self.saldo_inicial,
+            "origem_saldo_inicial": self.origem_saldo_inicial,
+            "creditos_do_plano": self.creditos_plano,
+            "periodo": dict(self.periodo) if isinstance(self.periodo, dict) else None,
+            "consumo_acumulado_conhecido": self.consumo_acumulado_conhecido(),
             "saldo_estimado_restante": self.saldo_estimado_restante(),
+            "saldo_final_real": self.saldo_final_real,
+            "consumo_real_api": consumo_real_api,
             "creditos_gastos_execucao": self.creditos_gastos_execucao,
+            "creditos_medidos_resposta": self.creditos_medidos_resposta,
+            "chamadas_medidas_resposta": self.chamadas_medidas_resposta,
+            "chamadas_estimadas_padrao": self.chamadas_estimadas_padrao,
             "teto_diario": self.teto_diario,
             "teto_emergencia": self.teto_emergencia,
             "reserva_mensal": self.reserva_mensal,
             "cota_esgotada_api": self.cota_esgotada_api,
             "por_categoria": dict(self.creditos_por_categoria),
             "quedas_por_host": dict(self.quedas_por_host),
+            "historico_falhas": dict(self.historico_falhas),
             "bloqueios": list(self.bloqueios),
             "buscas_dispensadas": list(self.buscas_dispensadas),
             "decisoes": list(self.decisoes),

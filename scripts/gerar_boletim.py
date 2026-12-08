@@ -198,7 +198,7 @@ def escopo(url):
     return p.netloc + ("/" + "/".join(partes[:2]) if p.netloc.endswith("gov.br") and len(partes) >= 2 else "")
 
 
-def busca_complementar(fc, escopo_busca, inicio, fim, excluir=()):
+def busca_complementar(fc, escopo_busca, inicio, fim, excluir=(), _info=None):
     """
     Publicacoes do escopo dentro da janela, pela busca do Firecrawl.
 
@@ -208,6 +208,10 @@ def busca_complementar(fc, escopo_busca, inicio, fim, excluir=()):
     """
     consulta = f"site:{escopo_busca} after:{inicio.isoformat()} before:{(fim + datetime.timedelta(days=1)).isoformat()}"
     resultado = fc.search(consulta, limit=BUSCA_LIMITE)
+    if isinstance(_info, dict):
+        custo_b, medido_b = controle_firecrawl.creditos_resposta_firecrawl(resultado, padrao=CREDITOS_POR_BUSCA)
+        _info["creditos"] = custo_b
+        _info["medido"] = medido_b
     ignorar = {str(u).rstrip("/") for u in excluir}
     registros, vistos = [], set()
     for item in getattr(resultado, "web", None) or []:
@@ -790,6 +794,7 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                     esperar_firecrawl()
                     try:
                         res_comp = scrape_retry(fc, fonte["url"], not fonte.get("pagina_inteira"))
+                        custo_comp, medido_comp = controle_firecrawl.creditos_resposta_firecrawl(res_comp, padrao=1)
                         bruto_comp = res_comp.markdown or ""
                         if fonte.get("pagina_inteira"):
                             bruto_comp = _aparar_navegacao_govbr(bruto_comp)
@@ -802,10 +807,10 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                                 if registro["pagina"] else bruto_comp
                             )
                             registro["chars_pagina"] = len(registro["pagina"])
-                        registro["creditos_firecrawl"] += 1
+                        registro["creditos_firecrawl"] += custo_comp
                         controlador.registrar_uso(
-                            nome, "complemento", 1, sucesso=(not cat_comp), status="ok" if not cat_comp else cat_comp,
-                            url=fonte["url"], host=host_comp, eh_fallback=True,
+                            nome, "complemento", custo_comp, sucesso=(not cat_comp), status="ok" if not cat_comp else cat_comp,
+                            url=fonte["url"], host=host_comp, eh_fallback=True, creditos_medidos=medido_comp,
                         )
                     except Exception as erro_comp:
                         custo_comp = 0 if controle_firecrawl.eh_erro_cota_firecrawl(erro_comp) else 1
@@ -843,12 +848,14 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                     continue
 
             registro["metodo_usado"] = "firecrawl"
-            registro["creditos_firecrawl"] = 1
+            registro["creditos_firecrawl"] = 0
             if url_coleta != fonte["url"]:
                 registro["url_coletada"] = url_coleta
             esperar_firecrawl()
             try:
                 resultado = scrape_retry(fc, url_coleta, not fonte.get("pagina_inteira"))
+                custo_fc, medido_fc = controle_firecrawl.creditos_resposta_firecrawl(resultado, padrao=1)
+                registro["creditos_firecrawl"] = custo_fc
                 bruto = resultado.markdown or ""
                 if fonte.get("pagina_inteira"):
                     bruto = _aparar_navegacao_govbr(bruto)
@@ -860,13 +867,14 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                     controlador.registrar_uso(
                         nome,
                         "fallback" if eh_fallback else "coleta",
-                        1,
+                        custo_fc,
                         sucesso=(not categoria),
                         status=registro["status"],
                         erro=registro["erro"],
                         url=url_coleta,
                         host=host_coleta,
                         eh_fallback=eh_fallback,
+                        creditos_medidos=medido_fc,
                     )
             except Exception as erro:
                 custo_erro = 0 if controle_firecrawl.eh_erro_cota_firecrawl(erro) else 1
@@ -914,8 +922,9 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                 busca["erro"] = f"Busca dispensada: {motivo_busca}"
                 continue
         esperar_firecrawl()
+        info_busca = {}
         try:
-            achados = busca_complementar(fc, alvo, inicio, hoje, excluir=[r["url"] for r in grupo])
+            achados = busca_complementar(fc, alvo, inicio, hoje, excluir=[r["url"] for r in grupo], _info=info_busca)
         except Exception as erro:
             if controle_firecrawl.eh_erro_cota_firecrawl(erro):
                 custo_busca = 0
@@ -930,10 +939,14 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
             busca["erro"] = "Busca complementar falhou: " + erro_resumo(erro, 180)
             print(busca["erro"])
             continue
-        de_pe[0]["creditos_firecrawl"] += CREDITOS_POR_BUSCA
+        custo_busca = info_busca.get("creditos", CREDITOS_POR_BUSCA)
+        medido_busca = bool(info_busca.get("medido"))
+        de_pe[0]["creditos_firecrawl"] += custo_busca
         if controlador is not None:
-            controlador.registrar_uso(de_pe[0]["fonte"], "busca", CREDITOS_POR_BUSCA, sucesso=True, status="ok", url=alvo)
-        busca.update(executada=True, resultados=len(achados))
+            controlador.registrar_uso(
+                de_pe[0]["fonte"], "busca", custo_busca, sucesso=True, status="ok", url=alvo, creditos_medidos=medido_busca
+            )
+        busca.update(executada=True, resultados=len(achados), creditos_firecrawl=custo_busca, creditos_medidos=medido_busca)
         for registro, parte in zip(de_pe, repartir_busca(achados, de_pe)):
             registro.update(descobertas=parte, busca_executada=True)
         if len(grupo) > 1:
@@ -1010,10 +1023,19 @@ def itens_do_dou(material):
     return [item for registro in material if registro.get("dou") for item in coleta_dou.itens(registro.get("publicacoes") or [], registro["fonte"])]
 
 
-def creditos_da_execucao(creditos, saldo):
+def creditos_da_execucao(creditos, saldo, saldo_inicial=None):
     """Os creditos do Firecrawl desta execucao, coleta e DOU separados, e o saldo informado pela API."""
     dou = creditos.get("dou", 0)
-    return {"coleta": creditos["total"] - dou, "dou": dou, "total": creditos["total"], **saldo}
+    saida = {"coleta": creditos["total"] - dou, "dou": dou, "total": creditos["total"], **saldo}
+    if (
+        isinstance(saldo_inicial, dict)
+        and isinstance(saldo_inicial.get("saldo_restante"), int)
+        and not isinstance(saldo_inicial.get("saldo_restante"), bool)
+        and isinstance(saldo.get("saldo_restante"), int)
+        and not isinstance(saldo.get("saldo_restante"), bool)
+    ):
+        saida["consumo_real_api"] = max(0, int(saldo_inicial["saldo_restante"]) - int(saldo["saldo_restante"]))
+    return saida
 
 
 def resumo_dou(material):
@@ -2245,6 +2267,7 @@ def main():
     suspensas = [f for f in fontes if estado(f, hoje) == "suspensa"]
     inativas = [f for f in fontes if estado(f, hoje) == "inativa"]
     controlador = None
+    saldo_inicial = None
     if not args.reprocessar:
         fc = Firecrawl(api_key=os.environ["FIRECRAWL_API_KEY"])
         # Lido antes de coletar: a coleta de hoje sobrescreve o dossier.
@@ -2270,6 +2293,8 @@ def main():
         creditos = creditos_estimados(material, buscas)
         salvar_dossier(material, {"data_execucao": hoje.isoformat(), "executado_em": agora.isoformat(), "janela": {"inicio": f"{inicio.isoformat()}T00:00", "fim": agora.strftime("%Y-%m-%dT%H:%M")}, "buscas_complementares": buscas, "creditos_firecrawl_estimados": creditos})
         saldo = coleta_dou.saldo_firecrawl(fc)
+        if controlador is not None:
+            controlador.finalizar_execucao(saldo)
         restante = f"; saldo restante: {saldo['saldo_restante']}" + (f" de {saldo['creditos_do_plano']}" if saldo.get("creditos_do_plano") else "") if saldo.get("saldo_restante") is not None else "; saldo não informado pela API"
         print(f"Firecrawl: {creditos['total'] - creditos.get('dou', 0)} crédito(s) na coleta e {creditos.get('dou', 0)} no DOU{restante}.")
     dossier, processadas = montar_dossier(material)
@@ -2317,7 +2342,7 @@ def main():
     reativadas_com_erro = fontes_reativadas_com_erro(ativas, processadas, hoje)
     for aviso in reativadas_com_erro:
         print(f"::warning title=Fonte reativada com erro::{aviso['fonte']} voltou em {aviso['reativada_em']} e continua com erro: {aviso['erro']}")
-    log = {"data_execucao": hoje.isoformat(), "executado_em": agora.isoformat(), "janela": {"inicio": inicio_iso, "fim": fim_iso}, "creditos_firecrawl": creditos_da_execucao(creditos, saldo), "creditos_firecrawl_estimados": creditos, "controle_firecrawl": controlador.resumo() if controlador is not None else None, "fontes_com_queda_para_firecrawl": quedas, "filtro_de_orgaos": filtro_de_orgaos, "fontes_reativadas_com_erro": reativadas_com_erro, "buscas_complementares": buscas, "cascata_gemini": cascata, "fontes_processadas": processadas, "fontes_suspensas": [{"fonte": f["fonte"], "motivo": f.get("motivo_suspensao", "Suspensão temporária"), "reativar_em": f.get("reativar_em", "")} for f in suspensas], "fontes_inativas": [{"fonte": f["fonte"]} for f in inativas], "tentativas_gemini": tentativas, "lotes_gemini": lotes_gemini}
+    log = {"data_execucao": hoje.isoformat(), "executado_em": agora.isoformat(), "janela": {"inicio": inicio_iso, "fim": fim_iso}, "creditos_firecrawl": creditos_da_execucao(creditos, saldo, saldo_inicial=saldo_inicial), "creditos_firecrawl_estimados": creditos, "controle_firecrawl": controlador.resumo() if controlador is not None else None, "fontes_com_queda_para_firecrawl": quedas, "filtro_de_orgaos": filtro_de_orgaos, "fontes_reativadas_com_erro": reativadas_com_erro, "buscas_complementares": buscas, "cascata_gemini": cascata, "fontes_processadas": processadas, "fontes_suspensas": [{"fonte": f["fonte"], "motivo": f.get("motivo_suspensao", "Suspensão temporária"), "reativar_em": f.get("reativar_em", "")} for f in suspensas], "fontes_inativas": [{"fonte": f["fonte"]} for f in inativas], "tentativas_gemini": tentativas, "lotes_gemini": lotes_gemini}
     if args.reprocessar:
         log["reprocessado_em"] = datetime.datetime.now(ZoneInfo("America/Sao_Paulo")).isoformat()
         log["origem_da_coleta"] = "dossier guardado em output/dossier"

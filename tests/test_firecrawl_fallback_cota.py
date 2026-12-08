@@ -2,10 +2,12 @@
 
 import datetime
 import json
+import os
 import sys
 import types
 import unittest
 from pathlib import Path
+from unittest import mock
 
 BASE = Path(__file__).resolve().parents[1]
 SCRIPTS = BASE / "scripts"
@@ -447,6 +449,99 @@ class TesteFirecrawlFallbackECota(unittest.TestCase):
         # Garante Filtro 1 intacto (SPA permanece []).
         self.assertEqual(gb.MAPA[gb.chave_fonte("Secretaria de Prêmios e Apostas | Notícias")], [])
         self.assertEqual(len(gb.SLUGS), 9)
+
+    def test_16_persiste_saldo_mensal_entre_runners_e_respeita_ciclo(self):
+        # Quando API falha em informar saldo (saldo_restante=None), controlador herda saldo do log anterior.
+        log_anterior = {
+            "data_execucao": "2026-12-07",
+            "creditos_firecrawl": {
+                "saldo_restante": 148,
+                "creditos_do_plano": 1000,
+                "periodo": {"inicio": "2026-11-26T22:02:22Z", "fim": "2026-12-26T22:02:22Z"},
+            },
+            "controle_firecrawl": {
+                "saldo_estimado_restante": 143,
+                "creditos_do_plano": 1000,
+                "periodo": {"inicio": "2026-11-26T22:02:22Z", "fim": "2026-12-26T22:02:22Z"},
+            },
+            "fontes_processadas": [],
+        }
+        ctrl = cf.ControladorFirecrawl.para_execucao(
+            hoje=datetime.date(2026, 12, 8),
+            saldo_api={"saldo_restante": None, "saldo_nao_informado": "timeout API"},
+            log_anterior=log_anterior,
+        )
+        self.assertEqual(ctrl.saldo_inicial, 148)
+        self.assertEqual(ctrl.origem_saldo_inicial, "persistido_log_anterior")
+        self.assertEqual(ctrl.consumo_acumulado_conhecido(), 852)
+        # Abaixo de 150, P2 e bloqueada pela reserva mesmo sem saldo vindo da API.
+        ok_p2, mot_p2 = ctrl.autorizar_coleta({"fonte": "ANM | Notícias", "url": "https://www.gov.br/anm", "coleta": "html"}, eh_fallback=True)
+        self.assertFalse(ok_p2)
+        self.assertEqual(mot_p2, "reserva_mensal_somente_p1")
+        # Apos virada do periodo de cobranca (27/12), saldo antigo expira e nao trava novo ciclo.
+        ctrl_novo_ciclo = cf.ControladorFirecrawl.para_execucao(
+            hoje=datetime.date(2026, 12, 27),
+            saldo_api={"saldo_restante": None},
+            log_anterior=log_anterior,
+        )
+        self.assertIsNone(ctrl_novo_ciclo.saldo_inicial)
+        self.assertEqual(ctrl_novo_ciclo.origem_saldo_inicial, "indisponivel")
+
+    def test_17_persiste_cooldown_atraves_de_execucao_bloqueada(self):
+        # Dia 07/12 falha em Planalto com 1 cr -> Dia 08/12 bloqueado (0 cr) -> Dia 09/12 continua em cooldown ate Dia 10/12.
+        log_07 = {
+            "data_execucao": "2026-12-07",
+            "fontes_processadas": [{
+                "fonte": "Planalto | Resenha Diaria",
+                "url": "http://www4.planalto.gov.br/old",
+                "metodo_usado": "firecrawl",
+                "creditos_firecrawl": 1,
+                "status": "erro_conteudo_origem",
+                "publicacoes_localizadas": 0,
+                "erro": "502 Bad Gateway",
+            }],
+        }
+        fonte_planalto = {"fonte": "Planalto | Resenha Diaria", "url": "http://www4.planalto.gov.br/old", "coleta": "firecrawl", "ativo": True}
+        ctrl_08 = cf.ControladorFirecrawl.para_execucao(hoje=datetime.date(2026, 12, 8), saldo_api=929, log_anterior=log_07)
+        ok_08, mot_08 = ctrl_08.autorizar_coleta(fonte_planalto)
+        self.assertFalse(ok_08)
+        self.assertEqual(mot_08, "cooldown_tentativa_inutil_recente")
+
+        log_08 = {"data_execucao": "2026-12-08", "controle_firecrawl": ctrl_08.resumo(), "fontes_processadas": []}
+        ctrl_09 = cf.ControladorFirecrawl.para_execucao(hoje=datetime.date(2026, 12, 9), saldo_api=929, log_anterior=log_08)
+        ok_09, mot_09 = ctrl_09.autorizar_coleta(fonte_planalto)
+        self.assertFalse(ok_09)
+        self.assertEqual(mot_09, "cooldown_tentativa_inutil_recente")
+
+        log_09 = {"data_execucao": "2026-12-09", "controle_firecrawl": ctrl_09.resumo(), "fontes_processadas": []}
+        ctrl_10 = cf.ControladorFirecrawl.para_execucao(hoje=datetime.date(2026, 12, 10), saldo_api=929, log_anterior=log_09)
+        ok_10, _ = ctrl_10.autorizar_coleta(fonte_planalto)
+        self.assertTrue(ok_10)
+
+    def test_18_mede_credits_used_real_diferencia_estimativa_e_aplica_teto_env(self):
+        # Resposta SDK que reporta credits_used=4 deve prevalecer sobre estimativa padrao 1.
+        doc_caro = types.SimpleNamespace(markdown="# Publicação PDF", metadata=types.SimpleNamespace(credits_used=4, status_code=200))
+        custo, medido = cf.creditos_resposta_firecrawl(doc_caro, padrao=1)
+        self.assertTrue(medido)
+        self.assertEqual(custo, 4)
+
+        fonte = {"fonte": "Fonte Cara", "url": "https://www.gov.br/cara/noticias", "categoria": "Teste", "coleta": "firecrawl", "ativo": True}
+        fc = types.SimpleNamespace(scrape=lambda *a, **kw: doc_caro, search=lambda *a, **kw: types.SimpleNamespace(web=[]))
+        ctrl = cf.ControladorFirecrawl(hoje=HOJE, saldo_inicial=929, origem_saldo_inicial="api_real")
+        with mock.patch.dict(os.environ, {"FIRECRAWL_TETO_EXECUCAO": "15"}):
+            ctrl_env = cf.ControladorFirecrawl.para_execucao(hoje=HOJE, saldo_api={"saldo_restante": 929, "creditos_do_plano": 1000})
+        self.assertEqual(ctrl_env.teto_diario, 15)
+        self.assertEqual(ctrl_env.teto_emergencia, 15)
+
+        material, _ = gb.coletar(fc, [fonte], HOJE - datetime.timedelta(days=1), HOJE, pausa=0, controlador=ctrl)
+        self.assertEqual(material[0]["creditos_firecrawl"], 4)
+        ctrl.finalizar_execucao({"saldo_restante": 925})
+        res = ctrl.resumo()
+        self.assertEqual(res["creditos_medidos_resposta"], 4)
+        self.assertEqual(res["chamadas_medidas_resposta"], 1)
+        self.assertEqual(res["consumo_real_api"], 4)
+        saida_cred = gb.creditos_da_execucao({"total": 4, "dou": 0}, {"saldo_restante": 925}, saldo_inicial={"saldo_restante": 929})
+        self.assertEqual(saida_cred["consumo_real_api"], 4)
 
 
 if __name__ == "__main__":
