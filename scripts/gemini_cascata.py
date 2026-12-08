@@ -6,7 +6,7 @@ import time
 
 
 MODEL_ALIAS = ""
-FALLBACK_LITE_MODEL = "gemini-3.5-flash-lite"
+FALLBACK_LITE_MODEL = ""
 BACKOFF_SECONDS = (15, 30, 45)
 MAX_BACKOFF_SECONDS = 180
 _VERSION = re.compile(r"gemini-(\d+(?:\.\d+)*)-flash")

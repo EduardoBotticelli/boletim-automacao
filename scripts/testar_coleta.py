@@ -2289,7 +2289,7 @@ def teste_seis_lotes_nao_esgotam_orcamento_no_primeiro_lote():
     ciclo com o modelo funcional comprovado.
     """
     m = MODELOS_TESTE
-    lite = gemini_cascata.FALLBACK_LITE_MODEL
+    lite = "gemini-5.0-flash-lite"
     roteiro = {
         m[0]: [ErroFalso(503, "UNAVAILABLE")],
         m[1]: [
@@ -2332,7 +2332,7 @@ def teste_seis_lotes_evita_repeticao_de_modelos_404_504_e_persistentes():
       lotes seguintes fazem apenas 1 sonda rotativa por lote sem chamar alias cego.
     """
     m = MODELOS_TESTE
-    lite = gemini_cascata.FALLBACK_LITE_MODEL
+    lite = "gemini-5.0-flash-lite"
     cliente = ClienteFalso(
         {
             "gemini-6.5-flash": [ErroFalso(404, "NOT_FOUND")],
@@ -2370,7 +2370,7 @@ def teste_fallback_gemini_3_5_flash_lite_em_sobrecarga_dos_flash():
     direto a ele sem tentar novamente os modelos em 503.
     """
     m = MODELOS_TESTE
-    lite = gemini_cascata.FALLBACK_LITE_MODEL  # gemini-3.5-flash-lite
+    lite = "gemini-5.0-flash-lite"
     cliente = ClienteFalso(
         {
             "gemini-config-antigo": [ErroFalso(404, "NOT_FOUND")],
@@ -3456,7 +3456,8 @@ def teste_frente1_http_404_inexistente_nao_chama_alias_e_nao_desperdica_espera()
     assert all(t["http_code"] == 404 for t in logs if t["status"] == "erro")
     assert orcamento["modelos_indisponiveis"]["gemini-inexistente-config"] == "inexistente"
     assert orcamento["modelos_indisponiveis"]["gemini-9.5-flash"] == "inexistente"
-    assert gemini_cascata.FALLBACK_LITE_MODEL not in cliente.chamadas
+    assert gemini_cascata.MODEL_ALIAS == "" and gemini_cascata.FALLBACK_LITE_MODEL == ""
+    assert "gemini-3.5-flash-lite" not in cliente.chamadas
 
 
 def teste_frente1_validacoes_http_200_motivos_especificos_sem_vazar_dados():
