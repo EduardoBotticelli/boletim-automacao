@@ -687,17 +687,26 @@ def coletar_destaques_inlabs(data, credenciais=None, baixador_inlabs=None, secoe
 # ---------------------------------------------------------------------------
 
 
-def _baixar(fc, url, max_age=None):
+def _baixar(fc, url, max_age=None, _info=None):
+    import controle_firecrawl
+
     opcoes = {"formats": ["rawHtml"], "only_main_content": False}
     if max_age is not None:
         opcoes["max_age"] = max_age
     doc = fc.scrape(url, **opcoes)
     meta = getattr(doc, "metadata", None)
-    creditos = getattr(meta, "credits_used", None)
+    creditos, medido = controle_firecrawl.creditos_resposta_firecrawl(
+        doc, padrao=1, operacao="dou", opcoes=opcoes
+    )
+    if isinstance(_info, dict):
+        _info["medido"] = medido
     status = getattr(meta, "status_code", None)
     if isinstance(status, int) and status >= 400:
-        raise FalhaDou(f"HTTP {status}")
-    return getattr(doc, "raw_html", "") or "", creditos if isinstance(creditos, int) else 1
+        erro = FalhaDou(f"HTTP {status}")
+        erro.creditos = creditos
+        erro.creditos_medidos = medido
+        raise erro
+    return getattr(doc, "raw_html", "") or "", creditos
 
 
 def orgao_curto(ato):
@@ -708,7 +717,7 @@ def orgao_curto(ato):
     return niveis[0]
 
 
-def coletar(fc, secoes, data, config=None, esperar=None, termos=None, credenciais=None, baixador_inlabs=None):
+def coletar(fc, secoes, data, config=None, esperar=None, termos=None, credenciais=None, baixador_inlabs=None, controlador_firecrawl=None):
     """
     Coleta as secoes pedidas da edicao de 'data' (datetime.date).
 
@@ -718,6 +727,8 @@ def coletar(fc, secoes, data, config=None, esperar=None, termos=None, credenciai
     contrario (ou se o INLABS falhar e 'fc' estiver disponivel), utiliza a
     leitura do jornal via Firecrawl.
     """
+    import controle_firecrawl
+
     config = config or carregar_config()
     esperar = esperar or (lambda: None)
     termos = termos if termos is not None else termos_dos_radares()
@@ -754,16 +765,42 @@ def coletar(fc, secoes, data, config=None, esperar=None, termos=None, credenciai
                     registro["erro"] = erro_inlabs
                     continue
         if atos is None:
+            url_leitura = LEITURA.format(secao=secao, data=data.strftime("%d-%m-%Y"))
+            if controlador_firecrawl is not None:
+                permitido, motivo_fc = controlador_firecrawl.autorizar_dou("leitura", secao=secao, custo=1)
+                if not permitido:
+                    motivo_txt = f"Firecrawl bloqueado ({motivo_fc})"
+                    registro["erro"] = f"INLABS ({erro_inlabs}); {motivo_txt}"[:300] if erro_inlabs else motivo_txt
+                    continue
             esperar()
+            info_fc = {}
             try:
-                bruto, creditos = _baixar(fc, LEITURA.format(secao=secao, data=data.strftime("%d-%m-%Y")), max_age=0)
-                registro["creditos"] += creditos
+                bruto, creditos = _baixar(fc, url_leitura, max_age=0, _info=info_fc)
+            except Exception as erro:  # a secao fica com erro registrado e a coleta segue
+                custo_erro, medido_erro, classif_erro = controle_firecrawl.creditos_erro_firecrawl(
+                    erro, operacao="dou", padrao=1
+                )
+                registro["creditos"] += custo_erro
+                if controlador_firecrawl is not None:
+                    controlador_firecrawl.registrar_uso(
+                        "DOU", "dou", custo_erro, sucesso=False, status="erro", erro=str(erro), url=url_leitura,
+                        creditos_medidos=medido_erro, classificacao=classif_erro,
+                    )
+                detalhe_fc = f"{type(erro).__name__}: {erro}"[:240]
+                registro["erro"] = f"INLABS ({erro_inlabs}); Firecrawl ({detalhe_fc})"[:300] if erro_inlabs else detalhe_fc
+                continue
+            registro["creditos"] += creditos
+            if controlador_firecrawl is not None:
+                controlador_firecrawl.registrar_uso(
+                    "DOU", "dou", creditos, sucesso=True, status="ok", url=url_leitura,
+                    creditos_medidos=bool(info_fc.get("medido")),
+                )
+            try:
                 atos = ler_leitura(bruto, secao)
                 registro["origem"] = "firecrawl"
                 if erro_inlabs:
                     registro["aviso"] = f"Queda do INLABS para Firecrawl ({erro_inlabs})."
-            except Exception as erro:  # a secao fica com erro registrado e a coleta segue
-                registro["creditos"] += 1
+            except Exception as erro:
                 detalhe_fc = f"{type(erro).__name__}: {erro}"[:240]
                 registro["erro"] = f"INLABS ({erro_inlabs}); Firecrawl ({detalhe_fc})"[:300] if erro_inlabs else detalhe_fc
                 continue
@@ -798,13 +835,36 @@ def coletar(fc, secoes, data, config=None, esperar=None, termos=None, credenciai
             if ato.get("aberto"):
                 continue
             registro = resultado["secoes"][ato["secao"]]
+            if controlador_firecrawl is not None:
+                permitido, motivo_fc = controlador_firecrawl.autorizar_dou("ato", secao=ato["secao"], custo=1)
+                if not permitido:
+                    ato["nao_aberto"] = f"cota/teto Firecrawl ({motivo_fc})"
+                    continue
             esperar()
+            info_ato = {}
             try:
-                bruto, creditos = _baixar(fc, ato["url"])
-                registro["creditos"] += creditos
-                lido = ler_ato(bruto)
+                bruto, creditos = _baixar(fc, ato["url"], _info=info_ato)
             except Exception as erro:  # o ato entra com o comeco do texto da leitura
-                registro["creditos"] += 1
+                custo_erro, medido_erro, classif_erro = controle_firecrawl.creditos_erro_firecrawl(
+                    erro, operacao="dou", padrao=1
+                )
+                registro["creditos"] += custo_erro
+                if controlador_firecrawl is not None:
+                    controlador_firecrawl.registrar_uso(
+                        "DOU", "dou", custo_erro, sucesso=False, status="erro", erro=str(erro), url=ato["url"],
+                        creditos_medidos=medido_erro, classificacao=classif_erro,
+                    )
+                ato["nao_aberto"] = f"falha ao abrir: {type(erro).__name__}: {erro}"[:240]
+                continue
+            registro["creditos"] += creditos
+            if controlador_firecrawl is not None:
+                controlador_firecrawl.registrar_uso(
+                    "DOU", "dou", creditos, sucesso=True, status="ok", url=ato["url"],
+                    creditos_medidos=bool(info_ato.get("medido")),
+                )
+            try:
+                lido = ler_ato(bruto)
+            except Exception as erro:
                 ato["nao_aberto"] = f"falha ao abrir: {type(erro).__name__}: {erro}"[:240]
                 continue
             resumo, trecho = resumo_e_trecho(lido, tamanho)
