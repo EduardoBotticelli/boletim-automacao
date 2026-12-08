@@ -1148,11 +1148,13 @@ def carregar_dossier(pasta=None):
 
 def tipo_de_erro(erro):
     """
-    'tempo' para a chamada que passou do tempo-limite (repetir pode travar
+    'inexistente' para 404/NOT_FOUND, 'tempo' para timeout/504 (repetir pode travar
     de novo), 'cota' para 429, 'sobrecarga' para 5xx (o modelo esta cheio
     agora; costuma passar) e 'outro' para o resto (JSON invalido, resposta
     sem itens). Cota e sobrecarga usam o mesmo backoff limitado.
     """
+    if gemini_cascata._is_missing_model(erro):
+        return "inexistente"
     codigo = getattr(erro, "code", None)
     if not isinstance(codigo, int):
         achado = CODIGO_HTTP.match(str(erro))
@@ -1213,7 +1215,17 @@ def restante(orcamento):
     return math.inf if limite is None else limite - time.monotonic()
 
 
-ROTULO_ERRO = {"tempo": "sem resposta no tempo-limite", "cota": "cota esgotada (429)", "sobrecarga": "sobrecarga", "outro": "resposta inválida ou erro"}
+ROTULO_ERRO = {
+    "inexistente": "modelo indisponível ou inexistente (404)",
+    "tempo": "sem resposta no tempo-limite",
+    "cota": "cota esgotada (429)",
+    "sobrecarga": "sobrecarga",
+    "outro": "resposta inválida ou erro",
+}
+
+
+_MOTIVOS_TRUNCADOS_GEMINI = {"MAX_TOKENS", "LENGTH"}
+_MOTIVOS_BLOQUEIO_GEMINI = {"SAFETY", "RECITATION", "PROHIBITED_CONTENT", "BLOCKLIST"}
 
 
 def gemini(cliente, prompt, orcamento=None):
@@ -1222,9 +1234,25 @@ def gemini(cliente, prompt, orcamento=None):
         orcamento = {"espera": 0}
 
     def ler_json(resposta):
-        dados = json.loads(resposta.text or "")
+        fr = gemini_cascata._finish_reason(resposta)
+        fr_upper = fr.upper()
+        if fr_upper in _MOTIVOS_BLOQUEIO_GEMINI:
+            raise gemini_cascata.GeminiResponseValidationError("bloqueio_seguranca", finish_reason=fr)
+        texto = getattr(resposta, "text", None)
+        if not isinstance(texto, str) or not texto.strip():
+            motivo = "resposta_truncada" if fr_upper in _MOTIVOS_TRUNCADOS_GEMINI else "resposta_vazia"
+            raise gemini_cascata.GeminiResponseValidationError(motivo, finish_reason=fr)
+        try:
+            dados = json.loads(texto)
+        except (json.JSONDecodeError, TypeError, ValueError):
+            motivo = "resposta_truncada" if fr_upper in _MOTIVOS_TRUNCADOS_GEMINI else "json_invalido"
+            raise gemini_cascata.GeminiResponseValidationError(motivo, finish_reason=fr) from None
         if not isinstance(dados, dict) or not isinstance(dados.get("itens"), list):
-            raise ValueError("JSON sem itens")
+            raise gemini_cascata.GeminiResponseValidationError("estrutura_incompativel", finish_reason=fr)
+        if fr_upper in _MOTIVOS_TRUNCADOS_GEMINI:
+            raise gemini_cascata.GeminiResponseValidationError("resposta_truncada", finish_reason=fr)
+        if any(not isinstance(it, dict) for it in dados["itens"]):
+            raise gemini_cascata.GeminiResponseValidationError("item_invalido", finish_reason=fr)
         return dados
 
     try:
@@ -1253,7 +1281,9 @@ def gemini(cliente, prompt, orcamento=None):
         else:
             espera = tentativa.get("espera_antes_da_proxima_s", 0)
             proximo = f"nova tentativa em {espera} s" if espera else "passa ao próximo candidato"
-            print(f"  Gemini: {ROTULO_ERRO[tentativa['tipo_erro']]}; {proximo}")
+            rotulo = ROTULO_ERRO.get(tentativa["tipo_erro"], "resposta inválida ou erro")
+            detalhe = f" ({tentativa['motivo_rejeicao']})" if tentativa.get("motivo_rejeicao") else ""
+            print(f"  Gemini: {rotulo}{detalhe}; {proximo}")
     if orcamento.get("esgotado"):
         print("  prazo da etapa da IA esgotado")
     orcamento["modelo_que_respondeu"] = modelo or orcamento.get("modelo_que_respondeu", "")
@@ -1314,7 +1344,7 @@ def lotes_de(dossier, tamanho, max_chars=MAX_CHARS_LOTE):
     return [itens_lote for _, itens_lote in lotes]
 
 
-def classificar(cliente, base, contexto, dossier, limite=None):
+def classificar(cliente, base, contexto, dossier, limite=None, recuperar_falhos=True):
     """
     Classifica o dossier em lotes de fontes, um lote por chamada.
 
@@ -1324,13 +1354,14 @@ def classificar(cliente, base, contexto, dossier, limite=None):
     orcamento e o primeiro modelo volta a ser usado.
 
     A cascata continua valendo dentro de cada lote. Um lote que falha por
-    inteiro nao derruba os outros: as fontes dele voltam em 'falharam' e sao
-    registradas como erro tecnico, para nao sumirem em silencio.
+    inteiro nao derruba os outros: se um lote posterior comprovar um modelo
+    funcional ainda dentro de PRAZO_IA, ha uma unica passagem de retomada
+    limitada pelo mesmo orcamento global. O que permanecer sem resposta volta
+    em 'falharam' e segue pelas regras sem IA, sem perda silenciosa.
 
     'limite' e o prazo da etapa (time.monotonic). O lote que ja nao cabe no
     prazo nem e enviado; o registro dele diz 'fora_do_prazo' e as fontes
-    voltam em 'falharam' do mesmo jeito. As publicacoes que a coleta ja
-    separou dessas fontes seguem pelas regras sem IA.
+    voltam em 'falharam' do mesmo jeito.
 
     Devolve (boletim unido, modelos usados, registro por lote, fontes falhas).
     """
@@ -1344,6 +1375,7 @@ def classificar(cliente, base, contexto, dossier, limite=None):
     lotes = list(lotes_de(enviaveis, LOTE_FONTES))
     total = len(lotes)
     orcamento = {"espera": 0, "limite": limite}
+    lotes_recuperaveis = []
 
     for numero, lote in enumerate(lotes, 1):
         nomes = list(dict.fromkeys(d.get("fonte", "") for d in lote))
@@ -1370,10 +1402,13 @@ def classificar(cliente, base, contexto, dossier, limite=None):
         comeco = time.monotonic()
         dados, modelo, tentativas = gemini(cliente, prompt, orcamento)
         situacao = "classificado" if dados is not None else "fora_do_prazo" if orcamento.get("esgotado") else "falhou"
+        indice_reg = len(registro)
         registro.append({"lote": numero, "fontes": nomes, "tamanho_chars": lote_chars, "modelo": modelo, "situacao": situacao, "tentativas": tentativas, "espera_por_sobrecarga_s": orcamento["espera"] - antes, "duracao_s": round(time.monotonic() - comeco), "modelos_indisponiveis": dict(orcamento.get("modelos_indisponiveis") or {})})
         if dados is None:
             print(f"  lote {numero} " + ("ficou fora do prazo; segue pelas regras sem IA" if situacao == "fora_do_prazo" else "falhou em todos os modelos"))
             falharam.extend(nomes)
+            if situacao == "falhou":
+                lotes_recuperaveis.append((indice_reg, numero, nomes, prompt))
         else:
             modelos.append(modelo)
             itens.extend(x for x in dados.get("itens", []) if isinstance(x, dict))
@@ -1383,6 +1418,50 @@ def classificar(cliente, base, contexto, dossier, limite=None):
 
         if numero < total and restante(orcamento) >= INTERVALO_LOTES + MINIMO_CHAMADA:
             time.sleep(INTERVALO_LOTES)
+
+    if (
+        recuperar_falhos
+        and modelos
+        and lotes_recuperaveis
+        and not orcamento.get("esgotado")
+        and restante(orcamento) >= MINIMO_CHAMADA
+    ):
+        for indice_rec, (idx_reg, numero, nomes, prompt) in enumerate(lotes_recuperaveis):
+            if orcamento.get("esgotado") or restante(orcamento) < MINIMO_CHAMADA:
+                break
+            if restante(orcamento) >= INTERVALO_LOTES + MINIMO_CHAMADA:
+                time.sleep(INTERVALO_LOTES)
+            lotes_ret_restantes = len(lotes_recuperaveis) - indice_rec
+            disponivel = max(0, TETO_ESPERA_SOBRECARGA - orcamento["espera"])
+            minimo_retry = ESPERAS_SOBRECARGA[0] if ESPERAS_SOBRECARGA else 15
+            orcamento["teto_espera_lote"] = (
+                disponivel
+                if lotes_ret_restantes <= 1
+                else (max(minimo_retry, disponivel // lotes_ret_restantes) if disponivel >= minimo_retry else 0)
+            )
+            antes = orcamento["espera"]
+            comeco = time.monotonic()
+            print(f"Retomando lote {numero}/{total} da IA ({orcamento.get('modelo_que_respondeu') or 'catálogo'})")
+            dados_rec, modelo_rec, tent_rec = gemini(cliente, prompt, orcamento)
+            reg_anterior = registro[idx_reg]
+            reg_anterior["tentativas"] = list(reg_anterior["tentativas"]) + list(tent_rec)
+            reg_anterior["espera_por_sobrecarga_s"] += orcamento["espera"] - antes
+            reg_anterior["duracao_s"] += round(time.monotonic() - comeco)
+            reg_anterior["modelos_indisponiveis"] = dict(orcamento.get("modelos_indisponiveis") or {})
+            if dados_rec is not None:
+                reg_anterior["modelo"] = modelo_rec
+                reg_anterior["situacao"] = "classificado"
+                reg_anterior["recuperado"] = True
+                modelos.append(modelo_rec)
+                itens.extend(x for x in dados_rec.get("itens", []) if isinstance(x, dict))
+                sem_publicacao.extend(dados_rec.get("fontes_sem_publicacao_hoje") or [])
+                sem_resultado.extend(dados_rec.get("fontes_sem_resultado") or [])
+                com_erro.extend(dados_rec.get("fontes_com_erro_tecnico") or [])
+                for nome_ok in nomes:
+                    if nome_ok in falharam:
+                        falharam.remove(nome_ok)
+            elif orcamento.get("esgotado"):
+                reg_anterior["situacao"] = "fora_do_prazo"
 
     if not modelos:
         return None, [], registro, falharam
@@ -1403,6 +1482,8 @@ def resumo_cascata(lotes):
     indisponiveis = {}
     for r in lotes:
         indisponiveis.update(r.get("modelos_indisponiveis") or {})
+        if r.get("modelo"):
+            indisponiveis.pop(r["modelo"], None)
     resumo = {
         "modelos_utilizados": modelos,
         "lotes": [
