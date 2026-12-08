@@ -793,15 +793,17 @@ class Cliente:
                 time.sleep(5)
                 resposta = self._baixar(endereco, respeitar_robots=False)
             info = {"url": endereco, "status": resposta["status"], "crawl_delay": None,
-                    "erro": resposta["erro"]}
+                    "erro": resposta["erro"], "explicito": False}
             if resposta["status"] == 200 and "<html" not in resposta["texto"][:500].lower():
                 leitor.parse(resposta["texto"].splitlines())
+                info["explicito"] = True
                 try:
                     info["crawl_delay"] = leitor.crawl_delay(AGENTE)
                 except Exception:
                     pass
             elif resposta["status"] in (401, 403):
                 leitor.disallow_all = True
+                info["explicito"] = True
             elif isinstance(resposta["status"], int) and 400 <= resposta["status"] < 500:
                 leitor.allow_all = True
             elif resposta["status"] == 200:
@@ -826,6 +828,7 @@ class Cliente:
         if not leitor.can_fetch(AGENTE, url):
             registro["status"] = "robots"
             registro["erro"] = "robots.txt nao permite"
+            registro["robots_explicito"] = bool(info.get("explicito"))
             return registro
         atraso = max(INTERVALO_HOST, float(info.get("crawl_delay") or 0))
         self._esperar(host, atraso)
@@ -886,6 +889,7 @@ class Cliente:
             if not leitor.can_fetch(AGENTE, url):
                 registro["status"] = "robots"
                 registro["erro"] = "robots.txt nao permite"
+                registro["robots_explicito"] = bool(info.get("explicito"))
                 return registro
             atraso = max(INTERVALO_HOST, float(info.get("crawl_delay") or 0))
         self._esperar(host, atraso)
@@ -1051,7 +1055,12 @@ def novo_cliente():
 
 def _exigir(registro, contexto):
     if registro["status"] == "robots":
-        raise FalhaColeta(f"{contexto}: o robots.txt não permite")
+        explicito = bool(registro.get("robots_explicito"))
+        raise FalhaColeta(
+            f"{contexto}: o robots.txt não permite",
+            tipo="robots_explicito" if explicito else "robots",
+            pular_firecrawl=explicito,
+        )
     if registro["bloqueio"]:
         raise FalhaColeta(f"{contexto}: bloqueio ({registro['bloqueio']})")
     if registro["status"] != 200:
@@ -1121,6 +1130,17 @@ def listagem_html(cliente, fonte, inicio, fim, max_paginas=4):
     if fonte.get("padrao_link"):
         publicacoes = [p for p in publicacoes if fonte["padrao_link"] in p["url"]]
     publicacoes = _sem_navegacao(publicacoes)
+    url_baixa = (base or fonte.get("url") or "").lower()
+    tem_filtro_data_url = bool(re.search(r"[?&](?:dtini|dt_inicio|datainicio|datainiciobusca|after)=", url_baixa))
+    marcadores_vazio = (
+        "0 documentos listados",
+        "nenhum resultado foi encontrado",
+        "0 resultados",
+        "nenhum registro encontrado",
+        "nenhum item encontrado",
+    )
+    if not publicacoes and tem_filtro_data_url and any(m in texto.lower() for m in marcadores_vazio):
+        return {"publicacoes": [], "listadas": 0, "texto": texto, "vazio_legitimo": True}
     categoria, motivo = detectar_falha_conteudo(texto, publicacoes, url=base)
     if categoria:
         raise FalhaColeta(motivo, tipo=categoria, pular_firecrawl=(categoria == "erro_conteudo_origem"))
@@ -1131,6 +1151,7 @@ def listagem_html(cliente, fonte, inicio, fim, max_paginas=4):
     tem_paginacao_plone = "b_start:int=" in registro["texto"]
     passo = len(publicacoes) if len(publicacoes) >= 10 else 30
     vistos = {p["url"].split("#")[0].rstrip("/").lower() for p in publicacoes}
+    limite_paginacao = False
     for pagina in range(1, max_paginas):
         datas = [p["data"] for p in publicacoes if p.get("data")]
         if not tem_paginacao_plone or len(publicacoes) < 10 or not datas or min(datas) < inicio.isoformat():
@@ -1138,6 +1159,7 @@ def listagem_html(cliente, fonte, inicio, fim, max_paginas=4):
         url_pag = _url_paginada_plone(base, pagina * passo)
         reg_pag = cliente.baixar(url_pag)
         if reg_pag["status"] != 200 or reg_pag["bloqueio"]:
+            limite_paginacao = True
             break
         trecho_pag = _regiao_de_conteudo(reg_pag["texto"]) or reg_pag["texto"]
         texto_pag = ler_html(trecho_pag, base).texto()
@@ -1155,8 +1177,23 @@ def listagem_html(cliente, fonte, inicio, fim, max_paginas=4):
         if not adicionadas:
             break
         textos.append(texto_pag)
+    else:
+        datas_fim = [p["data"] for p in publicacoes if p.get("data")]
+        if datas_fim and min(datas_fim) >= inicio.isoformat():
+            limite_paginacao = True
 
-    return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": "\n\n".join(textos)}
+    datas_finais = [p["data"] for p in publicacoes if p.get("data")]
+    sem_proxima = not tem_paginacao_plone and len(publicacoes) >= 10 and bool(datas_finais) and min(datas_finais) >= inicio.isoformat()
+    paginacao_incompleta = bool(limite_paginacao or sem_proxima)
+    saida = {
+        "publicacoes": publicacoes,
+        "listadas": len(publicacoes),
+        "texto": "\n\n".join(textos),
+        "paginacao_incompleta": paginacao_incompleta,
+    }
+    if paginacao_incompleta:
+        saida["aviso"] = f"Paginação HTML potencialmente incompleta ({len(publicacoes)} item(ns) ainda dentro da janela)."
+    return saida
 
 
 def _caminho_volto(url):
@@ -1191,11 +1228,14 @@ def api_volto(cliente, fonte, inicio, fim, b_size=30, max_paginas=5):
     dados = _json(_exigir(primeiro, "API do Volto"), "API do Volto")
     publicacoes = []
     vistos = set()
+    paginacao_incompleta = False
+    datas = []
     for pagina in range(max_paginas):
         if pagina > 0:
             url_pag = montar_url_busca(scheme, netloc, site, caminho, pagina * b_size)
             reg_pag = cliente.baixar(url_pag, aceitar="application/json")
             if reg_pag["status"] != 200 or reg_pag["bloqueio"]:
+                paginacao_incompleta = True
                 break
             dados = _json(reg_pag, "API do Volto")
         lote = itens_plone(dados, inicio, fim)
@@ -1217,9 +1257,15 @@ def api_volto(cliente, fonte, inicio, fim, b_size=30, max_paginas=5):
             or (isinstance(total_disp, int) and (pagina + 1) * b_size >= total_disp)
         ):
             break
+    else:
+        if datas and min(datas) >= inicio.isoformat():
+            paginacao_incompleta = True
 
     texto = "\n".join(f"{p['data']} | {p['titulo']} | {p['url']} | {p['descricao']}" for p in publicacoes)
-    return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": texto}
+    saida = {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": texto, "paginacao_incompleta": paginacao_incompleta}
+    if paginacao_incompleta:
+        saida["aviso"] = f"Limite de {max_paginas} páginas atingido na API do Volto ({len(publicacoes)} item(ns))."
+    return saida
 
 
 def _url_bcb(item):
@@ -1233,6 +1279,8 @@ def _url_bcb(item):
 def api_bcb(cliente, fonte, inicio, fim, max_paginas=5):
     filtro = f"&refinementfilters=Data:range(datetime({inicio.isoformat()}),datetime({(fim + datetime.timedelta(days=1)).isoformat()}))"
     publicacoes, vistos = [], set()
+    paginacao_incompleta = False
+    datas = []
     for pagina in range(max_paginas):
         url_busca = BCB_BUSCA.format(linhas=100, filtro=filtro)
         if pagina > 0:
@@ -1256,6 +1304,9 @@ def api_bcb(cliente, fonte, inicio, fim, max_paginas=5):
             or (isinstance(total_rows, int) and (pagina + 1) * 100 >= total_rows)
         ):
             break
+    else:
+        if datas and min(datas) >= inicio.isoformat():
+            paginacao_incompleta = True
 
     listadas = len(publicacoes)
     if not publicacoes:
@@ -1263,7 +1314,10 @@ def api_bcb(cliente, fonte, inicio, fim, max_paginas=5):
         ultimos = _json(_exigir(cliente.baixar(BCB_BUSCA.format(linhas=5, filtro=""), aceitar="application/json"), "API do BC"), "API do BC")
         listadas = len(primeira_lista_de_objetos(ultimos))
     texto = "\n".join(f"{p['data']} | {p['titulo']} | {p['url']} | {p['descricao']}" for p in publicacoes)
-    return {"publicacoes": publicacoes, "listadas": listadas, "texto": texto}
+    saida = {"publicacoes": publicacoes, "listadas": listadas, "texto": texto, "paginacao_incompleta": paginacao_incompleta}
+    if paginacao_incompleta:
+        saida["aviso"] = f"Limite de {max_paginas} páginas atingido na API do BC ({len(publicacoes)} item(ns))."
+    return saida
 
 
 def ler_linhas_receita(html_texto, url_padrao=""):
@@ -1413,6 +1467,7 @@ def api_receita(cliente, fonte, inicio, fim, paginas=6, por_pagina=100):
 
     publicacoes, textos, vistos = [], [], set()
     aviso = ""
+    paginacao_incompleta = False
     for pagina in range(1, paginas + 1):
         corpo = _payload_receita(inicio, fim, pagina=pagina, quantidade=por_pagina)
         registro = _exigir(cliente.post_json(url_api, corpo, extras=cabecalhos), "API da Receita")
@@ -1444,6 +1499,7 @@ def api_receita(cliente, fonte, inicio, fim, paginas=6, por_pagina=100):
             break
     else:
         aviso = f"Limite de {paginas} páginas atingido na API da Receita ({len(publicacoes)} atos coletados)."
+        paginacao_incompleta = True
 
     listadas = len(publicacoes)
     if not publicacoes:
@@ -1456,7 +1512,13 @@ def api_receita(cliente, fonte, inicio, fim, paginas=6, por_pagina=100):
         if isinstance(atos_sonda, list):
             listadas = len(atos_sonda)
 
-    return {"publicacoes": publicacoes, "listadas": listadas, "texto": "\n".join(textos), "aviso": aviso}
+    return {
+        "publicacoes": publicacoes,
+        "listadas": listadas,
+        "texto": "\n".join(textos),
+        "aviso": aviso,
+        "paginacao_incompleta": paginacao_incompleta,
+    }
 
 
 def tabela_receita(cliente, fonte, inicio, fim, paginas=6):
@@ -1564,6 +1626,8 @@ def wordpress(cliente, fonte, inicio, fim, per_page=50, max_paginas=5):
     listagem = listagem_html(cliente, fonte, inicio, fim)
     p = urlparse(fonte["url"])
     postagens = []
+    paginacao_incompleta = False
+    datas = []
     for pagina in range(1, max_paginas + 1):
         extra = f"&page={pagina}" if pagina > 1 else ""
         api = (
@@ -1579,6 +1643,9 @@ def wordpress(cliente, fonte, inicio, fim, per_page=50, max_paginas=5):
         datas = [x["data"] for x in lote if x.get("data")]
         if len(lote) < per_page or not datas or min(datas) < inicio.isoformat():
             break
+    else:
+        if datas and min(datas) >= inicio.isoformat():
+            paginacao_incompleta = True
 
     combinadas, vistos = [], set()
     for item in listagem["publicacoes"] + postagens:
@@ -1590,6 +1657,7 @@ def wordpress(cliente, fonte, inicio, fim, per_page=50, max_paginas=5):
         "publicacoes": combinadas,
         "listadas": len(combinadas),
         "texto": listagem["texto"],
+        "paginacao_incompleta": paginacao_incompleta,
     }
 
 
@@ -1854,6 +1922,8 @@ def api_ons(cliente, fonte, inicio, fim, por_pagina=30, max_paginas=5):
     }
     publicacoes, textos, vistos = [], [], set()
     skiptoken = ""
+    paginacao_incompleta = False
+    datas = []
     for _ in range(max_paginas):
         extra_skip = f"$skiptoken={quote(skiptoken)}&" if skiptoken else ""
         url = (
@@ -1907,7 +1977,15 @@ def api_ons(cliente, fonte, inicio, fim, por_pagina=30, max_paginas=5):
             or (datas and min(datas) < inicio.isoformat())
         ):
             break
-    return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": "\n".join(textos)}
+    else:
+        if datas and min(datas) >= inicio.isoformat():
+            paginacao_incompleta = True
+    return {
+        "publicacoes": publicacoes,
+        "listadas": len(publicacoes),
+        "texto": "\n".join(textos),
+        "paginacao_incompleta": paginacao_incompleta,
+    }
 
 
 METODOS = {
@@ -1953,4 +2031,6 @@ def coletar(cliente, fonte, inicio, fim):
         "requisicoes": cliente.requisicoes - antes,
         "aviso": resultado.get("aviso", ""),
         "excluidas_por_orgao": excluidas,
+        "paginacao_incompleta": bool(resultado.get("paginacao_incompleta")),
+        "vazio_legitimo": bool(resultado.get("vazio_legitimo")),
     }
