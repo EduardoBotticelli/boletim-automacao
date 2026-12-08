@@ -730,10 +730,11 @@ def _stem_continuacao_xml(titulo):
 
 
 def _numero_de_arquivo_tecnico(titulo):
-    m = re.search(r"_(?!20\d{2}\b)(\d{3,6})\b", str(titulo or ""))
+    base = re.sub(r"_\d{2,4}$", "", str(titulo or "").strip())
+    m = re.search(r"_(?!20\d{2}\b)(\d{3,6})\b", base)
     if m:
         return m.group(1)
-    m2 = re.match(r"^[A-Za-zÀ-ÿ]+_(\d{2,6})(?:_|$)", str(titulo or ""))
+    m2 = re.match(r"^[A-Za-zÀ-ÿ]+_(\d{2,6})(?:_|$)", base)
     return m2.group(1) if m2 else ""
 
 
@@ -752,6 +753,7 @@ def _consolidar_continuacoes_inlabs(brutos):
             ultimo_pai_por_chave[chave_org] = item
             ordenados.append(item)
         else:
+            item["_pai_anterior"] = ultimo_pai_por_chave.get(chave_org)
             pendentes_continuacao.setdefault((chave_org, _stem_continuacao_xml(item["titulo"])), []).append(item)
 
     for (chave_org, stem), chunks in pendentes_continuacao.items():
@@ -759,14 +761,18 @@ def _consolidar_continuacoes_inlabs(brutos):
         pai = None
         candidatos = pais_por_chave.get(chave_org) or []
         num_arq = _numero_de_arquivo_tecnico(chunks[0]["titulo"])
-        if num_arq and candidatos:
+        if num_arq:
             for cand in candidatos:
                 if re.sub(r"\D", "", numero_do_ato(cand).split("/")[0]) == num_arq:
                     pai = cand
                     break
-        if pai is None and candidatos:
-            # Ex.: Resolucao parte 1_002 -> pai imediato do mesmo orgao e tipo (Resolucao CIF 30)
-            pai = ultimo_pai_por_chave.get(chave_org)
+        else:
+            # Ex.: Resolucao parte 1_002 -> pai imediato imediatamente anterior do mesmo orgao e tipo (Resolucao CIF 30)
+            pai_ant = chunks[0].get("_pai_anterior")
+            if pai_ant is not None and 0 <= (chunks[0].get("pagina", 0) - pai_ant.get("pagina", 0)) <= 30:
+                pai = pai_ant
+        for ch in chunks:
+            ch.pop("_pai_anterior", None)
 
         if pai is not None:
             partes = pai.setdefault("_partes_continuacao", [])
@@ -787,6 +793,7 @@ def _consolidar_continuacoes_inlabs(brutos):
 
     ordenados.sort(key=lambda a: a["posicao"])
     for idx, item in enumerate(ordenados):
+        item.pop("_pai_anterior", None)
         item["posicao"] = idx
         partes = item.get("_partes_continuacao") or []
         if len(partes) > 1:

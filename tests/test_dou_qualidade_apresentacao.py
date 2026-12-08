@@ -361,6 +361,166 @@ class TesteDouQualidadeApresentacao(unittest.TestCase):
         self.assertNotIn("..........", tr_rfb)
         self.assertEqual(gf._extrair_trecho_substantivo_dou(rfb_txt, tamanho=280), tr_rfb)
 
+    def test_09_inlabs_nao_mistura_atos_numerados_e_preserva_manual_dou(self):
+        import ajustes_templates
+
+        # 1. Resolucao - RE nº 4.558 nao pode absorver chunks de Resolucao_4746_4637511_2026_*.
+        zip_bytes = _zip_inlabs([
+            (
+                "515_101.xml",
+                _xml_artigo(
+                    identifica="RESOLUÇÃO - RE Nº 4.558, DE 4 DE DEZEMBRO DE 2026",
+                    ementa="Dispõe sobre inspeção sanitária e registro de insumos.",
+                    texto="A DIRETORIA COLEGIADA DA ANVISA resolve deferir o registro.",
+                    pagina="45",
+                    url_title="resolucao-re-n-4-558",
+                ),
+            ),
+            (
+                "515_102.xml",
+                _xml_artigo(
+                    identifica="",
+                    ementa="",
+                    texto="Anexo técnico da Resolução nº 4.746 — página 2.",
+                    name="Resolucao_4746_4637511_2026_002",
+                    pagina="70",
+                    url_title="resolucao-4746-p2",
+                ),
+            ),
+            (
+                "515_103.xml",
+                _xml_artigo(
+                    identifica="",
+                    ementa="",
+                    texto="Anexo técnico da Resolução nº 4.746 — página 10.",
+                    name="Resolucao_4746_4637511_2026_010",
+                    pagina="78",
+                    url_title="resolucao-4746-p10",
+                ),
+            ),
+            (
+                "515_201.xml",
+                _xml_artigo(
+                    identifica="RESOLUÇÃO CIF Nº 30, DE 4 DE DEZEMBRO DE 2026",
+                    ementa="Aprova diretrizes do programa de recuperação ambiental.",
+                    texto="O COMITÊ INTERFEDERATIVO resolve aprovar o plano anual.",
+                    orgao="Presidência da República/Comitê Interfederativo",
+                    pagina="60",
+                    url_title="resolucao-cif-30",
+                ),
+            ),
+            (
+                "515_202.xml",
+                _xml_artigo(
+                    identifica="",
+                    ementa="",
+                    texto="Tabela anexa da Resolução CIF nº 30 — continuação.",
+                    name="Resolucao parte 1_002",
+                    orgao="Presidência da República/Comitê Interfederativo",
+                    pagina="61",
+                    url_title="resolucao-cif-30-p2",
+                ),
+            ),
+            (
+                "515_203.xml",
+                _xml_artigo(
+                    identifica="RESOLUÇÃO CIF Nº 31, DE 4 DE DEZEMBRO DE 2026",
+                    ementa="Institui grupo técnico para acompanhamento das metas.",
+                    texto="O COMITÊ INTERFEDERATIVO resolve instituir grupo técnico.",
+                    orgao="Presidência da República/Comitê Interfederativo",
+                    pagina="90",
+                    url_title="resolucao-cif-31",
+                ),
+            ),
+        ])
+        atos = cdou.ler_pacote_inlabs(zip_bytes, "dou1")
+        por_url = {a["url"]: a for a in atos}
+
+        self.assertEqual(len(atos), 4, [a["titulo"] for a in atos])
+        re_4558 = por_url["https://www.in.gov.br/web/dou/-/resolucao-re-n-4-558"]
+        self.assertFalse(re_4558.get("_partes_continuacao"), re_4558)
+        res_4746 = por_url["https://www.in.gov.br/web/dou/-/resolucao-4746-p2"]
+        self.assertEqual(len(res_4746.get("_partes_continuacao") or []), 2)
+
+        cif_30 = por_url["https://www.in.gov.br/web/dou/-/resolucao-cif-30"]
+        cif_31 = por_url["https://www.in.gov.br/web/dou/-/resolucao-cif-31"]
+        self.assertEqual(len(cif_30.get("_partes_continuacao") or []), 1)
+        self.assertEqual(cif_30["_partes_continuacao"][0]["url"], "https://www.in.gov.br/web/dou/-/resolucao-cif-30-p2")
+        self.assertFalse(cif_31.get("_partes_continuacao"), cif_31)
+        for ato in atos:
+            self.assertNotIn("_pai_anterior", ato)
+
+        # 2. Item DOU adicionado manualmente (origem='manual') e item com resumo_editado
+        # preservam o resumo literal (mesmo escrito em formato DOU), enquanto nao-DOU nao muda.
+        mapeamento = json.loads((BASE / "templates" / "mapeamento_radares.json").read_text(encoding="utf-8"))
+        config_ajustes = ajustes_templates.carregar_config()
+        ancora_gen = ajustes_templates.ancora_generica(config_ajustes)
+        template = tr.carregar_template(str(BASE / "templates" / mapeamento["templates"]["regulatorio-oleo-gas"]))
+        template.html, _ = ajustes_templates.aplicar(template.html, "regulatorio-oleo-gas", config_ajustes)
+        estrutura = tr.analisar(template.html)
+
+        dec_manual_dou = {
+            "id": "manual-dou-1",
+            "origem": "manual",
+            "status": "aprovado",
+            "boletins_finais": ["regulatorio-oleo-gas"],
+            "resumo_editado": "O SUPERINTENDENTE da ANP publica nota técnica manual que deve permanecer literal.",
+            "noticia": {
+                "fonte": "Diário Oficial da União | Seção 1",
+                "categoria": "Diário Oficial da União",
+                "titulo": "Portaria ANP manual de teste",
+                "resumo": "O DIRETOR-GERAL resolve manter texto manual literal no boletim.",
+                "data_publicacao": "2026-12-08",
+                "url": "https://www.in.gov.br/web/dou/-/portaria-manual-1",
+                "boletins": ["regulatorio-oleo-gas"],
+            },
+        }
+        item_manual_reconstruido = gf.item_de_decisao(dec_manual_dou)
+        self.assertTrue(item_manual_reconstruido.get("_resumo_editado_humano"))
+        item_manual_editado = gf.aplicar_edicoes(item_manual_reconstruido, dec_manual_dou)
+        self.assertTrue(item_manual_editado.get("_resumo_editado_humano"))
+
+        item_manual_direto_dou = {
+            "fonte": "Diário Oficial da União | Seção 1",
+            "categoria": "Diário Oficial da União",
+            "titulo": "Despacho manual direto",
+            "resumo": "O SUPERINTENDENTE informa diretamente no item manual sem passar por aplicar_edicoes.",
+            "url": "https://www.in.gov.br/web/dou/-/despacho-manual-2",
+            "boletins": ["regulatorio-oleo-gas"],
+            "origem": "manual",
+        }
+        item_nao_dou = {
+            "fonte": "ANP | Notícias",
+            "categoria": "Petróleo e Gás",
+            "titulo": "Notícia regular ANP",
+            "resumo": "O DIRETOR da ANP apresentou balanço anual em audiência pública.",
+            "url": "https://www.gov.br/anp/pt-br/noticias/balanco-anual",
+            "boletins": ["regulatorio-oleo-gas"],
+        }
+
+        por_ancora, sem_secao, _ = gf.agrupar_por_secao(
+            [item_manual_editado, item_manual_direto_dou, item_nao_dou],
+            "regulatorio-oleo-gas",
+            estrutura.secoes,
+            mapeamento["aliases_fonte"],
+            gf.texto_limpo(mapeamento.get("secao_padrao_item_manual", {}).get("regulatorio-oleo-gas")),
+            ancora_gen,
+        )
+        self.assertEqual(sem_secao, [])
+        renderizados = {n["url"]: n for lst in por_ancora.values() for n in lst}
+        self.assertEqual(
+            renderizados["https://www.in.gov.br/web/dou/-/portaria-manual-1"]["resumo"],
+            dec_manual_dou["resumo_editado"],
+        )
+        self.assertEqual(
+            renderizados["https://www.in.gov.br/web/dou/-/despacho-manual-2"]["resumo"],
+            item_manual_direto_dou["resumo"],
+        )
+        self.assertEqual(
+            renderizados["https://www.gov.br/anp/pt-br/noticias/balanco-anual"]["resumo"],
+            item_nao_dou["resumo"],
+        )
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

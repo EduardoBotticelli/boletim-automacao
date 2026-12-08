@@ -638,8 +638,9 @@ def aplicar_edicoes(item, decisao):
         ],
     }
 
-    resumo_explicitamente_editado = primeiro_valor(
-        decisao, ["resumo_editado", "resumo_final", "novo_resumo"]
+    resumo_explicitamente_editado = any(
+        decisao.get(campo) is not None
+        for campo in ("resumo_editado", "resumo_final", "novo_resumo")
     )
     for destino, campos in mapeamentos.items():
         valor = primeiro_valor(decisao, campos)
@@ -655,7 +656,7 @@ def aplicar_edicoes(item, decisao):
 
         atualizado[destino] = valor
 
-    if resumo_explicitamente_editado is not None or (
+    if resumo_explicitamente_editado or (
         atualizado.get("resumo")
         and atualizado.get("resumo") != resumo_original
         and primeiro_valor(decisao, mapeamentos["resumo"]) is not None
@@ -730,6 +731,7 @@ def item_de_decisao(decisao):
         "url": url_segura(base.get("url") or decisao.get("url")),
         "boletins": lista_slugs(base.get("boletins")),
         "origem": "manual",
+        "_resumo_editado_humano": True,
     }
 
 
@@ -1376,7 +1378,7 @@ def agrupar_por_secao(
         resumo = texto_limpo(item.get("resumo"))
         atos_do_grupo = item.get("atos_do_grupo")
         tem_grupo = isinstance(atos_do_grupo, list) and bool(atos_do_grupo)
-        if _eh_item_dou(item) and not item.get("_resumo_editado_humano"):
+        if _eh_item_dou(item) and not (item.get("_resumo_editado_humano") or item.get("origem") == "manual"):
             resumo = _limpar_resumo_dou(resumo, tem_grupo=tem_grupo)
         noticia = {
             "titulo": titulo,
