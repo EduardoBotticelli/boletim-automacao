@@ -623,6 +623,7 @@ def primeiro_valor(registro, campos):
 
 def aplicar_edicoes(item, decisao):
     atualizado = dict(item)
+    resumo_original = texto_limpo(item.get("resumo"))
 
     mapeamentos = {
         "titulo": ["titulo_editado", "titulo_final", "novo_titulo", "titulo"],
@@ -637,6 +638,10 @@ def aplicar_edicoes(item, decisao):
         ],
     }
 
+    resumo_explicitamente_editado = any(
+        decisao.get(campo) is not None
+        for campo in ("resumo_editado", "resumo_final", "novo_resumo")
+    )
     for destino, campos in mapeamentos.items():
         valor = primeiro_valor(decisao, campos)
         if valor is None:
@@ -650,6 +655,13 @@ def aplicar_edicoes(item, decisao):
             valor = texto_limpo(valor)
 
         atualizado[destino] = valor
+
+    if resumo_explicitamente_editado or (
+        atualizado.get("resumo")
+        and atualizado.get("resumo") != resumo_original
+        and primeiro_valor(decisao, mapeamentos["resumo"]) is not None
+    ):
+        atualizado["_resumo_editado_humano"] = True
 
     radares = primeiro_valor(
         decisao,
@@ -719,6 +731,7 @@ def item_de_decisao(decisao):
         "url": url_segura(base.get("url") or decisao.get("url")),
         "boletins": lista_slugs(base.get("boletins")),
         "origem": "manual",
+        "_resumo_editado_humano": True,
     }
 
 
@@ -1018,6 +1031,248 @@ def rotulo_da_fonte(fonte):
     return texto_limpo(str(fonte or "").split("|")[0])
 
 
+_TAGS_INLINE_DOU = re.compile(r"</?(?:sup|sub|b|strong|i|em|u|small|span)\b[^>]*>", re.I)
+_ABREVIACOES_FIM_DOU = re.compile(
+    r"(?:\b(?:art|arts|inc|incs|par|pars|al|als|n|nr|nro|pag|pags|pág|págs|p|pp|fl|fls|sec|secc|seç|"
+    r"cap|caps|incis|disp|reg|proc|ref|doc|docs|res|port|dec|instr|ed|vol|obs|ex|cf|v|jr|sr|sra|"
+    r"dr|dra|min|des|prof|ltda|cia|gov|mun|est|fed|nac|int|adm|op|ind|com)|s\.a|s/a)\.$",
+    re.I,
+)
+_PREAMBULO_GERAL_DOU = re.compile(
+    r"\b(?:O|A|OS|AS)\s+(?:[A-ZÁÉÍÓÚÂÊÔÃÕÇ-]+\s+){0,2}(?:DIRETOR|DIRETORA|SECRET[AÁ]RI[OA]|MINISTR[OA]|PRESIDENTE|"
+    r"SUPERINTENDENTE|COORDENADOR|COORDENADORA|CHEFE|REITOR|REITORA|DELEGAD[OA]|PROCURADOR|PROCURADORA|DIRETORIA|"
+    r"CONSELHO|COLEGIADO|PLEN[AÁ]RIO|GERENTE|INSPETOR|INSPETORA|COMANDANTE|AUDITOR|SUBSECRET[AÁ]RI[OA]|INTERVENTOR|"
+    r"CORREGEDOR|OUVIDOR|PREFEIT[OA]|GOVERNADOR)\b|no uso d[ae]s? (?:suas )?(?:atribui|compet)"
+)
+_PREAMBULO_INICIO_DOU = re.compile(
+    r"^(?:O\s+V\s+I\s+C\s+E\s*-\s*P\s+R\s+E\s+S\s+I\s+D\s+E\s+N\s+T\s+E\b|"
+    r"O\s+P\s+R\s+E\s+S\s+I\s+D\s+E\s+N\s+T\s+E\b|"
+    r"(?:O|A|OS|AS)\s+(?:[A-ZÁÉÍÓÚÂÊÔÃÕÇ-]+\s+){0,8}"
+    r"(?:DIRETOR|DIRETORA|SECRET[AÁ]RI[OA]|MINISTR[OA]|PRESIDENTE|"
+    r"SUPERINTENDENTE|COORDENADOR|COORDENADORA|CHEFE|REITOR|REITORA|DELEGAD[OA]|PROCURADOR|PROCURADORA|"
+    r"DIRETORIA|CONSELHO|COLEGIADO|PLEN[AÁ]RIO|COMIT[ÊE]|GERENTE|INSPETOR|INSPETORA|COMANDANTE|"
+    r"AUDITOR|SUBSECRET[AÁ]RI[OA]|INTERVENTOR|CORREGEDOR|OUVIDOR|PREFEIT[OA]|GOVERNADOR)\b|"
+    r"COMISS[ÃA]O\s+INTERGOVERNAMENTAL\b)",
+    re.I,
+)
+_TRANSICAO_COM_DOIS_PONTOS_DOU = re.compile(
+    r"(?:\b(?:resolve|decide|determina|delibera|decreta(?:\s+e\s+eu\s+sanciono[^:\n]{0,60})?|"
+    r"aprova\s+a\s+seguinte[^:\n]{0,40}|expede\s+a\s+seguinte[^:\n]{0,40}|baixa\s+a\s+seguinte[^:\n]{0,40}|"
+    r"torna\s+p[úu]blic[oa]\s+que[^:\n]{0,120}(?:aprovou|deliberou)[^:\n]{0,60})\s*:|"
+    r"declara\s+ratificad[oa]s[^:\n]{0,220}:)",
+    re.I,
+)
+_VERBO_OPERATIVO_DIRETO_DOU = re.compile(
+    r"\b(?:declara\s+ratificad\w*|torna\s+p[úu]blic[oa]\b|faz\s+saber\b|"
+    r"submete\s+[àa](?:o\b|\s+coment[áa]rios\b|\s+consulta\b|\s+aprecia[çc][ãa]o\b|\s+contribui[çc][õo]es\b)|"
+    r"ratifica\b|comunica\b|informa\b|notifica\b)",
+    re.I,
+)
+_INDICADOR_PREAMBULO_BUROCRATICO_DOU = re.compile(
+    r"\b(?:no\s+uso\s+d[aeo]s?\b|atribui[çc][õo]es|compet[êe]ncia|com\s+fulcro|com\s+amparo|"
+    r"tendo\s+em\s+vista|considerando|em\s+conformidade)\b",
+    re.I,
+)
+
+
+def _limpar_texto_dou(fragmento):
+    sem_inline = _TAGS_INLINE_DOU.sub("", str(fragmento or ""))
+    texto = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", sem_inline)).split())
+    return re.sub(r"\bn\s+(o|os|a|as)\b", lambda m: "n" + m.group(1), texto)
+
+
+def _eh_ponto_abreviacao_dou(texto_ate_ponto):
+    trecho = texto_ate_ponto.rstrip()
+    if _ABREVIACOES_FIM_DOU.search(trecho):
+        return True
+    if re.search(r"\b[A-ZÁÉÍÓÚÂÊÔÃÕÇ]\.$", trecho):
+        return True
+    if re.search(r"\d\.$", trecho):
+        return True
+    return False
+
+
+def _cortar_texto_dou(texto, tamanho):
+    texto = _limpar_texto_dou(texto)
+    if len(texto) <= tamanho:
+        return texto
+    minimo_frase = max(20, tamanho // 2)
+    pos = texto.rfind(". ", 0, tamanho)
+    while pos > minimo_frase:
+        if not _eh_ponto_abreviacao_dou(texto[: pos + 1]):
+            return texto[: pos + 1] + " [...]"
+        pos = texto.rfind(". ", 0, pos)
+    corte = texto.rfind(" ", 0, tamanho)
+    if corte <= 0:
+        corte = tamanho
+    cabeca = texto[:corte].rstrip(" ,;:-(")
+    if _ABREVIACOES_FIM_DOU.search(cabeca) and " " in cabeca:
+        cand = cabeca.rsplit(" ", 1)[0].rstrip(" ,;:-(")
+        if len(cand) >= tamanho // 2:
+            cabeca = cand
+    return (cabeca or texto[:corte]).rstrip(" ,;:-(") + " [...]"
+
+
+def _texto_comparacao_dou(texto):
+    norm = normalizar_texto(re.sub(r"\[\.{3}\]", " ", str(texto or "")))
+    norm = re.sub(r"\bn\s+(o|os|a|as)\b", lambda m: "n" + m.group(1), norm)
+    return re.sub(r"[^a-z0-9]+", " ", norm).strip()
+
+
+def _remover_preambulo_inicio_dou(texto, exigir_operativo=False):
+    t = " ".join(str(texto or "").split()).lstrip(".,;: -–—")
+    if not t:
+        return ""
+    if not (_PREAMBULO_INICIO_DOU.match(t) or _PREAMBULO_GERAL_DOU.match(t[:260])):
+        return t
+    cabeca = t[:850]
+    m_art = re.search(r"\bArt\.\s*1[ºo°]?\b", cabeca, re.I)
+    m_col = _TRANSICAO_COM_DOIS_PONTOS_DOU.search(cabeca)
+    if m_art and (not m_col or m_art.start() <= m_col.end() + 45):
+        cand = t[m_art.start():].lstrip(".,;: -–—")
+        if len(cand) >= 35:
+            return cand
+    if m_col:
+        resto = t[m_col.end():].lstrip(".,;: -–—")
+        if resto and not _PREAMBULO_INICIO_DOU.match(resto) and len(resto) >= 35:
+            return resto
+        return "" if exigir_operativo else t
+    m_verbo = _VERBO_OPERATIVO_DIRETO_DOU.search(cabeca)
+    if m_verbo and m_verbo.start() > 0:
+        cand = t[m_verbo.start():].lstrip(".,;: -–—")
+        if len(cand) >= 35:
+            if re.match(r"^declara\s+ratificados\s+os\s+conv[êe]nios\s+icms\s+a\s+seguir\s+identificad", cand, re.I) and len(cand) < 95:
+                return "" if exigir_operativo else cand
+            return cand
+    if exigir_operativo and _INDICADOR_PREAMBULO_BUROCRATICO_DOU.search(cabeca):
+        return ""
+    return t
+
+
+def _trecho_duplicado_dou(resumo, candidato):
+    comp_resumo = _texto_comparacao_dou(resumo)
+    comp_cand = _texto_comparacao_dou(candidato)
+    if not comp_resumo or not comp_cand:
+        return False
+    if comp_cand in comp_resumo or comp_resumo in comp_cand:
+        return True
+    if len(comp_cand) >= 40 and comp_cand[:40] in comp_resumo:
+        return True
+    if len(comp_resumo) >= 40 and comp_resumo[:40] in comp_cand:
+        return True
+    return False
+
+
+def _extrair_trecho_substantivo_dou(texto, resumo="", tamanho=900):
+    limpo = _limpar_texto_dou(texto).lstrip(".,;: -–—")
+    if not limpo:
+        return ""
+    candidato = _remover_preambulo_inicio_dou(limpo, exigir_operativo=True)
+    if not candidato:
+        return ""
+    norm_resumo = _texto_comparacao_dou(resumo)
+    if norm_resumo and len(norm_resumo) >= 30:
+        trecho_cand = _texto_comparacao_dou(candidato)
+        if trecho_cand == norm_resumo:
+            return ""
+        if candidato[:len(resumo)].lower() == str(resumo or "").lower().rstrip("[]. "):
+            candidato = candidato[len(resumo):].lstrip(".,;: -–—")
+    if not candidato or _trecho_duplicado_dou(resumo, candidato):
+        return ""
+    candidato = re.sub(r"\.{5,}", "(...)", candidato)
+    return _cortar_texto_dou(candidato, tamanho)
+
+
+def _rotulo_ato_grupo_dou(titulo_raw):
+    t = _limpar_texto_dou(titulo_raw)
+    if not t or not re.search(r"_\d{2,4}$", t):
+        return t
+    m_res = re.match(r"^([A-Za-zÀ-ÿ]+)_(\d+)(?:_\d+)*?(?:_(\d{4}))?_(\d{2,4})$", t)
+    if m_res:
+        tipo, num, ano, parte = m_res.groups()
+        tipo_leg = "Resolução" if normalizar_texto(tipo) == "resolucao" else tipo.capitalize()
+        suf_ano = f"/{ano}" if ano else ""
+        return f"{tipo_leg} {num}{suf_ano} (parte {int(parte)})"
+    m_parte = re.match(r"^(Resolucao|Portaria|Ato)[ _]+parte\s*(\d+)(?:\s+final)?_(\d{2,4})$", t, re.I)
+    if m_parte:
+        tipo, grp_p, bloco = m_parte.groups()
+        tipo_leg = "Resolução" if normalizar_texto(tipo) == "resolucao" else tipo.capitalize()
+        return f"{tipo_leg} — Parte {int(grp_p)} (bloco {int(bloco)})"
+    m_gen = re.match(r"^(.*?)[_](\d{2,4})$", t)
+    if m_gen:
+        cab, parte = m_gen.groups()
+        cab_limpa = re.sub(r"_+", " ", cab).strip()
+        cab_limpa = re.sub(r"\bresolucao\b", "Resolução", cab_limpa, flags=re.I)
+        return f"{cab_limpa} (parte {int(parte)})"
+    return t
+
+
+def _eh_item_dou(item):
+    return (
+        normalizar_texto(item.get("categoria")) == "diario oficial da uniao"
+        or "diario oficial" in normalizar_texto(item.get("fonte"))
+        or bool(item.get("dou"))
+        or isinstance(item.get("trecho_do_ato"), dict)
+    )
+
+
+def _limpar_resumo_dou(resumo, tem_grupo=False):
+    t = re.sub(r"\bn\s+(o|os|a|as)\b", lambda m: "n" + m.group(1), texto_limpo(resumo))
+    if not t:
+        return ""
+    if tem_grupo:
+        m_ex = re.match(r"^(\d+\s+atos\s+[^.]+\.)\s*(Exemplo(?:\s*\([^)]+\))?:\s*)(.+)$", t, re.S)
+        if m_ex:
+            abertura, rot_ex, corpo_ex = m_ex.groups()
+            subst = _remover_preambulo_inicio_dou(corpo_ex, exigir_operativo=True)
+            if subst != corpo_ex:
+                t = f"{abertura} {rot_ex}{subst}".strip() if subst else abertura
+    # Limpa finais quebrados em abreviacoes ou "decide: Art. [...]".
+    t = re.sub(r"(?:,\s*|\s+)decide:\s*Art\.\s*\[\.\.\.\]$", " [...]", t, flags=re.I)
+    t = re.sub(
+        r"(?:,\s*e\s+pelo|\s+de\s+que\s+trata\s+o|\s+que\s+perfazem\s+o)?\s*\b(?:art|arts|inc|par|secc?)\.\s*\[\.\.\.\]$",
+        " [...]",
+        t,
+        flags=re.I,
+    )
+    return texto_limpo(t)
+
+
+def _cortar_palavras(texto, limite=45):
+    limpo = texto_limpo(texto)
+    if len(limpo) <= limite:
+        return limpo
+    corte = limpo.rfind(" ", 0, limite + 1)
+    if corte <= limite // 2:
+        corte = limite
+    return limpo[:corte].rstrip(" ,;:-(")
+
+
+def _extrair_identificador_despacho(distintivo):
+    txt = texto_limpo(distintivo)
+    if not txt:
+        return ""
+    txt = re.sub(r"\s+\bàs\s+\d{1,2}h.*$", "", txt, flags=re.I)
+    txt = re.sub(r"\s+\d{2}\.\d{3}(?:\.\d{3}(?:/\d{4}(?:-\d{1,2})?)?)?$", "", txt)
+    return _cortar_palavras(txt, 38)
+
+
+def _chave_ordem_ato_grupo(ato, indice):
+    numero = texto_limpo(ato.get("numero"))
+    if numero:
+        digitos = re.sub(r"\D", "", numero.split("/")[0])
+        if digitos:
+            return (0, 0, int(digitos), indice)
+    titulo = texto_limpo(ato.get("titulo"))
+    m_parte = re.search(r"parte\s*(\d+)(?:\s+final)?_(\d{2,4})$", titulo, re.I)
+    if m_parte:
+        return (1, int(m_parte.group(1)), int(m_parte.group(2)), indice)
+    m_num_arq = re.search(r"_(\d{2,4})$", titulo)
+    if m_num_arq:
+        return (1, 0, int(m_num_arq.group(1)), indice)
+    return (2, 0, 0, indice)
+
+
 def agrupar_por_secao(
     itens,
     slug,
@@ -1121,31 +1376,23 @@ def agrupar_por_secao(
             )
 
         resumo = texto_limpo(item.get("resumo"))
+        atos_do_grupo = item.get("atos_do_grupo")
+        tem_grupo = isinstance(atos_do_grupo, list) and bool(atos_do_grupo)
+        if _eh_item_dou(item) and not (item.get("_resumo_editado_humano") or item.get("origem") == "manual"):
+            resumo = _limpar_resumo_dou(resumo, tem_grupo=tem_grupo)
         noticia = {
             "titulo": titulo,
             "url": url_segura(item.get("url")),
             "resumo": resumo,
         }
-        atos_do_grupo = item.get("atos_do_grupo")
-        tem_grupo = isinstance(atos_do_grupo, list) and bool(atos_do_grupo)
         trecho = item.get("trecho_do_ato")
         if not tem_grupo and isinstance(trecho, dict):
-            texto_trecho = texto_limpo(trecho.get("texto")).lstrip(".,;: ")
-            norm_resumo = normalizar_texto(resumo)
-            norm_trecho = normalizar_texto(texto_trecho)
-            duplicado = bool(
-                norm_resumo
-                and norm_trecho
-                and (norm_trecho in norm_resumo or norm_resumo.endswith(norm_trecho[:40]))
+            texto_trecho = _extrair_trecho_substantivo_dou(
+                trecho.get("texto"),
+                resumo=resumo,
+                tamanho=280,
             )
-            if texto_trecho and not duplicado:
-                if len(texto_trecho) > 280:
-                    corte = texto_trecho.rfind(". ", 0, 280)
-                    if corte > 140:
-                        texto_trecho = texto_trecho[: corte + 1] + " [...]"
-                    else:
-                        corte = texto_trecho.rfind(" ", 0, 280)
-                        texto_trecho = texto_trecho[: corte if corte > 0 else 280].rstrip(" ,;:") + " [...]"
+            if texto_trecho and not _trecho_duplicado_dou(resumo, texto_trecho):
                 noticia["trecho"] = {
                     "texto": texto_trecho,
                     "secao": texto_limpo(trecho.get("secao")),
@@ -1153,18 +1400,41 @@ def agrupar_por_secao(
                 }
         if tem_grupo:
             # Grupo do DOU (lote ou serie): preserva todos os links individuais
-            # em formato enxuto, omitindo distintivos longos em lotes grandes.
-            muitos = len(atos_do_grupo) > 6
-            noticia["atos_do_grupo"] = [
-                {
-                    "numero": texto_limpo(ato.get("numero")),
-                    "titulo": texto_limpo(ato.get("titulo")),
-                    "url": url_segura(ato.get("url")),
-                    "distintivo": "" if muitos else texto_limpo(ato.get("distintivo"))[:45].rstrip(" ,;:-"),
-                }
-                for ato in atos_do_grupo
-                if isinstance(ato, dict)
+            # em ordem natural com rotulos legiveis, mantendo compactacao em lotes grandes.
+            membros_dict = [ato for ato in atos_do_grupo if isinstance(ato, dict)]
+            membros_ordenados = [
+                ato for _, ato in sorted(enumerate(membros_dict), key=lambda par: _chave_ordem_ato_grupo(par[1], par[0]))
             ]
+            muitos = len(membros_ordenados) > 6
+            sem_numeros_e_genericos = bool(membros_ordenados) and all(
+                not texto_limpo(a.get("numero"))
+                and normalizar_texto(texto_limpo(a.get("titulo"))) in ("despacho", "ato", "edital", "aviso")
+                for a in membros_ordenados
+            )
+            saida_grupo = []
+            for ato in membros_ordenados:
+                num_limpo = texto_limpo(ato.get("numero"))
+                tit_bruto = texto_limpo(ato.get("titulo"))
+                tit_legivel = _rotulo_ato_grupo_dou(tit_bruto)
+                dist_bruto = texto_limpo(ato.get("distintivo"))
+                if sem_numeros_e_genericos:
+                    ident = _extrair_identificador_despacho(dist_bruto)
+                    if ident:
+                        tit_legivel = f"{tit_legivel.capitalize() if tit_legivel.isupper() else tit_legivel} — {ident}"
+                    dist_final = ""
+                elif muitos:
+                    dist_final = ""
+                else:
+                    dist_final = _cortar_palavras(dist_bruto, 45)
+                saida_grupo.append(
+                    {
+                        "numero": num_limpo,
+                        "titulo": tit_legivel,
+                        "url": url_segura(ato.get("url")),
+                        "distintivo": dist_final,
+                    }
+                )
+            noticia["atos_do_grupo"] = saida_grupo
         por_ancora[secao.ancora].append(noticia)
 
     return por_ancora, sem_secao, encaminhadas

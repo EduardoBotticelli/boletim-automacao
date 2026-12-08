@@ -343,7 +343,7 @@ def teste_ler_ato_separa_identificacao_ementa_texto_e_assinatura():
     assert not any("Acessibilidade" in p or "Imprensa Nacional" in p for p in lido["paragrafos"]), "menu e rodapé fora do texto"
     resumo, trecho = cd.resumo_e_trecho(lido, 900)
     assert resumo == lido["ementa"]
-    assert trecho.startswith("O SUPERINTENDENTE") and len(trecho) <= 906 and trecho.endswith("[...]")
+    assert trecho.startswith("Art. 1º") and "KTEVA" in trecho and len(trecho) <= 906 and trecho.endswith("[...]")
 
 
 def teste_sem_ementa_o_resumo_junta_os_primeiros_paragrafos():
@@ -538,7 +538,7 @@ def teste_trecho_sai_abaixo_do_resumo_na_secao_do_dou():
     assert not sem_secao and not encaminhadas
     assert set(por_ancora) == {"CADE", "MEC", "MDIC"}, "CADE, MEC e MDIC vão para suas seções próprias"
     suframa = next(n for n in por_ancora["MDIC"] if "SUFRAMA" in n["titulo"])
-    assert suframa["trecho"]["texto"].startswith("O SUPERINTENDENTE") and suframa["trecho"]["secao"] == "1"
+    assert suframa["trecho"]["texto"].startswith("Art. 1º") and suframa["trecho"]["secao"] == "1"
     html = templates_radar.preencher(template.html, estrutura, "02.10.2026", por_ancora)
     resumo = "Aprova o projeto técnico-econômico industrial pleno"
     posicao = html.index(resumo)
