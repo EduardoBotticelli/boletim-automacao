@@ -318,6 +318,49 @@ class TesteDouQualidadeApresentacao(unittest.TestCase):
         self.assertEqual(render_item["resumo"], dec_manual["resumo_editado"])
         self.assertEqual(render_item["titulo"], dec_manual["titulo_editado"])
 
+    def test_08_melhorias_reais_lei_confaz_anatel_rfb(self):
+        # 1. Lei assinada por Vice-Presidente em exercicio com CAPÍTULO I antes do Art. 1º
+        lei_txt = (
+            "O V I C E - P R E S I D E N T E D A R E P Ú B L I C A, no exercício do cargo de "
+            "P R E S I D E N T E D A R E P Ú B L I C A Faço saber que o Congresso Nacional decreta e "
+            "eu sanciono a seguinte Lei: CAPÍTULO I DISPOSIÇÕES GERAIS Art. 1º Esta Lei disciplina o "
+            "compartilhamento de infraestrutura física aérea."
+        )
+        tr_lei = cdou.extrair_trecho_substantivo(lei_txt, tamanho=280)
+        self.assertTrue(tr_lei.startswith("Art. 1º Esta Lei disciplina"), tr_lei)
+        self.assertEqual(gf._extrair_trecho_substantivo_dou(lei_txt, tamanho=280), tr_lei)
+
+        # 2. Ato Declaratório CONFAZ com longa lista de considerando antes do dois-pontos
+        confaz_txt = (
+            "O Secretário-Executivo da Secretaria-Executiva do CONFAZ, no uso das atribuições, "
+            "declara ratificados os convênios ICMS a seguir identificados, celebrados na 436ª "
+            "Reunião Extraordinária do CONFAZ, realizada no dia 17 de novembro de 2026: "
+            "- Convênio ICMS nº 135/26 - Altera o Convênio ICMS nº 87/2002."
+        )
+        tr_confaz = cdou.extrair_trecho_substantivo(confaz_txt, tamanho=280)
+        self.assertTrue(tr_confaz.startswith("Convênio ICMS nº 135/26"), tr_confaz)
+        self.assertEqual(gf._extrair_trecho_substantivo_dou(confaz_txt, tamanho=280), tr_confaz)
+
+        # 3. Consulta Pública ANATEL sem ementa iniciando com "submete a comentários"
+        anatel_txt = (
+            "O SUPERINTENDENTE DE OUTORGA E RECURSOS À PRESTAÇÃO DA ANATEL, no uso das atribuições "
+            "que lhe foram conferidas pelo art. 156 do Regimento Interno, submete a comentários e "
+            "sugestões do público geral proposta de Alteração nos Planos Básicos de Radiodifusão."
+        )
+        res_anatel = cdou._resumo_substantivo_sem_ementa(anatel_txt, tamanho=320)
+        self.assertTrue(res_anatel.startswith("Submete a comentários e sugestões"), res_anatel)
+
+        # 4. IN RFB com linha longa de pontilhado normativo
+        rfb_txt = (
+            "O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição, aprova a "
+            "seguinte Instrução Normativa: Art. 1º A Instrução Normativa RFB nº 2.172 passa a "
+            "vigorar com as seguintes alterações: \"Art. 1º " + ("." * 120) + " § 1º Ficam mantidos os dados.\""
+        )
+        tr_rfb = cdou.extrair_trecho_substantivo(rfb_txt, tamanho=280)
+        self.assertIn("(...)", tr_rfb)
+        self.assertNotIn("..........", tr_rfb)
+        self.assertEqual(gf._extrair_trecho_substantivo_dou(rfb_txt, tamanho=280), tr_rfb)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

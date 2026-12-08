@@ -102,7 +102,8 @@ _ABREVIACOES_FIM = re.compile(
     re.I,
 )
 _PREAMBULO_INICIO = re.compile(
-    r"^(?:O\s+P\s+R\s+E\s+S\s+I\s+D\s+E\s+N\s+T\s+E\b|"
+    r"^(?:O\s+V\s+I\s+C\s+E\s*-\s*P\s+R\s+E\s+S\s+I\s+D\s+E\s+N\s+T\s+E\b|"
+    r"O\s+P\s+R\s+E\s+S\s+I\s+D\s+E\s+N\s+T\s+E\b|"
     r"(?:O|A|OS|AS)\s+(?:[A-ZÁÉÍÓÚÂÊÔÃÕÇ-]+\s+){0,8}"
     r"(?:DIRETOR|DIRETORA|SECRET[AÁ]RI[OA]|MINISTR[OA]|PRESIDENTE|"
     r"SUPERINTENDENTE|COORDENADOR|COORDENADORA|CHEFE|REITOR|REITORA|DELEGAD[OA]|PROCURADOR|PROCURADORA|"
@@ -115,12 +116,13 @@ _TRANSICAO_COM_DOIS_PONTOS = re.compile(
     r"(?:\b(?:resolve|decide|determina|delibera|decreta(?:\s+e\s+eu\s+sanciono[^:\n]{0,60})?|"
     r"aprova\s+a\s+seguinte[^:\n]{0,40}|expede\s+a\s+seguinte[^:\n]{0,40}|baixa\s+a\s+seguinte[^:\n]{0,40}|"
     r"torna\s+p[úu]blic[oa]\s+que[^:\n]{0,120}(?:aprovou|deliberou)[^:\n]{0,60})\s*:|"
-    r"declara\s+ratificad[oa]s[^:\n]{0,80}:)",
+    r"declara\s+ratificad[oa]s[^:\n]{0,220}:)",
     re.I,
 )
 _VERBO_OPERATIVO_DIRETO = re.compile(
     r"\b(?:declara\s+ratificad\w*|torna\s+p[úu]blic[oa]\b|faz\s+saber\b|"
-    r"submete\s+[àa]\s+consulta\s+p[úu]blica\b|ratifica\b|comunica\b|informa\b|notifica\b)",
+    r"submete\s+[àa](?:o\b|\s+coment[áa]rios\b|\s+consulta\b|\s+aprecia[çc][ãa]o\b|\s+contribui[çc][õo]es\b)|"
+    r"ratifica\b|comunica\b|informa\b|notifica\b)",
     re.I,
 )
 
@@ -199,7 +201,7 @@ def _remover_preambulo_inicio(texto, exigir_operativo=False):
     cabeca = t[:850]
     m_art = re.search(r"\bArt\.\s*1[ºo°]?\b", cabeca, re.I)
     m_col = _TRANSICAO_COM_DOIS_PONTOS.search(cabeca)
-    if m_art and (not m_col or m_art.start() <= m_col.end() + 4):
+    if m_art and (not m_col or m_art.start() <= m_col.end() + 45):
         cand = t[m_art.start():].lstrip(".,;: -–—")
         if len(cand) >= 35:
             return cand
@@ -253,6 +255,7 @@ def extrair_trecho_substantivo(texto, resumo="", tamanho=900):
             candidato = resto
     if not candidato or _trecho_duplicado(resumo, candidato):
         return ""
+    candidato = re.sub(r"\.{5,}", "(...)", candidato)
     return cortar(candidato, tamanho)
 
 
@@ -273,6 +276,8 @@ def _resumo_substantivo_sem_ementa(texto, titulo="", tamanho=TAMANHO_RESUMO):
             return cortar(limpo, alvo_len)
         return cortar(limpo, 480)
     base = _remover_preambulo_inicio(limpo, exigir_operativo=False) or limpo
+    if base and base != limpo and base[0].islower():
+        base = base[0].upper() + base[1:]
     return cortar(base, tamanho)
 
 
