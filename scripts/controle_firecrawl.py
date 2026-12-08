@@ -1,10 +1,20 @@
 """Governanca do Firecrawl: elegibilidade, duas camadas, disjuntores e cota mensal."""
 
+import contextlib
 import datetime
 import json
+import math
 import os
+import re
+import tempfile
+import threading
 from pathlib import Path
 from urllib.parse import urlparse
+
+try:
+    import fcntl
+except ImportError:  # pragma: no cover - sistemas sem fcntl
+    fcntl = None
 
 COTA_MENSAL_PADRAO = 1000
 TETO_DIARIO_NORMAL = 35
@@ -131,39 +141,296 @@ def eh_erro_cota_firecrawl(erro):
     return any(m in texto for m in marcadores)
 
 
+_CLASSES_ERRO_PRE_API = {
+    "ConnectionError",
+    "ConnectTimeout",
+    "SSLError",
+    "ProxyError",
+    "InvalidURL",
+    "MissingSchema",
+    "InvalidSchema",
+    "InvalidHeader",
+}
+_MARCADORES_PRE_API = (
+    "bloqueado_sem_credencial",
+    "sem_credencial",
+    "credencial ausente",
+    "missing api key",
+    "no api key",
+    "api_key ausente",
+    "firecrawl não acionado",
+    "firecrawl nao acionado",
+    "firecrawl bloqueado",
+)
+_CLASSES_ERRO_API_FIRECRAWL = {
+    "FirecrawlError",
+    "BadRequestError",
+    "UnauthorizedError",
+    "PaymentRequiredError",
+    "WebsiteNotSupportedError",
+    "ProviderTermsRequiredError",
+    "RequestTimeoutError",
+    "RateLimitError",
+    "InternalServerError",
+    "DNSResolutionError",
+    "TLSError",
+}
+_REGEX_HTTP_API_ERRO = re.compile(
+    r"(?:^\s*|\b(?:http\s*|status(?:\s+code)?\s*:?\s*))(400|401|402|403|404|408|409|410|422|429|500|502|503|504)\b",
+    re.I,
+)
+_MARCADORES_ERRO_API = (
+    "bad request:",
+    "unauthorized:",
+    "payment required:",
+    "website not supported:",
+    "rate limit exceeded:",
+    "internal server error:",
+)
+
+
+def eh_bloqueio_pre_api_firecrawl(erro):
+    """Identifica bloqueios ou falhas locais ocorridos antes de enviar requisicao a API Firecrawl."""
+    if erro is None:
+        return False
+    nome_classe = type(erro).__name__
+    if isinstance(erro, TimeoutError) or nome_classe in ("ReadTimeout", "CrawlJobTimeoutError"):
+        return False
+    if isinstance(erro, (ValueError, TypeError, KeyError, ConnectionError)):
+        return True
+    if nome_classe in _CLASSES_ERRO_PRE_API:
+        return True
+    texto = str(erro).lower()
+    return any(m in texto for m in _MARCADORES_PRE_API)
+
+
+def eh_erro_api_sem_cobranca_firecrawl(erro):
+    """Detecta erros HTTP/API do Firecrawl sem charge_id associado (nao consomem credito)."""
+    if erro is None:
+        return False
+    if getattr(erro, "charge_id", None):
+        return False
+    if eh_erro_cota_firecrawl(erro):
+        return True
+    modulo = str(getattr(type(erro), "__module__", "") or "")
+    nome_classe = type(erro).__name__
+    if modulo.startswith("firecrawl") or nome_classe in _CLASSES_ERRO_API_FIRECRAWL:
+        return True
+    status_attr = getattr(erro, "status_code", None)
+    if status_attr is None:
+        resp = getattr(erro, "response", None)
+        status_attr = getattr(resp, "status_code", None)
+    if isinstance(status_attr, int) and status_attr >= 400:
+        return True
+    texto = str(erro).lower()
+    if _REGEX_HTTP_API_ERRO.search(texto):
+        return True
+    return any(m in texto for m in _MARCADORES_ERRO_API)
+
+
+def estimar_custo_operacao_firecrawl(operacao="scrape", padrao=None, limite_busca=None, opcoes=None, metadata=None):
+    """
+    Estima o custo de uma operacao conforme o modelo de cobranca da API v2 do Firecrawl:
+    - saldo/uso_saldo: 0 creditos;
+    - search: 2 creditos a cada 10 resultados solicitados (minimo 2);
+    - scrape (coleta/fallback/complemento/dou): 1 credito por pagina + 4 stealth + 4 json/extract.
+    """
+    op = str(operacao or "scrape").strip().lower()
+    if op in ("saldo", "uso_saldo"):
+        return 0
+    if op == "busca":
+        if isinstance(limite_busca, int) and not isinstance(limite_busca, bool) and limite_busca > 0:
+            calc = max(2, math.ceil(limite_busca / 10) * 2)
+        else:
+            calc = 2
+        if padrao is not None:
+            return max(calc, max(0, int(padrao)))
+        return calc
+
+    opcoes_dict = opcoes if isinstance(opcoes, dict) else {}
+    num_pages = None
+    proxy_usado = opcoes_dict.get("proxy")
+    if metadata is not None:
+        if isinstance(metadata, dict):
+            num_pages = metadata.get("num_pages") if metadata.get("num_pages") is not None else metadata.get("numPages")
+            proxy_usado = metadata.get("proxy_used") or metadata.get("proxyUsed") or proxy_usado
+        else:
+            num_pages = getattr(metadata, "num_pages", None)
+            if num_pages is None:
+                num_pages = getattr(metadata, "numPages", None)
+            proxy_usado = getattr(metadata, "proxy_used", None) or getattr(metadata, "proxyUsed", None) or proxy_usado
+    paginas = num_pages if isinstance(num_pages, int) and not isinstance(num_pages, bool) and num_pages > 1 else 1
+    adicional_stealth = 4 if str(proxy_usado or "").strip().lower() == "stealth" else 0
+    formatos = opcoes_dict.get("formats")
+    adicional_json = 0
+    if isinstance(formatos, (list, tuple, set)):
+        for fmt in formatos:
+            if isinstance(fmt, dict):
+                tipo_fmt = str(fmt.get("type") or "").strip().lower()
+                if tipo_fmt in ("json", "extract") or "schema" in fmt:
+                    adicional_json = 4
+                    break
+            elif str(fmt or "").strip().lower() in ("json", "extract"):
+                adicional_json = 4
+                break
+    calc = paginas + adicional_stealth + adicional_json
+    if padrao is not None:
+        return max(calc, max(0, int(padrao)))
+    return calc
+
+
 def _host_url(url):
     return urlparse(str(url or "")).netloc.lower()
 
 
-def creditos_resposta_firecrawl(resposta, padrao=1):
+def _extrair_credits_used_obj(obj):
+    if obj is None:
+        return None
+    for campo in ("credits_used", "creditsUsed"):
+        val = obj.get(campo) if isinstance(obj, dict) else getattr(obj, campo, None)
+        if isinstance(val, int) and not isinstance(val, bool) and val >= 0:
+            return int(val)
+    return None
+
+
+def creditos_resposta_firecrawl(resposta, padrao=1, operacao="scrape", limite_busca=None, opcoes=None):
     """Extrai credits_used real reportado pelo SDK do Firecrawl, indicando se foi medido ou estimado."""
     if resposta is None:
-        return max(0, int(padrao)), False
-    candidatos = [resposta]
+        return estimar_custo_operacao_firecrawl(operacao=operacao, padrao=padrao, limite_busca=limite_busca, opcoes=opcoes), False
     meta = getattr(resposta, "metadata", None)
     if meta is None and isinstance(resposta, dict):
         meta = resposta.get("metadata")
-    if meta is not None:
-        candidatos.insert(0, meta)
-    for obj in candidatos:
-        for campo in ("credits_used", "creditsUsed"):
-            val = obj.get(campo) if isinstance(obj, dict) else getattr(obj, campo, None)
-            if isinstance(val, int) and not isinstance(val, bool) and val >= 0:
-                return int(val), True
-    web = getattr(resposta, "web", None)
-    if web is None and isinstance(resposta, dict):
-        web = resposta.get("web")
-    if isinstance(web, list) and web:
-        medidos = []
-        for item in web:
-            for campo in ("credits_used", "creditsUsed"):
-                val = item.get(campo) if isinstance(item, dict) else getattr(item, campo, None)
-                if isinstance(val, int) and not isinstance(val, bool) and val >= 0:
-                    medidos.append(int(val))
-                    break
-        if medidos:
-            return sum(medidos), True
-    return max(0, int(padrao)), False
+    for obj in (meta, resposta):
+        med = _extrair_credits_used_obj(obj)
+        if med is not None:
+            return med, True
+
+    for bucket in ("web", "news", "images"):
+        itens = getattr(resposta, bucket, None)
+        if itens is None and isinstance(resposta, dict):
+            itens = resposta.get(bucket)
+        if isinstance(itens, list) and itens:
+            medidos = []
+            for item in itens:
+                med = _extrair_credits_used_obj(item)
+                if med is None:
+                    sub_meta = item.get("metadata") if isinstance(item, dict) else getattr(item, "metadata", None)
+                    med = _extrair_credits_used_obj(sub_meta)
+                if med is not None:
+                    medidos.append(med)
+            if medidos:
+                return sum(medidos), True
+    return estimar_custo_operacao_firecrawl(
+        operacao=operacao, padrao=padrao, limite_busca=limite_busca, opcoes=opcoes, metadata=meta
+    ), False
+
+
+def creditos_erro_firecrawl(erro, operacao="scrape", padrao=1, limite_busca=None, opcoes=None):
+    """
+    Determina (custo, creditos_medidos, classificacao) para excecoes em chamadas Firecrawl:
+    - bloqueios pre-API e erros de cota/API sem charge_id nao geram consumo ficticio;
+    - erros explicitamente anotados (ex.: FalhaDou HTTP>=400 com metadata.credits_used) preservam o valor;
+    - timeouts incertos em voo aplicam estimativa conservadora.
+    """
+    if eh_erro_cota_firecrawl(erro):
+        return 0, False, "erro_cota_api"
+
+    explicito = getattr(erro, "creditos", None)
+    if isinstance(explicito, int) and not isinstance(explicito, bool):
+        custo = max(0, int(explicito))
+        if custo == 0:
+            cls = "bloqueado_antes_da_api" if eh_bloqueio_pre_api_firecrawl(erro) else "erro_sem_cobranca"
+            return 0, False, cls
+        med = bool(getattr(erro, "creditos_medidos", False))
+        return custo, med, "resposta_com_erro_origem"
+
+    if eh_bloqueio_pre_api_firecrawl(erro):
+        return 0, False, "bloqueado_antes_da_api"
+
+    if eh_erro_api_sem_cobranca_firecrawl(erro):
+        return 0, False, "erro_api_sem_cobranca"
+
+    custo_est = estimar_custo_operacao_firecrawl(
+        operacao=operacao, padrao=padrao, limite_busca=limite_busca, opcoes=opcoes
+    )
+    cls = "erro_api_com_charge_id" if getattr(erro, "charge_id", None) else "timeout_incerto_estimado"
+    return custo_est, False, cls
+
+
+@contextlib.contextmanager
+def trava_orcamento_local(caminho=None):
+    """Serializa processos locais no mesmo host ao ler/atualizar saldo e falhas Firecrawl."""
+    if fcntl is None:
+        yield
+        return
+    alvo = Path(caminho or (Path(tempfile.gettempdir()) / "boletim_firecrawl_orcamento.lock"))
+    arq = None
+    try:
+        alvo.parent.mkdir(parents=True, exist_ok=True)
+        arq = alvo.open("a+", encoding="utf-8")
+        fcntl.flock(arq.fileno(), fcntl.LOCK_EX)
+    except OSError:
+        if arq is not None:
+            try:
+                arq.close()
+            except OSError:
+                pass
+            arq = None
+    try:
+        yield
+    finally:
+        if arq is not None:
+            try:
+                fcntl.flock(arq.fileno(), fcntl.LOCK_UN)
+            except OSError:
+                pass
+            try:
+                arq.close()
+            except OSError:
+                pass
+
+
+def _parse_ts_ordem(doc):
+    if not isinstance(doc, dict):
+        return None
+    for chave in ("executado_em", "data_execucao"):
+        bruto = str(doc.get(chave) or "").strip()
+        if not bruto:
+            continue
+        try:
+            if len(bruto) == 10:
+                return datetime.datetime.combine(datetime.date.fromisoformat(bruto), datetime.time.min)
+            dt = datetime.datetime.fromisoformat(bruto)
+            if dt.tzinfo is not None:
+                dt = dt.astimezone(datetime.timezone.utc).replace(tzinfo=None)
+            return dt
+        except ValueError:
+            continue
+    return None
+
+
+def _escolher_fonte_persistencia(log_anterior, indice_dossier=None):
+    """Usa controle/creditos de dossier/indice.json quando for mais recente que log_execucao.json."""
+    base = dict(log_anterior) if isinstance(log_anterior, dict) else {}
+    if not isinstance(indice_dossier, dict):
+        return base
+    tem_estado_indice = isinstance(indice_dossier.get("controle_firecrawl"), dict) or isinstance(
+        indice_dossier.get("creditos_firecrawl"), dict
+    )
+    if not tem_estado_indice:
+        return base
+    ts_log = _parse_ts_ordem(base)
+    ts_idx = _parse_ts_ordem(indice_dossier)
+    if ts_idx is not None and (ts_log is None or ts_idx > ts_log):
+        if indice_dossier.get("data_execucao"):
+            base["data_execucao"] = indice_dossier["data_execucao"]
+        if indice_dossier.get("executado_em"):
+            base["executado_em"] = indice_dossier["executado_em"]
+        if isinstance(indice_dossier.get("controle_firecrawl"), dict):
+            base["controle_firecrawl"] = dict(indice_dossier["controle_firecrawl"])
+        if isinstance(indice_dossier.get("creditos_firecrawl"), dict):
+            base["creditos_firecrawl"] = dict(indice_dossier["creditos_firecrawl"])
+    return base
 
 
 def _extrair_saldo_persistido(log_anterior, hoje=None):
@@ -272,6 +539,7 @@ class ControladorFirecrawl:
         origem_saldo_inicial=None,
         periodo=None,
     ):
+        self._lock = threading.RLock()
         self.hoje = hoje or datetime.date.today()
         self.saldo_inicial = saldo_inicial if isinstance(saldo_inicial, int) and not isinstance(saldo_inicial, bool) else None
         self.creditos_plano = creditos_plano if isinstance(creditos_plano, int) and not isinstance(creditos_plano, bool) else COTA_MENSAL_PADRAO
@@ -290,8 +558,14 @@ class ControladorFirecrawl:
         self.creditos_por_fonte = {}
         self.creditos_por_categoria = {"coleta": 0, "fallback": 0, "complemento": 0, "busca": 0, "dou": 0}
         self.creditos_medidos_resposta = 0
+        self.creditos_estimados_nao_medidos = 0
         self.chamadas_medidas_resposta = 0
         self.chamadas_estimadas_padrao = 0
+        self.chamadas_bloqueadas_pre_api = 0
+        self.chamadas_erro_api_sem_cobranca = 0
+        self._reservas_em_voo = []
+        self.consumo_externo_detectado = 0
+        self._saldo_sincronizado_api = None
         self.quedas_por_host = {}
         self.bloqueios = []
         self.buscas_dispensadas = []
@@ -309,7 +583,9 @@ class ControladorFirecrawl:
         reserva_mensal=RESERVA_SEGURANCA_MENSAL,
         limite_quedas_host=LIMITE_QUEDAS_MESMO_HOST,
         dias_cooldown=DIAS_COOLDOWN_RECENTE,
+        indice_dossier=None,
     ):
+        fonte_persistida = _escolher_fonte_persistencia(log_anterior, indice_dossier)
         saldo_inicial = None
         creditos_plano = COTA_MENSAL_PADRAO
         origem_saldo = "indisponivel"
@@ -327,7 +603,7 @@ class ControladorFirecrawl:
             origem_saldo = "api_real"
 
         if saldo_inicial is None:
-            saldo_pers, plano_pers, periodo_pers = _extrair_saldo_persistido(log_anterior, hoje=hoje)
+            saldo_pers, plano_pers, periodo_pers = _extrair_saldo_persistido(fonte_persistida, hoje=hoje)
             if saldo_pers is not None:
                 saldo_inicial = saldo_pers
                 creditos_plano = plano_pers
@@ -342,7 +618,7 @@ class ControladorFirecrawl:
             teto_emergencia = min(int(teto_emergencia), limite_env)
 
         historico_falhas = _extrair_historico_falhas(
-            log_anterior,
+            fonte_persistida,
             urls_por_fonte=urls_por_fonte,
             hoje=hoje,
             dias_cooldown=dias_cooldown,
@@ -361,25 +637,72 @@ class ControladorFirecrawl:
             periodo=periodo,
         )
 
+    @property
+    def creditos_reservados_em_voo(self):
+        with self._lock:
+            return sum(r["custo"] for r in self._reservas_em_voo)
+
+    def _creditos_comprometidos(self):
+        return self.creditos_gastos_execucao + sum(r["custo"] for r in self._reservas_em_voo)
+
     def consumo_acumulado_conhecido(self):
-        if self.saldo_inicial is None or not isinstance(self.creditos_plano, int):
-            return None
-        return max(0, self.creditos_plano - self.saldo_inicial)
+        with self._lock:
+            if self.saldo_inicial is None or not isinstance(self.creditos_plano, int):
+                return None
+            return max(0, self.creditos_plano - self.saldo_inicial)
 
     def saldo_estimado_restante(self):
-        if self.saldo_inicial is None:
+        with self._lock:
+            if self.saldo_inicial is None and self._saldo_sincronizado_api is None:
+                return None
+            base = None if self.saldo_inicial is None else max(0, self.saldo_inicial - self.creditos_gastos_execucao)
+            if self._saldo_sincronizado_api is not None:
+                base = self._saldo_sincronizado_api if base is None else min(base, self._saldo_sincronizado_api)
+            return base
+
+    def _saldo_comprometido_restante(self):
+        est = self.saldo_estimado_restante()
+        if est is None:
             return None
-        return max(0, self.saldo_inicial - self.creditos_gastos_execucao)
+        return max(0, est - sum(r["custo"] for r in self._reservas_em_voo))
+
+    def sincronizar_saldo_api(self, saldo_api):
+        """Sincroniza o orçamento local caso chamadas concorrentes externas tenham reduzido o saldo na API."""
+        valor = None
+        if isinstance(saldo_api, dict):
+            candidato = saldo_api.get("saldo_restante")
+            if isinstance(candidato, int) and not isinstance(candidato, bool) and candidato >= 0:
+                valor = int(candidato)
+        elif isinstance(saldo_api, int) and not isinstance(saldo_api, bool) and saldo_api >= 0:
+            valor = int(saldo_api)
+        if valor is None:
+            return
+        with self._lock:
+            if isinstance(saldo_api, dict):
+                if isinstance(saldo_api.get("creditos_do_plano"), int) and not isinstance(saldo_api.get("creditos_do_plano"), bool):
+                    self.creditos_plano = int(saldo_api["creditos_do_plano"])
+                if self.periodo is None and isinstance(saldo_api.get("periodo"), dict):
+                    self.periodo = dict(saldo_api["periodo"])
+            if self.saldo_inicial is None:
+                self.saldo_inicial = valor + self.creditos_gastos_execucao
+                self.origem_saldo_inicial = "api_real"
+                self._saldo_sincronizado_api = valor
+                return
+            est_atual = max(0, self.saldo_inicial - self.creditos_gastos_execucao)
+            if valor < est_atual:
+                self.consumo_externo_detectado = max(self.consumo_externo_detectado, est_atual - valor)
+                self._saldo_sincronizado_api = valor if self._saldo_sincronizado_api is None else min(self._saldo_sincronizado_api, valor)
 
     def finalizar_execucao(self, saldo_final_api=None):
-        if isinstance(saldo_final_api, dict):
-            valor = saldo_final_api.get("saldo_restante")
-            if isinstance(valor, int) and not isinstance(valor, bool):
-                self.saldo_final_real = int(valor)
-            if self.periodo is None and isinstance(saldo_final_api.get("periodo"), dict):
-                self.periodo = dict(saldo_final_api["periodo"])
-        elif isinstance(saldo_final_api, int) and not isinstance(saldo_final_api, bool):
-            self.saldo_final_real = int(saldo_final_api)
+        with self._lock:
+            if isinstance(saldo_final_api, dict):
+                valor = saldo_final_api.get("saldo_restante")
+                if isinstance(valor, int) and not isinstance(valor, bool):
+                    self.saldo_final_real = int(valor)
+                if self.periodo is None and isinstance(saldo_final_api.get("periodo"), dict):
+                    self.periodo = dict(saldo_final_api["periodo"])
+            elif isinstance(saldo_final_api, int) and not isinstance(saldo_final_api, bool):
+                self.saldo_final_real = int(saldo_final_api)
 
     def prioridade_fonte(self, nome):
         return PRIORIDADE_FONTES.get(nome, "P2")
@@ -427,20 +750,54 @@ class ControladorFirecrawl:
         self.decisoes.append(item)
         return False, motivo
 
-    def _aprovar(self, alvo, operacao, motivo, custo=1):
-        self.decisoes.append({"alvo": alvo, "operacao": operacao, "motivo": motivo, "custo": custo, "autorizado": True})
+    def _aprovar(self, alvo, operacao, motivo, custo=1, host="", eh_fallback=False):
+        custo_norm = max(0, int(custo or 0))
+        if custo_norm > 0:
+            self._reservas_em_voo.append(
+                {
+                    "alvo": str(alvo or ""),
+                    "operacao": str(operacao or ""),
+                    "custo": custo_norm,
+                    "host": str(host or "").lower(),
+                    "eh_fallback": bool(eh_fallback),
+                }
+            )
+        self.decisoes.append({"alvo": alvo, "operacao": operacao, "motivo": motivo, "custo": custo_norm, "autorizado": True})
         return True, "ok"
+
+    def cancelar_reserva(self, alvo, operacao=""):
+        with self._lock:
+            return self._consumir_reserva(alvo, operacao)
+
+    def _consumir_reserva(self, fonte, operacao, url=""):
+        alvo_norm = str(fonte or "")
+        op_norm = str(operacao or "")
+        alvo_busca = f"busca:{url}" if url else ""
+        preferencias = [
+            lambda r: r["alvo"] == alvo_norm and r["operacao"] == op_norm,
+            lambda r: op_norm == "complemento" and r["alvo"] == alvo_norm and r["operacao"] == "fallback",
+            lambda r: op_norm == "busca" and alvo_busca and r["alvo"] == alvo_busca and r["operacao"] == "busca",
+            lambda r: op_norm == "busca" and r["operacao"] == "busca",
+            lambda r: op_norm == "dou" and r["operacao"] == "dou",
+            lambda r: r["alvo"] == alvo_norm,
+        ]
+        for pred in preferencias:
+            for idx, r in enumerate(self._reservas_em_voo):
+                if pred(r):
+                    self._reservas_em_voo.pop(idx)
+                    return True
+        return False
 
     def _checar_orcamento(self, alvo, operacao, prioridade, custo):
         if self.cota_esgotada_api:
             return False, "cota_api_firecrawl_esgotada"
-        restante = self.saldo_estimado_restante()
+        restante = self._saldo_comprometido_restante()
         if restante is not None and restante < custo:
             return False, "orcamento_mensal_esgotado"
         if restante is not None and restante <= self.reserva_mensal and prioridade != "P1":
             return False, "reserva_mensal_somente_p1"
         teto = self.teto_emergencia if prioridade == "P1" else self.teto_diario
-        if self.creditos_gastos_execucao + custo > teto:
+        if self._creditos_comprometidos() + custo > teto:
             return False, "teto_diario_atingido"
         return True, "ok"
 
@@ -456,57 +813,63 @@ class ControladorFirecrawl:
         nome = (fonte_dict or {}).get("fonte", "")
         url = (fonte_dict or {}).get("url", "")
         operacao = "fallback" if eh_fallback else "coleta"
-        if self.cota_esgotada_api:
-            return self._recusar(nome, operacao, "cota_api_firecrawl_esgotada", custo)
-        if not self.eh_elegivel_fallback(fonte_dict):
-            return self._recusar(nome, operacao, "fonte_inelegivel_firecrawl", custo)
-        if not forcar_sonda and self._em_cooldown(nome, url):
-            return self._recusar(nome, operacao, "cooldown_tentativa_inutil_recente", custo)
         host_alvo = (host or _host_url(url)).lower()
-        if eh_fallback and host_alvo and self.quedas_por_host.get(host_alvo, 0) >= self.limite_quedas_host:
-            return self._recusar(nome, operacao, "disjuntor_cascata_host", custo)
+        with self._lock:
+            if self.cota_esgotada_api:
+                return self._recusar(nome, operacao, "cota_api_firecrawl_esgotada", custo)
+            if not self.eh_elegivel_fallback(fonte_dict):
+                return self._recusar(nome, operacao, "fonte_inelegivel_firecrawl", custo)
+            if not forcar_sonda and self._em_cooldown(nome, url):
+                return self._recusar(nome, operacao, "cooldown_tentativa_inutil_recente", custo)
+            quedas_em_voo = sum(
+                1 for r in self._reservas_em_voo if r["eh_fallback"] and r["host"] == host_alvo
+            ) if host_alvo else 0
+            if eh_fallback and host_alvo and (self.quedas_por_host.get(host_alvo, 0) + quedas_em_voo) >= self.limite_quedas_host:
+                return self._recusar(nome, operacao, "disjuntor_cascata_host", custo)
 
-        prioridade = self.prioridade_fonte(nome)
-        permitido, motivo = self._checar_orcamento(nome, operacao, prioridade, custo)
-        if not permitido:
-            return self._recusar(nome, operacao, motivo, custo)
-        return self._aprovar(nome, operacao, motivo_gatilho or operacao, custo)
+            prioridade = self.prioridade_fonte(nome)
+            permitido, motivo = self._checar_orcamento(nome, operacao, prioridade, custo)
+            if not permitido:
+                return self._recusar(nome, operacao, motivo, custo)
+            return self._aprovar(nome, operacao, motivo_gatilho or operacao, custo, host=host_alvo, eh_fallback=eh_fallback)
 
     def autorizar_busca(self, escopo_alvo, registros_de_pe, custo=2):
         nomes = [r.get("fonte", "") for r in (registros_de_pe or [])]
         alvo = f"busca:{escopo_alvo}"
-        if self.cota_esgotada_api:
-            return self._recusar(alvo, "busca", "cota_api_firecrawl_esgotada", custo)
+        with self._lock:
+            if self.cota_esgotada_api:
+                return self._recusar(alvo, "busca", "cota_api_firecrawl_esgotada", custo)
 
-        de_pe = [r for r in (registros_de_pe or []) if r.get("status") in ("ok", "conteudo_nao_extraido")]
-        if de_pe and all(
-            r.get("estruturado")
-            and r.get("status") == "ok"
-            and not r.get("paginacao_incompleta")
-            and (r.get("metodo_usado") == "volto" or (r.get("publicacoes_listadas") or 0) >= 10)
-            for r in de_pe
-        ):
-            self.buscas_dispensadas.append({"escopo": escopo_alvo, "fontes": nomes, "motivo": "coleta_direta_integra_busca_dispensada"})
-            return self._recusar(alvo, "busca", "coleta_direta_integra_busca_dispensada", custo)
+            de_pe = [r for r in (registros_de_pe or []) if r.get("status") in ("ok", "conteudo_nao_extraido")]
+            if de_pe and all(
+                r.get("estruturado")
+                and r.get("status") == "ok"
+                and not r.get("paginacao_incompleta")
+                and (r.get("metodo_usado") == "volto" or (r.get("publicacoes_listadas") or 0) >= 10)
+                for r in de_pe
+            ):
+                self.buscas_dispensadas.append({"escopo": escopo_alvo, "fontes": nomes, "motivo": "coleta_direta_integra_busca_dispensada"})
+                return self._recusar(alvo, "busca", "coleta_direta_integra_busca_dispensada", custo)
 
-        prioridades = [self.prioridade_fonte(n) for n in nomes]
-        prioridade_busca = "P2" if "P1" in prioridades or "P2" in prioridades else "P3"
-        # Busca complementar nunca consome a reserva exclusiva de emergencia P1.
-        restante = self.saldo_estimado_restante()
-        if restante is not None and restante < custo:
-            return self._recusar(alvo, "busca", "orcamento_mensal_esgotado", custo)
-        if restante is not None and restante <= self.reserva_mensal:
-            return self._recusar(alvo, "busca", "reserva_mensal_somente_p1", custo)
-        if self.creditos_gastos_execucao + custo > self.teto_diario:
-            return self._recusar(alvo, "busca", "teto_diario_atingido", custo)
-        return self._aprovar(alvo, "busca", f"busca_{prioridade_busca}", custo)
+            prioridades = [self.prioridade_fonte(n) for n in nomes]
+            prioridade_busca = "P2" if "P1" in prioridades or "P2" in prioridades else "P3"
+            # Busca complementar nunca consome a reserva exclusiva de emergencia P1.
+            restante = self._saldo_comprometido_restante()
+            if restante is not None and restante < custo:
+                return self._recusar(alvo, "busca", "orcamento_mensal_esgotado", custo)
+            if restante is not None and restante <= self.reserva_mensal:
+                return self._recusar(alvo, "busca", "reserva_mensal_somente_p1", custo)
+            if self._creditos_comprometidos() + custo > self.teto_diario:
+                return self._recusar(alvo, "busca", "teto_diario_atingido", custo)
+            return self._aprovar(alvo, "busca", f"busca_{prioridade_busca}", custo)
 
     def autorizar_dou(self, operacao, secao="", custo=1):
         alvo = f"dou:{secao or operacao}"
-        permitido, motivo = self._checar_orcamento(alvo, "dou", "P1", custo)
-        if not permitido:
-            return self._recusar(alvo, "dou", motivo, custo)
-        return self._aprovar(alvo, "dou", operacao, custo)
+        with self._lock:
+            permitido, motivo = self._checar_orcamento(alvo, "dou", "P1", custo)
+            if not permitido:
+                return self._recusar(alvo, "dou", motivo, custo)
+            return self._aprovar(alvo, "dou", operacao, custo)
 
     def registrar_uso(
         self,
@@ -520,63 +883,102 @@ class ControladorFirecrawl:
         host="",
         eh_fallback=False,
         creditos_medidos=False,
+        classificacao="",
     ):
-        if eh_erro_cota_firecrawl(erro):
-            self.cota_esgotada_api = True
-            creditos = 0
-        custo = max(0, int(creditos or 0))
-        self.creditos_gastos_execucao += custo
-        if creditos_medidos:
-            self.chamadas_medidas_resposta += 1
-            self.creditos_medidos_resposta += custo
-        else:
-            self.chamadas_estimadas_padrao += 1
-        if fonte:
-            self.creditos_por_fonte[fonte] = self.creditos_por_fonte.get(fonte, 0) + custo
-            if sucesso and status == "ok":
-                self.historico_falhas.pop(fonte, None)
-            elif custo > 0 and fonte != "DOU" and (not sucesso or status in ("erro", "erro_conteudo_origem")):
-                self.historico_falhas[fonte] = {
-                    "data": self.hoje.isoformat(),
-                    "url": str(url or ""),
-                    "status": str(status or "erro"),
-                    "erro": str(erro or "")[:240],
-                }
-        cat = operacao if operacao in self.creditos_por_categoria else "coleta"
-        self.creditos_por_categoria[cat] += custo
-        host_alvo = (host or _host_url(url)).lower()
-        if eh_fallback and host_alvo and custo > 0:
-            self.quedas_por_host[host_alvo] = self.quedas_por_host.get(host_alvo, 0) + 1
+        with self._lock:
+            self._consumir_reserva(fonte, operacao, url=url)
+            if eh_erro_cota_firecrawl(erro) or classificacao == "erro_cota_api":
+                self.cota_esgotada_api = True
+                creditos = 0
+                classificacao = classificacao or "erro_cota_api"
+            custo = max(0, int(creditos or 0))
+            self.creditos_gastos_execucao += custo
+            if self._saldo_sincronizado_api is not None and custo > 0:
+                self._saldo_sincronizado_api = max(0, self._saldo_sincronizado_api - custo)
+
+            if classificacao == "bloqueado_antes_da_api":
+                self.chamadas_bloqueadas_pre_api += 1
+            elif custo == 0 and not sucesso:
+                self.chamadas_erro_api_sem_cobranca += 1
+            elif creditos_medidos:
+                self.chamadas_medidas_resposta += 1
+                self.creditos_medidos_resposta += custo
+            elif custo > 0:
+                self.chamadas_estimadas_padrao += 1
+                self.creditos_estimados_nao_medidos += custo
+
+            if fonte:
+                self.creditos_por_fonte[fonte] = self.creditos_por_fonte.get(fonte, 0) + custo
+                if sucesso and status == "ok":
+                    self.historico_falhas.pop(fonte, None)
+                elif custo > 0 and fonte != "DOU" and (not sucesso or status in ("erro", "erro_conteudo_origem")):
+                    self.historico_falhas[fonte] = {
+                        "data": self.hoje.isoformat(),
+                        "url": str(url or ""),
+                        "status": str(status or "erro"),
+                        "erro": str(erro or "")[:240],
+                    }
+            cat = operacao if operacao in self.creditos_por_categoria else "coleta"
+            self.creditos_por_categoria[cat] += custo
+            host_alvo = (host or _host_url(url)).lower()
+            if eh_fallback and host_alvo and custo > 0:
+                self.quedas_por_host[host_alvo] = self.quedas_por_host.get(host_alvo, 0) + 1
 
     def resumo(self):
-        consumo_real_api = None
-        if (
-            self.origem_saldo_inicial == "api_real"
-            and isinstance(self.saldo_inicial, int)
-            and isinstance(self.saldo_final_real, int)
-        ):
-            consumo_real_api = max(0, self.saldo_inicial - self.saldo_final_real)
-        return {
-            "saldo_inicial": self.saldo_inicial,
-            "origem_saldo_inicial": self.origem_saldo_inicial,
-            "creditos_do_plano": self.creditos_plano,
-            "periodo": dict(self.periodo) if isinstance(self.periodo, dict) else None,
-            "consumo_acumulado_conhecido": self.consumo_acumulado_conhecido(),
-            "saldo_estimado_restante": self.saldo_estimado_restante(),
-            "saldo_final_real": self.saldo_final_real,
-            "consumo_real_api": consumo_real_api,
-            "creditos_gastos_execucao": self.creditos_gastos_execucao,
-            "creditos_medidos_resposta": self.creditos_medidos_resposta,
-            "chamadas_medidas_resposta": self.chamadas_medidas_resposta,
-            "chamadas_estimadas_padrao": self.chamadas_estimadas_padrao,
-            "teto_diario": self.teto_diario,
-            "teto_emergencia": self.teto_emergencia,
-            "reserva_mensal": self.reserva_mensal,
-            "cota_esgotada_api": self.cota_esgotada_api,
-            "por_categoria": dict(self.creditos_por_categoria),
-            "quedas_por_host": dict(self.quedas_por_host),
-            "historico_falhas": dict(self.historico_falhas),
-            "bloqueios": list(self.bloqueios),
-            "buscas_dispensadas": list(self.buscas_dispensadas),
-            "decisoes": list(self.decisoes),
-        }
+        with self._lock:
+            consumo_real_api = None
+            if (
+                self.origem_saldo_inicial == "api_real"
+                and isinstance(self.saldo_inicial, int)
+                and isinstance(self.saldo_final_real, int)
+            ):
+                consumo_real_api = max(0, self.saldo_inicial - self.saldo_final_real)
+            est_rest = None
+            if self.saldo_inicial is not None or self._saldo_sincronizado_api is not None:
+                est_rest = None if self.saldo_inicial is None else max(0, self.saldo_inicial - self.creditos_gastos_execucao)
+                if self._saldo_sincronizado_api is not None:
+                    est_rest = self._saldo_sincronizado_api if est_rest is None else min(est_rest, self._saldo_sincronizado_api)
+            consumo_acum = (
+                max(0, self.creditos_plano - self.saldo_inicial)
+                if self.saldo_inicial is not None and isinstance(self.creditos_plano, int)
+                else None
+            )
+            return {
+                "saldo_inicial": self.saldo_inicial,
+                "origem_saldo_inicial": self.origem_saldo_inicial,
+                "creditos_do_plano": self.creditos_plano,
+                "periodo": dict(self.periodo) if isinstance(self.periodo, dict) else None,
+                "consumo_acumulado_conhecido": consumo_acum,
+                "saldo_estimado_restante": est_rest,
+                "saldo_final_real": self.saldo_final_real,
+                "consumo_real_api": consumo_real_api,
+                "creditos_gastos_execucao": self.creditos_gastos_execucao,
+                "creditos_medidos_resposta": self.creditos_medidos_resposta,
+                "creditos_estimados_nao_medidos": self.creditos_estimados_nao_medidos,
+                "creditos_reservados_em_voo": sum(r["custo"] for r in self._reservas_em_voo),
+                "chamadas_medidas_resposta": self.chamadas_medidas_resposta,
+                "chamadas_estimadas_padrao": self.chamadas_estimadas_padrao,
+                "chamadas_bloqueadas_pre_api": self.chamadas_bloqueadas_pre_api,
+                "chamadas_erro_api_sem_cobranca": self.chamadas_erro_api_sem_cobranca,
+                "consumo_externo_detectado": self.consumo_externo_detectado,
+                "consumo_real": {
+                    "api_delta": consumo_real_api,
+                    "medido_respostas": self.creditos_medidos_resposta,
+                    "chamadas_medidas": self.chamadas_medidas_resposta,
+                },
+                "consumo_estimado": {
+                    "nao_medido": self.creditos_estimados_nao_medidos,
+                    "total_conservador": self.creditos_gastos_execucao,
+                    "chamadas_estimadas": self.chamadas_estimadas_padrao,
+                },
+                "teto_diario": self.teto_diario,
+                "teto_emergencia": self.teto_emergencia,
+                "reserva_mensal": self.reserva_mensal,
+                "cota_esgotada_api": self.cota_esgotada_api,
+                "por_categoria": dict(self.creditos_por_categoria),
+                "quedas_por_host": dict(self.quedas_por_host),
+                "historico_falhas": dict(self.historico_falhas),
+                "bloqueios": list(self.bloqueios),
+                "buscas_dispensadas": list(self.buscas_dispensadas),
+                "decisoes": list(self.decisoes),
+            }

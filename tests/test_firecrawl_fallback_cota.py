@@ -543,6 +543,256 @@ class TesteFirecrawlFallbackECota(unittest.TestCase):
         saida_cred = gb.creditos_da_execucao({"total": 4, "dou": 0}, {"saldo_restante": 925}, saldo_inicial={"saldo_restante": 929})
         self.assertEqual(saida_cred["consumo_real_api"], 4)
 
+    def test_19_bloqueio_pre_api_e_erros_api_sem_consumo_ficticio(self):
+        # Cenario 1: Destaques do D.O.U. bloqueado antes da API -> 0 creditos (nao gera 1 credito estimado nem entra em cooldown).
+        fonte_destaques = {
+            "fonte": "Destaques do D.O.U.",
+            "categoria": "Diário Oficial da União",
+            "url": "https://www.in.gov.br/destaques-do-dou",
+            "coleta": "firecrawl",
+            "ativo": True,
+        }
+        fonte_anp = {
+            "fonte": "ANP | Notícias",
+            "categoria": "Petróleo e Gás",
+            "url": "https://www.gov.br/anp/pt-br/noticias",
+            "coleta": "html",
+            "busca": True,
+            "ativo": True,
+        }
+
+        class FakePaymentRequiredError(Exception):
+            __module__ = "firecrawl.v2.utils.error_handler"
+            status_code = 402
+            charge_id = None
+
+        class FakeServerErrorSemCobranca(Exception):
+            __module__ = "firecrawl.v2.utils.error_handler"
+            status_code = 503
+            charge_id = None
+
+        fc = _FirecrawlFalso(
+            erro_scrape={"in.gov.br": ConnectionError("bloqueado_sem_credencial: falha local antes da API")},
+            erro_busca=FakeServerErrorSemCobranca("503 Service Unavailable"),
+        )
+        ctrl = cf.ControladorFirecrawl(hoje=HOJE, saldo_inicial=900, origem_saldo_inicial="api_real")
+        material, buscas = gb.coletar(
+            fc,
+            [fonte_destaques, fonte_anp],
+            INICIO,
+            HOJE,
+            pausa=0,
+            cliente=_ClienteFalsoBase(),
+            coletor=lambda cli, f, ini, fim: {
+                "publicacoes": [_pub()],
+                "listadas": 1,
+                "paginacao_incompleta": True,  # força busca complementar nao dispensada
+                "texto": "ok",
+                "requisicoes": 1,
+            },
+            controlador=ctrl,
+        )
+        # Note que ANP tem paginacao_incompleta=True e tambem tentaria complemento na camada 2; bloqueie ANP de scrape
+        # apenas validando Destaques + DOU + busca com erro 503 sem charge_id.
+        por_nome = {m["fonte"]: m for m in material}
+        dest = por_nome["Destaques do D.O.U."]
+        self.assertEqual(dest["creditos_firecrawl"], 0)
+        self.assertEqual(dest["creditos_firecrawl_coleta"], 0)
+        self.assertEqual(dest["creditos_firecrawl_reais"], 0)
+        self.assertEqual(dest["creditos_firecrawl_estimados"], 0)
+        self.assertEqual(dest["metodo_usado"], "firecrawl_bloqueado")
+
+        self.assertEqual(len(buscas), 1)
+        self.assertTrue(buscas[0].get("sem_cobranca"))
+        self.assertEqual(buscas[0].get("creditos_firecrawl"), 0)
+
+        # Tambem valida DOU Secao 1 com bloqueio pre-API e erro HTTP 402 sem charge_id direto em creditos_erro_firecrawl.
+        res_dou = cdou.coletar(
+            fc,
+            ["dou1"],
+            HOJE,
+            esperar=lambda: None,
+            termos={s: [] for s in gb.SLUGS},
+            credenciais=("", ""),
+            controlador_firecrawl=ctrl,
+        )
+        self.assertEqual(res_dou["secoes"]["dou1"]["creditos"], 0)
+        self.assertEqual(cf.creditos_erro_firecrawl(FakePaymentRequiredError("402 Payment Required")), (0, False, "erro_cota_api"))
+        self.assertEqual(cf.creditos_erro_firecrawl(FakeServerErrorSemCobranca("503")), (0, False, "erro_api_sem_cobranca"))
+        self.assertEqual(cf.creditos_erro_firecrawl(TimeoutError("read timed out"), operacao="scrape"), (1, False, "timeout_incerto_estimado"))
+        self.assertEqual(
+            cf.creditos_erro_firecrawl(
+                types.SimpleNamespace(__str__=lambda s: "502", charge_id="chg_abc") if False else RuntimeError("502")
+            ),
+            (0, False, "erro_api_sem_cobranca"),
+        )
+        err_com_charge = Exception("timeout gateway")
+        err_com_charge.charge_id = "chg_abc"
+        self.assertEqual(cf.creditos_erro_firecrawl(err_com_charge, operacao="busca", limite_busca=10), (2, False, "erro_api_com_charge_id"))
+
+        # Bloqueio pre-API + 503 sem cobranca nao produzem credito estimado nem poluem cooldown.
+        resumo = ctrl.resumo()
+        self.assertEqual(resumo["chamadas_bloqueadas_pre_api"], 2)  # Destaques + DOU
+        self.assertGreaterEqual(resumo["chamadas_erro_api_sem_cobranca"], 1)
+        self.assertNotIn("Destaques do D.O.U.", resumo["historico_falhas"])
+        self.assertEqual(gb.creditos_estimados([dest] + res_dou_list_helper(res_dou) if False else [dest], buscas)["dou"], 0)
+        cred_est = gb.creditos_estimados([dest], buscas)
+        self.assertEqual(cred_est["buscas"], 0)
+        self.assertEqual(cred_est["creditos_buscas"], 0)
+        self.assertEqual(cred_est["total"], 0)
+
+    def test_20_separacao_consumo_real_vs_estimado_modelo_cobranca_e_recuperacao_dossier(self):
+        import tempfile
+
+        # 1. Modelo de cobranca oficial Firecrawl v2
+        self.assertEqual(cf.estimar_custo_operacao_firecrawl("saldo"), 0)
+        self.assertEqual(cf.estimar_custo_operacao_firecrawl("busca", limite_busca=10), 2)
+        self.assertEqual(cf.estimar_custo_operacao_firecrawl("busca", limite_busca=25), 6)
+        self.assertEqual(
+            cf.estimar_custo_operacao_firecrawl(
+                "scrape",
+                opcoes={"proxy": "stealth", "formats": [{"type": "json", "schema": {}}]},
+                metadata={"num_pages": 2, "proxy_used": "stealth"},
+            ),
+            10,
+        )
+
+        # 2. Separacao estrita: Fonte Real (credits_used=3 medido) + Fonte Nao Medida (1 est) + Busca Nao Medida (2 est)
+        fonte_real = {"fonte": "Fonte Real", "url": "https://www.gov.br/real/noticias", "categoria": "Teste", "coleta": "firecrawl", "ativo": True}
+        fonte_est = {"fonte": "Fonte Est", "url": "https://www.gov.br/est/noticias", "categoria": "Teste", "coleta": "firecrawl", "busca": True, "ativo": True}
+
+        def fake_scrape(url, **kw):
+            if "real" in url:
+                return types.SimpleNamespace(markdown="Conteúdo real " * 60, metadata=types.SimpleNamespace(credits_used=3, status_code=200))
+            return types.SimpleNamespace(markdown="Conteúdo est " * 60, metadata=None)
+
+        fc = types.SimpleNamespace(
+            scrape=fake_scrape,
+            search=lambda q, limit=10: types.SimpleNamespace(web=[]),
+            get_credit_usage=lambda: types.SimpleNamespace(remaining_credits=894, plan_credits=1000, billing_period_start="2026-11-27", billing_period_end="2026-12-27"),
+        )
+        saldo_ini = {"saldo_restante": 900, "creditos_do_plano": 1000, "periodo": {"inicio": "2026-11-27", "fim": "2026-12-27"}}
+        ctrl = cf.ControladorFirecrawl.para_execucao(hoje=HOJE, saldo_api=saldo_ini)
+        material, buscas = gb.coletar(fc, [fonte_real, fonte_est], INICIO, HOJE, pausa=0, controlador=ctrl)
+        saldo_fim = {"saldo_restante": 894, "creditos_do_plano": 1000}
+        ctrl.finalizar_execucao(saldo_fim)
+        res = ctrl.resumo()
+        cred_est = gb.creditos_estimados(material, buscas)
+        cred_exec = gb.creditos_da_execucao(cred_est, saldo_fim, saldo_inicial=saldo_ini, resumo_controle=res)
+
+        self.assertEqual(res["consumo_real"]["medido_respostas"], 3)
+        self.assertEqual(res["consumo_real"]["chamadas_medidas"], 1)
+        self.assertEqual(res["consumo_real"]["api_delta"], 6)
+        self.assertEqual(res["consumo_estimado"]["nao_medido"], 3)  # 1 scrape + 2 search sem metadata.credits_used
+        self.assertEqual(res["consumo_estimado"]["chamadas_estimadas"], 2)
+        self.assertEqual(res["creditos_gastos_execucao"], 6)
+
+        self.assertEqual(cred_est["creditos_coletas"], 4)  # 3 + 1
+        self.assertEqual(cred_est["creditos_buscas"], 2)
+        self.assertEqual(cred_est["total"], 6)
+        self.assertEqual(cred_exec["creditos_reais_medidos"], 3)
+        self.assertEqual(cred_exec["creditos_estimados_nao_medidos"], 3)
+        self.assertEqual(cred_exec["chamadas_bloqueadas_pre_api"], 0)
+        self.assertEqual(cred_exec["consumo_real_api"], 6)
+
+        # 3. Recuperacao via dossier/indice.json quando execucao anterior travou antes de gravar log_execucao.json
+        with tempfile.TemporaryDirectory() as tmp:
+            pasta = Path(tmp)
+            gb.salvar_dossier(
+                material,
+                {
+                    "data_execucao": HOJE.isoformat(),
+                    "executado_em": "2026-12-07T14:00:00-03:00",
+                    "creditos_firecrawl": cred_exec,
+                    "controle_firecrawl": res,
+                },
+                pasta=pasta,
+            )
+            indice_salvo = json.loads((pasta / "indice.json").read_text(encoding="utf-8"))
+            log_antigo = {
+                "data_execucao": "2026-12-06",
+                "executado_em": "2026-12-06T09:00:00-03:00",
+                "creditos_firecrawl": {"saldo_restante": 950, "creditos_do_plano": 1000},
+                "controle_firecrawl": {"saldo_estimado_restante": 950, "historico_falhas": {}},
+            }
+            ctrl_rec = cf.ControladorFirecrawl.para_execucao(
+                hoje=datetime.date(2026, 12, 8),
+                saldo_api={"saldo_restante": None},
+                log_anterior=log_antigo,
+                indice_dossier=indice_salvo,
+            )
+            self.assertEqual(ctrl_rec.saldo_inicial, 894)
+            self.assertEqual(ctrl_rec.origem_saldo_inicial, "persistido_log_anterior")
+
+    def test_21_concorrencia_threads_reserva_atomica_e_sincronizacao_externa(self):
+        import tempfile
+        import threading
+
+        ctrl = cf.ControladorFirecrawl(hoje=HOJE, saldo_inicial=900, teto_diario=3, limite_quedas_host=4, origem_saldo_inicial="api_real")
+        autorizacoes = []
+        lock_local = threading.Lock()
+        barreira = threading.Barrier(8)
+
+        def trabalhador(idx):
+            fonte = {"fonte": f"Fonte Conc {idx}", "url": f"https://www.gov.br/f{idx}", "coleta": "html", "ativo": True}
+            barreira.wait()
+            ok, motivo = ctrl.autorizar_coleta(fonte, eh_fallback=True, host="www.gov.br", custo=1)
+            with lock_local:
+                autorizacoes.append((idx, ok, motivo))
+
+        threads = [threading.Thread(target=trabalhador, args=(i,)) for i in range(8)]
+        for t in threads:
+            t.start()
+        for t in threads:
+            t.join()
+
+        permitidas = [idx for idx, ok, _ in autorizacoes if ok]
+        self.assertEqual(len(permitidas), 3)
+        self.assertEqual(ctrl.creditos_reservados_em_voo, 3)
+
+        # Libera uma reserva e confirma sincronizacao externa mid-run bloqueando P2 abaixo da reserva de 150.
+        vencedor = permitidas[0]
+        ctrl.registrar_uso(
+            f"Fonte Conc {vencedor}",
+            "fallback",
+            1,
+            sucesso=True,
+            status="ok",
+            url=f"https://www.gov.br/f{vencedor}",
+            eh_fallback=True,
+        )
+        self.assertEqual(ctrl.creditos_reservados_em_voo, 2)
+
+        # Sincronizacao externa mid-run: saldo caiu na API para 148 (abaixo da reserva de 150) por runner externo.
+        ctrl_sync = cf.ControladorFirecrawl(hoje=HOJE, saldo_inicial=155, origem_saldo_inicial="api_real")
+        fonte_p2 = {"fonte": "Fonte P2 Busca", "url": "https://www.gov.br/p2/noticias", "categoria": "Teste", "coleta": "firecrawl", "busca": True, "ativo": True}
+        chamadas_saldo = {"n": 0}
+
+        def get_usage():
+            chamadas_saldo["n"] += 1
+            return types.SimpleNamespace(
+                remaining_credits=147,
+                plan_credits=1000,
+                billing_period_start="2026-11-27",
+                billing_period_end="2026-12-27",
+            )
+
+        fc_sync = types.SimpleNamespace(
+            scrape=lambda url, **kw: types.SimpleNamespace(markdown="Conteúdo P2 " * 60, metadata=types.SimpleNamespace(credits_used=1, status_code=200)),
+            search=lambda q, limit=10: (_ for _ in ()).throw(AssertionError("Busca P2 nao deveria rodar abaixo da reserva de 150")),
+            get_credit_usage=get_usage,
+        )
+        _, buscas_sync = gb.coletar(fc_sync, [fonte_p2], INICIO, HOJE, pausa=0, controlador=ctrl_sync)
+        self.assertGreaterEqual(chamadas_saldo["n"], 1)
+        self.assertEqual(ctrl_sync.saldo_estimado_restante(), 147)
+        self.assertGreater(ctrl_sync.consumo_externo_detectado, 0)
+        self.assertEqual(buscas_sync[0].get("motivo_dispensa"), "reserva_mensal_somente_p1")
+
+        # Trava local via flock nao gera erro em ambiente POSIX.
+        with tempfile.TemporaryDirectory() as tmp:
+            with cf.trava_orcamento_local(Path(tmp) / "orc.lock"):
+                self.assertTrue((Path(tmp) / "orc.lock").exists())
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

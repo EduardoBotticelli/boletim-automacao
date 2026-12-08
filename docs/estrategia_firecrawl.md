@@ -141,3 +141,25 @@ As 12 salvaguardas implementadas em [`scripts/controle_firecrawl.py`](../scripts
 | **Intensivo** *(instabilidades recorrentes no INLABS e `gov.br`: `4` dias DOU completo `22` cr/dia + `3` dias limitados pelo teto `35` cr/dia + `15` dias esperados `~5` cr/dia)* | `22` cr | `15 × 2 = 30` cr | `3 × 35 = 105` cr *(limitados por disjuntor host `4` + teto `35`)* + `~45` cr nos 15 dias normais | `4 × 22 = 88` cr *(limitado pelo teto DOU + emergência `55`)* | **`290` cr/mês** *(máximo teórico com estresse extremo diário em `10d×35 + 5d×55 + 7d×5` = `660` cr/mês)* | `710` cr *(ou `340` cr sob estresse extremo contínuo)* | **Sim (`>= 340` > `150`)** |
 
 **Conclusão operacional:** a cota de **`1.000` créditos/mês** passa de um regime que oscilava entre desperdício diário cego (`5–6` cr/dia inúteis) e tempestades de `32–54` créditos para um regime previsível (`~8–30` cr/mês em operação nominal e `~108` cr/mês no cenário esperado), liberando orçamento real para recuperar quedas legítimas e páginas truncadas sem jamais comprometer a reserva mensal de emergência (`150` créditos) do núcleo `P1`.
+
+---
+
+## 6. Contabilização Real vs. Estimada, Bloqueios Pré-API e Concorrência
+
+Para eliminar o falso consumo identificado na validação de `08/12/2026` (em que `Destaques do D.O.U.` registrou `1` crédito estimado apesar de bloqueado antes da API, enquanto o DOU registrou `0`) e proteger a cota entre execuções no GitHub Actions:
+
+1. **Modelo de cobrança da API v2 do Firecrawl (`estimar_custo_operacao_firecrawl` e `creditos_resposta_firecrawl`):**
+   - `get_credit_usage` (`saldo` / `uso_saldo`): `0` créditos;
+   - `scrape` (`coleta` / `fallback` / `complemento` / `dou`): `max(1, num_pages)` + `4` se `proxy == "stealth"` + `4` se houver formato `json`/`extract` (nunca abaixo de `credits_used` quando informado em `metadata`);
+   - `search` (`busca`): `2` créditos a cada `10` resultados solicitados (mínimo `2`).
+2. **Separação estrita entre consumo real e estimado (`registrar_uso`, `resumo`, `creditos_da_execucao`):**
+   - **Consumo real:** `consumo_real.api_delta` (`saldo_inicial - saldo_final_real`, quando ambos vêm de `api_real`) e `consumo_real.medido_respostas` (`creditos_medidos_resposta`, vindo diretamente de `metadata.credits_used` / resposta do SDK);
+   - **Consumo estimado:** `consumo_estimado.nao_medido` (`creditos_estimados_nao_medidos`, aplicado somente quando a chamada retorna sem `credits_used` ou sofre *timeout* em voo sem prova de não cobrança) e `creditos_estimados(material, buscas)` separado por `creditos_coletas`, `creditos_buscas` e `dou`.
+3. **Bloqueios pré-API e erros sem cobrança (`eh_bloqueio_pre_api_firecrawl`, `eh_erro_api_sem_cobranca_firecrawl`, `creditos_erro_firecrawl`):**
+   - Exceções locais pré-API (`ConnectionError`, `ValueError`, credencial ausente, URL inválida ou bloqueio do controlador antes da requisição) e erros HTTP/API do Firecrawl sem `charge_id` (incluindo `402` / `quota exceeded`, `401`, `403`, `429`, `5xx`) registram `0` créditos, não alimentam `creditos_estimados_nao_medidos` e não contaminam `historico_falhas` nem `quedas_por_host`. Contadores dedicados (`chamadas_bloqueadas_pre_api` e `chamadas_erro_api_sem_cobranca`) rastreiam essas ocorrências separadamente.
+4. **Persistência entre execuções e recuperação de falhas:**
+   - O orçamento mensal e o histórico de falhas são salvos em `output/dossier/indice.json` logo após a coleta (`salvar_dossier`) e novamente em `output/log_execucao.json` ao final do pipeline. Na execução seguinte, `_escolher_fonte_persistencia` seleciona o arquivo com timestamp mais recente, preservando o saldo e os cooldowns mesmo se a etapa posterior (Gemini) for interrompida antes de gravar `log_execucao.json`.
+5. **Proteção contra concorrência e limitação documentada entre runners:**
+   - **No mesmo processo / host:** `ControladorFirecrawl` protege leitura, autorização e contabilização com `threading.RLock`, mantém reservas em voo (`_reservas_em_voo` incluídas em `_creditos_comprometidos()` e `_saldo_comprometido_restante()`) até a conclusão/falha da chamada, serializa o acesso em disco via `trava_orcamento_local` (`fcntl.flock`) e ressincroniza o saldo gratuitamente pela API (`sincronizar_saldo_api`) antes do DOU e das buscas complementares;
+   - **No workflow de produção:** `.github/workflows/boletim.yml` serializa execuções simultâneas via `concurrency: group: gerar-radares-juridicos` (`cancel-in-progress: false`);
+   - **Limitação residual entre runners independentes:** a API v2 do Firecrawl não oferece débito atômico com reserva prévia no servidor, e runners efêmeros distintos (por exemplo, um workflow manual separado ou execução externa usando a mesma `FIRECRAWL_API_KEY`) não compartilham memória nem `fcntl.flock`. Nessa hipótese excepcional, a ressincronização gratuita antes de cada etapa reduz a janela de corrida, mas não elimina a possibilidade teórica de ultrapassagem de alguns créditos caso duas execuções disparem ao mesmo tempo fora do mesmo grupo `concurrency`.

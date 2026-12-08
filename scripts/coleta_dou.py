@@ -695,7 +695,9 @@ def _baixar(fc, url, max_age=None, _info=None):
         opcoes["max_age"] = max_age
     doc = fc.scrape(url, **opcoes)
     meta = getattr(doc, "metadata", None)
-    creditos, medido = controle_firecrawl.creditos_resposta_firecrawl(doc, padrao=1)
+    creditos, medido = controle_firecrawl.creditos_resposta_firecrawl(
+        doc, padrao=1, operacao="dou", opcoes=opcoes
+    )
     if isinstance(_info, dict):
         _info["medido"] = medido
     status = getattr(meta, "status_code", None)
@@ -775,12 +777,14 @@ def coletar(fc, secoes, data, config=None, esperar=None, termos=None, credenciai
             try:
                 bruto, creditos = _baixar(fc, url_leitura, max_age=0, _info=info_fc)
             except Exception as erro:  # a secao fica com erro registrado e a coleta segue
-                custo_erro = 0 if controle_firecrawl.eh_erro_cota_firecrawl(erro) else getattr(erro, "creditos", 1)
+                custo_erro, medido_erro, classif_erro = controle_firecrawl.creditos_erro_firecrawl(
+                    erro, operacao="dou", padrao=1
+                )
                 registro["creditos"] += custo_erro
                 if controlador_firecrawl is not None:
                     controlador_firecrawl.registrar_uso(
                         "DOU", "dou", custo_erro, sucesso=False, status="erro", erro=str(erro), url=url_leitura,
-                        creditos_medidos=bool(getattr(erro, "creditos_medidos", False)),
+                        creditos_medidos=medido_erro, classificacao=classif_erro,
                     )
                 detalhe_fc = f"{type(erro).__name__}: {erro}"[:240]
                 registro["erro"] = f"INLABS ({erro_inlabs}); Firecrawl ({detalhe_fc})"[:300] if erro_inlabs else detalhe_fc
@@ -841,12 +845,14 @@ def coletar(fc, secoes, data, config=None, esperar=None, termos=None, credenciai
             try:
                 bruto, creditos = _baixar(fc, ato["url"], _info=info_ato)
             except Exception as erro:  # o ato entra com o comeco do texto da leitura
-                custo_erro = 0 if controle_firecrawl.eh_erro_cota_firecrawl(erro) else getattr(erro, "creditos", 1)
+                custo_erro, medido_erro, classif_erro = controle_firecrawl.creditos_erro_firecrawl(
+                    erro, operacao="dou", padrao=1
+                )
                 registro["creditos"] += custo_erro
                 if controlador_firecrawl is not None:
                     controlador_firecrawl.registrar_uso(
                         "DOU", "dou", custo_erro, sucesso=False, status="erro", erro=str(erro), url=ato["url"],
-                        creditos_medidos=bool(getattr(erro, "creditos_medidos", False)),
+                        creditos_medidos=medido_erro, classificacao=classif_erro,
                     )
                 ato["nao_aberto"] = f"falha ao abrir: {type(erro).__name__}: {erro}"[:240]
                 continue
