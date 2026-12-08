@@ -1266,6 +1266,22 @@ def api_bcb(cliente, fonte, inicio, fim, max_paginas=5):
     return {"publicacoes": publicacoes, "listadas": listadas, "texto": texto}
 
 
+_ABREV_EMENTA_FIM = re.compile(r"(?:\b(?:art|arts|inc|par|al|n|nr|pag|p|fls|sec|ltda|cia)|[A-ZÁÉÍÓÚÂÊÔÃÕÇ])\.$", re.I)
+
+
+def _cortar_ementa(texto, limite=400):
+    limpo = " ".join(str(texto or "").split())
+    if len(limpo) <= limite:
+        return limpo
+    pos = limpo.rfind(". ", 0, limite)
+    while pos > limite // 2:
+        if not _ABREV_EMENTA_FIM.search(limpo[: pos + 1]):
+            return limpo[: pos + 1] + " [...]"
+        pos = limpo.rfind(". ", 0, pos)
+    corte = limpo.rfind(" ", 0, limite)
+    return limpo[: corte if corte > 0 else limite].rstrip(" ,;:-(") + " [...]"
+
+
 def ler_linhas_receita(html_texto, url_padrao=""):
     """Uma publicacao por linha da tabela de resultados do SIJUT.
 
@@ -1300,7 +1316,7 @@ def ler_linhas_receita(html_texto, url_padrao=""):
             "titulo": " ".join(f"{tipo} {orgao} nº {numero}".split()),
             "url": url,
             "data": datas[0].isoformat() if datas else "",
-            "descricao": (celulas[4] if len(celulas) > 4 else "")[:400],
+            "descricao": _cortar_ementa(celulas[4] if len(celulas) > 4 else "", 400),
             "orgao": orgao,
         })
     return publicacoes
@@ -1397,7 +1413,7 @@ def _converter_ato_api_receita(ato):
         "titulo": " ".join(titulo.split())[:200],
         "url": url,
         "data": datas[0].isoformat() if datas else "",
-        "descricao": ementa[:400],
+        "descricao": _cortar_ementa(ementa, 400),
         "orgao": orgao,
     }
 

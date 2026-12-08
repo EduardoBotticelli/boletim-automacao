@@ -94,8 +94,45 @@ def normalizar(valor):
     return " ".join(sem.lower().split())
 
 
+_TAGS_INLINE = re.compile(r"</?(?:sup|sub|b|strong|i|em|u|small|span)\b[^>]*>", re.I)
+_ABREVIACOES_FIM = re.compile(
+    r"(?:\b(?:art|arts|inc|incs|par|pars|al|als|n|nr|nro|pag|pags|pág|págs|p|pp|fl|fls|sec|secc|seç|"
+    r"cap|caps|incis|disp|reg|proc|ref|doc|docs|res|port|dec|instr|ed|vol|obs|ex|cf|v|jr|sr|sra|"
+    r"dr|dra|min|des|prof|ltda|cia|gov|mun|est|fed|nac|int|adm|op|ind|com)|s\.a|s/a)\.$",
+    re.I,
+)
+_PREAMBULO_INICIO = re.compile(
+    r"^(?:O\s+P\s+R\s+E\s+S\s+I\s+D\s+E\s+N\s+T\s+E\b|"
+    r"(?:O|A|OS|AS)\s+(?:[A-ZÁÉÍÓÚÂÊÔÃÕÇ-]+\s+){0,8}"
+    r"(?:DIRETOR|DIRETORA|SECRET[AÁ]RI[OA]|MINISTR[OA]|PRESIDENTE|"
+    r"SUPERINTENDENTE|COORDENADOR|COORDENADORA|CHEFE|REITOR|REITORA|DELEGAD[OA]|PROCURADOR|PROCURADORA|"
+    r"DIRETORIA|CONSELHO|COLEGIADO|PLEN[AÁ]RIO|COMIT[ÊE]|GERENTE|INSPETOR|INSPETORA|COMANDANTE|"
+    r"AUDITOR|SUBSECRET[AÁ]RI[OA]|INTERVENTOR|CORREGEDOR|OUVIDOR|PREFEIT[OA]|GOVERNADOR)\b|"
+    r"COMISS[ÃA]O\s+INTERGOVERNAMENTAL\b)",
+    re.I,
+)
+_TRANSICAO_COM_DOIS_PONTOS = re.compile(
+    r"(?:\b(?:resolve|decide|determina|delibera|decreta(?:\s+e\s+eu\s+sanciono[^:\n]{0,60})?|"
+    r"aprova\s+a\s+seguinte[^:\n]{0,40}|expede\s+a\s+seguinte[^:\n]{0,40}|baixa\s+a\s+seguinte[^:\n]{0,40}|"
+    r"torna\s+p[úu]blic[oa]\s+que[^:\n]{0,120}(?:aprovou|deliberou)[^:\n]{0,60})\s*:|"
+    r"declara\s+ratificad[oa]s[^:\n]{0,80}:)",
+    re.I,
+)
+_VERBO_OPERATIVO_DIRETO = re.compile(
+    r"\b(?:declara\s+ratificad\w*|torna\s+p[úu]blic[oa]\b|faz\s+saber\b|"
+    r"submete\s+[àa]\s+consulta\s+p[úu]blica\b|ratifica\b|comunica\b|informa\b|notifica\b)",
+    re.I,
+)
+
+
 def _limpo(fragmento):
-    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", str(fragmento or ""))).split())
+    sem_inline = _TAGS_INLINE.sub("", str(fragmento or ""))
+    texto = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", sem_inline)).split())
+    return re.sub(r"\bn\s+(o|os|a|as)\b", lambda m: "n" + m.group(1), texto)
+
+
+def _chave_ordenacao_natural(texto):
+    return [int(p) if p.isdigit() else p.lower() for p in re.split(r"(\d+)", str(texto or ""))]
 
 
 def data_iso(valor):
@@ -106,16 +143,165 @@ def data_iso(valor):
         return ""
 
 
+def _eh_ponto_abreviacao(texto_ate_ponto):
+    trecho = texto_ate_ponto.rstrip()
+    if _ABREVIACOES_FIM.search(trecho):
+        return True
+    if re.search(r"\b[A-ZÁÉÍÓÚÂÊÔÃÕÇ]\.$", trecho):
+        return True
+    if re.search(r"\d\.$", trecho):
+        # Numeros de artigo/inciso/item (ex.: "1. Considerando")
+        return True
+    return False
+
+
 def cortar(texto, tamanho):
-    """Corta no fim de frase (ou de palavra) antes de 'tamanho', com reticencias."""
-    texto = " ".join(str(texto or "").split())
+    """Corta no fim de frase valido (sem quebrar abreviacoes) ou de palavra antes de 'tamanho'."""
+    texto = _limpo(texto)
     if len(texto) <= tamanho:
         return texto
-    corte = texto.rfind(". ", 0, tamanho)
-    if corte > tamanho // 2:
-        return texto[: corte + 1] + " [...]"
+    minimo_frase = max(20, tamanho // 2)
+    pos = texto.rfind(". ", 0, tamanho)
+    while pos > minimo_frase:
+        if not _eh_ponto_abreviacao(texto[: pos + 1]):
+            return texto[: pos + 1] + " [...]"
+        pos = texto.rfind(". ", 0, pos)
     corte = texto.rfind(" ", 0, tamanho)
-    return texto[: corte if corte > 0 else tamanho].rstrip(" ,;:") + " [...]"
+    if corte <= 0:
+        corte = tamanho
+    cabeca = texto[:corte].rstrip(" ,;:-(")
+    if _ABREVIACOES_FIM.search(cabeca) and " " in cabeca:
+        cand = cabeca.rsplit(" ", 1)[0].rstrip(" ,;:-(")
+        if len(cand) >= tamanho // 2:
+            cabeca = cand
+    return (cabeca or texto[:corte]).rstrip(" ,;:-(") + " [...]"
+
+
+def _texto_comparacao(texto):
+    norm = normalizar(re.sub(r"\[\.{3}\]", " ", str(texto or "")))
+    norm = re.sub(r"\bn\s+(o|os|a|as)\b", lambda m: "n" + m.group(1), norm)
+    return re.sub(r"[^a-z0-9]+", " ", norm).strip()
+
+
+_INDICADOR_PREAMBULO_BUROCRATICO = re.compile(
+    r"\b(?:no\s+uso\s+d[aeo]s?\b|atribui[çc][õo]es|compet[êe]ncia|com\s+fulcro|com\s+amparo|"
+    r"tendo\s+em\s+vista|considerando|em\s+conformidade)\b",
+    re.I,
+)
+
+
+def _remover_preambulo_inicio(texto, exigir_operativo=False):
+    t = " ".join(str(texto or "").split()).lstrip(".,;: -–—")
+    if not t:
+        return ""
+    if not (_PREAMBULO_INICIO.match(t) or PREAMBULO.match(t[:260])):
+        return t
+    cabeca = t[:850]
+    m_art = re.search(r"\bArt\.\s*1[ºo°]?\b", cabeca, re.I)
+    m_col = _TRANSICAO_COM_DOIS_PONTOS.search(cabeca)
+    if m_art and (not m_col or m_art.start() <= m_col.end() + 4):
+        cand = t[m_art.start():].lstrip(".,;: -–—")
+        if len(cand) >= 35:
+            return cand
+    if m_col:
+        resto = t[m_col.end():].lstrip(".,;: -–—")
+        if resto and not _PREAMBULO_INICIO.match(resto) and len(resto) >= 35:
+            return resto
+        return "" if exigir_operativo else t
+    m_verbo = _VERBO_OPERATIVO_DIRETO.search(cabeca)
+    if m_verbo and m_verbo.start() > 0:
+        cand = t[m_verbo.start():].lstrip(".,;: -–—")
+        if len(cand) >= 35:
+            # Evita frases puramente burocraticas como "declara ratificados os convenios ICMS a seguir identificados" sem conteudo depois.
+            if re.match(r"^declara\s+ratificados\s+os\s+conv[êe]nios\s+icms\s+a\s+seguir\s+identificad", cand, re.I) and len(cand) < 95:
+                return "" if exigir_operativo else cand
+            return cand
+    if exigir_operativo and _INDICADOR_PREAMBULO_BUROCRATICO.search(cabeca):
+        return ""
+    return t
+
+
+def _trecho_duplicado(resumo, candidato):
+    comp_resumo = _texto_comparacao(resumo)
+    comp_cand = _texto_comparacao(candidato)
+    if not comp_resumo or not comp_cand:
+        return False
+    if comp_cand in comp_resumo or comp_resumo in comp_cand:
+        return True
+    if len(comp_cand) >= 40 and comp_cand[:40] in comp_resumo:
+        return True
+    if len(comp_resumo) >= 40 and comp_resumo[:40] in comp_cand:
+        return True
+    return False
+
+
+def extrair_trecho_substantivo(texto, resumo="", tamanho=900):
+    """Extrai trecho literal substantivo do ato, pulando preambulo e duplicacoes do resumo."""
+    limpo = _limpo(texto).lstrip(".,;: -–—")
+    if not limpo:
+        return ""
+    candidato = _remover_preambulo_inicio(limpo, exigir_operativo=True)
+    if not candidato:
+        return ""
+    norm_resumo = _texto_comparacao(resumo)
+    if norm_resumo and len(norm_resumo) >= 30:
+        trecho_cand = _texto_comparacao(candidato)
+        if trecho_cand == norm_resumo:
+            return ""
+        if candidato[:len(resumo)].lower() == str(resumo or "").lower().rstrip("[]. "):
+            resto = candidato[len(resumo):].lstrip(".,;: -–—")
+            candidato = resto
+    if not candidato or _trecho_duplicado(resumo, candidato):
+        return ""
+    return cortar(candidato, tamanho)
+
+
+def _resumo_substantivo_sem_ementa(texto, titulo="", tamanho=TAMANHO_RESUMO):
+    limpo = _limpo(texto).lstrip(".,;: -–—")
+    if not limpo:
+        return ""
+    if titulo and limpo.lower().startswith(str(titulo).strip().lower()):
+        limpo = limpo[len(str(titulo).strip()):].lstrip(".,;: -–—")
+    m_assunto = re.search(r"\bAssunto\s*:", limpo[:120], re.I)
+    if m_assunto:
+        limpo = limpo[m_assunto.start():]
+        m_tese = re.search(r"\.\s+([A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóúâêôãõç]{2,})", limpo)
+        if m_tese:
+            fim_frase = limpo.find(". ", m_tese.start() + 2)
+            alvo_len = (fim_frase + 1) if fim_frase != -1 else max(tamanho, m_tese.end() + 180)
+            alvo_len = min(max(tamanho, alvo_len), 520)
+            return cortar(limpo, alvo_len)
+        return cortar(limpo, 480)
+    base = _remover_preambulo_inicio(limpo, exigir_operativo=False) or limpo
+    return cortar(base, tamanho)
+
+
+def rotulo_ato_grupo(titulo_raw):
+    """Converte nomes tecnicos de arquivo XML do DOU (ex.: Resolucao_4746_..._002) em rotulos legiveis."""
+    t = _limpo(titulo_raw)
+    if not t or not re.search(r"_\d{2,4}$", t):
+        return t
+    # Ex.: Resolucao_4746_4637511_2026_002 -> Resolução 4746 (parte 2)
+    m_res = re.match(r"^([A-Za-zÀ-ÿ]+)_(\d+)(?:_\d+)*?(?:_(\d{4}))?_(\d{2,4})$", t)
+    if m_res:
+        tipo, num, ano, parte = m_res.groups()
+        tipo_leg = "Resolução" if normalizar(tipo) == "resolucao" else tipo.capitalize()
+        suf_ano = f"/{ano}" if ano else ""
+        return f"{tipo_leg} {num}{suf_ano} (parte {int(parte)})"
+    # Ex.: Resolucao parte 1_002 ou Resolucao Parte 2 final_009
+    m_parte = re.match(r"^(Resolucao|Portaria|Ato)[ _]+parte\s*(\d+)(?:\s+final)?_(\d{2,4})$", t, re.I)
+    if m_parte:
+        tipo, grp_p, bloco = m_parte.groups()
+        tipo_leg = "Resolução" if normalizar(tipo) == "resolucao" else tipo.capitalize()
+        return f"{tipo_leg} — Parte {int(grp_p)} (bloco {int(bloco)})"
+    # Ex.: resolucao_4724_2026 COAFE_003 ou Portaria suframa_2834_002
+    m_gen = re.match(r"^(.*?)[_](\d{2,4})$", t)
+    if m_gen:
+        cab, parte = m_gen.groups()
+        cab_limpa = re.sub(r"_+", " ", cab).strip()
+        cab_limpa = re.sub(r"\bresolucao\b", "Resolução", cab_limpa, flags=re.I)
+        return f"{cab_limpa} (parte {int(parte)})"
+    return t
 
 
 # ---------------------------------------------------------------------------
@@ -295,6 +481,25 @@ def _ordem(ato):
     return (prioridade(ato["tipo"]), ato["secao"], ato["posicao"])
 
 
+def _eh_nome_arquivo_tecnico(titulo):
+    return bool(re.search(r"_\d{2,4}$", str(titulo or "").strip()))
+
+
+def _subtipo_agrupamento(ato):
+    titulo_norm = normalizar(ato.get("titulo"))
+    tipo_norm = normalizar(ato.get("tipo"))
+    if titulo_norm.startswith("retificacao") or "retificacao" in tipo_norm:
+        return "retificacao"
+    return tipo_norm
+
+
+def _ordem_representante(ato):
+    eh_retif = _subtipo_agrupamento(ato) == "retificacao"
+    eh_arquivo = _eh_nome_arquivo_tecnico(ato.get("titulo"))
+    sem_ementa = not bool((ato.get("ementa_da_leitura") or ato.get("_resumo_xml") or "").strip())
+    return (eh_retif, eh_arquivo, sem_ementa) + _ordem(ato)
+
+
 def agrupar(atos, config):
     """
     Junta os atos repetidos de uma edicao. Devolve a lista de grupos, cada um
@@ -305,8 +510,8 @@ def agrupar(atos, config):
     mesmo tipo e para os mesmos Radares na mesma secao (as pautas do CARF, os
     despachos sancionadores da SENACON). Depois a serie: a partir de
     'serie_a_partir_de' atos com o mesmo texto-base (as portarias conjuntas
-    iguais do MEC). Os orgaos de 'nunca_agrupar' (CADE, STF) saem ato por
-    ato: cada ato deles e um caso proprio.
+    iguais do MEC). Retificacoes nao sao misturadas a atos principais. Os
+    orgaos de 'nunca_agrupar' (CADE, STF) saem ato por ato.
     """
     regra = config.get("agrupamento") or {}
     lote_min = regra.get("lote_a_partir_de", 4)
@@ -317,7 +522,7 @@ def agrupar(atos, config):
     grupos, usados = [], set()
     lotes = {}
     for ato in elegiveis:
-        lotes.setdefault((ato["secao"], orgao_curto(ato), normalizar(ato["tipo"]), tuple(ato["radares"])), []).append(ato)
+        lotes.setdefault((ato["secao"], orgao_curto(ato), _subtipo_agrupamento(ato), tuple(ato["radares"])), []).append(ato)
     for membros in lotes.values():
         if len(membros) >= lote_min:
             grupos.append({"tipo": "lote", "atos": membros})
@@ -334,8 +539,14 @@ def agrupar(atos, config):
 
     grupos.sort(key=lambda g: min((a["secao"], a["posicao"]) for a in g["atos"]))
     for numero, grupo in enumerate(grupos, 1):
-        grupo["atos"].sort(key=lambda a: a["posicao"])
-        grupo["representante"] = min(grupo["atos"], key=_ordem)
+        grupo["atos"].sort(
+            key=lambda a: (
+                1 if _eh_nome_arquivo_tecnico(a.get("titulo")) else 0,
+                _chave_ordenacao_natural(a.get("titulo")) if _eh_nome_arquivo_tecnico(a.get("titulo")) else [],
+                a["posicao"],
+            )
+        )
+        grupo["representante"] = min(grupo["atos"], key=_ordem_representante)
         grupo["id"] = f"{grupo['atos'][0]['secao']}-{numero}"
         for ato in grupo["atos"]:
             ato["grupo"] = {"id": grupo["id"], "tipo": grupo["tipo"], "tamanho": len(grupo["atos"]),
@@ -447,18 +658,25 @@ def ler_ato(html_bruto):
 
 def resumo_e_trecho(lido, tamanho_trecho):
     """
-    O resumo e a ementa; sem ementa, o comeco do primeiro paragrafo. O trecho
-    vem dos paragrafos seguintes, sem repetir o que ja esta no resumo.
+    O resumo e a ementa; sem ementa, o comeco substantivo do primeiro bloco.
+    O trecho vem dos paragrafos seguintes, pulando preambulos burocraticos e
+    sem repetir o resumo.
     """
     paragrafos = list(lido["paragrafos"])
     if lido["ementa"]:
-        return lido["ementa"], cortar(" ".join(paragrafos), tamanho_trecho)
+        resumo = cortar(lido["ementa"], max(TAMANHO_RESUMO, 520))
+        trecho = extrair_trecho_substantivo(" ".join(paragrafos), resumo=resumo, tamanho=tamanho_trecho)
+        return resumo, trecho
     # Sem ementa, o primeiro paragrafo as vezes e so "Processo nº ...": junta
     # os seguintes ate o tamanho do resumo.
     usados = []
     while paragrafos and (not usados or len(" ".join(usados)) < TAMANHO_RESUMO // 2):
         usados.append(paragrafos.pop(0))
-    return cortar(" ".join(usados), TAMANHO_RESUMO), cortar(" ".join(paragrafos), tamanho_trecho)
+    resumo = _resumo_substantivo_sem_ementa(
+        " ".join(usados), titulo=lido.get("identifica", ""), tamanho=TAMANHO_RESUMO
+    )
+    trecho = extrair_trecho_substantivo(" ".join(paragrafos), resumo=resumo, tamanho=tamanho_trecho)
+    return resumo, trecho
 
 
 # ---------------------------------------------------------------------------
@@ -497,14 +715,93 @@ def _remover_prefixo_repetido(texto, prefixo):
     return texto
 
 
+def _stem_continuacao_xml(titulo):
+    t = str(titulo or "").strip()
+    if not _eh_nome_arquivo_tecnico(t):
+        return ""
+    base = re.sub(r"_\d{2,4}$", "", t)
+    base = re.sub(r"(?:[ _]+parte\s*\d+(?:\s+final)?|[ _]+final)$", "", base, flags=re.I)
+    return normalizar(re.sub(r"[^a-zA-Z0-9À-ÿ]+", "_", base).strip("_"))
+
+
+def _numero_de_arquivo_tecnico(titulo):
+    m = re.search(r"_(?!20\d{2}\b)(\d{3,6})\b", str(titulo or ""))
+    if m:
+        return m.group(1)
+    m2 = re.match(r"^[A-Za-zÀ-ÿ]+_(\d{2,6})(?:_|$)", str(titulo or ""))
+    return m2.group(1) if m2 else ""
+
+
+def _consolidar_continuacoes_inlabs(brutos):
+    pais_por_chave = {}
+    ultimo_pai_por_chave = {}
+    pendentes_continuacao = {}
+    ordenados = []
+
+    for item in brutos:
+        eh_retif = _subtipo_agrupamento(item) == "retificacao"
+        eh_chunk = (not item.pop("_identifica_explicito", False)) and _eh_nome_arquivo_tecnico(item["titulo"]) and not eh_retif
+        chave_org = (item["secao"], item["orgao"], _subtipo_agrupamento(item))
+        if not eh_chunk:
+            pais_por_chave.setdefault(chave_org, []).append(item)
+            ultimo_pai_por_chave[chave_org] = item
+            ordenados.append(item)
+        else:
+            pendentes_continuacao.setdefault((chave_org, _stem_continuacao_xml(item["titulo"])), []).append(item)
+
+    for (chave_org, stem), chunks in pendentes_continuacao.items():
+        chunks.sort(key=lambda c: (_chave_ordenacao_natural(c["titulo"]), c["pagina"], c["posicao"]))
+        pai = None
+        candidatos = pais_por_chave.get(chave_org) or []
+        num_arq = _numero_de_arquivo_tecnico(chunks[0]["titulo"])
+        if num_arq and candidatos:
+            for cand in candidatos:
+                if re.sub(r"\D", "", numero_do_ato(cand).split("/")[0]) == num_arq:
+                    pai = cand
+                    break
+        if pai is None and candidatos:
+            # Ex.: Resolucao parte 1_002 -> pai imediato do mesmo orgao e tipo (Resolucao CIF 30)
+            pai = ultimo_pai_por_chave.get(chave_org)
+
+        if pai is not None:
+            partes = pai.setdefault("_partes_continuacao", [])
+            for ch in chunks:
+                partes.append({"titulo": rotulo_ato_grupo(ch["titulo"]), "url": ch["url"], "pagina": ch["pagina"]})
+        else:
+            # Grupo composto exclusivamente de paginas XML tecnicas (ex.: Resolucao_4746_4637511_2026_002..052)
+            cabeca = chunks[0]
+            rotulo_base = re.sub(r"\s*\((?:parte|bloco)\s+\d+\)$", "", rotulo_ato_grupo(cabeca["titulo"])).strip()
+            if rotulo_base:
+                cabeca["titulo"] = rotulo_base
+                cabeca["identificacao"] = rotulo_base
+            cabeca["_partes_continuacao"] = [
+                {"titulo": rotulo_ato_grupo(ch["titulo"]), "url": ch["url"], "pagina": ch["pagina"]}
+                for ch in chunks
+            ]
+            ordenados.append(cabeca)
+
+    ordenados.sort(key=lambda a: a["posicao"])
+    for idx, item in enumerate(ordenados):
+        item["posicao"] = idx
+        partes = item.get("_partes_continuacao") or []
+        if len(partes) > 1:
+            pags = [p["pagina"] for p in partes if p.get("pagina")]
+            faixa_pag = f", págs. {min(pags)}–{max(pags)}" if pags and min(pags) != max(pags) else ""
+            nota = f" (+{len(partes)} páginas de continuação no DOU{faixa_pag})"
+            if nota not in item.get("_resumo_xml", ""):
+                item["_resumo_xml"] = (item.get("_resumo_xml") or "").rstrip() + nota
+    return ordenados
+
+
 def ler_pacote_inlabs(conteudo_zip, secao, data_padrao=None):
     """
     Extrai os atos estruturados de um pacote diario ZIP/XML do INLABS
     (ex.: '2026-12-02-DO1.zip' ou '2026-12-02-DO3.zip').
 
     Como o XML oficial do INLABS ja traz <Identifica>, <Ementa> e <Texto>
-    integrais de cada materia, o resumo e o trecho ficam prontos sem precisar
-    abrir paginas individuais em www.in.gov.br.
+    integrais de cada materia, ordena os XMLs naturalmente, consolida
+    paginas divididas em multiplos arquivos e extrai resumo/trecho sem abrir
+    paginas individuais em www.in.gov.br.
     """
     if not isinstance(conteudo_zip, (bytes, bytearray)) or not bytes(conteudo_zip).startswith(b"PK"):
         raise FalhaDou("pacote INLABS inválido (não é arquivo ZIP)")
@@ -513,12 +810,15 @@ def ler_pacote_inlabs(conteudo_zip, secao, data_padrao=None):
     except zipfile.BadZipFile as erro:
         raise FalhaDou(f"pacote ZIP corrompido no INLABS: {erro}") from None
 
-    atos = []
+    brutos = []
     posicao = 0
     with pacote:
         nomes_xml = sorted(
-            n for n in pacote.namelist()
-            if n.lower().endswith(".xml") and not n.startswith("__MACOSX")
+            (
+                n for n in pacote.namelist()
+                if n.lower().endswith(".xml") and not n.startswith("__MACOSX")
+            ),
+            key=_chave_ordenacao_natural,
         )
         for nome in nomes_xml:
             bruto_xml = pacote.read(nome)
@@ -567,9 +867,18 @@ def ler_pacote_inlabs(conteudo_zip, secao, data_padrao=None):
                     if str(x or "").strip()
                 )
                 eh_destaque = bool(destaque_bruto)
-                resumo_xml = ementa or cortar(sem_titulo, TAMANHO_RESUMO)
+                resumo_xml = (
+                    cortar(ementa, max(TAMANHO_RESUMO, 520))
+                    if ementa
+                    else _resumo_substantivo_sem_ementa(sem_titulo, titulo=titulo, tamanho=TAMANHO_RESUMO)
+                )
+                corpo_xml = extrair_trecho_substantivo(
+                    corpo_pos_ementa if ementa else sem_titulo,
+                    resumo=resumo_xml,
+                    tamanho=880,
+                )
 
-                atos.append({
+                brutos.append({
                     "secao": secao,
                     "posicao": posicao,
                     "titulo": titulo,
@@ -586,11 +895,12 @@ def ler_pacote_inlabs(conteudo_zip, secao, data_padrao=None):
                     "destaque": eh_destaque,
                     "destaque_tipo": _limpo(artigo.get("highlightType") or ""),
                     "_origem_inlabs": True,
+                    "_identifica_explicito": bool(identifica),
                     "_resumo_xml": resumo_xml,
-                    "_corpo_xml": corpo_pos_ementa if ementa else "",
+                    "_corpo_xml": corpo_xml,
                 })
                 posicao += 1
-    return atos
+    return _consolidar_continuacoes_inlabs(brutos)
 
 
 def _sessao_inlabs(email, senha):
@@ -864,7 +1174,7 @@ def plural(tipo):
 def distintivos(atos):
     """O que distingue cada ato do grupo: as primeiras palavras que nao se repetem em quase todos."""
     def palavras(texto):
-        return re.findall(r"[\wÀ-ÿ/ºª.\-]+", texto)
+        return re.findall(r"[\wÀ-ÿ/ºª.\-]+", _limpo(texto))
 
     conjuntos = [{normalizar(p) for p in palavras(a["titulo"] + " " + a["inicio_do_texto"])} for a in atos]
     contagem = {}
@@ -872,7 +1182,15 @@ def distintivos(atos):
         for p in conjunto:
             contagem[p] = contagem.get(p, 0) + 1
     comuns = {p for p, n in contagem.items() if n >= 0.8 * len(atos)}
-    return [" ".join([p for p in palavras(a["inicio_do_texto"]) if normalizar(p) not in comuns][:12]).strip(" .:;,") for a in atos]
+    saida = []
+    for a in atos:
+        palavras_dist = [p for p in palavras(a["inicio_do_texto"]) if normalizar(p) not in comuns][:12]
+        texto = " ".join(palavras_dist).strip(" .:;,-")
+        if len(texto) > 75:
+            corte = texto.rfind(" ", 0, 75)
+            texto = texto[: corte if corte > 0 else 75].rstrip(" .:;,-")
+        saida.append(texto)
+    return saida
 
 
 def _base_do_item(ato, fonte):
@@ -900,12 +1218,23 @@ def _base_do_item(ato, fonte):
 
 def item_do_ato(ato, fonte):
     """O item do boletim.json para um ato que passou no filtro."""
+    dou_meta = {
+        "orgao": ato["orgao"],
+        "tipo": ato["tipo"],
+        "pagina": ato["pagina"],
+        "edicao": ato["edicao"],
+        "aberto": ato.get("aberto", False),
+        "nao_aberto": ato.get("nao_aberto", ""),
+    }
+    partes = ato.get("_partes_continuacao") or []
+    if partes:
+        dou_meta["partes_continuacao"] = partes
+        dou_meta["paginas_continuacao"] = len(partes)
     return dict(
         _base_do_item(ato, fonte),
         titulo=f"{ato['titulo']} ({orgao_curto(ato)})",
         resumo=ato.get("resumo", ""),
-        dou={"orgao": ato["orgao"], "tipo": ato["tipo"], "pagina": ato["pagina"], "edicao": ato["edicao"],
-             "aberto": ato.get("aberto", False), "nao_aberto": ato.get("nao_aberto", "")},
+        dou=dou_meta,
     )
 
 
@@ -929,8 +1258,10 @@ def item_do_grupo(atos, tipo, fonte):
         _base_do_item(representante, fonte),
         titulo=f"{orgao_curto(representante)}: {len(atos)} {plural(representante['tipo'])} {qual}{faixa}",
         resumo=resumo,
-        atos_do_grupo=[{"titulo": a["titulo"], "numero": numero_do_ato(a), "url": a["url"], "distintivo": d}
-                       for a, d in zip(atos, distintivos(atos))],
+        atos_do_grupo=[
+            {"titulo": rotulo_ato_grupo(a["titulo"]), "numero": numero_do_ato(a), "url": a["url"], "distintivo": d}
+            for a, d in zip(atos, distintivos(atos))
+        ],
         palavras_chave_detectadas=sorted({t for a in atos for t in a.get("palavras_chave") or []}),
         dou={"orgao": representante["orgao"], "tipo": representante["tipo"], "pagina": representante["pagina"],
              "edicao": representante["edicao"], "grupo": tipo, "atos": len(atos), "aberto": representante.get("aberto", False),
