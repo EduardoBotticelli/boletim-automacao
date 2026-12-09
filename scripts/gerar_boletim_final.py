@@ -867,18 +867,39 @@ def aplicar_decisoes(itens_originais, decisoes):
     return aprovados, manuais, rejeitados, sem_decisao, decisoes_orfas
 
 
+def _eh_secao_dou(item):
+    fonte = normalizar_texto(item.get("fonte"))
+    return fonte.startswith("diario oficial da uniao") or bool(item.get("dou"))
+
+
+def _assinatura_ato_dou(item):
+    resumo = normalizar_texto(item.get("resumo"))
+    dou = item.get("dou") if isinstance(item.get("dou"), dict) else {}
+    orgao = normalizar_texto(dou.get("orgao"))
+    trecho_obj = item.get("trecho_do_ato") if isinstance(item.get("trecho_do_ato"), dict) else {}
+    trecho = normalizar_texto(dou.get("trecho") or trecho_obj.get("texto"))
+    atos_brutos = dou.get("atos") if isinstance(dou.get("atos"), list) else []
+    atos_norm = sorted(
+        f"{normalizar_texto(ato.get('titulo'))}|{url_segura(ato.get('url')).rstrip('/')}"
+        for ato in atos_brutos
+        if isinstance(ato, dict) and (ato.get("titulo") or ato.get("url"))
+    )
+    partes = [parte for parte in (resumo, orgao, trecho, ";".join(atos_norm)) if parte]
+    return "||".join(partes)
+
+
 def remover_duplicados(itens):
     resultado = []
-    vistos = set()
+    vistos = {}
 
     for item in itens:
         id_mme = identificador_mme(item)
+        fonte = normalizar_texto(item.get("fonte"))
         if id_mme is not None:
             chave = f"mme:{id_mme}"
         else:
             url = url_segura(item.get("url")).rstrip("/")
             titulo = normalizar_texto(item.get("titulo"))
-            fonte = normalizar_texto(item.get("fonte"))
             if url and titulo:
                 chave = f"url_titulo:{url}||{titulo}"
             elif url:
@@ -888,10 +909,29 @@ def remover_duplicados(itens):
             else:
                 chave = ""
 
-        if not chave or chave in vistos:
+        if not chave:
             continue
 
-        vistos.add(chave)
+        eh_dou = _eh_secao_dou(item)
+        assinatura = _assinatura_ato_dou(item) if eh_dou else ""
+
+        if chave not in vistos:
+            vistos[chave] = [(fonte, assinatura)]
+            resultado.append(item)
+            continue
+
+        anteriores = vistos[chave]
+        eh_ato_distinto_dou = (
+            chave.startswith("url_titulo:")
+            and eh_dou
+            and bool(assinatura)
+            and all(f_prev == fonte and a_prev for f_prev, a_prev in anteriores)
+            and assinatura not in {a_prev for _, a_prev in anteriores}
+        )
+        if not eh_ato_distinto_dou:
+            continue
+
+        anteriores.append((fonte, assinatura))
         resultado.append(item)
 
     return resultado

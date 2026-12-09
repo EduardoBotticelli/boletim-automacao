@@ -15,6 +15,7 @@ Cada fonte declara no fontes.json como e coletada ("coleta"):
   b3         ofícios e comunicados da B3
   anp_ano    pagina do ano corrente das consultas e pautas da ANP
   wordpress  listagem mais a API do WordPress (Sinoreg-ES / Kollemata)
+  planalto   API pública de Legislação Federal do Senado (Resenha Diária / normas)
   email      itens no arquivo entrada/emails/itens.json
   firecrawl  a coleta de antes, para quem nao tem alternativa gratuita
 
@@ -819,6 +820,10 @@ class Cliente:
 
     def baixar(self, url, aceitar=None, extras=None):
         return self._baixar(url, aceitar=aceitar, respeitar_robots=True, extras=extras)
+
+    def baixar_api_publica(self, url, aceitar="application/json", extras=None):
+        """Consome API publica documentada (ex.: Dados Abertos do Senado) respeitando intervalo por host e timeout."""
+        return self._baixar(url, aceitar=aceitar, respeitar_robots=False, extras=extras)
 
     def post_json(self, url, payload, extras=None):
         host = urlparse(url).netloc.lower()
@@ -2004,9 +2009,174 @@ def api_ons(cliente, fonte, inicio, fim, por_pagina=30, max_paginas=5):
     }
 
 
+SENADO_LEGIS_LISTA = "https://legis.senado.leg.br/dadosabertos/legislacao/lista?ano={ano}&tipo={tipo}"
+SENADO_LEGIS_DETALHE = "https://legis.senado.leg.br/dadosabertos/legislacao/{codigo}"
+SENADO_NORMA_URL = "https://legis.senado.leg.br/norma/{codigo}"
+TIPOS_PLANALTO = ("EMC", "LCP", "LEI", "MPV", "DEC", "MSV")
+
+
+def _lista_dict(valor):
+    if isinstance(valor, dict):
+        return [valor]
+    if isinstance(valor, list):
+        return [item for item in valor if isinstance(item, dict)]
+    return []
+
+
+def _data_senado(valor):
+    texto = str(valor or "").strip()
+    if not texto:
+        return None
+    try:
+        return datetime.datetime.strptime(texto[:10], "%d/%m/%Y").date()
+    except ValueError:
+        return data_de_campo(texto)
+
+
+def _numero_ordenacao(valor):
+    m = re.search(r"\d+", str(valor or ""))
+    return int(m.group(0)) if m else 0
+
+
+def _publicacao_dou_senado(doc):
+    pubs_box = doc.get("publicacoes") if isinstance(doc, dict) else None
+    pubs_raw = pubs_box.get("publicacao") if isinstance(pubs_box, dict) else None
+    primeiro = None
+    for pub in _lista_dict(pubs_raw):
+        sigla_f = str(pub.get("siglaFonte") or "").upper()
+        fonte_f = sem_acento(pub.get("fonte") or "").lower()
+        if "DOU" not in sigla_f and "diario oficial" not in fonte_f:
+            continue
+        dt_pub = _data_senado(pub.get("data"))
+        url_pub = str(pub.get("urlPubOficial") or "").strip()
+        if dt_pub is None and not url_pub:
+            continue
+        if str(pub.get("tipo") or "").strip().upper() == "PUB" and dt_pub is not None:
+            return dt_pub, url_pub
+        if primeiro is None or (primeiro[0] is None and dt_pub is not None):
+            primeiro = (dt_pub, url_pub)
+    return primeiro or (None, "")
+
+
+def coleta_planalto(cliente, fonte, inicio, fim, margem_assinatura=4, max_detalhes=30):
+    """
+    Coleta atos da Resenha Diaria pela API publica Dados Abertos do Senado Federal.
+
+    Quando portaldalegislacao.presidencia.gov.br impoe desafio anti-bot/CAPTCHA,
+    a API publica do Senado entrega os mesmos atos federais (EMC, LCP, LEI, MPV,
+    DEC, MSV), suas ementas oficiais, datas de publicacao no DOU e URLs permanentes.
+    """
+    baixar = getattr(cliente, "baixar_api_publica", cliente.baixar)
+    margem_inicio = inicio - datetime.timedelta(days=margem_assinatura)
+    anos = sorted({margem_inicio.year, fim.year})
+    candidatos = []
+    vistos_id = set()
+    listadas = 0
+    sucessos_lista = 0
+    erros_lista = []
+
+    for ano in anos:
+        for tipo in TIPOS_PLANALTO:
+            url_lista = SENADO_LEGIS_LISTA.format(ano=ano, tipo=tipo)
+            try:
+                reg = baixar(url_lista, aceitar="application/json")
+                dados = _json(_exigir(reg, f"API de Legislação do Senado ({tipo}/{ano})"), f"API de Legislação do Senado ({tipo}/{ano})")
+            except FalhaColeta as erro:
+                erros_lista.append(str(erro))
+                continue
+            sucessos_lista += 1
+            docs_box = (dados.get("ListaDocumento") or {}).get("documentos") if isinstance(dados, dict) else None
+            docs = _lista_dict(docs_box.get("documento") if isinstance(docs_box, dict) else None)
+            listadas += len(docs)
+            for doc in docs:
+                doc_id = str(doc.get("id") or "").strip()
+                if not doc_id or doc_id in vistos_id:
+                    continue
+                dt_ass = _data_senado(doc.get("dataassinatura") or doc.get("data"))
+                if not dt_ass or not (margem_inicio <= dt_ass <= fim):
+                    continue
+                vistos_id.add(doc_id)
+                candidatos.append((dt_ass, _numero_ordenacao(doc.get("numero")), doc_id, doc))
+
+    if sucessos_lista == 0:
+        raise FalhaColeta(
+            f"API de Legislação Federal (Senado) indisponível: {'; '.join(erros_lista[:3])}",
+            pular_firecrawl=True,
+        )
+
+    candidatos.sort(key=lambda item: (item[0], item[1], item[2]), reverse=True)
+    publicacoes = []
+    urls_vistas = set()
+    avisos_detalhe = []
+
+    for idx, (dt_ass, _, doc_id, doc_lista) in enumerate(candidatos):
+        dt_pub = dt_ass
+        url = SENADO_NORMA_URL.format(codigo=doc_id)
+        titulo = str(doc_lista.get("normaNome") or "").strip()
+        descricao = str(doc_lista.get("ementa") or "").strip()
+
+        if idx < max_detalhes:
+            url_detalhe = SENADO_LEGIS_DETALHE.format(codigo=doc_id)
+            try:
+                reg_det = baixar(url_detalhe, aceitar="application/json")
+                det = _json(_exigir(reg_det, f"Detalhe da norma {doc_id}"), f"Detalhe da norma {doc_id}")
+                det_box = (det.get("DetalheDocumento") or {}).get("documentos") if isinstance(det, dict) else None
+                det_lista = _lista_dict(det_box.get("documento") if isinstance(det_box, dict) else None)
+                det_doc = det_lista[0] if det_lista else {}
+                ident = det_doc.get("identificacao") if isinstance(det_doc.get("identificacao"), dict) else {}
+                dt_dou, url_dou = _publicacao_dou_senado(det_doc)
+                if dt_dou:
+                    dt_pub = dt_dou
+                url = str(ident.get("urlDocumento") or "").strip() or url_dou or url
+                titulo = str(ident.get("normaNome") or titulo).strip()
+                descricao = str(det_doc.get("ementa") or descricao).strip()
+            except FalhaColeta as erro:
+                avisos_detalhe.append(f"{doc_id}: {erro}")
+
+        if not titulo:
+            desc_tipo = str(doc_lista.get("descricao") or "").strip()
+            numero = str(doc_lista.get("numero") or "").strip()
+            titulo = f"{desc_tipo} nº {numero}".strip() if desc_tipo and numero else (desc_tipo or numero)
+
+        chave_url = (url.split("#")[0].rstrip("/") or "").lower() or f"id:{doc_id}"
+        if chave_url in urls_vistas:
+            continue
+        urls_vistas.add(chave_url)
+
+        publicacoes.append({
+            "titulo": titulo,
+            "url": url,
+            "data": dt_pub.isoformat(),
+            "hora": "",
+            "descricao": descricao,
+        })
+
+    publicacoes.sort(key=lambda pub: (pub["data"], pub["titulo"]), reverse=True)
+    na_janela = [pub for pub in publicacoes if inicio.isoformat() <= pub["data"] <= fim.isoformat()]
+    para_texto = na_janela or publicacoes
+    texto = "\n".join(f"{pub['data']} | {pub['titulo']} | {pub['url']} | {pub['descricao']}" for pub in para_texto)
+
+    avisos = []
+    if erros_lista:
+        avisos.append(f"Tipos indisponíveis na API do Senado ({len(erros_lista)}): {'; '.join(erros_lista[:3])}")
+    if avisos_detalhe:
+        avisos.append(f"Detalhes indisponíveis ({len(avisos_detalhe)}): {'; '.join(avisos_detalhe[:2])}")
+    if len(candidatos) > max_detalhes:
+        avisos.append(f"Limite de {max_detalhes} consultas de detalhe atingido ({len(candidatos)} candidatas).")
+
+    return {
+        "publicacoes": publicacoes,
+        "listadas": listadas,
+        "texto": texto,
+        "aviso": " ".join(avisos),
+        "vazio_legitimo": listadas == 0 and sucessos_lista > 0,
+    }
+
+
 METODOS = {
     "mme_consultas": coleta_mme_consultas,
     "ons": api_ons,
+    "planalto": coleta_planalto,
     "email": coleta_email,
     "html": listagem_html,
     "volto": api_volto,

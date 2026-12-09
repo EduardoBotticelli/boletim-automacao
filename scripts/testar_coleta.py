@@ -3598,6 +3598,226 @@ def teste_frente1_prazo_esgotado_interrompe_retomada_e_preserva_nao_devolvidas()
     assert len(novos) == 1 and novos[0]["titulo"] == "Ato preservado"
 
 
+def teste_coleta_planalto_api_senado_datas_dou_urls_dedup_e_falha():
+    """
+    Valida o coletor 'planalto' (API Dados Abertos do Senado Federal):
+    - prioriza a data de publicacao no DOU do detalhe e URL oficial normas.leg.br;
+    - faz fallback seguro para legis.senado.leg.br/norma/{id} quando o detalhe falha;
+    - descarta datas futuras espurias na catalogacao e marca fora da janela sem perder listadas;
+    - deduplica IDs/URLs repetidos e consulta ambos os anos na virada de dezembro/janeiro;
+    - levanta FalhaColeta(..., pular_firecrawl=True) em indisponibilidade total sem queimar Firecrawl;
+    - mantem 43 fontes, URL mensal do Novo Portal e Filtro 1 intacto em fontes_execucao().
+    """
+    import datetime
+
+    fonte_planalto = {
+        "fonte": "Planalto | Resenha Diaria",
+        "categoria": "Legislação Federal",
+        "url": "https://portaldalegislacao.presidencia.gov.br/pages/resenha/2026-12-dezembro.html",
+        "coleta": "planalto",
+        "generica": True,
+    }
+    ini = datetime.date(2026, 12, 8)
+    fim = datetime.date(2026, 12, 9)
+
+    lista_dec = json.dumps({
+        "ListaDocumento": {
+            "documentos": {
+                "documento": [
+                    {
+                        "id": "44598411",
+                        "tipo": "DEC-n",
+                        "numero": "13199",
+                        "normaNome": "Decreto nº 13.199 de 08/12/2026",
+                        "ementa": "Altera o Decreto nº 11.716.",
+                        "dataassinatura": "08/12/2026",
+                    },
+                    {
+                        "id": "44586083",
+                        "tipo": "DEC-n",
+                        "numero": "13198",
+                        "normaNome": "Decreto nº 13.198 de 07/12/2026",
+                        "ementa": "Institui a Política Nacional de Fomento da Borracha Natural.",
+                        "dataassinatura": "07/12/2026",
+                    },
+                    {
+                        "id": "44586083",
+                        "tipo": "DEC-n",
+                        "numero": "13198",
+                        "normaNome": "Decreto nº 13.198 de 07/12/2026",
+                        "ementa": "Duplicado por ID.",
+                        "dataassinatura": "07/12/2026",
+                    },
+                    {
+                        "id": "44392566",
+                        "tipo": "DEC-n",
+                        "numero": "13162",
+                        "normaNome": "Decreto nº 13.162 de 13/12/2026",
+                        "ementa": "Data futura espuria.",
+                        "dataassinatura": "13/12/2026",
+                    },
+                ]
+            }
+        }
+    })
+    lista_lcp = json.dumps({
+        "ListaDocumento": {
+            "documentos": {
+                "documento": [
+                    {
+                        "id": "44585780",
+                        "tipo": "LCP",
+                        "numero": "241",
+                        "normaNome": "Lei Complementar nº 241 de 07/12/2026",
+                        "ementa": "Dispõe sobre o acesso da ANP às informações fiscais.",
+                        "dataassinatura": "07/12/2026",
+                    },
+                    {
+                        "id": "44565132",
+                        "tipo": "LCP",
+                        "numero": "240",
+                        "normaNome": "Lei Complementar nº 240 de 04/12/2026",
+                        "ementa": "Altera a LRF.",
+                        "dataassinatura": "04/12/2026",
+                    },
+                ]
+            }
+        }
+    })
+    lista_lei = json.dumps({
+        "ListaDocumento": {
+            "documentos": {
+                "documento": {
+                    "id": "44585600",
+                    "tipo": "LEI-n",
+                    "numero": "15574",
+                    "normaNome": "Lei nº 15.574 de 07/12/2026",
+                    "ementa": "Altera a Lei do ITR.",
+                    "dataassinatura": "07/12/2026",
+                }
+            }
+        }
+    })
+    lista_msv_dup = json.dumps({
+        "ListaDocumento": {
+            "documentos": {
+                "documento": {
+                    "id": "44599999",
+                    "tipo": "MSVP",
+                    "numero": "943",
+                    "normaNome": "Decreto nº 13.199 de 08/12/2026 (espelho)",
+                    "ementa": "Espelho de mesmo URN/URL.",
+                    "dataassinatura": "07/12/2026",
+                }
+            }
+        }
+    })
+    lista_vazia = json.dumps({"ListaDocumento": {"documentos": ""}})
+
+    def _detalhe(doc_id, nome, url_doc, ementa, data_dou):
+        return json.dumps({
+            "DetalheDocumento": {
+                "documentos": {
+                    "documento": [{
+                        "id": doc_id,
+                        "identificacao": {"normaNome": nome, "urlDocumento": url_doc},
+                        "publicacoes": {"publicacao": [{"tipo": "PUB", "siglaFonte": f"DOU-{data_dou}", "data": data_dou}]},
+                        "ementa": ementa,
+                    }]
+                }
+            }
+        })
+
+    rotas = {
+        cd.SENADO_LEGIS_LISTA.format(ano=2026, tipo="EMC"): (200, lista_vazia),
+        cd.SENADO_LEGIS_LISTA.format(ano=2026, tipo="LCP"): (200, lista_lcp),
+        cd.SENADO_LEGIS_LISTA.format(ano=2026, tipo="LEI"): (200, lista_lei),
+        cd.SENADO_LEGIS_LISTA.format(ano=2026, tipo="MPV"): (200, lista_vazia),
+        cd.SENADO_LEGIS_LISTA.format(ano=2026, tipo="DEC"): (200, lista_dec),
+        cd.SENADO_LEGIS_LISTA.format(ano=2026, tipo="MSV"): (200, lista_msv_dup),
+        cd.SENADO_LEGIS_DETALHE.format(codigo="44598411"): (
+            200,
+            _detalhe("44598411", "Decreto nº 13.199 de 08/12/2026", "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2026-12-08;13199", "Altera o Decreto nº 11.716.", "09/12/2026"),
+        ),
+        cd.SENADO_LEGIS_DETALHE.format(codigo="44599999"): (
+            200,
+            _detalhe("44599999", "Decreto nº 13.199 de 08/12/2026 (espelho)", "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2026-12-08;13199", "Espelho.", "09/12/2026"),
+        ),
+        cd.SENADO_LEGIS_DETALHE.format(codigo="44586083"): (
+            200,
+            _detalhe("44586083", "Decreto nº 13.198 de 07/12/2026", "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2026-12-07;13198", "Institui a Política Nacional de Fomento da Borracha Natural.", "08/12/2026"),
+        ),
+        cd.SENADO_LEGIS_DETALHE.format(codigo="44585780"): (
+            200,
+            _detalhe("44585780", "Lei Complementar nº 241 de 07/12/2026", "https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2026-12-07;241", "Dispõe sobre o acesso da ANP às informações fiscais.", "08/12/2026"),
+        ),
+        # Detalhe 503 aciona fallback seguro para https://legis.senado.leg.br/norma/{codigo}:
+        cd.SENADO_LEGIS_DETALHE.format(codigo="44585600"): (503, ""),
+        cd.SENADO_LEGIS_DETALHE.format(codigo="44565132"): (
+            200,
+            _detalhe("44565132", "Lei Complementar nº 240 de 04/12/2026", "https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2026-12-04;240", "Altera a LRF.", "05/12/2026"),
+        ),
+    }
+
+    cli = ClienteCoberturaFalso(rotas)
+    res = cd.coletar(cli, fonte_planalto, ini, fim)
+    assert res["listadas"] == 8, res["listadas"]
+    pubs = res["publicacoes"]
+    assert len(pubs) == 5, [(p["titulo"], p["data"]) for p in pubs]
+    assert not any("13.162" in p["titulo"] for p in pubs), "data futura espuria deveria ser descartada"
+    assert [p["titulo"] for p in pubs[:4]] == [
+        "Decreto nº 13.199 de 08/12/2026",
+        "Lei Complementar nº 241 de 07/12/2026",
+        "Decreto nº 13.198 de 07/12/2026",
+        "Lei nº 15.574 de 07/12/2026",
+    ]
+    assert pubs[0]["data"] == "2026-12-09" and "normas.leg.br/?urn=" in pubs[0]["url"]
+    assert pubs[1]["data"] == "2026-12-08" and pubs[2]["data"] == "2026-12-08"
+    # Lei 15.574 teve detalhe 503 -> usa URL segura do Senado e mantem ementa da lista.
+    assert pubs[3]["url"] == "https://legis.senado.leg.br/norma/44585600"
+    assert pubs[3]["data"] == "2026-12-07"
+    assert pubs[3]["na_janela"] is False and pubs[3]["enviar"] is False
+    # LCP 240 publicada no DOU em 05/12 -> fora da janela.
+    assert pubs[4]["data"] == "2026-12-05" and pubs[4]["na_janela"] is False
+    assert [p["na_janela"] for p in pubs[:3]] == [True, True, True]
+
+    # Virada de ano (2026 -> 2027) e ausencia de publicacoes na janela (listadas > 0 -> sem falha):
+    rotas_virada = {
+        cd.SENADO_LEGIS_LISTA.format(ano=ano, tipo=tipo): (200, lista_dec if (ano == 2026 and tipo == "DEC") else lista_vazia)
+        for ano in (2026, 2027)
+        for tipo in cd.TIPOS_PLANALTO
+    }
+    cli_virada = ClienteCoberturaFalso(rotas_virada)
+    res_virada = cd.coletar(cli_virada, fonte_planalto, datetime.date(2026, 12, 31), datetime.date(2027, 1, 2))
+    assert any("ano=2026" in u for u in cli_virada.gets) and any("ano=2027" in u for u in cli_virada.gets)
+    assert res_virada["listadas"] == 4 and res_virada["publicacoes"] == []
+
+    # Indisponibilidade total da API do Senado nao deve queimar Firecrawl no portal com CAPTCHA:
+    cli_off = ClienteCoberturaFalso({u: (503, "") for u in rotas})
+    try:
+        cd.coletar(cli_off, fonte_planalto, ini, fim)
+    except cd.FalhaColeta as erro:
+        assert erro.pular_firecrawl is True
+    else:
+        raise AssertionError("Esperava FalhaColeta com pular_firecrawl=True")
+
+    # Pipeline completo sem consumir Firecrawl e invariancia do Filtro 1 em fontes_execucao():
+    agora = datetime.datetime(2026, 12, 9, 9, 0, tzinfo=cd.FUSO)
+    fontes = gb.fontes_execucao(datetime.datetime.combine(ini, datetime.time(), tzinfo=cd.FUSO), agora, fim)
+    assert len(fontes) == 43
+    pl_cfg = next(f for f in fontes if f["fonte"] == "Planalto | Resenha Diaria")
+    assert pl_cfg["coleta"] == "planalto"
+    assert pl_cfg["url"] == "https://portaldalegislacao.presidencia.gov.br/pages/resenha/2026-12-dezembro.html"
+    assert gb.MAPA["Planalto | Resenha Diaria"] == gb.SLUGS
+
+    fc = FirecrawlFalso({}, {})
+    material, _ = gb.coletar(fc, [pl_cfg], ini, fim, pausa=0, cliente=ClienteCoberturaFalso(rotas), coletor=cd.coletar)
+    assert not fc.coletas
+    assert material[0]["metodo_usado"] == "planalto" and material[0]["estruturado"] is True
+    dossier, processadas = gb.montar_dossier(material)
+    assert len(dossier) == 1 and processadas[0]["publicacoes_enviadas"] == 3
+
+
 TESTES = [
     teste_busca_sobrevive_em_pagina_grande,
     teste_sem_busca_o_comportamento_nao_muda,
@@ -3716,6 +3936,7 @@ TESTES = [
     teste_frente1_validacoes_http_200_motivos_especificos_sem_vazar_dados,
     teste_frente1_rotacao_entre_modelos_persistentes_sem_travar_em_unico_modelo,
     teste_frente1_prazo_esgotado_interrompe_retomada_e_preserva_nao_devolvidas,
+    teste_coleta_planalto_api_senado_datas_dou_urls_dedup_e_falha,
 ]
 
 
