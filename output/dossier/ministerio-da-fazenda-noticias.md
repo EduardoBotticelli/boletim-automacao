@@ -49,6 +49,269 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+TRANSFORMAÇÃO ECOLÓGICA
+
+[Fazenda e Banco Mundial avançam no desenho de leilões de até R$ 18,3 bilhões em créditos fiscais para o hidrogênio de baixa emissão de carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-banco-mundial-avancam-no-desenho-de-leiloes-de-ate-r-18-3-bilhoes-em-creditos-fiscais-para-o-hidrogenio-de-baixa-emissao-de-carbono)
+
+08/12/2026
+
+-
+Cooperação com o Banco Mundial fortalece o desenho de procedimentos competitivos para a transformação industrial a partir da economia do hidrogênio; Consulta Pública do edital está prevista para o primeiro semestre de 2027
+
+Tags:
+
+[DESENVOLVIMENTO SUSTENTÁVEL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DESENVOLVIMENTO%20SUSTENT%C3%81VEL)
+
+[HIDROGÊNIO DE BAIXA EMISSÃO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=HIDROG%C3%8ANIO%20DE%20BAIXA%20EMISS%C3%83O%20DE%20CARBONO)
+
+[PHBC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PHBC)
+
+PRAZO AMPLIADO
+
+[Receita Federal prorroga até domingo consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-ate-domingo-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos)
+
+08/12/2026
+
+-
+As contribuições poderão ser encaminhadas até domingo (13/12)
+
+Tags:
+
+[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
+
+[TRIBUTAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRIBUTA%C3%87%C3%83O)
+
+[ALTAS RENDAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ALTAS%20RENDAS)
+
+REFORMA TRIBUTÁRIA
+
+[Receita prorroga consulta pública sobre produtos da Zona Franca para definição das alíquotas do IPI](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-prorroga-consulta-publica-sobre-produtos-da-zona-franca-para-definicao-das-aliquotas-do-ipi)
+
+08/12/2026
+
+-
+Prazo inicial de 9 de dezembro foi estendido para 14 de dezembro, segunda-feira próxima
+
+Tags:
+
+[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
+
+[ALÍQUOTAS DO IPI](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AL%C3%8DQUOTAS%20DO%20IPI)
+
+[ZONA FRANCA DE MANAUS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ZONA%20FRANCA%20DE%20MANAUS)
+
+REGULARIZAÇÃO FISCAL
+
+[Receita Federal amplia opções de negociação e simplifica procedimentos da transação tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria)
+
+08/12/2026
+
+-
+Novas medidas trazem mais flexibilidade para quitar débitos e regularizar a situação fiscal, ampliam o alcance da negociação e fortalecem a segurança dos acordos
+
+Tags:
+
+[TRANSAÇÃO TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSA%C3%87%C3%83O%20TRIBUT%C3%81RIA)
+
+[ACORDOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ACORDOS)
+
+[QUITAÇÃO DE DÉBITOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=QUITA%C3%87%C3%83O%20DE%20D%C3%89BITOS)
+
+[SEGURANÇA JURÍDICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEGURAN%C3%87A%20JUR%C3%8DDICA)
+
+COOPERAÇÃO INTERNACIONAL
+
+[Brasil e Japão avançam na cooperação aduaneira para reconhecimento mútuo do programa Operador Econômico Autorizado (OEA) dos dois países](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-e-japao-avancam-na-cooperacao-aduaneira-para-reconhecimento-mutuo-do-programa-operador-economico-autorizado-oea-dos-dois-paises)
+
+08/12/2026
+
+-
+Iniciativa representa mais um passo no fortalecimento da cooperação bilateral em matéria de facilitação do comércio e segurança da cadeia de suprimentos internacional
+
+Tags:
+
+[OEA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OEA)
+
+[COOPERAÇÃO ADUANEIRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COOPERA%C3%87%C3%83O%20ADUANEIRA)
+
+[JAPÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=JAP%C3%83O)
+
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
+
+ENCONTRO
+
+[Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria)
+
+08/12/2026
+
+-
+Em Brasília, o secretário Robinson Barreirinhas e o assessor do ministro da Fazenda João Nobre apresentaram a criadores de conteúdo os efeitos esperados da Reforma, como cashback de cerca de R$ 10 bilhões para a população de baixa renda, simplificação de cadastros e desoneração da indústria
+
+Tags:
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+[INFLUENCIADORES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INFLUENCIADORES)
+
+PANDA BONDS
+
+[Brasil anuncia emissão de títulos no mercado doméstico chinês](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-anuncia-emissao-de-titulos-no-mercado-domestico-chines)
+
+08/12/2026
+
+-
+Emissão está em linha com o Plano Anual de Financiamento 2026
+
+Tags:
+
+[PANDA BONDS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PANDA%20BONDS)
+
+[EMISSÃO DE TÍTULOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMISS%C3%83O%20DE%20T%C3%8DTULOS)
+
+[TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL)
+
+[CHINA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CHINA)
+
+REGULAMENTAÇÃO
+
+[Receita Federal padroniza procedimentos para habilitação a regimes especiais e benefícios fiscais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais)
+
+07/12/2026
+
+-
+A nova regra foi introduzida na semana passada pela Instrução Normativa RFB nº 2.352/2026
+
+Tags:
+
+[BENEFÍCIOS FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BENEF%C3%8DCIOS%20FISCAIS)
+
+[REGIMES ESPECIAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REGIMES%20ESPECIAIS)
+
+[PROCEDIMENTOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROCEDIMENTOS)
+
+REFORMA TRIBUTÁRIA
+
+[Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria)
+
+07/12/2026
+
+-
+A partir desta segunda-feira, 7/12, a NFS-e inclui aluguéis e condomínios. Calculadora oficial faz a conta dos novos tributos
+
+Tags:
+
+[NFS-E](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=NFS-E)
+
+[IBS E CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS%20E%20CBS)
+
+[SERPRO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SERPRO)
+
+[CALCULADORA DE TRIBUTOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CALCULADORA%20DE%20TRIBUTOS)
+
+CONCURSO
+
+[Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira)
+
+07/12/2026
+
+-
+Contrato prevê a organização do concurso público com 146 vagas para auditor fiscal e analista tributário; próxima etapa será a elaboração do edital e o planejamento das fases do concurso
+
+Tags:
+
+[CONCURSO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONCURSO)
+
+[FGV](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FGV)
+
+[AUDITOR FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AUDITOR%20FISCAL)
+
+[ANALISTA TRIBUTÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ANALISTA%20TRIBUT%C3%81RIO)
+
+PLANO FISCAL
+
+[Nova etapa de plano fiscal equilibra contas e amplia investimentos sem cortar direitos](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos)
+
+07/12/2026
+
+-
+Medidas combinam combate a fraudes e privilégios, redução de desperdícios e corte de 30% nas emendas parlamentares e no custeio administrativo em caso de aumento da dívida pública. Parte dos recursos liberados será destinada a investimentos para ampliar a produção e gerar empregos de qualidade
+
+Tags:
+
+[PACOTE FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PACOTE%20FISCAL)
+
+[COMBATE A FRAUDES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMBATE%20A%20FRAUDES)
+
+[REDUÇÃO DE DESPERDÍCIOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REDU%C3%87%C3%83O%20DE%20DESPERD%C3%8DCIOS)
+
+DIREITOS DO CONTRIBUINTE
+
+[Receita orienta contribuintes sobre direitos de sustentação oral ou retirada de pauta de processos em julgamento](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-orienta-contribuintes-sobre-direitos-de-sustentacao-oral-ou-retirada-de-pauta-de-processos-em-julgamento)
+
+07/12/2026
+
+-
+Solicitação poderá ser feita apenas nos processos incluídos em sessões realizadas entre 20 de dezembro e 20 de janeiro
+
+Tags:
+
+[PROCESSOS FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROCESSOS%20FISCAIS)
+
+[SESSÃO DE JULGAMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SESS%C3%83O%20DE%20JULGAMENTO)
+
+[RETIRADA DE PAUTA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RETIRADA%20DE%20PAUTA)
+
+TRIBUTAÇÃO
+
+[Receita Federal atualiza o Perguntas e Respostas do Adicional da Contribuição Social sobre o Lucro Líquido](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-atualiza-o-perguntas-e-respostas-do-adicional-da-contribuicao-social-sobre-o-lucro-liquido)
+
+07/12/2026
+
+-
+Nova versão da publicação incorpora esclarecimentos sobre a aplicação da Lei nº 15.079, de 2024, e da Instrução Normativa RFB nº 2.228, de 2024.
+
+Tags:
+
+[ADCSLL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ADCSLL)
+
+[ATUALIZAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATUALIZA%C3%87%C3%83O)
+
+[NOVAS REGRAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=NOVAS%20REGRAS)
+
+MERCADO DE CARBONO
+
+[Ministério da Fazenda abre consultas públicas sobre regras do mercado regulado de carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-abre-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono)
+
+07/12/2026
+
+-
+Contribuições para as minutas dos decretos do PB-MRV e do PBCE podem ser enviadas até 5 de fevereiro de 2027 na plataforma Brasil Participativo
+
+Tags:
+
+[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
+
+[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
+
+[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
+
+LIDERANÇAS FEMININAS
+
+[Tesouro Nacional apresenta avanços na promoção da equidade de gênero](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-apresenta-avancos-na-promocao-da-equidade-de-genero)
+
+07/12/2026
+
+-
+Durante o 1º Seminário Internacional Lideranças Femininas, Finanças e Futuro, foi destacado, por exemplo, que as mulheres ocupam 60% dos cargos no Gabinete do órgão
+
+Tags:
+
+[WOMEN LEADERS IN FINANCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=WOMEN%20LEADERS%20IN%20FINANCE)
+
+[SEMINÁRIO INTERNACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEMIN%C3%81RIO%20INTERNACIONAL)
+
+[LIDERANÇAS FEMININAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LIDERAN%C3%87AS%20FEMININAS)
+
 TRIBUTAÇÃO
 
 [Ambiente de produção (Beta) da DeRE passou a receber nesta sexta-feira (4/12) os eventos mensais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passou-a-receber-nesta-sexta-feira-4-12-os-eventos-mensais)
@@ -310,269 +573,6 @@ Tags:
 
 [RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
 
-REFORMA TRIBUTÁRIA
-
-[Receita abre consulta pública sobre produtos da Zona Franca e alíquotas do IPI a partir de 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-abre-consulta-publica-sobre-produtos-da-zona-franca-e-aliquotas-do-ipi-a-partir-de-2027)
-
-01/12/2026
-
--
-As contribuições podem ser enviadas a partir desta terça-feira. 1º/12, até a quarta-feira da próxima semana, 9/12
-
-Tags:
-
-[ZONA FRANCA DE MANAUS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ZONA%20FRANCA%20DE%20MANAUS)
-
-[LISTAS PRELIMINARES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LISTAS%20PRELIMINARES)
-
-[COBRANÇA DE IPI](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COBRAN%C3%87A%20DE%20IPI)
-
-REFORMA TRIBUTÁRIA
-
-[Receita Federal disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf)
-
-01/12/2026
-
--
-As equipes de atendimento, cadastro e demais áreas da Receita Federal deverão orientar os usuários sobre as novas funcionalidades
-
-Tags:
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-[PFAE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PFAE)
-
-[PRPF](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRPF)
-
-[CNPJ](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CNPJ)
-
-MERCADO DE CARBONO
-
-[Mercado regulado de carbono do Brasil ganha projeção na COP31](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mercado-regulado-de-carbono-do-brasil-ganha-projecao-na-cop31)
-
-01/12/2026
-
--
-Resultados da implementação do Sistema Brasileiro de Comércio de Emissões (SBCE) e presidência brasileira da Coalizão Aberta para Mercados Regulados de Carbono concentram atuação da delegação da SEMC na Turquia
-
-Tags:
-
-[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
-
-[COP 31](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COP%2031)
-
-[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
-
-DEBATES
-
-[PGFN apresenta em seminário iniciativas para promover equidade de gênero e raça](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-apresenta-em-seminario-iniciativas-para-promover-equidade-de-genero-e-raca)
-
-01/12/2026
-
--
-Anelize Almeida, procuradora-geral, participou do V Congresso Internacional de Tributação e Gênero
-
-Tags:
-
-[V CONITEG](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=V%20CONITEG)
-
-[GÊNERO E RAÇA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=G%C3%8ANERO%20E%20RA%C3%87A)
-
-[TRANSAÇÃO TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSA%C3%87%C3%83O%20TRIBUT%C3%81RIA)
-
-CONTAS PÚBLICAS
-
-[Dívida Pública Federal totaliza R$ 9,5 trilhões em outubro de 2026, mostra relatório do Tesouro Nacional](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/divida-publica-federal-totaliza-r-9-5-trilhoes-em-outubro-de-2026-mostra-relatorio-do-tesouro-nacional)
-
-30/11/2026
-
--
-Valor representa alta nominal de 1,25% em relação a setembro
-
-Tags:
-
-[DÍVIDA PÚBLICA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=D%C3%8DVIDA%20P%C3%9ABLICA%20FEDERAL)
-
-[DPMFI](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DPMFI)
-
-[TESOURO DIRETO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20DIRETO)
-
-[EMISSÕES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMISS%C3%95ES)
-
-[ESTOQUE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ESTOQUE)
-
-ATENDIMENTO
-
-[PGFN retoma atendimento em unidade de Maceió (AL)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pgfn-retoma-atendimento-em-unidade-de-maceio-al-1)
-
-30/11/2026
-
--
-Prédio estava fechado após incêndio ocorrido no domingo (22/11)
-
-Tags:
-
-[ATENDIMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATENDIMENTO)
-
-[INCÊNDIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INC%C3%8ANDIO)
-
-[PGFN](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGFN%20)
-
-CIDADANIA FISCAL
-
-[Receita Federal participa de painel em evento do grupo de trabalho sobre educação fiscal do Confaz](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-de-painel-em-evento-do-grupo-de-trabalho-sobre-educacao-fiscal-do-confaz)
-
-30/11/2026
-
--
-Participação em painel comemorativo dos 30 anos do Programa Nacional de Educação Fiscal (PNEF) reforçou o compromisso da Receita Federal com o fortalecimento da educação fiscal e da cidadania no Brasil
-
-Tags:
-
-[CIDADANIA FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CIDADANIA%20FISCAL)
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-[CONFAZ](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONFAZ)
-
-[GT66](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GT66)
-
-CIDADANIA FISCAL
-
-[Receita Federal participa do Encontro Regional de Cidadania Fiscal 2026 em Bogotá, na Colômbia](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-do-encontro-regional-de-cidadania-fiscal-2026-em-bogota-na-colombia)
-
-30/11/2026
-
--
-Metodologias ativas e integração entre a extensão universitária e a educação básica foram destaques da contribuição brasileira durante o encontro
-
-Tags:
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-[CIDADANIA FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CIDADANIA%20FISCAL)
-
-[REDE DE EDUCAÇÃO FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REDE%20DE%20EDUCA%C3%87%C3%83O%20FISCAL)
-
-REFORMA TRIBUTÁRIA
-
-[Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria-1)
-
-30/11/2026
-
--
-Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida
-
-TRIBUTAÇÃO
-
-[Receita abre consulta pública sobre regulamentação da tributação de altas rendas e de lucros e dividendos](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-abre-consulta-publica-sobre-regulamentacao-da-tributacao-de-altas-rendas-e-de-lucros-e-dividendos)
-
-30/11/2026
-
--
-As contribuições poderão ser enviadas até 9 de dezembro, quarta-feira da semana que vem
-
-Tags:
-
-[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
-
-[IMPOSTO DE RENDA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IMPOSTO%20DE%20RENDA)
-
-[LUCROS E DIVIDENDOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LUCROS%20E%20DIVIDENDOS)
-
-[ALTAS RENDAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ALTAS%20RENDAS)
-
-AVISO DE PAUTA
-
-[Fazenda formaliza parcerias e detalha infraestrutura do mercado regulado de carbono em São Paulo](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-formaliza-parcerias-e-detalha-infraestrutura-do-mercado-regulado-de-carbono-em-sao-paulo)
-
-30/11/2026
-
--
-Evento na sexta-feira (4/12) marca assinatura de cooperação com B3, CVM e CDSC e apresenta avanços do desenvolvimento do Registro Central do SBCE com o Serpro; haverá coletiva de imprensa ao final
-
-Tags:
-
-[AVISO DE PAUTA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AVISO%20DE%20PAUTA)
-
-[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
-
-[COOPERAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COOPERA%C3%87%C3%83O)
-
-[B3](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=B3)
-
-[CVM](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CVM)
-
-[CDSC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CDSC)
-
-MERCADO DE CARBONO
-
-[Ministério da Fazenda abrirá consultas públicas sobre regras do mercado regulado de carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/ministerio-da-fazenda-abrira-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono)
-
-27/11/2026
-
--
-Contribuições para as minutas dos decretos do PB-MRV e do PBCE podem ser enviadas até 29 de janeiro de 2027 na plataforma Brasil Participativo
-
-Tags:
-
-[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
-
-[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
-
-[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
-
-CONCURSO
-
-[Receita Federal divulga versões provisórias dos conteúdos programáticos do concurso para auditor fiscal e analista tributário](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-divulga-versoes-provisorias-dos-conteudos-programaticos-do-concurso-para-auditor-fiscal-e-analista-tributario)
-
-27/11/2026
-
--
-Documentos apresentam a atualização dos conteúdos programáticos para os cargos de auditor-fiscal e analista-tributário e têm caráter exclusivamente informativo, podendo sofrer alterações até a publicação do edital de abertura
-
-Tags:
-
-[CONCURSO PÚBLICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONCURSO%20P%C3%9ABLICO)
-
-[AUDITOR FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AUDITOR%20FISCAL)
-
-[ANALISTA TRIBUTÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ANALISTA%20TRIBUT%C3%81RIO)
-
-[CONTEÚDO PROVISÓRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONTE%C3%9ADO%20PROVIS%C3%93RIO)
-
-RTN
-
-[Governo Central registra superávit primário de R$ 52,3 bilhões em outubro](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro)
-
-27/11/2026
-
--
-Conforme o Tesouro Nacional, resultado superou a mediana das expectativas do Prisma Fiscal do Ministério da Fazenda, que apontava superávit de R$ 43,4 bilhões
-
-Tags:
-
-[TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL)
-
-[GOVERNO CENTRAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GOVERNO%20CENTRAL)
-
-REFORMA TRIBUTÁRIA
-
-[Receita Federal e CGIBS esclarecem sobre emissão de documento fiscal por condomínios](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-sobre-emissao-de-documento-fiscal-por-condominios)
-
-27/11/2026
-
--
-Ela será exigida apenas em situações específicas previstas em lei e será realizada por meio de um processo simplificado
-
-Tags:
-
-[CONDOMÍNIOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONDOM%C3%8DNIOS)
-
-[DOCUMENTOS FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DOCUMENTOS%20FISCAIS)
-
-[EMISSÃO SIMPLIFICADA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMISS%C3%83O%20SIMPLIFICADA)
-
 «
 Anterior
 
@@ -592,7 +592,7 @@ Anterior
 
 ...
 
-[86](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=2550)
+[87](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=2580)
 
 [Próximo »](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=30)
 

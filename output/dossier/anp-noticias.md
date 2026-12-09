@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+Energia, Minerais e Combustíveis
+
+[ANP recebe três Selos Ouro de Boas Práticas Regulatórias](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-recebe-tres-selos-ouro-de-boas-praticas-regulatorias)
+
+08/12/2026
+
+-
+Premiação, concedida pelo MDIC, reconhece atos normativos infralegais de excelência
+
+Energia, Minerais e Combustíveis
+
+[NAVE-ANP: webinar apresentará edital da 2ª edição](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/nave-anp-webinar-apresentara-edital-da-2a-edicao)
+
+08/12/2026
+
+-
+Programa de empreendedorismo da Agência é destinado a startups
+
 ABASTECIMENTO
 
 [ANP inicia consulta pública sobre acesso a documentos fiscais eletrônicos de agentes do abastecimento](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-inicia-consulta-publica-sobre-acesso-a-documentos-fiscais-eletronicos-de-agentes-do-abastecimento)
@@ -267,21 +285,6 @@ Energia, Minerais e Combustíveis
 [Oferta Permanente: ANP homologa resultados do 6º Ciclo de Concessão e do 4º Ciclo de Partilha](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/oferta-permanente-anp-homologa-resultados-do-6o-ciclo-de-concessao-e-do-4o-ciclo-de-partilha)
 
 17/11/2026
-
-Fiscalização
-
-[ANP realiza ações de fiscalização no mercado de abastecimento em 22 estados](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-realiza-acoes-de-fiscalizacao-no-mercado-de-abastecimento-em-22-estados)
-
-13/11/2026
-
--
-Foram verificados a qualidade dos combustíveis e o cumprimento de normas da Agência.
-
-Energia, Minerais e Combustíveis
-
-[Participação Especial: valores referentes à produção do terceiro trimestre de 2026 foram distribuídos hoje a estados e municípios](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/participacao-especial-valores-referentes-a-producao-do-terceiro-trimestre-de-2026-foram-distribuidos-hoje-a-estados-e-municipios)
-
-13/11/2026
 
 «
 Anterior

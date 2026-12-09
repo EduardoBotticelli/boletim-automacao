@@ -8,17 +8,17 @@ Busca Avançada
 
 Notícias
 
-Comercialização (1)
+Comercialização (2)
 
-Consumo (1)
+Consumo (2)
 
-Distribuição (1)
+Distribuição (2)
 
-Geração (1)
+Geração (2)
 
-Mercado (1)
+Mercado (2)
 
-1 Documentos listados
+3 Documentos listados
 
 Ordenados por
 
@@ -36,17 +36,33 @@ Resultados por página
 
 NOTICIAS
 
-[7º Leilão de Reserva de Capacidade contrata 824 MW em baterias e prevê R$ 5,51 bilhões em investimentos](https://www.ccee.org.br/-/7-leilao-de-reserva-de-capacidade-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos)
+[CCEE, ONS e EPE divulgam a previsão da carga para o planejamento da operação energética de 2027-2031](https://www.ccee.org.br/-/ccee-ons-e-epe-divulgam-a-previsao-da-carga-para-o-planejamento-da-operacao-energetica-de-2027-2031)
 
-Realizado pela ANEEL e pela CCEE, com base em diretrizes do MME e no planejamento da EPE, certame negociou 24 empreendimentos em sete estados
+Projeção indica crescimento médio anual de 4,5%, chegando a 106.239MW médios ao final do período
 
-Publicado em: 04/12/2026
+Publicado em: 08/12/2026
+
+NOTICIAS
+
+[Novas regras do Monitoramento Prudencial ampliam segurança e previsibilidade no mercado de energia](https://www.ccee.org.br/-/novas-regras-do-monitoramento-prudencial-ampliam-seguranca-e-previsibilidade-no-mercado-de-energia)
+
+Regulamentação aprovada pela ANEEL consolida aprimoramentos conduzidos pela CCEE, aperfeiçoa a avaliação dos riscos financeiros e estabelece procedimentos para
+
+Publicado em: 08/12/2026
+
+NOTICIAS
+
+[Momento Capacita aborda a REN 1.067/2023 e a plataforma de liberação de unidades geradoras](https://www.ccee.org.br/-/momento-capacita-aborda-a-ren-1.067-2023-e-a-plataforma-de-liberacao-de-unidades-geradoras)
+
+Encontro realizado pela CCEE Academy, em parceria com o ONS, apresenta os procedimentos e as regras para liberação de unidades geradoras em teste e comercial.
+
+Publicado em: 08/12/2026
 
 1 de 1
 
 Loading...
 
-[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=04%2F12%2F2026&dtFim=07%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
+[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=08%2F12%2F2026&dtFim=09%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
 
 Menu de Navegação
 

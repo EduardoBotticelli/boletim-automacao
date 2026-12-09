@@ -1,6 +1,242 @@
 id="content-core">
 
-[CGU institui política de governança para soluções de inteligência artificial e ciência de dados](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-institui-politica-de-governanca-para-solucoes-de-inteligencia-artificial-e-ciencia-de-dados-1)
+NOVA GESTÃO
+
+[Secretaria Federal de Controle Interno da CGU tem nova composição da equipe dirigente](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/secretaria-federal-de-controle-interno-da-cgu-tem-nova-composicao-da-equipe-dirigente)
+
+Servidores são Auditores Federais de Finanças e Controle com ampla experiência na CGU e outros órgãos
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SFC](https://www.gov.br/cgu/@@search?SearchableText=SFC)
+
+publicado
+
+08/12/2026
+
+19h07
+
+Notícia
+
+FÓRUM
+
+[CGU participa do Fórum Nacional de Ouvidoras e Ouvidores Públicos Federais](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-participa-do-forum-nacional-de-ouvidoras-e-ouvidores-publicos-federais)
+
+O evento promoveu a troca de experiências sobre o fortalecimento das unidades de ouvidoria e o uso de novas tecnologias
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[OGU](https://www.gov.br/cgu/@@search?SearchableText=OGU)
+
+publicado
+
+08/12/2026
+
+16h02
+
+Notícia
+
+INTEGRIDADE PÚBLICA
+
+[CGU apresenta Taxonomia de Riscos à Integridade para fortalecer a gestão da integridade pública](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-apresenta-taxonomia-de-riscos-a-integridade-para-fortalecer-a-gestao-da-integridade-publica)
+
+Novo instrumento reúne seis eixos temáticos e 13 categorias de riscos, oferecendo uma linguagem comum para apoiar órgãos e entidades do Poder Executivo Federal na identificação e classificação de riscos à integridade
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+[Taxonomia de riscos](https://www.gov.br/cgu/@@search?SearchableText=Taxonomia%20de%20riscos)
+
+publicado
+
+08/12/2026
+
+14h42
+
+Notícia
+
+DIÁLOGO INTERFEDERATIVO
+
+[CGU realiza a 8ª Reunião da Rede Nacional de Promoção da Integridade Privada e registra novas adesões](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-realiza-a-8a-reuniao-da-rede-nacional-de-promocao-da-integridade-privada-e-registra-novas-adesoes)
+
+Entre os destaques esteve a expansão do Sistema de Avaliação de Monitoramento de Programas de Integridade (SAMPI), ferramenta que a CGU disponibiliza aos membros da Rede
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+08/12/2026
+
+11h39
+
+Notícia
+
+DIÁLOGO INTERFEDERATIVO
+
+[RedeLAI promove debate sobre transparência de emendas parlamentares com entes federativos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/redelai-promove-debate-sobre-transparencia-de-emendas-parlamentares-com-entes-federativos)
+
+Encontro apresentou os recentes avanços do Portal da Transparência do Governo Federal e as experiências dos membros da Rede no acompanhamento desses recursos
+
+tags:
+
+[Portal da Transparência](https://www.gov.br/cgu/@@search?SearchableText=Portal%20da%20Transparência)
+
+[Emendas parlamentares](https://www.gov.br/cgu/@@search?SearchableText=Emendas%20parlamentares)
+
+[RedeLAI](https://www.gov.br/cgu/@@search?SearchableText=RedeLAI)
+
+publicado
+
+07/12/2026
+
+18h42
+
+Notícia
+
+EVENTO
+
+[CGU participa da abertura da 3ª Semana de Integridade da ANA](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-participa-da-abertura-da-3a-semana-de-integridade-da-ana)
+
+Evento promoveu o diálogo e a troca de experiências sobre ética, transparência e integridade nos setores de recursos hídricos e saneamento básico
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+[ANA](https://www.gov.br/cgu/@@search?SearchableText=ANA)
+
+publicado
+
+07/12/2026
+
+18h30
+
+Notícia
+
+PRÊMIO
+
+[CGU e Conaci fortalecem parceria em educação cidadã com a recepção dos vencedores do Prêmio Estudantes em Movimento](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-conaci-fortalecem-parceria-em-educacao-cidada-com-a-recepcao-dos-vencedores-do-premio-estudantes-em-movimento)
+
+Encontro reuniu 50 estudantes, professores e profissionais da educação de nove estados brasileiros no pré-lançamento do programa CGU de Portas Abertas
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+[CONACI](https://www.gov.br/cgu/@@search?SearchableText=CONACI)
+
+publicado
+
+07/12/2026
+
+18h26
+
+Notícia
+
+CGU DE PORTAS ABERTAS
+
+[CGU recebe universitários em pré-lançamento do programa CGU de Portas Abertas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-recebe-universitarios-em-pre-lancamento-do-programa-cgu-de-portas-abertas)
+
+Encontro reuniu estudantes da UnB e da UFMG para apresentar a atuação da Controladoria e promover uma conversa sobre a carreira de servidor público
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+publicado
+
+07/12/2026
+
+18h22
+
+Notícia
+
+Integridade Pública
+
+[CGU disponibiliza painel Integridade em Dados para ampliar transparência sobre iniciativas de integridade pública](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica)
+
+Ferramenta interativa reúne informações sobre o Sitai, a Rede Nacional de Integridade Pública e os programas Time Brasil e Educação Cidadã
+
+tags:
+
+[Integridade Publica](https://www.gov.br/cgu/@@search?SearchableText=Integridade%20Publica)
+
+[SITAI](https://www.gov.br/cgu/@@search?SearchableText=SITAI)
+
+[Rede Nacional de Integridade Publica](https://www.gov.br/cgu/@@search?SearchableText=Rede%20Nacional%20de%20Integridade%20Publica)
+
+[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
+
+[Educação Cidadã](https://www.gov.br/cgu/@@search?SearchableText=Educação%20Cidadã)
+
+[Um ano de Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Um%20ano%20de%20Time%20Brasil)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+07/12/2026
+
+17h48
+
+Notícia
+
+INTERNACIONAL
+
+[Países andinos e amazônicos concluem consultas para construir estratégia regional anticorrupção](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/paises-andinos-e-amazonicos-concluem-consultas-para-construir-estrategia-regional-anticorrupcao)
+
+Declaração de Brasília validada por Brasil, Bolívia, Colômbia, Equador e Peru no evento realizado pela CGU e Coaf contém entendimento sobre condutas a serem adotadas de forma conjunta. Debate encerrou ciclo de programa da União Europeia
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+07/12/2026
+
+15h45
+
+Notícia
+
+UM ANO DE TIME BRASIL
+
+[Municípios de três estados fortalecem ouvidorias para ampliar o diálogo entre governo e cidadão](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/municipios-de-tres-estados-fortalecem-ouvidorias-para-ampliar-o-dialogo-entre-governo-e-cidadao)
+
+Iniciativas apoiadas pelo Programa Time Brasil, da CGU, incluem regulamentação dos serviços, organização de canais de atendimento e capacitação de servidores para melhorar o tratamento das manifestações da população
+
+tags:
+
+[Um ano de Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Um%20ano%20de%20Time%20Brasil)
+
+[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+07/12/2026
+
+10h41
+
+Notícia
+
+[CGU institui política de governança para soluções de inteligência artificial e ciência de dados](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-institui-politica-de-governanca-para-solucoes-de-inteligencia-artificial-e-ciencia-de-dados)
 
 Norma estabelece diretrizes para garantir transparência, segurança e supervisão humana no uso de tecnologias em atividades da Controladoria
 
@@ -353,214 +589,6 @@ publicado
 30/11/2026
 
 15h44
-
-Notícia
-
-GOVERNO ABERTO
-
-[CGU e MDA antecipam conclusão de meta de melhoria dos serviços do Governo do Brasil para a agricultura familiar](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-e-mda-antecipam-conclusao-de-meta-de-melhoria-dos-servicos-do-governo-do-brasil-para-a-agricultura-familiar)
-
-Compromisso firmado no 6º Plano de Ação Nacional para Governo Aberto foi concluído antecipadamente; trabalho contribuiu para o aprimoramento do Cadastro Nacional da Agricultura Familiar, que facilita o acesso a mais de 20 políticas públicas
-
-tags:
-
-[Governo Aberto](https://www.gov.br/cgu/@@search?SearchableText=Governo%20Aberto)
-
-[Plano de Ação Nacional](https://www.gov.br/cgu/@@search?SearchableText=Plano%20de%20Ação%20Nacional)
-
-[OGP](https://www.gov.br/cgu/@@search?SearchableText=OGP)
-
-[MDA](https://www.gov.br/cgu/@@search?SearchableText=MDA)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-27/11/2026
-
-10h29
-
-Notícia
-
-Encontro de Dirigentes
-
-[Ministro destaca legado da CGU durante encerramento do Encontro de Dirigentes](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/ministro-destaca-legado-da-cgu-duranteencerramento-doencontro-de-dirigentes)
-
-Vinicius Marques de Carvalho ressaltou resultados na auditoria, ampliação da presença da CGU nos municípios e atuação em casos de grande repercussão
-
-publicado
-
-27/11/2026
-
-09h39
-
-Notícia
-
-PL da Carreira
-
-[PL da Carreira de Auditoria Federal de Finanças e Controle é enviado ao Congresso Nacional](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/pl-da-carreira-de-auditoria-federal-de-financas-e-controle-e-enviado-ao-congresso-nacional)
-
-Iniciativa busca cumprir o acordo 41/2024, reconhecendo em lei atribuições privativas e prerrogativas da carreira
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[PL](https://www.gov.br/cgu/@@search?SearchableText=PL)
-
-[Nota](https://www.gov.br/cgu/@@search?SearchableText=Nota)
-
-publicado
-
-27/11/2026
-
-07h49
-
-Notícia
-
-NOVA GESTÃO
-
-[CGU anuncia novo Secretário Federal de Controle Interno](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-anuncia-novo-secretario-federal-de-controle-interno)
-
-tags:
-
-[Nota](https://www.gov.br/cgu/@@search?SearchableText=Nota)
-
-publicado
-
-26/11/2026
-
-13h23
-
-Notícia
-
-NOTA DE ESCLARECIMENTO
-
-[CGU reforça compromisso com transparência e regularidade de processos de auditoria](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-reforca-compromisso-com-transparencia-e-regularidade-de-processos-de-auditoria)
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[Nota de Esclarecimento](https://www.gov.br/cgu/@@search?SearchableText=Nota%20de%20Esclarecimento)
-
-publicado
-
-26/11/2026
-
-11h16
-
-Notícia
-
-PORTAL DA TRANSPARÊNCIA
-
-[RedeLAI realiza debate sobre transparência das emendas parlamentares](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/redelairealiza-debate-sobre-transparencia-das-emendas-parlamentares)
-
-Evento online e aberto ao público abordará as funcionalidades do Portal da Transparência do Governo Federal para o acompanhamento de emendas parlamentares por estados e municípios e experiências de membros da RedeLAI no tema
-
-tags:
-
-[RedeLAI](https://www.gov.br/cgu/@@search?SearchableText=RedeLAI)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[Transparência](https://www.gov.br/cgu/@@search?SearchableText=Transparência)
-
-publicado
-
-26/11/2026
-
-09h03
-
-Notícia
-
-INTEGRIDADE PÚBLICA
-
-[CGU promove live sobre Taxonomia de Riscos à Integridade](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-promove-live-sobre-taxonomia-de-riscos-a-integridade)
-
-Transmissão vai apresentar instrumento que orienta a identificação, a classificação e a gestão de riscos nos órgãos públicos federais
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-[Live](https://www.gov.br/cgu/@@search?SearchableText=Live)
-
-[Taxonomia de Riscos à Integridade](https://www.gov.br/cgu/@@search?SearchableText=Taxonomia%20de%20Riscos%20à%20Integridade)
-
-publicado
-
-25/11/2026
-
-17h13
-
-Notícia
-
-INVESTIGAÇÃO
-
-[CGU, PF e MPF realizam operação contra mineração ilegal e lavagem de dinheiro em Minas Gerais](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-pf-e-mpf-realizam-operacao-contra-mineracao-ilegal-e-lavagem-de-dinheiro-em-minas-gerais)
-
-Ação conta com apoio da Receita Federal do Brasil; objetivo é desarticular cadeia criminosa de extração, transporte, beneficiamento e comercialização ilegal de minério de ferro
-
-publicado
-
-25/11/2026
-
-09h19
-
-Notícia
-
-REGULAÇÃO
-
-[CGU e ANPD lançam Guia de Transparência e Proteção de Dados Pessoais](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-e-anpd-lancam-guia-de-transparencia-e-protecao-de-dados-pessoais)
-
-Documento orienta órgãos e entidades do Poder Executivo federal a aplicar, de forma conjunta, a Lei de Acesso à Informação e a Lei Geral de Proteção de Dados Pessoais
-
-publicado
-
-25/11/2026
-
-08h23
-
-Notícia
-
-ACESSO À INFORMAÇÃO
-
-[Portal da Transparência facilita acesso a dados sobre emendas parlamentares executadas por parcerias fundo a fundo](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/portal-da-transparencia-facilita-acesso-a-dados-sobre-emendas-parlamentares-executadas-por-parcerias-fundo-a-fundo)
-
-Ferramenta permite detalhar informações sobre a execução de quase R$ 52 bilhões em recursos transferidos do FNS e FNAS, a partir de integração com o Transferegov.br
-
-publicado
-
-24/11/2026
-
-18h17
-
-Notícia
-
-AUDITORIA
-
-[CGU recomenda medidas para ampliar a segurança e a transparência no uso de inteligência artificial no Governo Federal](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-recomenda-medidas-para-ampliar-a-seguranca-e-a-transparencia-no-uso-de-inteligencia-artificial-no-governo-federal)
-
-Auditoria aponta oportunidades de aperfeiçoamento da governança de IA para garantir mais segurança, transparência e eficiência no uso da tecnologia pela Administração Pública Federal
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SFC](https://www.gov.br/cgu/@@search?SearchableText=SFC)
-
-[Relatório](https://www.gov.br/cgu/@@search?SearchableText=Relatório)
-
-[Auditoria](https://www.gov.br/cgu/@@search?SearchableText=Auditoria)
-
-publicado
-
-24/11/2026
-
-12h14
 
 Notícia
 

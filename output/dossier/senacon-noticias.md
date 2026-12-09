@@ -2,6 +2,54 @@ id="content-core">
 
 CONSUMIDOR
 
+[Senacon, Procon-SP, SNDC, Conar e agências debatem publicidade por influenciadores digitais](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-procon-sp-sndc-conar-e-agencias-debatem-publicidade-por-influenciadores-digitais)
+
+Encontro discutiu relevância econômica e social da atividade e desafios para assegurar informação clara e adequada ao consumidor
+
+tags:
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[PROCON](https://www.gov.br/mj/@@search?SearchableText=PROCON)
+
+[PUBLICIDADE](https://www.gov.br/mj/@@search?SearchableText=PUBLICIDADE)
+
+[INFLUENCIADORES DIGITAIS](https://www.gov.br/mj/@@search?SearchableText=INFLUENCIADORES%20DIGITAIS)
+
+publicado
+
+08/12/2026
+
+20h11
+
+Notícia
+
+CONSUMIDOR
+
+[Operação Carga Pesada soma mais de 13 mil ações de fiscalização no mercado de combustíveis](https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-carga-pesada-soma-mais-de-13-mil-acoes-de-fiscalizacao-no-mercado-de-combustiveis)
+
+Senacon já aplicou cerca de R$ 3,1 milhões em multas a 18 postos de cinco estados; nesta semana, maior aumento identificado foi de 53,98% no preço do etanol
+
+tags:
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[COMBUSTÍVEIS](https://www.gov.br/mj/@@search?SearchableText=COMBUSTÍVEIS)
+
+[OPERAÇÃO CARGA PESADA](https://www.gov.br/mj/@@search?SearchableText=OPERAÇÃO%20CARGA%20PESADA)
+
+[FISCALIZAÇÃO](https://www.gov.br/mj/@@search?SearchableText=FISCALIZAÇÃO)
+
+publicado
+
+07/12/2026
+
+21h55
+
+Notícia
+
+CONSUMIDOR
+
 [Dia Nacional de Combate à Pirataria: CNCP amplia ações contra o mercado ilegal em 2026](https://www.gov.br/mj/pt-br/assuntos/noticias/dia-nacional-de-combate-a-pirataria-cncp-amplia-acoes-contra-o-mercado-ilegal-em-2026)
 
 Ao longo do ano, o Conselho atuou em operações de fiscalização, rastreabilidade e comércio eletrônico e criou comissão para discutir novas medidas de enfrentamento aos produtos ilícitos nas plataformas digitais
@@ -665,52 +713,6 @@ publicado
 13/10/2026
 
 20h47
-
-Notícia
-
-CONSUMIDOR
-
-[Senacon articula criação de núcleo regional de combate ao endividamento e ao superendividamento na Região Sul](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-articula-criacao-de-nucleo-regional-de-combate-ao-endividamento-e-ao-superendividamento-na-regiao-sul-1)
-
-Iniciativa reúne órgãos de defesa do consumidor de Santa Catarina, Paraná e Rio Grande do Sul para compartilhar experiências e definir ações conjuntas de prevenção, orientação e atendimento
-
-tags:
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[ENDIVIDAMENTO](https://www.gov.br/mj/@@search?SearchableText=ENDIVIDAMENTO)
-
-[PROCONS](https://www.gov.br/mj/@@search?SearchableText=PROCONS)
-
-[SNDC](https://www.gov.br/mj/@@search?SearchableText=SNDC)
-
-publicado
-
-09/10/2026
-
-20h10
-
-Notícia
-
-CONSUMIDOR
-
-[Governo Federal zera tributos sobre a gasolina e reforça subvenção a importadores de diesel](https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-zera-tributos-sobre-a-gasolina-e-reforca-subvencao-a-importadores-de-diesel)
-
-Medidas visam estabilizar os preços no mercado interno e assegurar o pleno abastecimento de combustíveis no País e dão sequência à estratégia adotada desde o início da guerra no Oriente Médio
-
-tags:
-
-[MJSP](https://www.gov.br/mj/@@search?SearchableText=MJSP)
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[COMBUSTÍVEIS](https://www.gov.br/mj/@@search?SearchableText=COMBUSTÍVEIS)
-
-publicado
-
-09/10/2026
-
-16h56
 
 Notícia
 

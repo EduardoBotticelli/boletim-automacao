@@ -49,6 +49,105 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+Energia elétrica
+
+[MME renova concessão da Enel Distribuição Rio por mais 30 anos, com novas exigências de qualidade e atendimento ao consumidor](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-renova-concessao-da-enel-distribuicao-rio-por-mais-30-anos-com-novas-exigencias-de-qualidade-e-atendimento-ao-consumidor)
+
+08/12/2026
+
+-
+O novo contrato vale até 2056 e prevê R$ 5,94 bilhões em investimentos somente até 2030. Ele estabelece metas para restabelecer a energia após eventos climáticos extremos e endurece regras para a distribuidora
+
+Energia, Minerais e Combustíveis
+
+[MME promove webinário sobre representatividade feminina no setor mineral](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-promove-webinario-sobre-representatividade-feminina-no-setor-mineral)
+
+08/12/2026
+
+-
+Encontro realizado em parceria com o movimento Women in Mining Brasil reuniu representantes do setor para ampliar o diálogo sobre a diversidade na mineração.
+
+ENERGIA ELÉTRICA
+
+[MME fortalece proteção ao consumidor com teto de R$ 48,7 bilhões para subsídios na conta de luz](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-fortalece-protecao-ao-consumidor-com-teto-de-r-48-7-bilhoes-para-subsidios-na-conta-de-luz)
+
+08/12/2026
+
+-
+Medida prevista na reforma do setor elétrico limita o repasse de custos aos brasileiros a partir de 2027
+
+Energia, Minerais e Combustíveis
+
+[Brasil destaca integração entre potência, armazenamento e transmissão na Semana de Planejamento Energético 2026](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/brasil-destaca-integracao-entre-potencia-armazenamento-e-transmissao-na-semana-de-planejamento-energetico-2026)
+
+08/12/2026
+
+-
+Em Bonn, na Alemanha, delegação brasileira com MME, MRE, EPE e BNDES apresentou o modelo de governança que alinha leilões de geração, baterias e expansão das redes para garantir segurança energética e atrair investimentos privados
+
+Governo Digital
+
+[Ministério de Minas e Energia recebe prêmio “Liderança que Entrega Gov 1.0” em evento nacional de transformação digital](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/ministerio-de-minas-e-energia-recebe-premio-201clideranca-que-entrega-gov-1-0201d-em-evento-nacional-de-transformacao-digital)
+
+08/12/2026
+
+-
+Reconhecimento foi concedido pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI) durante a 5ª edição do Fórum de Líderes dos Planos de Transformação Digital
+
+Premiação
+
+[MME conquista três Selos Ouro de Boas Práticas Regulatórias em 2026](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-conquista-tres-selos-ouro-de-boas-praticas-regulatorias-em-2026)
+
+07/12/2026
+
+-
+Premiação do MDIC reconhece a qualidade dos processos de elaboração de normas voltadas à agricultura familiar, à produção de alimentos e à eficiência energética no Brasil
+
+Transmissão
+
+[Bipolo Nordeste II prevê tecnologia inédita para transmissão de energia no Brasil](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/bipolo-nordeste-ii-preve-tecnologia-inedita-para-transmissao-de-energia-no-brasil)
+
+07/12/2026
+
+-
+Com previsão de leilão em 2027, empreendimento ligará o Rio Grande do Norte a São Paulo e poderá elevar a capacidade de exportação de energia do Nordeste de 21 GW para 24 GW a partir de 2033
+
+ENERGIA ELÉTRICA
+
+[Brasil avança na regularização dos postes de energia elétrica com sanção de lei](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/brasil-avanca-na-regularizacao-dos-postes-de-energia-eletrica-com-sancao-de-lei)
+
+07/12/2026
+
+-
+Marco legal consolida avanços da política Poste Legal, instituída em 2023, e estabelece novas regras para o uso da infraestrutura elétrica pelas empresas de telefonia e internet
+
+Energia, Minerais e Combustíveis
+
+[MME debate resiliência climática e modernização da transmissão de energia elétrica diante de eventos climáticos extremos](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-debate-resiliencia-climatica-e-modernizacao-da-transmissao-de-energia-eletrica-diante-de-eventos-climaticos-extremos)
+
+07/12/2026
+
+-
+Encontro abordou novas tecnologias, revisão metodológica e medidas regulatórias para fortalecer a infraestrutura elétrica brasileira
+
+Energia, Minerais e Combustíveis
+
+[MME apoia cooperação para integração energética no Mercosul](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-apoia-cooperacao-para-integracao-energetica-no-mercosul)
+
+07/12/2026
+
+-
+Estudos apresentados durante encontro no Uruguai apontam que a ampliação da integração regional pode gerar benefícios econômicos de até US$ 4,5 bilhões até 2035
+
+Energia, Minerais e Combustíveis
+
+[MME e BNDES lançam edital de R$ 100 mi para climatização e eficiência energética de escolas públicas da Bacia do Rio Doce](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-e-bndes-lancam-edital-de-r-100-mi-para-climatizacao-e-eficiencia-energetica-de-escolas-publicas-da-bacia-do-rio-doce)
+
+07/12/2026
+
+-
+Com recursos do Fundo Rio Doce, iniciativa integra o novo acordo firmado em 2024 e vai contemplar pelo menos 3 mil salas de aula de escolas públicas municipais de Minas Gerais e Espírito Santo
+
 LUZ PARA TODOS
 
 [MME mantém diálogo com povos indígenas do Tapajós-Arapiuns para ampliar acesso à energia elétrica](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-mantem-dialogo-com-povos-indigenas-do-tapajos-arapiuns-para-ampliar-acesso-a-energia-eletrica)
@@ -219,105 +318,6 @@ ENERGIA ELÉTRICA
 
 -
 Atuação integrada das diferentes fontes de geração garantiu o pleno abastecimento diante do aumento do consumo provocado pelas altas temperaturas
-
-PDE 2036
-
-[PDE projeta R$ 127 bilhões em investimentos na transmissão de energia e ampliação da rede elétrica até 2036](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/pde-projeta-r-127-bilhoes-em-investimentos-na-transmissao-de-energia-e-ampliacao-da-rede-eletrica-ate-2036)
-
-27/11/2026
-
--
-Publicação prevê 31,9 mil km em novas linhas e acréscimo de 99,6 mil MVA na transformação, além de interligações regionais e novas tecnologias
-
-6º PAR Procel
-
-[MME apresenta 6º Plano Anual de Aplicação de Recursos do Procel, com previsão de investimentos de R$ 279,3 milhões para a eficiência energética](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-apresenta-6o-plano-anual-de-aplicacao-de-recursos-do-procel-com-previsao-de-investimentos-de-r-279-3-milhoes-para-a-eficiencia-energetica)
-
-26/11/2026
-
--
-Plano para o ciclo 2026-2027 estruturou 16 projetos que contemplam iniciativas de conservação de energia, modernização da infraestrutura e transição energética
-
-Energia, Minerais e Combustíveis
-
-[MME apresenta Política Nacional de Minerais Críticos e Estratégicos em reunião da OLACDE](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-apresenta-politica-nacional-de-minerais-criticos-e-estrategicos-em-reuniao-da-olacde)
-
-26/11/2026
-
--
-Encontro reuniu representantes de países da América Latina e Caribe para compartilhar experiências e discutir iniciativas para o setor mineral.
-
-Abastecimento
-
-[MME reforça que não há risco de desabastecimento de etanol anidro durante a entressafra](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-reforca-que-nao-ha-risco-de-desabastecimento-de-etanol-anidro-durante-a-entressafra)
-
-26/11/2026
-
--
-Reunião de Monitoramento do Abastecimento de Etanol, realizada nesta quarta-feira (25/11), confirma cenário favorável para atender à demanda nacional de etanol
-
-ENERGIA ELÉTRICA
-
-[MME debate ampliação da liberdade de escolha dos consumidores de energia elétrica](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-debate-ampliacao-da-liberdade-de-escolha-dos-consumidores-de-energia-eletrica)
-
-25/11/2026
-
--
-Encontro discutiu medidas para ampliar a autonomia na contratação de eletricidade e promover a modicidade tarifária
-
-ENERGIA ELÉTRICA
-
-[MME defende modernização do mercado de energia para impulsionar investimentos](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-defende-modernizacao-do-mercado-de-energia-para-impulsionar-investimentos)
-
-25/11/2026
-
--
-Durante o Encontro Abragel 2026, foram discutidos os avanços da Lei nº 15.269/2025 para fortalecer a segurança do abastecimento e promover a modicidade tarifária
-
-Consulta Pública
-
-[MME prorroga consulta pública sobre infraestrutura de recarga de veículos elétricos](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-prorroga-consulta-publica-sobre-infraestrutura-de-recarga-de-veiculos-eletricos)
-
-24/11/2026
-
--
-Sociedade e agentes do setor agora têm até o dia 30 de novembro para participar da consulta pública
-
-GÁS DO POVO
-
-[Gás do Povo completa um ano com 15 milhões de famílias beneficiárias em todo o Brasil](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/gas-do-povo-completa-um-ano-com-15-milhoes-de-familias-beneficiarias-em-todo-o-brasil)
-
-24/11/2026
-
--
-Programa acumula R$ 5,5 bilhões em investimentos, alcança mais de 45 milhões de pessoas e triplica o público atendido pelo antigo Auxílio Gás
-
-Energia, Minerais e Combustíveis
-
-[MME participa de workshop Brasil-Alemanha sobre minerais críticos e estratégicos](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-participa-de-workshop-brasil-alemanha-sobre-minerais-criticos-e-estrategicos)
-
-19/11/2026
-
--
-Encontro estimula a cooperação bilateral no setor e a atração de investimentos em tecnologia mineral
-
-Energia, Minerais e Combustíveis
-
-[MME e Índia avançam em cooperação para petróleo, gás natural e biocombustíveis](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-e-india-avancam-em-cooperacao-para-petroleo-gas-natural-e-biocombustiveis)
-
-19/11/2026
-
--
-Reunião bilateral discutiu novas oportunidades de comércio, investimentos e desenvolvimento tecnológico, além de iniciativas conjuntas para ampliar o mercado global de combustíveis sustentáveis
-
-LUZ PARA TODOS
-
-[Luz para Todos terá R$ 2,1 bilhões para ampliar acesso à energia elétrica no país em 2027](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/luz-para-todos-tera-r-2-1-bilhoes-para-ampliar-acesso-a-energia-eletrica-no-pais-em-2027)
-
-18/11/2026
-
--
-Desde a retomada do programa, em 2023, foram destinados R$ 12,7 bilhões na ação, que já alcançou 99,8% da população
 
 «
 Anterior

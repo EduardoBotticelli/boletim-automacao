@@ -1,5 +1,179 @@
 id="content-core">
 
+[Diretoria Colegiada marca reunião extraordinária pública para 16 de dezembro](https://www.gov.br/anm/pt-br/assuntos/noticias/diretoria-colegiada-marca-reuniao-extraordinaria-publica-para-16-de-dezembro)
+
+A sessão ocorrerá na data prevista para a 92ª Reunião Ordinária Pública, cancelada pelo colegiado.
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+08/12/2026
+
+13h17
+
+Notícia
+
+[Combate à lavra ilegal vai da garantia de origem ao comércio exterior](https://www.gov.br/anm/pt-br/assuntos/noticias/combate-a-lavra-ilegal-vai-da-garantia-de-origem-ao-comercio-exterior)
+
+Além de apoiar construção da rastreabilidade das cadeias do ouro e demais minerais, agência estreita relações para ampliar fiscalização das exportações
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+08/12/2026
+
+10h20
+
+Notícia
+
+[José Fernando Gomes Júnior assume a direção-geral](https://www.gov.br/anm/pt-br/assuntos/noticias/jose-fernando-gomes-junior-assume-a-direcao-geral)
+
+Diretor desde setembro de 2025, ele fica à frente da Agência até a posse do novo titular.
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+07/12/2026
+
+18h40
+
+Notícia
+
+[Giro Brasil encerra ano com recorde de contribuições das gerências e áreas](https://www.gov.br/anm/pt-br/assuntos/noticias/giro-brasil-encerra-ano-com-recorde-de-contribuicoes-das-gerencias-e-areas)
+
+Última edição de 2026 registra 28 participações de superintendências e estados, e consolida podcast como espaço de diálogo entre a sede e as regionais da ANM
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[Spotify](https://www.gov.br/anm/@@search?SearchableText=Spotify)
+
+[Santa Catarina](https://www.gov.br/anm/@@search?SearchableText=Santa%20Catarina)
+
+[Espírito Santo](https://www.gov.br/anm/@@search?SearchableText=Espírito%20Santo)
+
+[Rio de Janeiro](https://www.gov.br/anm/@@search?SearchableText=Rio%20de%20Janeiro)
+
+[São Paulo](https://www.gov.br/anm/@@search?SearchableText=São%20Paulo)
+
+[Goiás](https://www.gov.br/anm/@@search?SearchableText=Goiás)
+
+[Mato Grosso](https://www.gov.br/anm/@@search?SearchableText=Mato%20Grosso)
+
+[Paraíba](https://www.gov.br/anm/@@search?SearchableText=Paraíba)
+
+[Ceará](https://www.gov.br/anm/@@search?SearchableText=Ceará)
+
+[Maranhão](https://www.gov.br/anm/@@search?SearchableText=Maranhão)
+
+[Rio Grande do Norte](https://www.gov.br/anm/@@search?SearchableText=Rio%20Grande%20do%20Norte)
+
+[Alagoas](https://www.gov.br/anm/@@search?SearchableText=Alagoas)
+
+[Pará](https://www.gov.br/anm/@@search?SearchableText=Pará)
+
+[Amazonas](https://www.gov.br/anm/@@search?SearchableText=Amazonas)
+
+[Tocantins](https://www.gov.br/anm/@@search?SearchableText=Tocantins)
+
+publicado
+
+07/12/2026
+
+14h49
+
+Notícia
+
+[8 anos fortalecendo a gestão dos recursos minerais do Brasil](https://www.gov.br/anm/pt-br/assuntos/noticias/8-anos-fortalecendo-a-gestao-dos-recursos-minerais-do-brasil)
+
+Aniversário marca trajetória de uma instituição comprometida com uma mineração segura, moderna e sustentável
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+07/12/2026
+
+12h04
+
+Notícia
+
+[Fora do asfalto, servidores treinam direção defensiva com a PF](https://www.gov.br/anm/pt-br/assuntos/noticias/fora-do-asfalto-servidores-treinam-direcao-defensiva-com-a-pf)
+
+Curso reuniu participantes de seis estados para aulas práticas em terrenos de difícil acesso na Fazenda Taboquinha, no Distrito Federal
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[Rondônia](https://www.gov.br/anm/@@search?SearchableText=Rondônia)
+
+[São Paulo](https://www.gov.br/anm/@@search?SearchableText=São%20Paulo)
+
+[Paraíba](https://www.gov.br/anm/@@search?SearchableText=Paraíba)
+
+[Tocantins](https://www.gov.br/anm/@@search?SearchableText=Tocantins)
+
+[Pará](https://www.gov.br/anm/@@search?SearchableText=Pará)
+
+[Roraima](https://www.gov.br/anm/@@search?SearchableText=Roraima)
+
+publicado
+
+07/12/2026
+
+10h23
+
+Notícia
+
 [Transformação digital na mineração conquista Prêmio Revelação 2026](https://www.gov.br/anm/pt-br/assuntos/noticias/transformacao-digital-na-mineracao-conquista-premio-revelacao-2026)
 
 Secretaria de Governo Digital premiou a Agência Nacional de Mineração durante fórum em Brasília.
@@ -561,144 +735,6 @@ publicado
 16/11/2026
 
 12h59
-
-Notícia
-
-[Instabilidades no Gov.br e na Microsoft deixam o Protocolo Digital indisponível](https://www.gov.br/anm/pt-br/assuntos/noticias/instabilidades-no-gov-br-e-na-microsoft-deixam-o-protocolo-digital-indisponivel)
-
-O sistema está totalmente fora do ar desde as 16h03 desta quinta-feira (12/11/2026), por falhas em serviços externos que ele utiliza.
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Noticias_Sistemas](https://www.gov.br/anm/@@search?SearchableText=Noticias_Sistemas)
-
-publicado
-
-12/11/2026
-
-18h24
-
-Notícia
-
-[Pesquisa inédita identifica fatores que afetam saúde mental e qualidade de vida no trabalho](https://www.gov.br/anm/pt-br/assuntos/noticias/pesquisa-inedita-identifica-fatores-que-afetam-saude-mental-e-qualidade-de-vida-no-trabalho)
-
-Levantamento pioneiro entre agências reguladoras aponta desafios de segurança ocupacional; resultados vão orientar plano de ação em cinco eixos
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-12/11/2026
-
-15h43
-
-Notícia
-
-[Participação social fortalece a qualidade da regulação mineral](https://www.gov.br/anm/pt-br/assuntos/noticias/participacao-social-fortalece-a-qualidade-da-regulacao-mineral)
-
-Superintendente substituto de Políticas Regulatórias e Gerente de Avaliação Regulatória explica como as contribuições da sociedade ajudam a aperfeiçoar normas e orientar decisões da Agência
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Diálogo](https://www.gov.br/anm/@@search?SearchableText=Diálogo)
-
-publicado
-
-12/11/2026
-
-15h24
-
-Notícia
-
-[‘Política de minerais críticos e estratégicos demanda novas competências do Estado’](https://www.gov.br/anm/pt-br/assuntos/noticias/2018politica-de-minerais-criticos-e-estrategicos-demanda-novas-competencias-do-estado2019)
-
-Para autoridades, desafios trazidos pela nova lei do setor passam por necessidade de fortalecer instituições e criar ambiente de negócios favorável a investimentos
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-11/11/2026
-
-15h40
-
-Notícia
-
-[Acesso ao SEI é restabelecido; Protocolo Digital e REPEM retornam nesta quarta-feira (11)](https://www.gov.br/anm/pt-br/assuntos/noticias/acesso-ao-sei-e-restabelecido-protocolo-digital-e-repem-retornam-nesta-quarta-feira-11)
-
-Ambientes foram reforçados sem perda de integridade dos dados; proposta de prorrogação de prazos aguarda deliberação da Diretoria Colegiada
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Noticias_Sistemas](https://www.gov.br/anm/@@search?SearchableText=Noticias_Sistemas)
-
-publicado
-
-10/11/2026
-
-15h58
-
-Notícia
-
-[Especialistas debatem desafios da mineração em territórios protegidos](https://www.gov.br/anm/pt-br/assuntos/noticias/especialistas-debatem-desafios-da-mineracao-em-territorios-protegidos)
-
-Busca por conciliar exploração mineral com proteção ao meio ambiente e defesa de comunidades tradicionais pautou discussões entre ANM, PGF e AGU
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-10/11/2026
-
-14h08
 
 Notícia
 

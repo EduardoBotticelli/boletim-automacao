@@ -1,5 +1,73 @@
 id="content-core">
 
+[Formulário de depósito inteligente de marcas será lançado em 9 de dezembro](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/lancamento-do-formulario-de-deposito-inteligente-de-marcas-sera-em-9-de-dezembro)
+
+tags:
+
+[Marcas](https://www.gov.br/inpi/@@search?SearchableText=Marcas)
+
+[Formulário Inteligente](https://www.gov.br/inpi/@@search?SearchableText=Formulário%20Inteligente)
+
+publicado
+
+08/12/2026
+
+10h59
+
+Notícia
+
+[INPI lança painel interativo para pesquisa das indicações geográficas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-lanca-painel-interativo-para-pesquisa-das-indicacoes-geograficas)
+
+tags:
+
+[indicação geográfica](https://www.gov.br/inpi/@@search?SearchableText=indicação%20geográfica)
+
+publicado
+
+08/12/2026
+
+10h27
+
+Notícia
+
+[Novo Fale Conosco do INPI já está disponível para testes](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/novo-fale-conosco-do-inpi-ja-esta-disponivel-para-testes)
+
+tags:
+
+[Fale Conosco](https://www.gov.br/inpi/@@search?SearchableText=Fale%20Conosco)
+
+[atendimento](https://www.gov.br/inpi/@@search?SearchableText=atendimento)
+
+publicado
+
+07/12/2026
+
+11h53
+
+Notícia
+
+[Da ciência à produção: terceiro volume da série Ensaios Econômicos em PI & Inovação mostra onde se decide o caminho das ideias](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/da-ciencia-a-producao-terceiro-volume-da-serie-ensaios-economicos-em-pi-inovacao-mostra-onde-se-decide-o-caminho-das-ideias)
+
+Estudo com 80 países indica que a estrutura produtiva é decisiva para que pesquisa e patentes gerem valor econômico
+
+tags:
+
+[estudo](https://www.gov.br/inpi/@@search?SearchableText=estudo)
+
+[economia da inovação](https://www.gov.br/inpi/@@search?SearchableText=economia%20da%20inovação)
+
+[monetização](https://www.gov.br/inpi/@@search?SearchableText=monetização)
+
+[IP Finance](https://www.gov.br/inpi/@@search?SearchableText=IP%20Finance)
+
+publicado
+
+08/12/2026
+
+16h30
+
+Notícia
+
 [INPI lança versão beta da RPI Online para consulta das publicações da revista](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-lanca-versao-beta-da-rpi-online)
 
 tags:
@@ -31,6 +99,26 @@ publicado
 03/12/2026
 
 17h57
+
+Notícia
+
+[INPI debate inteligência artificial e apresenta casos de sucesso em propriedade intelectual](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-debate-inteligencia-artificial-e-apresenta-casos-de-sucesso-em-propriedade-intelectual)
+
+tags:
+
+[marcas](https://www.gov.br/inpi/@@search?SearchableText=marcas)
+
+[indicações geográficas](https://www.gov.br/inpi/@@search?SearchableText=indicações%20geográficas)
+
+[linguagem simples](https://www.gov.br/inpi/@@search?SearchableText=linguagem%20simples)
+
+[casos de sucesso em PI](https://www.gov.br/inpi/@@search?SearchableText=casos%20de%20sucesso%20em%20PI)
+
+publicado
+
+07/12/2026
+
+17h36
 
 Notícia
 
@@ -91,6 +179,20 @@ publicado
 01/12/2026
 
 12h55
+
+Notícia
+
+[INPI lança Política de Linguagem Simples, Manual e Guia Prático](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-lanca-politica-de-linguagem-simples-manual-e-guia-pratico)
+
+tags:
+
+[linguagem simples no INPI](https://www.gov.br/inpi/@@search?SearchableText=linguagem%20simples%20no%20INPI)
+
+publicado
+
+07/12/2026
+
+17h35
 
 Notícia
 
@@ -338,6 +440,22 @@ publicado
 
 Notícia
 
+[INPI promove webinar sobre observatório de tecnologias em minerais críticos e terras raras](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-promove-webinar-sobre-observatorio-de-tecnologias-em-minerais-criticos-e-terras-raras)
+
+tags:
+
+[Observatório de Tecnologias](https://www.gov.br/inpi/@@search?SearchableText=Observatório%20de%20Tecnologias)
+
+[Minerais críticos](https://www.gov.br/inpi/@@search?SearchableText=Minerais%20críticos)
+
+publicado
+
+07/12/2026
+
+18h47
+
+Notícia
+
 [INPI, OMPI, CBA e Sebrae promovem evento sobre biodiversidade e propriedade intelectual na Amazônia](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-ompi-promovem-evento-sobre-biodiversidade-e-propriedade-intelectual-na-amazonia)
 
 tags:
@@ -374,120 +492,6 @@ publicado
 
 Notícia
 
-[INPI atualiza Manual de Marcas com novas regras para marcas de posição e caducidade](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-atualiza-manual-de-marcas-com-novas-regras-para-marcas-de-posicao-e-caducidade)
-
-tags:
-
-[Marcas](https://www.gov.br/inpi/@@search?SearchableText=Marcas)
-
-publicado
-
-24/11/2026
-
-15h33
-
-Notícia
-
-[INPI concede a IP Alto do Moura (PE) para artesanato em barro](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-concede-a-ip-alto-do-moura-pe-para-artesanato-em-barro)
-
-tags:
-
-[indicação geográfica](https://www.gov.br/inpi/@@search?SearchableText=indicação%20geográfica)
-
-[indicação de procedência](https://www.gov.br/inpi/@@search?SearchableText=indicação%20de%20procedência)
-
-[Pernambuco](https://www.gov.br/inpi/@@search?SearchableText=Pernambuco)
-
-publicado
-
-24/11/2026
-
-10h16
-
-Notícia
-
-[INPI atualiza arquivo da seção de Comunicados da RPI nº 2916](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-atualiza-arquivo-da-secao-de-comunicados-da-rpi-no-2916)
-
-tags:
-
-[RPI](https://www.gov.br/inpi/@@search?SearchableText=RPI)
-
-publicado
-
-24/11/2026
-
-09h48
-
-Notícia
-
-[Seminário encerra agenda do INPI com delegação da Coreia do Sul sobre patentes em biotecnologia](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/seminario-encerra-agenda-do-inpi-com-delegacao-da-coreia-do-sul-sobre-patentes-em-biotecnologia)
-
-tags:
-
-[cooperação internacional](https://www.gov.br/inpi/@@search?SearchableText=cooperação%20internacional)
-
-[patentes](https://www.gov.br/inpi/@@search?SearchableText=patentes)
-
-[biotecnologia](https://www.gov.br/inpi/@@search?SearchableText=biotecnologia)
-
-publicado
-
-23/11/2026
-
-12h51
-
-Notícia
-
-[INPI debate diretrizes para exame de patentes com IA e consulta sobre jogos eletrônicos](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-debate-diretrizes-para-exame-de-patentes-com-ia-e-consulta-sobre-jogos-eletronicos)
-
-tags:
-
-[patentes](https://www.gov.br/inpi/@@search?SearchableText=patentes)
-
-[inteligência artificial](https://www.gov.br/inpi/@@search?SearchableText=inteligência%20artificial)
-
-[jogos eletrônicos](https://www.gov.br/inpi/@@search?SearchableText=jogos%20eletrônicos)
-
-publicado
-
-23/11/2026
-
-10h47
-
-Notícia
-
-[INPI participa de reunião da OMPI sobre Classificação Internacional de Patentes](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-participa-de-reuniao-da-ompi-sobre-classificacao-internacional-de-patentes)
-
-tags:
-
-[patentes](https://www.gov.br/inpi/@@search?SearchableText=patentes)
-
-[classificação](https://www.gov.br/inpi/@@search?SearchableText=classificação)
-
-publicado
-
-23/11/2026
-
-10h23
-
-Notícia
-
-[INPI regulariza dados no sistema BuscaWeb](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-regulariza-dados-no-sistema-buscaweb)
-
-tags:
-
-[Marcas](https://www.gov.br/inpi/@@search?SearchableText=Marcas)
-
-[BuscaWeb](https://www.gov.br/inpi/@@search?SearchableText=BuscaWeb)
-
-publicado
-
-23/11/2026
-
-09h54
-
-Notícia
-
 «
 Anterior
 
@@ -507,6 +511,6 @@ Anterior
 
 ...
 
-[97](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias?b_start:int=2880)
+[98](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias?b_start:int=2910)
 
 [Próximo »](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias?b_start:int=30)

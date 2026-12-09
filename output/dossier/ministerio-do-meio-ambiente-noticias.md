@@ -49,6 +49,48 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+COMBATE AOS INCÊNDIOS
+
+[Governo Federal dobra efetivo federal e amplia operação integrada de combate aos incêndios no Pará](https://www.gov.br/mma/pt-br/noticias/governo-federal-dobra-efetivo-federal-e-amplia-operacao-integrada-de-combate-aos-incendios-no-para)
+
+08/12/2026
+
+-
+Em agenda em Santarém, ministros anunciam mobilização conjunta de quase 3 mil profissionais e reforço das ações de assistência humanitária, saúde e investigação de crimes ambientais
+
+COMBATE AOS INCÊNDIOS
+
+[Governo Federal amplia diálogo com prefeitos e autoridades do Pará para intensificar ações de apoio ao estado](https://www.gov.br/mma/pt-br/noticias/governo-federal-amplia-dialogo-com-prefeitos-e-autoridades-do-para-para-intensificar-acoes-de-apoio-ao-estado)
+
+07/12/2026
+
+-
+Nesta segunda-feira (7/12), representantes de diversos ministérios reuniram-se em Santarém (PA) com autoridades locais. O encontro contou com representantes de 18 municípios paraenses, que puderam expor suas demandas e esclarecer dúvidas sobre a logística do apoio federal ao Pará
+
+AVISO DE PAUTA
+
+[Representantes do Governo Federal vão a Santarém (PA) acompanhar a situação dos incêndios no Pará](https://www.gov.br/mma/pt-br/noticias/representantes-do-governo-federal-vao-a-santarem-pa-acompanhar-a-situacao-dos-incendios-no-para)
+
+07/12/2026
+
+REDD+
+
+[CONAREDD+ aprova indicadores para monitoramento de salvaguardas de REDD+ no Brasil e a elegibilidade do Estado do Piauí](https://www.gov.br/mma/pt-br/noticias/conaredd-aprova-indicadores-para-monitoramento-de-salvaguardas-de-redd-no-brasil-e-a-elegibilidade-do-estado-do-piaui)
+
+07/12/2026
+
+-
+Deliberações ocorreram durante a 8ª Reunião Ordinária da Comissão, que também discutiu avanços na revisão da Estratégia Nacional para REDD+
+
+ARBORIZAÇÃO URBANA
+
+[Política Nacional de Arborização Urbana avança na Câmara com contribuição do MMA](https://www.gov.br/mma/pt-br/noticias/politica-nacional-de-arborizacao-urbana-avanca-na-camara-com-contribuicao-do-mm)
+
+07/12/2026
+
+-
+Proposta aprovada pela Comissão de Constituição e Justiça e de Cidadania estabelece diretrizes para ampliar e proteger a cobertura arbórea nas cidades brasileiras e fortalece a implementação do Plano Nacional de Arborização Urbana
+
 COMBATE A INCÊNDIOS
 
 [Em reunião em Santarém (PA), neste domingo (6/12), representantes do Governo Federal alinham as próximas ações de apoio ao Pará](https://www.gov.br/mma/pt-br/noticias/em-reuniao-em-santarem-pa-neste-domingo-6-12-representantes-do-governo-federal-alinham-as-proximas-acoes-de-apoio-ao-para)
@@ -270,51 +312,6 @@ EDUCAÇÃO AMBIENTAL
 
 -
 Atividade integrou o X Fórum Brasileiro de Educação Ambiental e teve como objetivo formar facilitadores para a elaboração de protocolos de prevenção e resposta a emergências climáticas
-
-EDUCAÇÃO AMBIENTAL
-
-[Educadores ambientais apresentam 13 reivindicações à Câmara dos Deputados](https://www.gov.br/mma/pt-br/noticias/educadores-ambientais-apresentam-13-reivindicacoes-a-camara-dos-deputados)
-
-27/11/2026
-
--
-Documentos entregues durante o X Fórum Brasileiro de Educação Ambiental defendem o fortalecimento da educação ambiental como política de Estado, com maior financiamento e orçamento próprio
-
-INCÊNDIOS FLORESTAIS
-
-[Governo do Brasil extingue mais de 630 incêndios florestais no Amazonas e Pará](https://www.gov.br/mma/pt-br/noticias/governo-do-brasil-extingue-mais-de-630-incendios-florestais-no-amazonas-e-para)
-
-27/11/2026
-
--
-Operações federais resultaram na extinção de 634 incêndios e na aplicação de R$ 172,5 milhões em multas ambientais; conjunto de medidas de enfrentamento aos incêndios florestais no Amazonas e no Pará foram apresentadas em coletiva de imprensa nesta sexta-feira (27)
-
-AVISO DE PAUTA
-
-[Governo do Brasil detalha ações de enfrentamento aos incêndios florestais no Amazonas e no Pará](https://www.gov.br/mma/pt-br/noticias/governo-do-brasil-detalha-acoes-de-enfrentamento-aos-incendios-florestais-no-amazonas)
-
-27/11/2026
-
--
-Coletiva de imprensa será realizada nesta sexta-feira (27/11), às 14h, na sede do Prevfogo/Ibama, com apresentação do balanço das operações federais
-
-COP31
-
-[Na COP31, Brasil lança Programa País para acessar até US$ 40 milhões de fundo internacional de adaptação](https://www.gov.br/mma/pt-br/noticias/na-cop31-brasil-lanca-programa-pais-para-acessar-ate-us-40-milhoes-de-fundo-internacional-de-adaptacao)
-
-26/11/2026
-
--
-Documento elaborado pelo MMA conecta as prioridades do Plano Clima Adaptação às oportunidades do Fundo Adaptação, vinculado à UNFCCC; Brasil buscará acessar mecanismo pela primeira vez
-
-EDUCAÇÃO AMBIENTAL
-
-[Fórum debate caminhos para consolidar educação ambiental como política de Estado](https://www.gov.br/mma/pt-br/noticias/forum-debate-caminhos-para-consolidar-educacao-ambiental-como-politica-de-estado)
-
-26/11/2026
-
--
-Representantes do MMA, de instituições de ensino e pesquisa e da sociedade defendem maior institucionalização e fortalecimento das políticas públicas do setor
 
 «
 Anterior

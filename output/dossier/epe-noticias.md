@@ -64,6 +64,85 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[EPE, ONS e CCEE divulgam a previsão da carga para o planejamento da operação energética de 2027-2031](https://www.epe.gov.br/pt/imprensa/noticias/epe-ons-e-ccee-divulgam-a-previsao-da-carga-para-o-planejamento-da-operacao-energetica-de-2027-2031)
+
+08/12/2026 -
+A EPE, o ONS e a CCEE divulgaram nesta segunda-feira (07/12) as Previsões de Carga para o Planejamento Anual da Operação Energética – 2027-2031. A perspectiva é de crescimento médio anual de 4,5% da carga do Sistema Interligado Nacional (SIN) no período.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
+
+[EPE recebe missão técnica da Cepal sobre governança e pobreza energética](https://www.epe.gov.br/pt/imprensa/noticias/epe-recebe-missao-tecnica-da-cepal-sobre-governanca-e-pobreza-energetica)
+
+08/12/2026 -
+Representantes de Colômbia, Costa Rica, Guatemala, Panamá e República Dominicana vieram ao Rio de Janeiro conhecer de perto como está organizado o setor energético brasileiro. Entre 2 e 4 de dezembro, eles participaram da missão técnica “Gobernanza, políticas y pobreza energética", organizada pela Comissão Econômica para a América Latina e o Caribe (Cepal) com a Empresa de Pesquisa Energética (EPE) e o Ministério de Minas e Energia (MME). A missão deu sequência ao I Diálogo Regional de Pobreza Energética, que também foi organizado pelas mesmas instituições no Rio nos dias 30 de novembro e 1º de dezembro.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
+
+[EPE divulga regramento para avaliação de estudos de mínimo custo global referente à 1ª Temporada de Acesso 2027](https://www.epe.gov.br/pt/imprensa/noticias/epe-divulga-regramento-para-avaliacao-de-estudos-de-minimo-custo-global-referente-a-1-temporada-de-acesso-2027)
+
+08/12/2026 -
+A Empresa de Pesquisa Energética (EPE) disponibilizou Informe Técnico que estabelece o regramento para a avaliação dos Estudos de Mínimo Custo Global (EMCG) no âmbito da 1ª Temporada de Acesso de 2027. O novo regramento define critérios para a dispensa ou exigência de EMCG para empreendimentos que pretendem participar da 1ª Temporada de Acesso de 2027, cujo início do cadastramento está previsto para 04/01/2027.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+
+[EPE destaca importância da resiliência climática no planejamento da transmissão de energia](https://www.epe.gov.br/pt/imprensa/noticias/epe-destaca-importancia-da-resiliencia-climatica-no-planejamento-da-transmissao-de-energia)
+
+08/12/2026 -
+A Empresa de Pesquisa Energética (EPE) participou, nesta segunda-feira (7/12), do Encontro de Diálogos Regulatórios “Segurança Energética e Resiliência Climática: O Futuro da Transmissão", promovido pela ISA Energia Brasil, em parceria com a Agência Infra, no SESI Lab, em Brasília.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+
+[EPE destaca papel estratégico do armazenamento e da resposta da demanda na expansão do sistema elétrico brasileiro](https://www.epe.gov.br/pt/imprensa/noticias/epe-destaca-papel-estrategico-do-armazenamento-e-da-resposta-da-demanda-na-expansao-do-sistema-eletrico-brasileiro)
+
+08/12/2026 -
+O presidente da Empresa de Pesquisa Energética (EPE), Thiago Prado, participou, na segunda-feira (7/12), do Seminário sobre Transição Energética, promovido pela Academia Nacional de Engenharia (ANE) e pela Academia Brasileira de Ciências (ABC), no Rio de Janeiro.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
+
+[EPE, ONS e CCEE atualizam cronograma de validação com agentes do “Novo Modelo” computacional do setor elétrico](https://www.epe.gov.br/pt/imprensa/noticias/epe-ons-e-ccee-atualizam-cronograma-de-validacao-com-agentes-do-novo-modelo-computacional-do-setor-eletrico-)
+
+07/12/2026 -
+A EPE, o ONS e a CCEE atualizaram o cronograma de trabalho da fase de validação com agentes do Novo Modelo Computacional do Setor Elétrico Brasileiro, que passa a prever atividades até 22 de dezembro.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+
+[EPE participa da Energy Planning Week 2026, na Alemanha](https://www.epe.gov.br/pt/imprensa/noticias/epe-participa-da-energy-planning-week-2026-na-alemanha)
+
+07/12/2026 -
+A Empresa de Pesquisa Energética (EPE) participou da Energy Planning Week 2026, realizada entre os dias 1º e 4 de dezembro, em Bonn, na Alemanha. Organizado pela Agência Internacional de Energias Renováveis (Irena) e pela iniciativa GET.transform, o evento reuniu representantes de governos, instituições de planejamento energético, organismos internacionais, instituições financeiras, setor privado e comunidade acadêmica para discutir os desafios e as oportunidades do planejamento energético em um contexto de transformação dos sistemas de energia.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
+[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
+
+[EPE participa do Workshop Licenciamento Ambiental de SAH](https://www.epe.gov.br/pt/imprensa/noticias/epe-participa-do-workshop-licenciamento-ambiental-de-sah)
+
+07/12/2026 -
+​A Superintendente ​de Meio Ambiente da EPE participou do Workshop, promovido pela IHA e pelo BNDES, sobre licenciamento ambiental de Sistemas de Armazenamento Hidráulico (SAH), no dia 3/12/26.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Meio Ambiente](https://www.epe.gov.br/pt/imprensa/noticias/area-8)
+[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
+
+[EPE lança Caderno de avaliação da viabilidade para produção de SAF no Brasil](https://www.epe.gov.br/pt/imprensa/noticias/epe-lanca-caderno-de-avaliacao-da-viabilidade-para-producao-de-saf-no-brasil)
+
+07/12/2026 -
+A partir de 2027, o uso de combustíveis sustentáveis de aviação (SAF) passa a ser mandatório no mercado doméstico devido ao programa ProBioQAV. Além disso, o uso de SAF no mercado internacional também ganha força por meio do programa CORSIA e outros programas regionais como o ReFuelEU.
+
+[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
+[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
+[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
 [Brasil inaugura uma nova etapa do setor elétrico com a contratação de 3 GW em sistemas de armazenamento em baterias](https://www.epe.gov.br/pt/imprensa/noticias/brasil-inaugura-uma-nova-etapa-do-setor-eletrico-com-a-contratacao-de-3-gw-em-sistemas-de-armazenamento-em-baterias)
 
 04/12/2026 -
@@ -72,87 +151,6 @@ O Brasil concluiu seu primeiro ciclo de contratação de sistemas de armazenamen
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Leilões](https://www.epe.gov.br/pt/imprensa/noticias/area-2)
 [Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[EPE e ONS publicam documentos com metodologia, critérios e instruções para a 1ª Temporada de Acesso de 2027](https://www.epe.gov.br/pt/imprensa/noticias/epe-e-ons-publicam-documentos-com-metodologia-criterios-e-instrucoes-para-a-1-temporada-de-acesso-de-2027)
-
-04/12/2026 -
-A EPE e o ONS publicaram, nesta sexta-feira, 04 de dezembro, a Nota Técnica de Metodologia, Premissas e Critérios (NT 01)​ da 1ª Temporada de Acesso de 2027, que estabelece a metodologia, as premissas e os critérios que serão adotados na avaliação da capacidade remanescente do Sistema Interligado Nacional (SIN).
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[Sinergias e Planejamento energético: Workshop entre Instituições NLR, WRI e GEA](https://www.epe.gov.br/pt/imprensa/noticias/sinergias-e-planejamento-energetico-workshop-entre-instituicoes-nlr-wri-e-gea)
-
-04/12/2026 -
-A EPE participou de um workshop com as instituições NLR, laboratório do governo dos Estados Unidos focado em minerais críticos, inovação e energia; WRI, organização independente de pesquisa com atuação global voltada ao desenvolvimento de soluções para desafios relacionados à energia, cidades, uso da terra e da água; e GEA
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-[Meio Ambiente](https://www.epe.gov.br/pt/imprensa/noticias/area-8)
-
-[EPE compartilha perspectivas do planejamento sobre recursos energéticos distribuídos em debate sobre lições da experiência europeia](https://www.epe.gov.br/pt/imprensa/noticias/epe-compartilha-perspectivas-do-planejamento-sobre-recursos-energeticos-distribuidos-em-debate-sobre-licoes-da-experiencia-europeia)
-
-04/12/2026 -
-Na quinta-feira, 3 de dezembro, a Empresa de Pesquisa Energética (EPE) apresentou a perspectiva do planejamento energético sobre a difusão dos recursos energéticos distribuídos (RED) no Brasil, durante o evento "Resultados: Missão Internacional Europa 2026".
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-
-[PDE 2036 projeta expansão superior a 100 GW e reforça o papel da flexibilidade na segurança energética brasileira](https://www.epe.gov.br/pt/imprensa/noticias/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira)
-
-04/12/2026 -
-O Ministério de Minas e Energia (MME) e a Empresa de Pesquisa Energética (EPE) divulgaram, nesta sexta-feira (04/12), o Caderno de Geração de Energia Elétrica do Plano Decenal de Expansão de Energia 2036 (PDE 2036), o último da série de cadernos temáticos do plano.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[EPE publica estudos complementares para a implantação do Bipolo Nordeste II](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-estudos-complementares-para-a-implantacao-do-bipolo-nordeste-ii)
-
-04/12/2026 -
-Empresa de Pesquisa Energética (EPE) publica a primeira revisão do Relatório R1 e os Relatórios R2 (Partes I e II), referentes ao Estudo de Expansão das Interligações Regionais – Parte III, que recomendou a implantação do Bipolo Nordeste II.
-
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[EPE apresenta o OBEPE e lições internacionais no segundo dia do I Diálogo Regional de Pobreza Energética](https://www.epe.gov.br/pt/imprensa/noticias/epe-apresenta-o-obepe-e-licoes-internacionais-no-segundo-dia-do-i-dialogo-regional-de-pobreza-energetica)
-
-04/12/2026 -
-A EPE teve participação de destaque no segundo dia do I Diálogo Regional de Pobreza Energética, na terça-feira, 1º de dezembro, no Hotel Pestana Rio Atlântica, no Rio de Janeiro. Promovido pela Comissão Econômica para a América Latina e o Caribe (CEPAL).
-
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-
-[Brasil realiza o primeiro leilão de armazenamento de energia em baterias](https://www.epe.gov.br/pt/imprensa/noticias/brasil-realiza-primeiro-leilao-de-armazenamento-de-energia-em-baterias-2026)
-
-03/12/2026 -
-A realização do LRCAP Armazenamento 2026 é resultado de uma trajetória construída ao longo dos últimos anos, com destacada participação da EPE no desenvolvimento de estudos e avaliações sobre o papel dos sistemas de armazenamento no planejamento energético nacional.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Leilões](https://www.epe.gov.br/pt/imprensa/noticias/area-2)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[EPE apresenta metodologia para avaliação da flexibilidade operativa do SIN](https://www.epe.gov.br/pt/imprensa/noticias/epe-apresenta-metodologia-para-avaliacao-da-flexibilidade-operativa-do-sin)
-
-02/12/2026 -
-A EPE elaborou uma proposta de metodologia e métricas para a avaliação da flexibilidade operativa do SIN. O trabalho foi submetido à Consulta Pública pelo MME, com prazo para envio de contribuições até 11 de janeiro de 2027.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[EPE e MME concluem Programa de Formação em Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/epe-e-mme-concluem-programa-de-formacao-em-planejamento-energetico)
-
-02/12/2026 -
-A EPE e o MME concluíram o Programa de Formação em Planejamento Energético e Atuação da EPE, iniciativa voltada ao intercâmbio de conhecimentos e ao aprimoramento das capacidades técnicas relacionadas ao planejamento e à formulação da política energética brasileira.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 
 «
 
@@ -611,5 +609,7 @@ A EPE e o MME concluíram o Programa de Formação em Planejamento Energético e
 227
 
 228
+
+229
 
 »

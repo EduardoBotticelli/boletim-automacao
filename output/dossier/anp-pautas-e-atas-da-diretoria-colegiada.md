@@ -5,10 +5,12 @@ Calendário, pautas e atas
 Dezembro
 
 - Reunião de Diretoria nº 1.197: 18 de dezembro, sexta-feira, 9h.
-Fechamento de pauta: 11 de dezembro, sexta-feira, 9h.
+Fechamento de pauta: 11 de dezembro , 15 de dezembro, terça-feira, 9h. (nova data)
 
 - Reunião de Diretoria nº 1.196: 4 de dezembro, sexta-feira, 9h.
 Fechamento de pauta: 27 de novembro , 30 de novembro, segunda-feira, 9h. (nova data)
+
+[Gravação da Reunião Diretoria nº 1196](https://www.youtube.com/watch?v=CShtyAKev2I)
 
 [Pauta](https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1196.pdf)(publicação em 30/11/2026)
 

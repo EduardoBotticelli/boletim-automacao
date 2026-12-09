@@ -49,6 +49,51 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+REGULAÇÃO | RECONHECIMENTO INSTITUCIONAL
+
+[ANTT conquista dois Selos Ouro e um Prata por boas práticas regulatórias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-conquista-dois-selos-ouro-e-um-prata-por-boas-praticas-regulatorias)
+
+08/12/2026
+
+-
+Resoluções sobre transporte rodoviário internacional de passageiros, tratamento de reclamações na Ouvidoria e pontos de parada e descanso foram reconhecidas pelo MDIC; premiação destacou a qualidade e o aprimoramento da atuação normativa da Agência
+
+CAPACITAÇÃO
+
+[Arteris capacita mais de 1,6 mil profissionais para acolher pessoas com autismo nas rodovias, sob fiscalização da ANTT](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/arteris-capacita-mais-de-1-6-mil-profissionais-para-acolher-pessoas-com-autismo-nas-rodovias-sob-fiscalizacao-da-antt)
+
+08/12/2026
+
+-
+Projeto Trajeto Azul prepara equipes para oferecer atendimento mais inclusivo e humanizado a pessoas com TEA e suas famílias. Iniciativa alcança mais de 82% das equipes previstas na malha administrada pela concessionária
+
+CONCESSÕES QUE TRANSFORMAM
+
+[Quando cada minuto importa: os bastidores do atendimento a um acidente grave em uma rodovia concedida](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/quando-cada-minuto-importa-os-bastidores-do-atendimento-a-um-acidente-grave-em-uma-rodovia-concedida)
+
+08/12/2026
+
+-
+Ocorrência na BR-414, em Goiás, mostra como a estrutura operacional exigida pela ANTT nos contratos de concessão garante atendimento permanente aos usuários e mobilização de equipes em situações de emergência
+
+SUSTENTABILIDADE E INOVAÇÃO
+
+[ANTT amplia testes de práticas sustentáveis nas rodovias federais concedidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-amplia-testes-de-praticas-sustentaveis-nas-rodovias-federais-concedidas)
+
+07/12/2026
+
+-
+Agência homologou a seleção das concessionárias Nova 381 e Nova 364 para o ambiente experimental do Programa de Sustentabilidade para Infraestrutura (PSI), que busca fortalecer a responsabilidade socioambiental e a adaptação da infraestrutura de transportes às mudanças climáticas
+
+REGULAÇÃO ECONÔMICA
+
+[ANTT atualiza metodologia do WACC regulatório para atrair investimentos e garantir equilíbrio nas tarifas de pedágio](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-atualiza-metodologia-do-wacc-regulatorio-para-atrair-investimentos-e-garantir-equilibrio-nas-tarifas-de-pedagio)
+
+07/12/2026
+
+-
+Nova metodologia aprovada pela Diretoria Colegiada moderniza o cálculo da taxa de retorno das concessões rodoviárias federais, amplia a segurança para o setor e contribui para a definição de tarifas justas aos usuários
+
 INTEGRAÇÃO INTERNACIONAL
 
 [Em Lisboa, ANTT destaca R$ 310 bilhões em investimentos rodoviários e defende integração logística entre Mercosul e União Europeia](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/em-lisboa-antt-destaca-r-310-bilhoes-em-investimentos-rodoviarios-e-defende-integracao-logistica-entre-mercosul-e-uniao-europeia)
@@ -273,51 +318,6 @@ SEGURANÇA VIÁRIA
 
 -
 Sob fiscalização da ANTT, concessionária Way-153 intensifica a manutenção das BRs-153 e 262 para melhorar o escoamento da água, preservar o pavimento e oferecer mais segurança aos motoristas
-
-INVESTIMENTOS E CONCESSÕES
-
-[ANTT prevê R$ 100 bilhões em investimentos em rodovias e ferrovias nos próximos quatro anos](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-preve-r-100-bilhoes-em-investimentos-em-rodovias-e-ferrovias-nos-proximos-quatro-anos)
-
-26/11/2026
-
--
-Obras nas serras das Araras e de Petrópolis, na BR-381 e nas rodovias do Paraná, além da expansão da malha ferroviária, estão entre os destaques apresentados pelo Diretor-Geral da Agência durante o CNN Talks Brasil 2030
-
-TECNOLOGIA E FISCALIZAÇÃO
-
-[Excesso de 10% no peso dos caminhões pode aumentar em 40% os danos às rodovias; ANTT aposta em fiscalização inteligente](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/excesso-de-10-no-peso-dos-caminhoes-pode-aumentar-em-40-os-danos-as-rodovias-antt-aposta-em-fiscalizacao-inteligente)
-
-26/11/2026
-
--
-Com previsão de instalação de mais de 50 novas balanças inteligentes nos próximos anos, Agência amplia o uso de tecnologia que permite fiscalizar veículos de carga sem interromper as viagens
-
-SEGURANÇA VIÁRIA
-
-[Da assistência médica ao combate às chamas: estrutura operacional reforça a segurança na BR-251](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/da-assistencia-medica-ao-combate-as-chamas-estrutura-operacional-reforca-a-seguranca-na-br-251)
-
-26/11/2026
-
--
-Caminhão-pipa, equipes de atendimento pré-hospitalar e suporte médico foram mobilizados pela Ecovias das Gerais em uma operação integrada com o Corpo de Bombeiros. Oito ocupantes de um ônibus que pegou fogo saíram ilesos
-
-INOVAÇÃO E TECNOLOGIA
-
-[Em Goiás, ANTT realiza visita técnica em rodovia com tecnologia que revoluciona a fiscalização de pesagem de caminhões](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/em-goias-antt-realiza-visita-tecnica-em-rodovia-com-tecnologia-que-revoluciona-a-fiscalizacao-de-pesagem-de-caminhoes)
-
-25/11/2026
-
--
-Com previsão de instalação de 50 novas balanças inteligentes nos próximos anos, sistema permite identificar o excesso de carga sem interromper as viagens, ampliando a segurança viária e a eficiência logística.
-
-INFRAESTRUTURA RODOVIÁRIA
-
-[ANTT aprova implantação de nove pórticos de free flow nas BRs-116 e 251, em Minas Gerais](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-aprova-implantacao-de-nove-porticos-de-free-flow-nas-brs-116-e-251-em-minas-gerais)
-
-25/11/2026
-
--
-Medida substitui as praças de pedágio convencionais pelo sistema de cobrança eletrônica em livre passagem. Início da cobrança está previsto para 14 de dezembro, condicionado à aprovação da Diretoria Colegiada da Agência.
 
 «
 Anterior
