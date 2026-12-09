@@ -1659,6 +1659,29 @@ def main():
             f"{len(por_ancora)} seções)"
         )
 
+    publicadas_no_eml = []
+    vistas_eml = {}
+    for slug in SLUGS:
+        for item in agrupados[slug]:
+            chave_eml = (
+                normalizar_texto(item.get("fonte")),
+                url_segura(item.get("url")).rstrip("/").lower(),
+                normalizar_texto(item.get("titulo")),
+            )
+            existente_eml = vistas_eml.get(chave_eml)
+            if existente_eml is None:
+                registro_eml = {
+                    "fonte": texto_limpo(item.get("fonte")),
+                    "titulo": texto_limpo(item.get("titulo")),
+                    "url": url_segura(item.get("url")),
+                    "data_publicacao": str(item.get("data_publicacao") or "")[:10],
+                    "radares": [slug],
+                }
+                vistas_eml[chave_eml] = registro_eml
+                publicadas_no_eml.append(registro_eml)
+            elif slug not in existente_eml["radares"]:
+                existente_eml["radares"].append(slug)
+
     resumo = {
         "status": "sucesso",
         "data_execucao": datetime.datetime.now().astimezone().isoformat(),
@@ -1668,6 +1691,7 @@ def main():
         "total_aprovados": len(aprovados),
         "total_itens_manuais": manuais,
         "total_rejeitados": len(rejeitados),
+        "publicadas_no_eml": publicadas_no_eml,
         "fora_do_email": rejeitados,
         "decisoes_sem_item_correspondente": decisoes_orfas,
         "ajustes_nos_templates": ajustes_aplicados,

@@ -28,6 +28,7 @@ from google.genai import types
 import coleta_direta
 import coleta_dou
 import controle_firecrawl
+import controle_newsletters
 import gemini_cascata
 import sugestao_sem_ia
 
@@ -652,7 +653,7 @@ def repartir_busca(achados, fontes):
     return partes
 
 
-def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, historico=None, coletor=None, edicao_dou=None, controlador=None):
+def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, historico=None, coletor=None, edicao_dou=None, controlador=None, contexto_email=None):
     """
     Coleta as fontes, cada uma pelo metodo que o fontes.json declara.
 
@@ -723,9 +724,14 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
             url_fallback = ""
             pular_firecrawl = False
             try:
-                resultado = coletor(cliente, fonte, inicio, hoje)
+                if metodo == "email" and contexto_email is not None and coletor is coleta_direta.coletar:
+                    resultado = coletor(cliente, fonte, inicio, hoje, contexto_email=contexto_email)
+                else:
+                    resultado = coletor(cliente, fonte, inicio, hoje)
                 registro["requisicoes_diretas"] = resultado.get("requisicoes", 0)
                 registro["paginacao_incompleta"] = bool(resultado.get("paginacao_incompleta"))
+                if resultado.get("resumo_newsletters") is not None:
+                    registro["resumo_newsletters"] = resultado["resumo_newsletters"]
                 anterior = historico.get(nome)
                 if resultado.get("vazio_legitimo"):
                     registro.update(
@@ -1248,9 +1254,17 @@ def montar_dossier(material):
                 # Os atos continuam no dossier guardado, com 'enviar' falso e o motivo.
                 contagem["excluidas_pelo_filtro_de_orgao"] = sum(registro["excluidas_por_orgao"].values())
                 contagem["orgaos_excluidos"] = registro["excluidas_por_orgao"]
+            if registro.get("resumo_newsletters") is not None:
+                contagem["resumo_newsletters"] = registro["resumo_newsletters"]
             if not enviar and not descobertas and not complemento_txt:
                 # Nada na janela: a fonte nao vai ao Gemini, e o registro diz por que.
-                processadas.append(dict({"fonte": nome, "status": "ok", "sem_publicacao_na_janela": True, "tamanho_chars": 0, "publicacoes_localizadas": 0, "busca_complementar_executada": registro.get("busca_executada", False)}, **origem, **contagem))
+                proc_vazio = dict({"fonte": nome, "status": "ok", "sem_publicacao_na_janela": True, "tamanho_chars": 0, "publicacoes_localizadas": 0, "busca_complementar_executada": registro.get("busca_executada", False)}, **origem, **contagem)
+                if (registro.get("resumo_newsletters") or {}).get("suprimidas_ja_publicadas", 0) > 0:
+                    proc_vazio["motivo_sem_publicacao"] = (
+                        f"A fonte listou {registro.get('publicacoes_listadas', 0)} publicação(ões); "
+                        "as elegíveis já foram publicadas em edição anterior."
+                    )
+                processadas.append(proc_vazio)
                 continue
             bloco_busca_len = len(texto_busca(descobertas)[:LIMITE_BUSCA_CHARS]) + 2 if descobertas else 0
             orcamento_primeira = max(MIN_CHARS, MAX_CHARS - bloco_busca_len)
@@ -2184,13 +2198,13 @@ def publicacoes_nao_devolvidas(material, itens, modelo):
                     continue
             anotacao = registro.setdefault(fonte["fonte"], {"ao_portal": 0, "so_registradas": 0, "titulos": []})
             anotacao["titulos"].append(publicacao.get("titulo", ""))
-            if publicacao.get("data") and not publicacao.get("na_janela"):
+            if publicacao.get("data") and not (publicacao.get("na_janela") or publicacao.get("elegivel_atrasada")):
                 anotacao["so_registradas"] += 1
                 continue
             anotacao["ao_portal"] += 1
             if _chave_titulo(publicacao.get("titulo")):
                 titulos.add(_chave_titulo(publicacao.get("titulo")))
-            novos.append({
+            item_nao_dev = {
                 "fonte": fonte["fonte"], "categoria": fonte.get("categoria", ""), "titulo": publicacao.get("titulo", ""), "url": publicacao.get("url", ""),
                 "data_publicacao": publicacao.get("data", ""), "resumo": publicacao.get("descricao", ""),
                 **({"id_consulta_mme": identificador} if fonte.get("fonte") == "MME | Consultas Públicas" else {}),
@@ -2200,8 +2214,83 @@ def publicacoes_nao_devolvidas(material, itens, modelo):
                     f"({modelo or 'nenhum'}) não a devolveu. Escolha o Radar ou rejeite."
                 ),
                 "nao_classificada_pela_ia": True,
-            })
+            }
+            if publicacao.get("disponibilizado_em"):
+                item_nao_dev["disponibilizado_em"] = publicacao["disponibilizado_em"]
+            if publicacao.get("elegivel_atrasada"):
+                item_nao_dev["newsletter_atrasada"] = True
+            novos.append(item_nao_dev)
     return novos, registro
+
+
+def filtrar_itens_janela_e_newsletters(itens_brutos, material, inicio, hoje):
+    """
+    Filtra itens fora da janela temporal, preservando noticias de newsletter
+    disponibilizadas tardiamente e suprimindo itens de e-mail ja publicados.
+    """
+    atrasadas_exatas = {}
+    atrasadas_por_url = {}
+    urls_compartilhadas = set()
+    suprimidas_exatas = set()
+    suprimidas_por_url = set()
+
+    for reg in material or []:
+        if reg.get("metodo_usado") != "email" and reg.get("metodo") != "email":
+            continue
+        fonte_nome = str(reg.get("fonte") or "")
+        pubs = reg.get("publicacoes") or []
+        titulos_por_url = {}
+        for pub in pubs:
+            u = _chave_url(pub.get("url"))
+            t = _chave_titulo(pub.get("titulo"))
+            if u:
+                titulos_por_url.setdefault(u, set()).add(t)
+        for u, tits in titulos_por_url.items():
+            if len(tits) > 1:
+                urls_compartilhadas.add((fonte_nome, u))
+        for pub in pubs:
+            u = _chave_url(pub.get("url"))
+            t = _chave_titulo(pub.get("titulo"))
+            if pub.get("suprimida_ja_publicada"):
+                suprimidas_exatas.add((fonte_nome, u, t))
+                if (fonte_nome, u) not in urls_compartilhadas and u:
+                    suprimidas_por_url.add((fonte_nome, u))
+            elif pub.get("elegivel_atrasada") and pub.get("enviar"):
+                meta = {"disponibilizado_em": pub.get("disponibilizado_em", "")}
+                atrasadas_exatas[(fonte_nome, u, t)] = meta
+                if (fonte_nome, u) not in urls_compartilhadas and u:
+                    atrasadas_por_url[(fonte_nome, u)] = meta
+
+    itens = []
+    for item in itens_brutos or []:
+        if not isinstance(item, dict):
+            continue
+        fonte_item = str(item.get("fonte") or "")
+        u = _chave_url(item.get("url"))
+        t = _chave_titulo(item.get("titulo"))
+        if (fonte_item, u, t) in suprimidas_exatas or ((fonte_item, u) not in urls_compartilhadas and (fonte_item, u) in suprimidas_por_url):
+            continue
+        meta_atrasada = atrasadas_exatas.get((fonte_item, u, t))
+        if meta_atrasada is None and (fonte_item, u) not in urls_compartilhadas:
+            meta_atrasada = atrasadas_por_url.get((fonte_item, u))
+
+        ds = str(item.get("data_publicacao", ""))[:10]
+        try:
+            dentro = not ds or (inicio <= datetime.date.fromisoformat(ds) <= hoje)
+        except ValueError:
+            item["data_publicacao"] = ""
+            dentro = True
+
+        if not dentro:
+            if meta_atrasada is None:
+                continue
+            item["newsletter_atrasada"] = True
+            if meta_atrasada.get("disponibilizado_em"):
+                item["disponibilizado_em"] = meta_atrasada["disponibilizado_em"]
+        elif meta_atrasada is not None and meta_atrasada.get("disponibilizado_em"):
+            item.setdefault("disponibilizado_em", meta_atrasada["disponibilizado_em"])
+        itens.append(item)
+    return itens
 
 
 def montar_sugestor(fontes):
@@ -2458,24 +2547,49 @@ def main():
     ativas = [f for f in fontes if estado(f, hoje) == "ativa"]
     suspensas = [f for f in fontes if estado(f, hoje) == "suspensa"]
     inativas = [f for f in fontes if estado(f, hoje) == "inativa"]
+    def _ler_json_seguro(caminho):
+        try:
+            if caminho.exists():
+                dados = json.loads(caminho.read_text(encoding="utf-8"))
+                return dados if isinstance(dados, dict) else {}
+        except (OSError, ValueError):
+            pass
+        return {}
+
+    log_anterior = _ler_json_seguro(LOG)
+    boletim_anterior = _ler_json_seguro(BOLETIM)
+    decisoes_anteriores = _ler_json_seguro(BOLETIM.parent / "decisoes_alice.json")
+    resumo_final_anterior = _ler_json_seguro(BOLETIM.parent / "resumo_geracao_final.json")
+    fontes_email = [
+        f["fonte"]
+        for f in fontes
+        if isinstance(f, dict) and f.get("coleta") == "email" and f.get("fonte")
+    ]
+    historico_newsletters = controle_newsletters.atualizar_historico_newsletters(
+        log_anterior.get("historico_newsletters"),
+        boletim_anterior=boletim_anterior,
+        decisoes_anteriores=decisoes_anteriores,
+        resumo_final_anterior=resumo_final_anterior,
+        fontes_email=fontes_email,
+        hoje=hoje,
+    )
+    ultima_coleta_em = (
+        log_anterior.get("executado_em")
+        or boletim_anterior.get("gerado_em")
+        or log_anterior.get("data_execucao")
+        or boletim_anterior.get("data_execucao")
+    )
+    contexto_email = {
+        "ultima_coleta_em": ultima_coleta_em,
+        "historico": historico_newsletters,
+    }
     controlador = None
     saldo_inicial = None
     if not args.reprocessar:
         fc = Firecrawl(api_key=os.environ["FIRECRAWL_API_KEY"])
         # Lido antes de coletar: a coleta de hoje sobrescreve o dossier.
         historico = historico_de_listagem()
-        log_anterior = {}
-        try:
-            if LOG.exists():
-                log_anterior = json.loads(LOG.read_text(encoding="utf-8"))
-        except (OSError, ValueError):
-            log_anterior = {}
-        indice_anterior = {}
-        try:
-            if (DOSSIER / "indice.json").exists():
-                indice_anterior = json.loads((DOSSIER / "indice.json").read_text(encoding="utf-8"))
-        except (OSError, ValueError):
-            indice_anterior = {}
+        indice_anterior = _ler_json_seguro(DOSSIER / "indice.json")
         with controle_firecrawl.trava_orcamento_local():
             saldo_inicial = coleta_dou.saldo_firecrawl(fc)
             controlador = controle_firecrawl.ControladorFirecrawl.para_execucao(
@@ -2488,7 +2602,14 @@ def main():
             # DOU_EDICAO (DD-MM-AAAA) troca a edicao do DOU, para ensaio; sem ela, e a de hoje.
             edicao_dou = datetime.datetime.strptime(os.environ["DOU_EDICAO"], "%d-%m-%Y").date() if os.getenv("DOU_EDICAO") else hoje
             material, buscas = coletar(
-                fc, ativas, inicio, hoje, historico=historico, edicao_dou=edicao_dou, controlador=controlador
+                fc,
+                ativas,
+                inicio,
+                hoje,
+                historico=historico,
+                edicao_dou=edicao_dou,
+                controlador=controlador,
+                contexto_email=contexto_email,
             )
             creditos = creditos_estimados(material, buscas)
             saldo = coleta_dou.saldo_firecrawl(fc)
@@ -2568,21 +2689,17 @@ def main():
     for x in processadas:
         if x.get("sem_publicacao_na_janela"):
             boletim["fontes_sem_publicacao_hoje"].append({"fonte": x["fonte"], "motivo": x.get("motivo_sem_publicacao") or f"A fonte listou {x.get('publicacoes_listadas')} publicação(ões), nenhuma dentro da janela."})
-    itens = []
-    for item in boletim.get("itens", []):
-        if not isinstance(item, dict):
-            continue
-        ds = str(item.get("data_publicacao", ""))[:10]
-        try:
-            if ds and not inicio <= datetime.date.fromisoformat(ds) <= hoje:
-                continue
-        except ValueError:
-            item["data_publicacao"] = ""
-        itens.append(item)
-    itens = preservar_e_deduplicar_mme(itens)
-    reconciliados_ia = reconciliar_metadados_estruturados(material, itens)
+    itens_brutos = [i for i in boletim.get("itens", []) if isinstance(i, dict)]
+    reconciliados_ia = reconciliar_metadados_estruturados(material, itens_brutos)
     if reconciliados_ia:
         log["metadados_estruturados_reconciliados"] = reconciliados_ia
+    itens = filtrar_itens_janela_e_newsletters(
+        itens_brutos,
+        material,
+        inicio,
+        hoje,
+    )
+    itens = preservar_e_deduplicar_mme(itens)
     nao_devolvidas, registro_nao_devolvidas = publicacoes_nao_devolvidas(material, itens, modelo)
     itens.extend(nao_devolvidas)
     itens = preservar_e_deduplicar_mme(itens)
@@ -2749,6 +2866,38 @@ def main():
     )
     if bloqueios:
         log["filtro1_bloqueios_detalhe"] = bloqueios
+    resumos_newsletters = {}
+    for origem_nl in (material, processadas):
+        for reg_nl in origem_nl or []:
+            if (
+                isinstance(reg_nl, dict)
+                and reg_nl.get("fonte")
+                and isinstance(reg_nl.get("resumo_newsletters"), dict)
+            ):
+                resumos_newsletters.setdefault(reg_nl["fonte"], reg_nl["resumo_newsletters"])
+    resumo_nl_totais = {
+        chave: sum(int(r.get(chave) or 0) for r in resumos_newsletters.values())
+        for chave in (
+            "total_lidas",
+            "janela_normal",
+            "atrasadas_elegiveis",
+            "suprimidas_ja_publicadas",
+            "rejeitadas_nao_publicadas",
+            "reavaliadas_rejeitadas",
+            "fora_da_janela",
+        )
+    }
+    log["controle_newsletters"] = {
+        "ultima_coleta_anterior": ultima_coleta_em or "",
+        "totais": resumo_nl_totais,
+        "por_fonte": resumos_newsletters,
+    }
+    log["historico_newsletters"] = controle_newsletters.registrar_coleta_edicao(
+        historico_newsletters,
+        itens,
+        hoje.isoformat(),
+        fontes_email=fontes_email,
+    )
     salvar(BOLETIM, boletim)
     salvar(LOG, log)
     print(f"Concluído: {len(itens)} itens; modelo {modelo or 'nenhum'}; etapa da IA {etapa_ia['situacao']}.")
