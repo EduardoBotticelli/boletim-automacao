@@ -1,5 +1,9 @@
 name: Gerar Radares Jurídicos
 on:
+  schedule:
+    # Segunda a sexta-feira às 08h30 (America/Sao_Paulo = UTC-3, sem horário de verão).
+    # O GitHub Actions avalia cron em UTC e pode ter atraso de fila em horários de pico.
+    - cron: "30 11 * * 1-5"
   workflow_dispatch:
     inputs:
       etapa:
@@ -168,14 +172,14 @@ jobs:
           path: output/demo_dou/
 
       - name: Mostrar o detalhe da cobertura
-        if: ${{ always() && inputs.etapa != 'coleta' }}
+        if: ${{ always() && github.event_name != 'schedule' && inputs.etapa != 'coleta' }}
         run: |
           if [ -f output/cobertura.json ]; then
             python -m json.tool output/cobertura.json
           fi
 
       - name: Gerar Radares
-        if: ${{ inputs.etapa == 'coleta' || inputs.etapa == 'ambas' }}
+        if: ${{ github.event_name == 'schedule' || inputs.etapa == 'coleta' || inputs.etapa == 'ambas' }}
         env:
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -191,7 +195,7 @@ jobs:
         # guardado permite reprocessar sem gastar Firecrawl de novo. O
         # boletim.json ja esta modificado e fica para o commit oficial; o
         # publicar_saidas.sh traz o ramo sem precisar dele commitado.
-        if: ${{ always() && (inputs.etapa == 'coleta' || inputs.etapa == 'ambas') }}
+        if: ${{ always() && (github.event_name == 'schedule' || inputs.etapa == 'coleta' || inputs.etapa == 'ambas') }}
         run: |
           if [ ! -f output/dossier/indice.json ]; then exit 0; fi
           bash scripts/publicar_saidas.sh "Guarda a coleta de $(date +'%Y-%m-%d')" "${{ github.ref_name }}" output/dossier output/log_execucao.json
@@ -216,7 +220,7 @@ jobs:
           DOU_DATA: ${{ inputs.dou_data }}
         run: python scripts/testar_dou_regulatorio.py
       - uses: actions/upload-artifact@v4
-        if: ${{ always() && inputs.etapa != 'coleta' }}
+        if: ${{ always() && github.event_name != 'schedule' && inputs.etapa != 'coleta' }}
         with:
           name: cobertura-${{ github.run_number }}
           retention-days: 14
@@ -226,7 +230,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         # Mesmo se um passo anterior falhar: o que a execucao gerou fica
         # disponivel para baixar por 14 dias.
-        if: ${{ always() && (inputs.etapa == 'coleta' || inputs.etapa == 'ambas' || inputs.etapa == 'reprocessar') }}
+        if: ${{ always() && (github.event_name == 'schedule' || inputs.etapa == 'coleta' || inputs.etapa == 'ambas' || inputs.etapa == 'reprocessar') }}
         with:
           name: radares-validacao-${{ github.run_number }}
           retention-days: 14
@@ -245,7 +249,7 @@ jobs:
             output/teste_dou_regulatorio.json
             output/teste_dou_regulatorio.html
       - name: Commit oficial
-        if: ${{ inputs.etapa == 'coleta' || inputs.etapa == 'ambas' || inputs.etapa == 'reprocessar' }}
+        if: ${{ github.event_name == 'schedule' || inputs.etapa == 'coleta' || inputs.etapa == 'ambas' || inputs.etapa == 'reprocessar' }}
         run: |
           if [ "${{ inputs.etapa }}" = "reprocessar" ]; then
             mensagem="Reprocessa Radares - $(date +'%Y-%m-%d')"
