@@ -576,8 +576,9 @@ def fontes_execucao(inicio, agora, hoje):
     df = agora.strftime("%d/%m/%Y").replace("/", "%2F")
     meses = ["janeiro", "fevereiro", "marco", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
     dinamicas = [
-        # O servidor do Planalto derruba a conexao de coleta direta: fica no Firecrawl.
-        {"fonte": "Planalto | Resenha Diaria", "categoria": "Legislação Federal", "url": f"http://www4.planalto.gov.br/legislacao/portal-legis/resenha-diaria/{meses[hoje.month-1]}-resenha-diaria", "ativo": True, "coleta": "firecrawl", "generica": True},
+        # O Novo Portal da Legislacao (portaldalegislacao.presidencia.gov.br) exibe desafio anti-bot/CAPTCHA;
+        # a coleta direta usa a API publica Dados Abertos de Legislacao Federal do Senado (0 creditos Firecrawl).
+        {"fonte": "Planalto | Resenha Diaria", "categoria": "Legislação Federal", "url": f"https://portaldalegislacao.presidencia.gov.br/pages/resenha/{hoje.year}-{hoje.month:02d}-{meses[hoje.month-1]}.html", "ativo": True, "coleta": "planalto", "generica": True},
         {"fonte": "Banco Central | Normas", "categoria": "Financeiro e Mercado de Capitais", "url": f"https://www.bcb.gov.br/estabilidadefinanceira/buscanormas?dataInicioBusca={di}&dataFimBusca={df}&tipoDocumento=Todos", "ativo": True, "coleta": "api_bcb",
          "radar_predominante": {"radar": "mercado-capitais-fundos", "base": "74 de 74 publicações classificadas de 13/07 a 29/09/2026"},
          # Atos internos (inquerito, pessoal, organizacao) nao recebem Radar sugerido sem IA.

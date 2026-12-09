@@ -2338,6 +2338,97 @@ def teste_formatacao_enxuta_dou_grupos_e_trecho_sem_repeticao():
     assert "[...]" in html_reg
 
 
+def teste_preserva_atos_distintos_dou_mesma_url_e_titulo_no_mesmo_radar():
+    """
+    Reproduz o incidente real de 09/12/2026: duas RETIFICACOES distintas do
+    CARF na mesma pagina 104 do DOU, com mesma URL, mesmo titulo e mesma fonte,
+    ambas aprovadas para o Radar Tributario, devem chegar juntas ao e-mail final
+    enquanto clones exatos e duplicatas Destaques x DOU 1 seguem eliminados.
+    """
+    url_p104 = "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=104"
+    fonte_dou1 = "Diário Oficial da União | Seção 1"
+    dou_meta = {
+        "orgao": "Ministério da Fazenda/Conselho Administrativo de Recursos Fiscais",
+        "tipo": "Retificação",
+        "pagina": 104,
+        "edicao": "231",
+        "aberto": True,
+        "nao_aberto": "",
+    }
+    carf_1 = {
+        "fonte": fonte_dou1,
+        "categoria": "Diário Oficial da União",
+        "titulo": "RETIFICAÇÃO (Conselho Administrativo de Recursos Fiscais)",
+        "data_publicacao": "2026-12-09",
+        "resumo": "Na pauta ordinária síncrona presencial ou híbrida de julgamento da 2ª Turma Ordinária da 3ª Câmara da 1ª Seção do CARF, publicada no DOU nº 226 de 02/12/2026, Seção 1, pág. 111.",
+        "dou": dict(dou_meta),
+        "url": url_p104,
+        "boletins": ["direito-tributario"],
+    }
+    carf_2 = {
+        "fonte": fonte_dou1,
+        "categoria": "Diário Oficial da União",
+        "titulo": "RETIFICAÇÃO (Conselho Administrativo de Recursos Fiscais)",
+        "data_publicacao": "2026-12-09",
+        "resumo": "Na pauta extraordinária assíncrona de julgamento da 1ª Turma Ordinária da 3ª Câmara da 2ª Seção do CARF, publicada no DOU nº 229 de 07/12/2026, Seção 1, pág. 104.",
+        "dou": dict(dou_meta),
+        "url": url_p104,
+        "boletins": ["direito-tributario"],
+    }
+
+    # Mesmo com clone exato, preserva os dois atos distintos e descarta apenas o clone.
+    assert gerador_final.remover_duplicados([carf_1, dict(carf_1), carf_2]) == [carf_1, carf_2]
+
+    # Mesmo ato em fontes distintas (Destaques x DOU 1), inclusive com resumo nao vazio, continua deduplicado.
+    condraf_url = "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=515&pagina=74"
+    condraf_dest = {
+        "fonte": "Destaques do D.O.U.",
+        "titulo": "Resolução CONDRAF Nº 43",
+        "url": condraf_url,
+        "resumo": "Revalida a homologação de 5 Territórios Rurais.",
+    }
+    condraf_dou = {
+        "fonte": fonte_dou1,
+        "titulo": "Resolução CONDRAF Nº 43",
+        "url": condraf_url,
+        "resumo": "Revalida a homologação de 5 Territórios Rurais (DOU).",
+        "dou": {"orgao": "CONDRAF", "tipo": "Resolução"},
+    }
+    assert gerador_final.remover_duplicados([condraf_dest, condraf_dou]) == [condraf_dest]
+
+    # End-to-end: decisoes do portal preservam ambos os CARF no e-mail do Radar Tributario.
+    h = gerador_final.fnv1a_32(gerador_final.chave_canonica_portal(url_p104, fonte_dou1, carf_1["titulo"]))
+    id_base = f"it-{h}"
+    decisoes_lista = [
+        {
+            "id": id_base,
+            "fonte": fonte_dou1,
+            "titulo": carf_1["titulo"],
+            "url": url_p104,
+            "status": "aprovado",
+            "radares_finais": ["direito-tributario"],
+            "boletins": ["direito-tributario"],
+        },
+        {
+            "id": f"{id_base}-2",
+            "fonte": fonte_dou1,
+            "titulo": carf_2["titulo"],
+            "url": url_p104,
+            "status": "aprovado",
+            "radares_finais": ["direito-tributario"],
+            "boletins": ["direito-tributario"],
+        },
+    ]
+    boletim = boletim_exemplo()
+    boletim["itens"] = [carf_1, carf_2]
+    r = executar(boletim, payload(decisoes_lista))
+    assert r.codigo == 0, f"esperava sucesso, saida:\n{r.saida}"
+    assert r.resumo["total_aprovados"] == 2, r.resumo
+    html_trib = r.emails["direito-tributario"]
+    assert "2ª Turma Ordinária da 3ª Câmara da 1ª Seção do CARF" in html_trib
+    assert "1ª Turma Ordinária da 3ª Câmara da 2ª Seção do CARF" in html_trib
+
+
 TESTES = [
     teste_fluxo_completo,
     teste_atos_dou_do_regulatorio_entram_nas_secoes_cade_mec_mdic,
@@ -2373,6 +2464,7 @@ TESTES = [
     teste_duas_noticias_distintas_com_mesma_url_sao_preservadas_no_email_final,
     teste_colisao_dupla_url_e_titulo_em_atos_distintos_do_dou,
     teste_formatacao_enxuta_dou_grupos_e_trecho_sem_repeticao,
+    teste_preserva_atos_distintos_dou_mesma_url_e_titulo_no_mesmo_radar,
 ]
 
 
