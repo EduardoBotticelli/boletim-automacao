@@ -1692,25 +1692,38 @@ def _normalizar(publicacao):
     limpo["descricao"] = limpar_resumo(limpo["descricao"])
     if publicacao.get("orgao"):
         limpo["orgao"] = " ".join(str(publicacao["orgao"]).split())
+    for campo in ("disponibilizado_em", "recebido_em", "estado_historico_anterior", "motivo_elegibilidade"):
+        if publicacao.get(campo):
+            limpo[campo] = str(publicacao[campo]).strip()
+    for flag in ("elegivel_atrasada", "suprimida_ja_publicada", "newsletter_atrasada"):
+        if publicacao.get(flag):
+            limpo[flag] = True
     return limpo
 
 
 def marcar_envio(publicacoes, inicio, fim, futuras=False):
     """
-    O que vai ao Gemini: o que cai na janela e o que nao tem data. Sem data
-    nunca e descartado, porque nao da para saber se e da janela. Nas paginas
-    de consulta da ANP, a data mostrada pode ser a da audiencia, entao data
-    futura tambem vai.
+    O que vai ao Gemini: o que cai na janela, o que foi liberado tardiamente
+    em newsletter elegivel ou o que nao tem data. Itens de newsletter ja
+    publicados em edicao anterior ('suprimida_ja_publicada') nao sao reenviados.
     """
     for publicacao in publicacoes:
         data = publicacao.get("data") or ""
         publicacao["na_janela"] = bool(data) and inicio.isoformat() <= data[:10] <= fim.isoformat()
-        publicacao["enviar"] = publicacao["na_janela"] or not data or (futuras and data[:10] > fim.isoformat())
+        if publicacao.get("suprimida_ja_publicada"):
+            publicacao["enviar"] = False
+        else:
+            publicacao["enviar"] = (
+                publicacao["na_janela"]
+                or bool(publicacao.get("elegivel_atrasada"))
+                or not data
+                or (futuras and data[:10] > fim.isoformat())
+            )
     return publicacoes
 
 
-def coleta_email(cliente, fonte, inicio, fim):
-    """Lê do arquivo compartilhado os itens da fonte e aplica a janela usual."""
+def coleta_email(cliente, fonte, inicio, fim, contexto_email=None):
+    """Lê do arquivo compartilhado os itens da fonte e avalia janela normal e atraso elegível."""
     try:
         dados = json.loads(EMAIL_ITEMS_PATH.read_text(encoding="utf-8"))
     except FileNotFoundError:
@@ -1755,20 +1768,34 @@ def coleta_email(cliente, fonte, inicio, fim):
             return entrada_invalida(f"data inválida no item {posicao}; use AAAA-MM-DD.")
         if data.isoformat() != item["data"]:
             return entrada_invalida(f"data inválida no item {posicao}; use AAAA-MM-DD.")
+        for campo_iso in ("disponibilizado_em", "recebido_em"):
+            valor_iso = item.get(campo_iso)
+            if valor_iso is not None:
+                if not isinstance(valor_iso, str) or not valor_iso.strip():
+                    return entrada_invalida(f"{campo_iso} inválido no item {posicao}; use data ISO 8601.")
+                try:
+                    datetime.datetime.fromisoformat(valor_iso.replace("Z", "+00:00"))
+                except ValueError:
+                    return entrada_invalida(f"{campo_iso} inválido no item {posicao}; use data ISO 8601.")
+
+    import controle_newsletters
 
     nome = fonte["fonte"]
-    publicacoes = [
-        {
-            "titulo": item["titulo"],
-            "url": item["url"],
-            "data": item["data"],
-            "hora": "",
-            "descricao": item["descricao"],
-        }
-        for item in itens
-        if item["fonte"] == nome
-    ]
-    return {"publicacoes": publicacoes, "listadas": len(publicacoes), "texto": ""}
+    itens_fonte = [item for item in itens if item["fonte"] == nome]
+    ctx = contexto_email if isinstance(contexto_email, dict) else {}
+    publicacoes, resumo_newsletters = controle_newsletters.avaliar_elegibilidade_email(
+        itens_fonte,
+        inicio,
+        fim,
+        ultima_coleta_em=ctx.get("ultima_coleta_em"),
+        historico=ctx.get("historico"),
+    )
+    return {
+        "publicacoes": publicacoes,
+        "listadas": len(publicacoes),
+        "texto": "",
+        "resumo_newsletters": resumo_newsletters,
+    }
 
 
 
@@ -2188,7 +2215,7 @@ METODOS = {
 }
 
 
-def coletar(cliente, fonte, inicio, fim):
+def coletar(cliente, fonte, inicio, fim, contexto_email=None):
     """
     Coleta uma fonte pelo metodo gratuito dela.
 
@@ -2201,7 +2228,10 @@ def coletar(cliente, fonte, inicio, fim):
         raise FalhaColeta(f"método sem coleta gratuita: {metodo}")
     antes = cliente.requisicoes
     try:
-        resultado = METODOS[metodo](cliente, fonte, inicio, fim)
+        if metodo == "email":
+            resultado = METODOS[metodo](cliente, fonte, inicio, fim, contexto_email=contexto_email)
+        else:
+            resultado = METODOS[metodo](cliente, fonte, inicio, fim)
     except FalhaColeta:
         raise
     except (ValueError, KeyError, TypeError, AttributeError, IndexError) as erro:
@@ -2210,7 +2240,7 @@ def coletar(cliente, fonte, inicio, fim):
     publicacoes = [p for p in publicacoes if p["titulo"] and not TITULO_UTILITARIO.match(p["titulo"])]
     publicacoes = marcar_envio(publicacoes, inicio, fim, futuras=metodo == "anp_ano")
     excluidas = filtrar_por_orgao(publicacoes, fonte["orgaos"]) if fonte.get("orgaos") else {}
-    return {
+    saida = {
         "publicacoes": publicacoes,
         "listadas": resultado["listadas"],
         "texto": resultado["texto"][:LIMITE_TEXTO],
@@ -2220,3 +2250,6 @@ def coletar(cliente, fonte, inicio, fim):
         "paginacao_incompleta": bool(resultado.get("paginacao_incompleta")),
         "vazio_legitimo": bool(resultado.get("vazio_legitimo")),
     }
+    if resultado.get("resumo_newsletters") is not None:
+        saida["resumo_newsletters"] = resultado["resumo_newsletters"]
+    return saida
