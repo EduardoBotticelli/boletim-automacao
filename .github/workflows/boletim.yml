@@ -1,9 +1,5 @@
 name: Gerar Radares Jurídicos
 on:
-  schedule:
-    # Segunda a sexta-feira às 08h30 (America/Sao_Paulo = UTC-3, sem horário de verão).
-    # O GitHub Actions avalia cron em UTC e pode ter atraso de fila em horários de pico.
-    - cron: "30 11 * * 1-5"
   workflow_dispatch:
     inputs:
       etapa:
