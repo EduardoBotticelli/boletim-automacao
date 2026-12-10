@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+SISTEMA ELÉTRICO
+
+[CMSE reforça medidas contra impacto do El Niño para garantir a segurança eletroenergética do país em 2027](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/cmse-reforca-medidas-contra-impacto-do-el-nino-para-garantir-da-seguranca-eletroenergetica-do-pais-em-2027)
+
+09/12/2026
+
+-
+Antecipação de contratos de reserva de capacidade garantirá quase 1,8 GW adicionais ao sistema elétrico a partir de agosto de 2027 para recompor equilíbrio estrutural para atendimento de carga
+
+LUZ PARA TODOS
+
+[MME debate ampliação do Luz para Todos em unidades de conservação](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-debate-ampliacao-do-luz-para-todos-em-unidades-de-conservacao)
+
+09/12/2026
+
+-
+Seminário em Brasília discute o acesso à energia elétrica como instrumento de inclusão produtiva e combate à pobreza energética em comunidades tradicionais
+
 Energia elétrica
 
 [MME renova concessão da Enel Distribuição Rio por mais 30 anos, com novas exigências de qualidade e atendimento ao consumidor](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-renova-concessao-da-enel-distribuicao-rio-por-mais-30-anos-com-novas-exigencias-de-qualidade-e-atendimento-ao-consumidor)
@@ -300,24 +318,6 @@ Consulta Pública
 
 -
 Elaborada pela EPE, metodologia propõe o aprimoramento dos instrumentos do planejamento do setor elétrico a partir da avaliação da flexibilidade operativa do SIN, especialmente diante do crescimento das fontes solar e eólica; contribuições vão até 11 de janeiro de 2027
-
-Energia, Minerais e Combustíveis
-
-[MME apresenta avanços do Gás do Povo e destaca combate à pobreza energética em seminário](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-apresenta-avancos-do-gas-do-povo-e-destaca-combate-a-pobreza-energetica-em-seminario)
-
-27/11/2026
-
--
-Durante o encontro, Ministério celebrou os resultados do programa, que já beneficia 15 milhões de famílias e soma quase 36 milhões de recargas gratuitas de gás de cozinha em todo o país
-
-ENERGIA ELÉTRICA
-
-[Brasil bate três recordes consecutivos de demanda de energia elétrica e chega a 108,2 GW](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/brasil-bate-tres-recordes-consecutivos-de-demanda-de-energia-eletrica-e-chega-a-108-2-gw)
-
-27/11/2026
-
--
-Atuação integrada das diferentes fontes de geração garantiu o pleno abastecimento diante do aumento do consumo provocado pelas altas temperaturas
 
 «
 Anterior

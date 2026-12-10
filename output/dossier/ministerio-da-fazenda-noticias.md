@@ -51,20 +51,75 @@ Aplicar
 
 TRANSFORMAÇÃO ECOLÓGICA
 
-[Fazenda e Banco Mundial avançam no desenho de leilões de até R$ 18,3 bilhões em créditos fiscais para o hidrogênio de baixa emissão de carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-banco-mundial-avancam-no-desenho-de-leiloes-de-ate-r-18-3-bilhoes-em-creditos-fiscais-para-o-hidrogenio-de-baixa-emissao-de-carbono)
+[Ministério da Fazenda discute como a Transformação Ecológica contribui para a sustentabilidade das contas públicas](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-discute-como-a-transformacao-ecologica-contribui-para-a-sustentabilidade-das-contas-publicas)
 
-08/12/2026
+10/12/2026
 
 -
-Cooperação com o Banco Mundial fortalece o desenho de procedimentos competitivos para a transformação industrial a partir da economia do hidrogênio; Consulta Pública do edital está prevista para o primeiro semestre de 2027
+Mesa técnica reunirá especialistas em Brasília, na próxima quinta (10/12), para discutir a mobilização de novos recursos, o aperfeiçoamento dos instrumentos já existentes e a contribuição da Transformação Ecológica para o equilíbrio fiscal
 
 Tags:
 
+[ESTUDO DE FINANCIAMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ESTUDO%20DE%20FINANCIAMENTO)
+
 [DESENVOLVIMENTO SUSTENTÁVEL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DESENVOLVIMENTO%20SUSTENT%C3%81VEL)
 
-[HIDROGÊNIO DE BAIXA EMISSÃO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=HIDROG%C3%8ANIO%20DE%20BAIXA%20EMISS%C3%83O%20DE%20CARBONO)
+[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
 
-[PHBC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PHBC)
+BRASIL QUE CUIDA
+
+[Financiamento da Política Nacional de Cuidados é tema de debate em seminário na Enap](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/financiamento-da-politica-nacional-de-cuidados-e-tema-de-debate-em-seminario-na-enap)
+
+09/12/2026
+
+-
+Encontro reuniu representantes do governo, de organismos internacionais e da sociedade civil para discutir os desafios de consolidação e sustentabilidade da política
+
+Tags:
+
+[INFRAESTRUTURA DE CUIDADOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INFRAESTRUTURA%20DE%20CUIDADOS)
+
+[DESENVOLVIMENTO ECONÔMICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DESENVOLVIMENTO%20ECON%C3%94MICO)
+
+[PARTICIPAÇÃO DE MULHERES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PARTICIPA%C3%87%C3%83O%20DE%20MULHERES)
+
+[MERCADO DE TRABALHO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20TRABALHO)
+
+TRANSFORMAÇÃO ECOLÓGICA
+
+[Fazenda e Banco Mundial realizam workshop sobre leilões do PHBC com apoio técnico da PSR](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-banco-mundial-realizam-workshop-sobre-leiloes-do-phbc-com-apoio-tecnico-da-psr)
+
+09/12/2026
+
+-
+Encontro reuniu representantes do mercado para discutir a proposta de desenho do mecanismo competitivo do Programa de Desenvolvimento do Hidrogênio de Baixa Emissão de Carbono (PHBC)
+
+Tags:
+
+[WORKSHOP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=WORKSHOP)
+
+[LEILÕES DO PHBC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LEIL%C3%95ES%20DO%20PHBC)
+
+[BAIXO CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BAIXO%20CARBONO)
+
+[CRÉDITOS FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CR%C3%89DITOS%20FISCAIS)
+
+PREMIAÇÃO
+
+[Painel Receita conquista 1º lugar no 31º Prêmio Tesouro Nacional](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/painel-receita-conquista-1o-lugar-no-31o-premio-tesouro-nacional)
+
+09/12/2026
+
+-
+Solução da Receita Federal que transforma dados declarados em inteligência de negócios para as empresas venceu a categoria Soluções em Gestão Fiscal
+
+Tags:
+
+[PAINEL RECEITA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PAINEL%20RECEITA)
+
+[PREMIAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PREMIA%C3%87%C3%83O)
+
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
 
 PRAZO AMPLIADO
 
@@ -519,59 +574,6 @@ Tags:
 [ALIENAÇÃO E AQUISIÇÃO DE BENS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ALIENA%C3%87%C3%83O%20E%20AQUISI%C3%87%C3%83O%20DE%20BENS)
 
 [PGFN](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGFN)
-
-DEBATES
-
-[PGFN participa do IV Seminário Nacional de Tributação do Agronegócio](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-participa-do-iv-seminario-nacional-de-tributacao-do-agronegocio)
-
-02/12/2026
-
--
-Procuradora-geral da Fazenda Nacional destacou desafios do contencioso no setor com a reforma tributária
-
-Tags:
-
-[AGRONEGÓCIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AGRONEG%C3%93CIO)
-
-[TRIBUTAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRIBUTA%C3%87%C3%83O)
-
-[LITÍGIOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LIT%C3%8DGIOS)
-
-TECNOLOGIA
-
-[Receita Federal apresenta ferramenta de inteligência artificial generativa para orientar cidadãos sobre compras internacionais em linguagem simples](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apresenta-ferramenta-de-inteligencia-artificial-generativa-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples)
-
-02/12/2026
-
--
-A nova IA Compras Internacionais responde livremente a dúvidas, explica cenários e orienta passo a passo com base direta nas normas e manuais oficiais do órgão
-
-Tags:
-
-[INTELIGÊNCIA ARTIFICIAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INTELIG%C3%8ANCIA%20ARTIFICIAL)
-
-[COMPRAS INTERNACIONAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMPRAS%20INTERNACIONAIS)
-
-[INOVAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INOVA%C3%87%C3%83O)
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-COOPERAÇÃO
-
-[Receita Federal inaugura nova Aduana da Ponte Internacional Tancredo Neves](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-inaugura-nova-aduana-da-ponte-internacional-tancredo-neves)
-
-02/12/2026
-
--
-As novas instalações permitirão o aprimoramento e a modernização dos procedimentos aduaneiros na fronteira entre Brasil e Argentina
-
-Tags:
-
-[ADUANEIRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ADUANEIRA)
-
-[COOPERAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COOPERA%C3%87%C3%83O)
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
 
 «
 Anterior

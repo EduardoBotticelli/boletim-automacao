@@ -49,6 +49,69 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+SEGURANÇA VIÁRIA | EXPOSIÇÃO FOTOGRÁFICA
+
+[ANTT e RioSP inauguram exposição fotográfica sobre a Operação Romaria Segura 2026](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-e-riosp-inauguram-exposicao-fotografica-sobre-a-operacao-romaria-segura-2026)
+
+09/12/2026
+
+-
+Mostra “Ninguém ficou pelo caminho” reúne registros da atuação integrada na Via Dutra e na Rota da Luz e destaca o cuidado com a vida dos peregrinos
+
+FERROVIAS
+
+[ANTT debate prorrogação da concessão da Ferrovia Transnordestina Logística com previsão de R$ 5,8 bilhões em investimentos](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-debate-prorrogacao-da-concessao-da-ferrovia-transnordestina-logistica-com-previsao-de-r-5-8-bilhoes-em-investimentos)
+
+09/12/2026
+
+-
+Proposta prevê a extensão do contrato por mais 30 anos, com foco na modernização da infraestrutura ferroviária, na segurança operacional e no fortalecimento da logística nos estados do Maranhão, Piauí e Ceará
+
+TRANSPARÊNCIA
+
+[ANTT disponibiliza plataforma pública para acompanhamento de obras em rodovias concedidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-disponibiliza-plataforma-publica-para-acompanhamento-de-obras-em-rodovias-concedidas)
+
+09/12/2026
+
+-
+Sigicor Público reúne informações sobre os investimentos nas concessões rodoviárias federais, permite consultar percentuais de execução, registros fotográficos e localização das obras e amplia a transparência dos investimentos em infraestrutura.
+
+RECONHECIMENTO INSTITUCIONAL
+
+[PRÊMIO ANTT DESTAQUES 2026](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/premio-antt-destaques-2026)
+
+09/12/2026
+
+-
+Uma noite de celebração, encontros e reconhecimento
+
+PRÊMIO ANTT DESTAQUES 2026
+
+[ANTT celebra a excelência no transporte terrestre e premia os vencedores do Destaques 2026](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-celebra-a-excelencia-no-transporte-terrestre-e-premia-os-vencedores-do-destaques-2026)
+
+09/12/2026
+
+-
+Em sua quarta edição, premiação reconhece iniciativas em 27 categorias e valoriza projetos que contribuem para a segurança, a inovação e a qualidade dos serviços prestados à sociedade
+
+TREM DE ALTA VELOCIDADE
+
+[ANTT reúne gigantes europeias interessadas no trem de alta velocidade entre Rio e São Paulo](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-reune-gigantes-europeias-interessadas-no-trem-de-alta-velocidade-entre-rio-e-sao-paulo)
+
+09/12/2026
+
+-
+Encontro discutiu a estruturação do empreendimento, a segurança jurídica dos investimentos e o desenvolvimento de estudos de viabilidade para a ligação ferroviária de passageiros
+
+SEGURANÇA VIÁRIA
+
+[ANTT coordena quase 1,8 mil ações educativas e alcança mais de 3,3 milhões de pessoas nas rodovias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-coordena-quase-1-8-mil-acoes-educativas-e-alcanca-mais-de-3-3-milhoes-de-pessoas-nas-rodovias-1)
+
+09/12/2026
+
+-
+Acompanhamento do Programa Vias Seguras destaca a atuação de 34 concessionárias em ações educativas de segurança viária entre julho e setembro de 2026
+
 REGULAÇÃO | RECONHECIMENTO INSTITUCIONAL
 
 [ANTT conquista dois Selos Ouro e um Prata por boas práticas regulatórias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-conquista-dois-selos-ouro-e-um-prata-por-boas-praticas-regulatorias)
@@ -256,69 +319,6 @@ TRANSPARÊNCIA
 -
 Mudanças detalham informações sobre riscos financeiros da concessionária e estabelecem novas regras para a responsabilidade por passivos anteriores à transferência das ações
 
-INFRAESTRUTURA
-
-[Ponte Anita Garibaldi tem previsão de retomada do tráfego em duas faixas por sentido até 15 de dezembro](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/ponte-anita-garibaldi-tem-previsao-de-retomada-do-trafego-em-duas-faixas-por-sentido-ate-15-de-dezembro)
-
-27/11/2026
-
--
-Sob acompanhamento da ANTT, concessionária avança nas intervenções na estrutura da ponte, na BR-101/SC, para restabelecer a capacidade de tráfego e garantir a segurança dos usuários
-
-CONCESSÕES QUE TRANSFORMAM
-
-[Concessão da BR-364 leva novos investimentos, mais segurança e melhorias para quem vive e trabalha em Rondônia](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/concessao-da-br-364-leva-novos-investimentos-mais-seguranca-e-melhorias-para-quem-vive-e-trabalha-em-rondonia)
-
-27/11/2026
-
--
-Com R$ 258 milhões em investimentos em infraestrutura, serviços aos motoristas, regularização fundiária e meio ambiente, a concessão regulada pela ANTT transforma um dos principais corredores logísticos da Região Norte.
-
-INFRAESTRUTURA RODOVIÁRIA
-
-[Sob fiscalização da ANTT, rodovias em Goiás recebem 43 ações de melhoria para as viagens de fim de ano](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/sob-fiscalizacao-da-antt-rodovias-em-goias-recebem-43-acoes-de-melhoria-para-as-viagens-de-fim-de-ano)
-
-27/11/2026
-
--
-Programação da concessionária Rota Verde Goiás inclui recuperação do asfalto, reforço da sinalização e serviços de conservação nas BRs 060 e 452, com foco na segurança e no conforto dos motoristas
-
-TRANSPORTE DE PASSAGEIROS
-
-[ANTT mais que dobra número de mercados autorizados na Janela Extraordinária e chega a 2.162 em todo o país](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-mais-que-dobra-numero-de-mercados-autorizados-na-janela-extraordinaria-e-chega-a-2-162-em-todo-o-pais)
-
-27/11/2026
-
--
-Com a publicação de 20 novas decisões, Agência amplia para 29 o número de transportadoras contempladas e mantém aberta, até 30 de novembro, a etapa de apresentação de lances do processo seletivo
-
-INOVAÇÃO
-
-[Pesagem em movimento reduz excesso de peso em caminhões e reforça a segurança nas rodovias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/pesagem-em-movimento-reduz-excesso-de-peso-em-caminhoes-e-reforca-a-seguranca-nas-rodovias)
-
-26/11/2026
-
--
-Com redução de 50% nos casos de sobrecarga durante os testes, tecnologia foi destaque no encerramento do seminário internacional promovido pela ANTT, com visita técnica à BR-414, em Goiás
-
-FISCALIZAÇÃO E SEGURANÇA VIÁRIA
-
-[ANTT registra 34 infrações durante operação de fiscalização do transporte de produtos perigosos em Belo Horizonte](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-registra-34-infracoes-durante-operacao-de-fiscalizacao-do-transporte-de-produtos-perigosos-em-belo-horizonte)
-
-26/11/2026
-
--
-Operação conjunta no Anel Rodoviário fiscalizou 16 veículos; caminhão que transportava gás de cozinha foi retido por irregularidades que comprometiam a segurança do transporte
-
-SEGURANÇA VIÁRIA
-
-[Chuvas na estrada: serviços de drenagem e recuperação do asfalto ajudam a prevenir buracos e aquaplanagem](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/chuvas-na-estrada-servicos-de-drenagem-e-recuperacao-do-asfalto-ajudam-a-prevenir-buracos-e-aquaplanagem)
-
-26/11/2026
-
--
-Sob fiscalização da ANTT, concessionária Way-153 intensifica a manutenção das BRs-153 e 262 para melhorar o escoamento da água, preservar o pavimento e oferecer mais segurança aos motoristas
-
 «
 Anterior
 
@@ -338,7 +338,7 @@ Anterior
 
 ...
 
-[13](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt?b_start:int=360)
+[14](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt?b_start:int=390)
 
 [Próximo »](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt?b_start:int=30)
 

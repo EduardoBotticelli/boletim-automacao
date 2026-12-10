@@ -49,6 +49,69 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+UNIDADES DE CONSERVAÇÃO
+
+[Em Pirenópolis, MMA reconhece onze RPPNs e o Mosaico dos Veadeiros-Paranã](https://www.gov.br/mma/pt-br/noticias/em-pirenopolis-mma-reconhece-onze-rppns-e-o-mosaico-dos-veadeiros-parana)
+
+09/12/2026
+
+-
+As unidades de conservação contribuem para a manutenção da biodiversidade brasileira e ampliam esforços conjuntos entre Estado e sociedade; o Brasil possui mais de 800 RPPNs federais que representam 546 mil hectares preservados
+
+AVISO DE PAUTA
+
+[MMA promove o lançamento do SINAVEG e a assinatura de protocolo do TerraClass Brasil](https://www.gov.br/mma/pt-br/noticias/mma-participa-de-lancamento-do-sinaveg-e-de-assinatura-de-protocolo-do-terraclass-brasil)
+
+09/12/2026
+
+-
+Evento ocorre nesta sexta-feira (11/12). Iniciativas ampliam o monitoramento e a transparência da recuperação da vegetação nativa e do uso da terra nos biomas brasileiros
+
+POVOS E COMUNIDADES TRADICIONAIS
+
+[Conselho Nacional dos Povos e Comunidades Tradicionais empossa novos conselheiros para o biênio 2026–2028](https://www.gov.br/mma/pt-br/noticias/conselho-nacional-dos-povos-e-comunidades-tradicionais-empossa-novos-conselheiros-para-o-bienio-202620132028)
+
+09/12/2026
+
+-
+Pela primeira vez, colegiado preenche todas as cadeiras da sociedade civil, com representação dos 29 segmentos de povos e comunidades tradicionais
+
+AGENTES AMBIENTAIS POPULARES
+
+[MMA fortalece comunidades rurais no enfrentamento às mudanças climáticas com formação de agentes ambientais populares](https://www.gov.br/mma/pt-br/noticias/mma-fortalece-comunidades-rurais-no-enfrentamento-as-mudancas-climaticas-com-formacao-de-agentes-ambientais-populares)
+
+09/12/2026
+
+-
+Projeto desenvolvido no Rio Grande do Sul prevê a capacitação de 150 agentes ambientais populares e inclui diagnóstico socioambiental e recuperação de áreas degradadas em assentamentos da reforma agrária atingidos pelas inundações de 2024
+
+POVOS E COMUNIDADES TRADICIONAIS
+
+[Projeto Enraíza fortalece organizações comunitárias e amplia acesso a políticas públicas no Cerrado e no Pantanal](https://www.gov.br/mma/pt-br/noticias/projeto-enraiza-fortalece-organizacoes-comunitarias-e-amplia-acesso-a-politicas-publicas-no-cerrado-e-no-pantanal)
+
+09/12/2026
+
+-
+Seminário de encerramento, realizado em Brasília, apresentou resultados das ações desenvolvidas por cinco organizações de povos e comunidades tradicionais e destacou avanços na gestão territorial e no fortalecimento comunitário
+
+SISNAMA
+
+[Comissão Tripartite Nacional cria grupo de trabalho para discutir regulamentação da Lei Geral do Licenciamento Ambiental](https://www.gov.br/mma/pt-br/noticias/comissao-tripartite-nacional-cria-grupo-de-trabalho-para-discutir-regulamentacao-da-lei-geral-do-licenciamento-ambiental)
+
+09/12/2026
+
+-
+Reunião também debateu o fortalecimento da gestão ambiental nos municípios, a cooperação federativa na agenda climática e a conservação da biodiversidade
+
+CONAMA
+
+[Conama encerra 2026 com avanços na proteção ambiental e 16 resoluções aprovadas no ano](https://www.gov.br/mma/pt-br/noticias/conama-encerra-2026-com-avancos-na-protecao-ambiental-e-16-resolucoes-aprovadas-no-ano)
+
+09/12/2026
+
+-
+Na última reunião do ano, Conselho aprovou seis novas resoluções sobre proteção do solo e das nascentes, qualidade do ar, gestão de resíduos sólidos e transparência ambiental. Desde sua recomposição, em 2023, são 24 resoluções aprovadas
+
 COMBATE AOS INCÊNDIOS
 
 [Governo Federal dobra efetivo federal e amplia operação integrada de combate aos incêndios no Pará](https://www.gov.br/mma/pt-br/noticias/governo-federal-dobra-efetivo-federal-e-amplia-operacao-integrada-de-combate-aos-incendios-no-para)
@@ -249,69 +312,6 @@ PESCA SUSTENTÁVEL
 
 -
 Aprovado na COP15 da Convenção sobre Espécies Migratórias, o plano reúne seis países amazônicos para conciliar conservação, pesca sustentável e segurança alimentar
-
-PRODUÇÃO SUSTENTÁVEL
-
-[MMA e Banco do Brasil firmam acordo para ampliar o Programa Recaatingar](https://www.gov.br/mma/pt-br/noticias/mma-e-banco-do-brasil-firmam-acordo-para-ampliar-o-programa-recaatingar)
-
-01/12/2026
-
--
-Parceria firmada durante a COP31 visa fortalecer a bioeconomia, ampliar o acesso ao crédito e promover a recuperação socioprodutiva de áreas degradadas da Caatinga
-
-SUSTENTABILIDADE
-
-[Governo do Brasil regulamenta programa de pesquisa e inovação para agricultura familiar](https://www.gov.br/mma/pt-br/noticias/governo-do-brasil-regulamenta-programa-de-pesquisa-e-inovacao-para-agricultura-familiar)
-
-01/12/2026
-
--
-O programa promove ações de pesquisa e inovação voltados a transição agroecológica, produção sustentável, segurança alimentar, adaptação à mudança do clima e inclusão produtiva
-
-QUALIDADE DO AR
-
-[MMA abre consulta pública sobre plano de ação para Programa Nacional de Inspeção Veicular Ambiental](https://www.gov.br/mma/pt-br/noticias/mma-abre-consulta-publica-sobre-plano-de-acao-para-programa-nacional-de-inspecao-veicular-ambiental)
-
-01/12/2026
-
--
-Contribuições podem aperfeiçoar proposta que busca reduzir a emissão de poluentes por veículos em circulação e melhorar a qualidade do ar no país
-
-AVISO DE PAUTA
-
-[Comitiva do Governo Federal vai a Santarém para fortalecer ações de combate aos incêndios no Amazonas, Pará e Amapá nesta terça-feira (1º/12)](https://www.gov.br/mma/pt-br/noticias/comitiva-do-governo-federal-vai-a-santarem-para-fortalecer-acoes-de-combate-aos-incendios-no-amazonas-para-e-amapa-nesta-terca-feira-1o-12)
-
-30/11/2026
-
--
-Comitiva contará com a presença de ministros e ministras. Agenda inicia às 10h com sobrevoo às áreas afetadas pelos incêndios
-
-EDUCAÇÃO AMBIENTAL
-
-[Legado de Chico Mendes é destaque no X Fórum Brasileiro de Educação Ambiental](https://www.gov.br/mma/pt-br/noticias/legado-de-chico-mendes-e-destaque-no-x-forum-brasileiro-de-educacao-ambiental)
-
-30/11/2026
-
--
-Encontro reuniu familiares, representantes de instituições públicas e movimentos sociais para refletir sobre a atualidade da luta do seringueiro pela justiça social e pela proteção da floresta
-
-EDUCAÇÃO AMBIENTAL
-
-[MMA lança livro para apoiar práticas de educação ambiental nas escolas](https://www.gov.br/mma/pt-br/noticias/mma-lanca-livro-para-apoiar-praticas-de-educacao-ambiental-nas-escolas)
-
-30/11/2026
-
--
-Publicação reúne 16 artigos e 27 projetos desenvolvidos a partir da experiência da VI Conferência Nacional Infantojuvenil pelo Meio Ambiente
-
-EDUCAÇÃO AMBIENTAL
-
-[MMA promove oficina para preparar comunidades para eventos climáticos extremos](https://www.gov.br/mma/pt-br/noticias/mma-promove-oficina-para-preparar-comunidades-para-eventos-climaticos-extremos)
-
-30/11/2026
-
--
-Atividade integrou o X Fórum Brasileiro de Educação Ambiental e teve como objetivo formar facilitadores para a elaboração de protocolos de prevenção e resposta a emergências climáticas
 
 «
 Anterior

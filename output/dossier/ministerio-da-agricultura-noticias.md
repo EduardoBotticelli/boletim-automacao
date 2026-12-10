@@ -49,6 +49,86 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+FUNCAFÉ
+
+[Ministro André de Paula celebra os 40 anos do Fundo de Defesa da Economia Cafeeira](https://www.gov.br/agricultura/pt-br/assuntos/noticias/ministro-andre-de-paula-celebra-os-40-anos-do-fundo-de-defesa-da-economia-cafeeira)
+
+09/12/2026
+
+-
+Evento também marcou os 30 anos do Conselho Deliberativo da Política do Café e o início das comemorações dos 300 anos da cafeicultura no Brasil
+
+NOTA CONJUNTA MAPA/MRE
+
+[Votação sobre a retomada das exportações brasileiras de carne de aves e mel à União Europeia](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/votacao-sobre-a-retomada-das-exportacoes-brasileiras-de-carne-de-aves-e-mel-a-uniao-europeia)
+
+09/12/2026
+
+BOLETIM
+
+[Crédito rural para a agricultura empresarial soma R$ 182,2 bilhões nos cinco primeiros meses da safra 2026/2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027)
+
+09/12/2026
+
+-
+CPR registram crescimento de 3,4% e representam 49,1% do total concedido. Recursos equalizáveis já contratados somam R$ 33,7 bilhões, de uma programação de R$ 97,6 bilhões
+
+Tags:
+
+[Bahia](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Bahia)
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+[Paraná](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Paran%C3%A1)
+
+[Roraima](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Roraima)
+
+[Rio Grande do Sul](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20Grande%20do%20Sul)
+
+[Paraíba](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Para%C3%ADba)
+
+[Tocantins](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Tocantins)
+
+[Pará](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Par%C3%A1)
+
+[Pernambuco](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Pernambuco)
+
+[Rio Grande do Norte](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20Grande%20do%20Norte)
+
+[Rondônia](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rond%C3%B4nia)
+
+[Rio de Janeiro](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20de%20Janeiro)
+
+[Acre](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Acre)
+
+[Amazonas](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Amazonas)
+
+[Alagoas](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Alagoas)
+
+[Ceará](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Cear%C3%A1)
+
+[Amapá](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Amap%C3%A1)
+
+[Goiás](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Goi%C3%A1s)
+
+[Espírito Santo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Esp%C3%ADrito%20Santo)
+
+[Minas Gerais](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Minas%20Gerais)
+
+[Piauí](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Piau%C3%AD)
+
+[Maranhão](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Maranh%C3%A3o)
+
+[São Paulo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=S%C3%A3o%20Paulo)
+
+[Mato Grosso](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mato%20Grosso)
+
+[Mato Grosso do Sul](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mato%20Grosso%20do%20Sul)
+
+[Santa Catarina](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Santa%20Catarina)
+
+[Sergipe](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Sergipe)
+
 COMÉRCIO
 
 [Ministro André de Paula participa da entrega do Portal Único de Comércio Exterior](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-entrega-do-portal-unico-de-comercio-exterior)
@@ -472,45 +552,6 @@ RGEN
 
 -
 Iniciativa busca prevenir a perda da diversidade genética, contribuir para a segurança alimentar e nutricional e promover o desenvolvimento sustentável da agropecuária brasileira
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-COOPERATIVISMO
-
-[Ministro André de Paula destaca parceria institucional e papel das cooperativas na expansão das exportações do agro](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-destaca-parceria-institucional-e-papel-das-cooperativas-na-expansao-das-exportacoes-do-agro)
-
-25/11/2026
-
--
-Em encontro promovido pela ApexBrasil, ministro ressaltou a importância da parceria entre Mapa, MDIC e agência para ampliar o acesso dos produtores brasileiros ao comércio internacional
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-REPRESENTATIVIDADE
-
-[Mapa lança Plano Nacional de Mulheres do Agro para fortalecer participação feminina no setor](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-lanca-plano-nacional-de-mulheres-do-agro-para-fortalecer-participacao-feminina-no-setor)
-
-24/11/2026
-
--
-Iniciativa reúne governo, setor produtivo, academia e sociedade civil em torno de ações para fortalecer a autonomia, a liderança e o protagonismo das mulheres no agronegócio brasileiro
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-RTIQ
-
-[Mapa e MPA assinam portaria que atualiza regras para produtos de peixe congelado](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-mpa-assinam-portaria-que-atualiza-regras-para-produtos-de-peixe-congelado)
-
-24/11/2026
-
--
-Nova norma substitui regulamentação de 2017 e estabelece critérios para qualidade, processamento, fiscalização e rotulagem
 
 Tags:
 

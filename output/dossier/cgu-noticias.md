@@ -1,5 +1,19 @@
 id="content-core">
 
+INVESTIGAÇÃO
+
+[CGU, PF e MPF apuram possível desvio de R$ 16,8 milhões em recursos da saúde](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-pf-e-mpf-apuram-possivel-desvio-de-r-16-8-milhoes-em-recursos-da-saude)
+
+Operação Hemostasia investiga suspeitas de irregularidades em Londrina (PR)
+
+publicado
+
+09/12/2026
+
+08h35
+
+Notícia
+
 NOVA GESTÃO
 
 [Secretaria Federal de Controle Interno da CGU tem nova composição da equipe dirigente](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/secretaria-federal-de-controle-interno-da-cgu-tem-nova-composicao-da-equipe-dirigente)
@@ -94,6 +108,8 @@ tags:
 
 [RedeLAI](https://www.gov.br/cgu/@@search?SearchableText=RedeLAI)
 
+[Transparência e Acesso à Informação](https://www.gov.br/cgu/@@search?SearchableText=Transparência%20e%20Acesso%20à%20Informação)
+
 publicado
 
 07/12/2026
@@ -157,6 +173,8 @@ tags:
 [CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
 
 [SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+[CGU de Portas Abertas](https://www.gov.br/cgu/@@search?SearchableText=CGU%20de%20Portas%20Abertas)
 
 publicado
 
@@ -269,6 +287,10 @@ AVALIAÇÃO
 [CGU avalia cumprimento da Lei de Acesso à Informação em 816 entes na Escala Brasil Transparente 2025/2026](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-avalia-cumprimento-da-lei-de-acesso-a-informacao-em-816-entes-na-escala-brasil-transparente-2025-2026-1)
 
 Iniciativa analisou transparência ativa e passiva em todos os estados, no DF, nos municípios com mais de 50 mil habitantes e naqueles que preencheram autoavaliação proposta pela Controladoria
+
+tags:
+
+[Transparência e Acesso à Informação](https://www.gov.br/cgu/@@search?SearchableText=Transparência%20e%20Acesso%20à%20Informação)
 
 publicado
 
@@ -571,24 +593,6 @@ publicado
 01/12/2026
 
 10h52
-
-Notícia
-
-Prêmio de Excelência
-
-[Prêmio de Excelência da CGU destaca quem transforma boas práticas em resultados para a sociedade](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/premio-de-excelencia-da-cgu-destaca-quem-transforma-boas-praticas-em-resultados-para-a-sociedade)
-
-Reconhecimento reuniu 29 trabalhos, 109 servidores, colaboradores de diferentes áreas e 969 profissionais com mais de duas décadas de atuação na instituição
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-30/11/2026
-
-15h44
 
 Notícia
 

@@ -1,5 +1,33 @@
 id="content-core">
 
+[Nota de pesar pelo falecimento de Bruno Quick, diretor do Sebrae](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/nota-de-pesar-pelo-falecimento-de-bruno-quick-diretor-do-sebrae)
+
+tags:
+
+[nota de pesar](https://www.gov.br/inpi/@@search?SearchableText=nota%20de%20pesar)
+
+publicado
+
+10/12/2026
+
+08h34
+
+Notícia
+
+[Confira o formulário inteligente de depósito de marcas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/confira-o-formulario-inteligente-de-deposito-de-marcas)
+
+tags:
+
+[formulário inteligente de marcas](https://www.gov.br/inpi/@@search?SearchableText=formulário%20inteligente%20de%20marcas)
+
+publicado
+
+09/12/2026
+
+12h27
+
+Notícia
+
 [Formulário de depósito inteligente de marcas será lançado em 9 de dezembro](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/lancamento-do-formulario-de-deposito-inteligente-de-marcas-sera-em-9-de-dezembro)
 
 tags:
@@ -453,42 +481,6 @@ publicado
 07/12/2026
 
 18h47
-
-Notícia
-
-[INPI, OMPI, CBA e Sebrae promovem evento sobre biodiversidade e propriedade intelectual na Amazônia](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-ompi-promovem-evento-sobre-biodiversidade-e-propriedade-intelectual-na-amazonia)
-
-tags:
-
-[biodiversidade](https://www.gov.br/inpi/@@search?SearchableText=biodiversidade)
-
-[bioeconomia](https://www.gov.br/inpi/@@search?SearchableText=bioeconomia)
-
-[Amazônia](https://www.gov.br/inpi/@@search?SearchableText=Amazônia)
-
-publicado
-
-26/11/2026
-
-12h51
-
-Notícia
-
-[O Futuro da Propriedade Intelectual é Agora: evento debate inovação, inteligência artificial e casos de sucesso em PI](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/o-futuro-da-propriedade-intelectual-e-agora-evento-debate-inovacao-inteligencia-artificial-e-casos-de-sucesso-em-pi)
-
-tags:
-
-[marcas](https://www.gov.br/inpi/@@search?SearchableText=marcas)
-
-[inteligência artificial](https://www.gov.br/inpi/@@search?SearchableText=inteligência%20artificial)
-
-[casos de sucesso](https://www.gov.br/inpi/@@search?SearchableText=casos%20de%20sucesso)
-
-publicado
-
-25/11/2026
-
-17h24
 
 Notícia
 

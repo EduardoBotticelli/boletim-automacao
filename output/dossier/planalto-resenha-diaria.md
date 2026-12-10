@@ -1,0 +1,1 @@
+2026-12-09 | Decreto nº 13.199 de 08/12/2026 | https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2026-12-08;13199 | Altera o Decreto nº 11.716, de 26 de setembro de 2023, que institui o Observatório da Democracia da Advocacia-Geral da União.
