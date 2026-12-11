@@ -2,6 +2,32 @@ id="content-core">
 
 CONSUMIDOR
 
+[MJSP amplia combate às apostas ilegais e bloqueia mais de 126 mil sites em 2026](https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-amplia-combate-as-apostas-ilegais-e-bloqueia-mais-de-126-mil-sites-em-2026)
+
+Após a proibição das apostas de quota fixa, em setembro, foram bloqueados 87.692 sites e removidos 183 aplicativos até 7 de dezembro
+
+tags:
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[SEDIGI](https://www.gov.br/mj/@@search?SearchableText=SEDIGI)
+
+[APOSTAS](https://www.gov.br/mj/@@search?SearchableText=APOSTAS)
+
+[BETS](https://www.gov.br/mj/@@search?SearchableText=BETS)
+
+[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)
+
+publicado
+
+10/12/2026
+
+18h32
+
+Notícia
+
+CONSUMIDOR
+
 [Senacon, Procon-SP, SNDC, Conar e agências debatem publicidade por influenciadores digitais](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-procon-sp-sndc-conar-e-agencias-debatem-publicidade-por-influenciadores-digitais)
 
 Encontro discutiu relevância econômica e social da atividade e desafios para assegurar informação clara e adequada ao consumidor
@@ -286,7 +312,7 @@ Notícia
 
 CONSUMIDOR
 
-[Senacon solicita à Anatel bloqueio de acesso à plataforma StubHub no Brasil](https://www.gov.br/mj/pt-br/senacon-solicita-a-anatel-bloqueio-de-acesso-a-plataforma-stubhub-no-brasil)
+[Senacon solicita à Anatel bloqueio de acesso à plataforma StubHub no Brasil](https://www.gov.br/mj/pt-br/assuntos/noticias/copy_of_senacon-solicita-a-anatel-bloqueio-de-acesso-a-plataforma-stubhub-no-brasil)
 
 Pedido foi encaminhado após averiguação preliminar identificar oferta de serviços a consumidores brasileiros sem que nenhuma empresa assuma a responsabilidade pela operação da plataforma no País
 
@@ -689,30 +715,6 @@ publicado
 16/10/2026
 
 15h23
-
-Notícia
-
-CONSUMIDOR
-
-[Novo decreto do SAC amplia proteção ao consumidor e estabelece regras de atendimento](https://www.gov.br/mj/pt-br/assuntos/noticias/novo-decreto-do-sac-amplia-protecao-ao-consumidor-e-estabelece-regras-de-atendimento)
-
-Norma garante opção de atendimento por pessoa, define prazos para resposta e cancelamento e determina que plataformas digitais, serviços de transporte por aplicativo e empresas de entrega apresentem dados à Senacon
-
-tags:
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)
-
-[SAC](https://www.gov.br/mj/@@search?SearchableText=SAC)
-
-[DECRETO](https://www.gov.br/mj/@@search?SearchableText=DECRETO)
-
-publicado
-
-13/10/2026
-
-20h47
 
 Notícia
 

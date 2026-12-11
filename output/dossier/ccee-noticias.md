@@ -8,17 +8,17 @@ Busca Avançada
 
 Notícias
 
-Comercialização (0)
+Comercialização (1)
 
-Consumo (0)
+Consumo (1)
 
-Distribuição (0)
+Distribuição (1)
 
-Geração (0)
+Geração (1)
 
-Mercado (0)
+Mercado (1)
 
-0 Documentos listados
+1 Documentos listados
 
 Ordenados por
 
@@ -34,13 +34,19 @@ Resultados por página
 
 100
 
-Nenhum resultado foi encontrado, por favor verifique o termo digitado e refaça a busca
+NOTICIAS
+
+[CCEE reforça preparação do mercado regulado para mudanças da Reforma Tributária](https://www.ccee.org.br/-/ccee-reforca-preparacao-do-mercado-regulado-para-mudancas-da-reforma-tributaria)
+
+Vendedores de contratos regulados devem informar seu enquadramento tributário até 14 de dezembro para viabilizar a aplicação dos critérios definidos pela ANEEL
+
+Publicado em: 10/12/2026
 
 1 de 1
 
 Loading...
 
-[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=09%2F12%2F2026&dtFim=10%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
+[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=10%2F12%2F2026&dtFim=11%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
 
 Menu de Navegação
 

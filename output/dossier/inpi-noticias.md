@@ -1,5 +1,21 @@
 id="content-core">
 
+[Atualização sobre o novo Formulário Inteligente para Depósitos de Marcas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/atualizacao-sobre-o-novo-formulario-inteligente-para-depositos-de-marcas)
+
+Equipe técnica trabalha na correção de instabilidades identificadas na versão inicial da ferramenta e convida usuários a enviar relatos, dúvidas e sugestões para apoiar as próximas melhorias
+
+tags:
+
+[formulário inteligente de marcas](https://www.gov.br/inpi/@@search?SearchableText=formulário%20inteligente%20de%20marcas)
+
+publicado
+
+10/12/2026
+
+16h48
+
+Notícia
+
 [Nota de pesar pelo falecimento de Bruno Quick, diretor do Sebrae](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/nota-de-pesar-pelo-falecimento-de-bruno-quick-diretor-do-sebrae)
 
 tags:
@@ -465,22 +481,6 @@ publicado
 25/11/2026
 
 12h52
-
-Notícia
-
-[INPI promove webinar sobre observatório de tecnologias em minerais críticos e terras raras](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-promove-webinar-sobre-observatorio-de-tecnologias-em-minerais-criticos-e-terras-raras)
-
-tags:
-
-[Observatório de Tecnologias](https://www.gov.br/inpi/@@search?SearchableText=Observatório%20de%20Tecnologias)
-
-[Minerais críticos](https://www.gov.br/inpi/@@search?SearchableText=Minerais%20críticos)
-
-publicado
-
-07/12/2026
-
-18h47
 
 Notícia
 

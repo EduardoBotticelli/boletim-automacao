@@ -49,6 +49,80 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+LIVRO DIGITAL
+
+[Receita Federal, BID e USP lançam obra sobre Sigilo Fiscal e Transparência](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-bid-e-usp-lancam-obra-sobre-sigilo-fiscal-e-transparencia)
+
+10/12/2026
+
+-
+Publicação, dividida em dois volumes, está disponível na internet para ser baixada gratuitamente
+
+Tags:
+
+[PARCERIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PARCERIA)
+
+[ADMINISTRAÇÃO TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ADMINISTRA%C3%87%C3%83O%20TRIBUT%C3%81RIA)
+
+[COMUNIDADE ACADÊMICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMUNIDADE%20ACAD%C3%8AMICA)
+
+[PUBLICAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PUBLICA%C3%87%C3%83O)
+
+MERCADO DE CARBONO
+
+[SEMC destaca mercado regulado de carbono como vetor de competitividade no Indústria 5.0](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/semc-destaca-mercado-regulado-de-carbono-como-vetor-de-competitividade-no-industria-5-1.0)
+
+10/12/2026
+
+-
+Secretaria detalha o Programa Brasileiro de Mensuração, Relato e Verificação (PB-MRV) e debate impactos do CBAM na indústria brasileira
+
+Tags:
+
+[INDÚSTRIA 5.0](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IND%C3%9ASTRIA%205.0)
+
+[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
+
+[REGULAMENTAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REGULAMENTA%C3%87%C3%83O)
+
+[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
+
+CELEBRAÇÃO
+
+[No aniversário de 34 anos, Secretaria de Política Econômica debate avanços e desafios](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/no-aniversario-de-34-anos-secretaria-de-politica-economica-debate-avancos-e-desafios)
+
+10/12/2026
+
+-
+Seminário “SPE - 34 anos - Celebrando Conquistas e Preparando o Caminho para o Futuro” foi realizado na segunda-feira, 7/12
+
+Tags:
+
+[SPE/MF](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SPE/MF)
+
+[SEMINÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEMIN%C3%81RIO)
+
+[RESULTADO FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RESULTADO%20FISCAL)
+
+[PAINÉIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PAIN%C3%89IS)
+
+TESOURO NACIONAL
+
+[Brasil anuncia resultado de sua primeira emissão no mercado doméstico chinês](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-anuncia-resultado-de-sua-primeira-emissao-no-mercado-domestico-chines-1)
+
+10/12/2026
+
+-
+Conforme previsto no Plano Anual de Financiamento de 2026, a emissão está alinhada à estratégia de ampliar e diversificar a base de investidores e as moedas de captação
+
+Tags:
+
+[PANDA BONDS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PANDA%20BONDS)
+
+[EMISSÃO DE TÍTULOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMISS%C3%83O%20DE%20T%C3%8DTULOS)
+
+[TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL)
+
 TRANSFORMAÇÃO ECOLÓGICA
 
 [Ministério da Fazenda discute como a Transformação Ecológica contribui para a sustentabilidade das contas públicas](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-discute-como-a-transformacao-ecologica-contribui-para-a-sustentabilidade-das-contas-publicas)
@@ -56,7 +130,7 @@ TRANSFORMAÇÃO ECOLÓGICA
 10/12/2026
 
 -
-Mesa técnica reunirá especialistas em Brasília, na próxima quinta (10/12), para discutir a mobilização de novos recursos, o aperfeiçoamento dos instrumentos já existentes e a contribuição da Transformação Ecológica para o equilíbrio fiscal
+Mesa técnica reunirá especialistas em Brasília, nesta quinta (10/12), para discutir a mobilização de novos recursos, o aperfeiçoamento dos instrumentos já existentes e a contribuição da Transformação Ecológica para o equilíbrio fiscal
 
 Tags:
 
@@ -502,78 +576,6 @@ Tags:
 [PRONAF](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRONAF)
 
 [PROTAGONISMO FEMININO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROTAGONISMO%20FEMININO)
-
-TRIBUTAÇÃO
-
-[Fazenda e CGIBS aperfeiçoam regulamento da CBS e do IBS para facilitar implementação da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria)
-
-02/12/2026
-
--
-Alterações trazem mais segurança jurídica, esclarecem regras operacionais e preparam sistemas para a implementação do novo modelo tributário
-
-Tags:
-
-[REGULAMENTAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REGULAMENTA%C3%87%C3%83O)
-
-[SEGURANÇA JURÍDICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEGURAN%C3%87A%20JUR%C3%8DDICA)
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-DEBATES
-
-[Seminário organizado pelo Pnuma discute redução da dependência de combustíveis fósseis](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/seminario-organizado-pelo-pnuma-discute-reducao-da-dependencia-de-combustiveis-fosseis)
-
-02/12/2026
-
--
-Subsecretária de Transformação Ecológica, Carolina Grottera, destacou no encontro a elaboração do Mapa do Caminho Nacional para a redução gradual da dependência de combustíveis fósseis no país
-
-Tags:
-
-[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
-
-[COMBUSTÍVEIS FÓSSEIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMBUST%C3%8DVEIS%20F%C3%93SSEIS)
-
-[MAPA DO CAMINHO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MAPA%20DO%20CAMINHO%20NACIONAL)
-
-[COP-32](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COP-32)
-
-ATO CONJUNTO
-
-[Programa de conformidade reconhece boa-fé do contribuinte na transição da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria)
-
-02/12/2026
-
--
-Ato Conjunto da Receita Federal e do Comitê Gestor do IBS regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé
-
-Tags:
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-[PROGRAMA DE CONFORMIDADE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROGRAMA%20DE%20CONFORMIDADE)
-
-[IBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS)
-
-[CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
-
-PGFN
-
-[Novas regras do programa Comprei começam a valer](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/novas-regras-do-programa-comprei-comecam-a-valer)
-
-02/12/2026
-
--
-Mudanças publicadas em outubro começaram a valer a partir de dezembro
-
-Tags:
-
-[CONFORMIDADE FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONFORMIDADE%20FISCAL)
-
-[ALIENAÇÃO E AQUISIÇÃO DE BENS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ALIENA%C3%87%C3%83O%20E%20AQUISI%C3%87%C3%83O%20DE%20BENS)
-
-[PGFN](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGFN)
 
 «
 Anterior

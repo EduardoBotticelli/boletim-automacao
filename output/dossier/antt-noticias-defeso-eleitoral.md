@@ -49,6 +49,33 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+NOTA À IMPRENSA
+
+[ANTT comunica suspensão temporária do leilão da Rota Agro Central](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-comunica-suspensao-temporaria-do-leilao-da-rota-agro-central)
+
+10/12/2026
+
+-
+Medida atende à solicitação do Ministério dos Transportes e tem caráter preventivo para avaliação dos riscos socioambientais do empreendimento
+
+INFRAESTRUTURA RODOVIÁRIA
+
+[Áreas de escape já salvaram mais de 1,7 mil vidas em rodovias concedidas sob regulação da ANTT](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/areas-de-escape-ja-salvaram-mais-de-1-7-mil-vidas-em-rodovias-concedidas-sob-regulacao-da-antt)
+
+10/12/2026
+
+-
+Dispositivos de segurança permitem que caminhões e outros veículos pesados parem de forma segura em caso de falha nos freios e reforçam os benefícios das concessões rodoviárias para os usuários
+
+AVISO DE PAUTA
+
+[ANTT realiza leilão da Rota do Pequi nesta sexta-feira (11) na B3](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-realiza-leilao-da-rota-do-pequi-nesta-sexta-feira-11-na-b3)
+
+10/12/2026
+
+-
+Otimização do contrato de concessão prevê R$ 7,85 bilhões em investimentos e custos operacionais nas rodovias BR-060 e BR-153, entre o Distrito Federal e Goiás
+
 SEGURANÇA VIÁRIA | EXPOSIÇÃO FOTOGRÁFICA
 
 [ANTT e RioSP inauguram exposição fotográfica sobre a Operação Romaria Segura 2026](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-e-riosp-inauguram-exposicao-fotografica-sobre-a-operacao-romaria-segura-2026)
@@ -291,33 +318,6 @@ PRÊMIO ANTT DESTAQUES 2026
 
 -
 Ao todo, são 81 finalistas em 27 categorias, três em cada uma, que abrangem os segmentos do setor de transportes terrestres regulados pela Agência. Vencedores serão anunciados no dia 8 de dezembro, durante cerimônia na sede da ANTT, em Brasília (DF)
-
-TRANSPARÊNCIA
-
-[ANTT aprova revisão e reajuste da tarifa de pedágio da Ponte Rio-Niterói](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-aprova-revisao-e-reajuste-da-tarifa-de-pedagio-da-ponte-rio-niteroi)
-
-30/11/2026
-
--
-Atualização tarifária tem como data-base contratual 1º de dezembro; aumento de 4,55% para automóveis, caminhonetes e furgões fica abaixo da variação do IPCA, de 4,63%
-
-CONCESSÕES QUE TRANSFORMAM
-
-[Atuação da Via Mineira restabelece tráfego na BR-040 após deslizamento em Minas Gerais](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/atuacao-da-via-mineira-restabelece-trafego-na-br-040-apos-deslizamento-em-minas-gerais)
-
-30/11/2026
-
--
-Em menos de duas horas após o registro da ocorrência, concessionária liberou uma faixa em cada sentido da rodovia. Equipes trabalharam durante a noite até a liberação total do trecho, sob fiscalização da ANTT
-
-TRANSPARÊNCIA
-
-[ANTT atualiza regras do leilão para venda da Concebra e esclarece responsabilidades por dívidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-atualiza-regras-do-leilao-para-venda-da-concebra-e-esclarece-responsabilidades-por-dividas)
-
-30/11/2026
-
--
-Mudanças detalham informações sobre riscos financeiros da concessionária e estabelecem novas regras para a responsabilidade por passivos anteriores à transferência das ações
 
 «
 Anterior

@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+EDUCAÇÃO AMBIENTAL
+
+[MMA finaliza primeira etapa da seleção de novas Salas Verdes em 16 de dezembro](https://www.gov.br/mma/pt-br/noticias/mma-finaliza-primeira-etapa-da-selecao-de-novas-salas-verdes-em-16-de-dezembro)
+
+10/12/2026
+
+-
+Instituições públicas e privadas interessadas em desenvolver ações de educação ambiental devem solicitar acesso ao sistema para participar da chamada pública
+
+BIODIVERSIDADE MARINHA
+
+[MMA apresenta sistema inédito de classificação e mapeamento dos habitats do fundo marinho brasileiro](https://www.gov.br/mma/pt-br/noticias/mma-apresenta-sistema-inedito-de-classificacao-e-mapeamento-dos-habitats-do-fundo-marinho-brasileiro)
+
+10/12/2026
+
+-
+Programa prevê investimento de R$ 17 milhões em três anos e 100 dias de expedições oceanográficas no Maranhão e no Rio Grande do Sul
+
 UNIDADES DE CONSERVAÇÃO
 
 [Em Pirenópolis, MMA reconhece onze RPPNs e o Mosaico dos Veadeiros-Paranã](https://www.gov.br/mma/pt-br/noticias/em-pirenopolis-mma-reconhece-onze-rppns-e-o-mosaico-dos-veadeiros-parana)
@@ -60,12 +78,12 @@ As unidades de conservação contribuem para a manutenção da biodiversidade br
 
 AVISO DE PAUTA
 
-[MMA promove o lançamento do SINAVEG e a assinatura de protocolo do TerraClass Brasil](https://www.gov.br/mma/pt-br/noticias/mma-participa-de-lancamento-do-sinaveg-e-de-assinatura-de-protocolo-do-terraclass-brasil)
+[MMA apresenta balanço nacional da recuperação da vegetação nativa e lança sistema de monitoramento](https://www.gov.br/mma/pt-br/noticias/mma-participa-de-lancamento-do-sinaveg-e-de-assinatura-de-protocolo-do-terraclass-brasil)
 
 09/12/2026
 
 -
-Evento ocorre nesta sexta-feira (11/12). Iniciativas ampliam o monitoramento e a transparência da recuperação da vegetação nativa e do uso da terra nos biomas brasileiros
+O Ministério do Meio Ambiente e Mudança do Clima (MMA) divulga nesta sexta-feira (11/12), em Brasília, quanto o Brasil já avançou rumo à meta de recuperar 12 milhões de hectares de vegetação nativa até 2030. No mesmo evento, ministérios e instituições assinam um protocolo que torna permanente o mapeamento anual do uso e da cobertura da terra no país
 
 POVOS E COMUNIDADES TRADICIONAIS
 
@@ -294,24 +312,6 @@ MANEJO SUSTENTÁVEL
 
 -
 Plano reúne 12 ações para conter o declínio da espécie, fortalece o manejo comunitário e não prevê a proibição da pesca. As restrições decorrentes da classificação como espécie ameaçada não se aplicam ao tambaqui de aquicultura licenciada
-
-CONSERVAÇÃO
-
-[MMA apresenta plano para recuperar populações de peroá e promover pesca sustentável](https://www.gov.br/mma/pt-br/noticias/mma-apresenta-plano-para-recuperar-populacoes-de-peroa-e-promover-pesca-sustentavel)
-
-01/12/2026
-
--
-Plano prevê a manutenção de modalidades de pesca artesanal e propõe novas medidas de proteção à espécie. Até a publicação das novas normas de ordenamento, permanecem vigentes as regras atuais
-
-PESCA SUSTENTÁVEL
-
-[MMA e MPA lançam plano regional para conservar os grandes bagres migradores da Amazônia](https://www.gov.br/mma/pt-br/noticias/mma-e-mpa-lancam-plano-regional-para-conservar-os-grandes-bagres-migradores-da-amazonia)
-
-01/12/2026
-
--
-Aprovado na COP15 da Convenção sobre Espécies Migratórias, o plano reúne seis países amazônicos para conciliar conservação, pesca sustentável e segurança alimentar
 
 «
 Anterior

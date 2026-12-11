@@ -1,5 +1,247 @@
 id="content-core">
 
+PARTICIPAÇÃO SOCIAL
+
+[OGU disponibiliza nova versão da Plataforma do Conselho de Usuários](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ogu-disponibiliza-nova-versao-da-plataforma-do-conselho-de-usuarios)
+
+Atualização inclui novas funcionalidades para facilitar a participação dos usuários e aprimorar a avaliação dos serviços públicos
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+10/12/2026
+
+18h54
+
+Notícia
+
+INTEGRIDADE EMPRESARIAL
+
+[Integridade cabe no seu negócio: CGU e Sebrae lançam guia prático para micro e pequenas empresas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/integridade-cabe-no-seu-negocio-cgu-e-sebrae-lancam-guia-pratico-para-micro-e-pequenas-empresas)
+
+Publicação reúne dez medidas para incorporar práticas de integridade à rotina empresarial, prevenir irregularidades e incentivar a competitividade dos pequenos negócios
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+10/12/2026
+
+18h48
+
+Notícia
+
+PUBLICAÇÕES
+
+[CGU apresenta terceiro e quarto volumes da Coleção Ouvidoria na Prática em live](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-apresenta-terceiro-e-quarto-volumes-da-colecao-ouvidoria-na-pratica-em-live)
+
+Publicações tratam da complementação de informações e do arquivamento de manifestações e apoiam o trabalho das unidades de ouvidoria
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+10/12/2026
+
+18h42
+
+Notícia
+
+APRIMORAMENTO INSTITUCIONAL
+
+[CGU lança Guia sobre Avaliação de Serviços Públicos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-guia-sobre-avaliacao-de-servicos-publicos)
+
+Publicação apresenta orientações às unidades de ouvidoria para transformar as avaliações dos usuários em subsídios para o aprimoramento dos serviços públicos
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+10/12/2026
+
+18h37
+
+Notícia
+
+ATENDIMENTO AO CIDADÃO
+
+[CGU inicia testes para registro de manifestações no Fala.BR pelo WhatsApp e anuncia novas funcionalidades da plataforma](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-inicia-testes-para-registro-de-manifestacoes-no-fala-br-pelo-whatsapp-e-anuncia-novas-funcionalidades-da-plataforma)
+
+Novidades incluem uso do aplicativo de mensagens para registro de reclamações, classificação automatizada das manifestações por inteligência artificial e novo painel gerencial para as ouvidorias
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+10/12/2026
+
+18h25
+
+Notícia
+
+DIA INTERNACIONAL CONTRA A CORRUPÇÃO
+
+[CGU celebra Dia Internacional contra a Corrupção e apresenta balanço do Plano de Integridade com mais da metade das ações concluídas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/dia-internacional-contra-a-corrupcao)
+
+Controladoria apresenta resultados do Plano de Integridade e destaca atuação conjunta dos órgãos federais contra a corrupção e o crime organizado
+
+tags:
+
+[DICC](https://www.gov.br/cgu/@@search?SearchableText=DICC)
+
+[LAI](https://www.gov.br/cgu/@@search?SearchableText=LAI)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+10/12/2026
+
+17h20
+
+Notícia
+
+INVESTIGAÇÃO
+
+[CGU registra segundo maior número anual de operações especiais com a PF da história](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-registra-segundo-maior-numero-anual-de-operacoes-especiais-com-a-pf-da-historia)
+
+Foram 79 ações em 2026 até o momento; trabalho teve alcance ampliado com o desenvolvimento de ferramentas de análise de dados e novas áreas de atuação e continuidade da interlocução com a polícia
+
+publicado
+
+10/12/2026
+
+17h13
+
+Notícia
+
+INTEGRIDADE PÚBLICA
+
+[CGU promove debate sobre transparência das agendas públicas na 5ª edição do Desconflitando](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-promove-debate-sobre-transparencia-das-agendas-publicas-na-5a-edicao-do-desconflitando)
+
+Evento será realizado no dia 15 de dezembro, com transmissão ao vivo pelo YouTube
+
+tags:
+
+[Desconflitando](https://www.gov.br/cgu/@@search?SearchableText=Desconflitando)
+
+publicado
+
+10/12/2026
+
+17h11
+
+Notícia
+
+APRIMORAMENTO INSTITUCIONAL
+
+[CGU lança Guia de Diretrizes para o Desenvolvimento de Ouvidorias Estratégicas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-guia-de-diretrizes-para-o-desenvolvimento-de-ouvidorias-estrategicas)
+
+Publicação reúne referenciais para fortalecer a atuação estratégica das ouvidorias públicas e integrar a escuta cidadã aos processos de governança e aprimoramento da gestão pública
+
+tags:
+
+[OGU](https://www.gov.br/cgu/@@search?SearchableText=OGU)
+
+publicado
+
+10/12/2026
+
+17h07
+
+Notícia
+
+EDUCAÇÃO CIDADÃ
+
+[Educação cidadã passa a ter semana nacional no calendário oficial](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/educacao-cidada-passa-a-ter-semana-nacional-no-calendario-oficial)
+
+Nova legislação institui celebração em agosto e reforça práticas de formação cidadã promovidas pela CGU há quase duas décadas
+
+tags:
+
+[Educação Cidadã](https://www.gov.br/cgu/@@search?SearchableText=Educação%20Cidadã)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+10/12/2026
+
+16h58
+
+Notícia
+
+OUVIDORIA
+
+[CGU destaca papel estratégico das ouvidorias no 2º Encontro de Ouvidorias da Educação Federal](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-destaca-papel-estrategico-das-ouvidorias-no-2o-encontro-de-ouvidorias-da-educacao-federal)
+
+OGU compartilhou reflexões sobre a contribuição das ouvidorias para a integridade, a transparência e o aprimoramento da gestão pública
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+10/12/2026
+
+12h25
+
+Notícia
+
+INVESTIGAÇÃO
+
+[CGU e PF investigam rede de lavagem de dinheiro ligada a desvios de recursos da saúde](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-rede-de-lavagem-de-dinheiro-ligada-a-desvios-de-recursos-da-saude)
+
+Operação Segundo Ato foca em atingir a estrutura financeira utilizada pelo grupo investigado para ocultar e dissimular a origem, a movimentação e o destino de recursos públicos
+
+publicado
+
+10/12/2026
+
+12h21
+
+Notícia
+
+INVESTIGAÇÃO
+
+[CGU, PF e MPF apuram irregularidades em ações de manutenção rodoviária em MG e PA](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-pf-e-mpf-apuram-irregularidades-em-acoes-de-manutencao-rodoviaria-em-mg-e-pa)
+
+Operação Lago Turvo investiga suspeitas de esquema envolvendo superfaturamento em compras e serviços para recuperação de estradas
+
+publicado
+
+10/12/2026
+
+11h17
+
+Notícia
+
+INVESTIGAÇÃO
+
+[CGU e PF apuram irregularidades na locação de veículos e transporte de pessoas em PE](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-irregularidades-na-locacao-de-veiculos-e-transporte-de-pessoas-em-pe)
+
+Operação Transvectio investiga suspeitas de fraudes em licitações e contratos nos municípios de João Alfredo e Machados
+
+publicado
+
+10/12/2026
+
+09h11
+
+Notícia
+
 INVESTIGAÇÃO
 
 [CGU, PF e MPF apuram possível desvio de R$ 16,8 milhões em recursos da saúde](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-pf-e-mpf-apuram-possivel-desvio-de-r-16-8-milhoes-em-recursos-da-saude)
@@ -311,288 +553,6 @@ publicado
 04/12/2026
 
 09h08
-
-Notícia
-
-INTERNACIONAL
-
-[CGU apresenta experiência brasileira no combate à corrupção em evento internacional no Marrocos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-apresenta-experiencia-brasileira-no-combate-a-corrupcao-em-evento-internacional-no-marrocos)
-
-Instituição que promoveu o encontro reúne mais de 190 autoridades anticorrupção, e recebeu cerca de 300 delegados; Controladoria foi único órgão do Governo do Brasil a participar
-
-publicado
-
-03/12/2026
-
-18h03
-
-Notícia
-
-UM ANO DE TIME BRASIL
-
-[Time Brasil impulsiona programas de integridade e Lei Anticorrupção em quatro regiões do Brasil](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/time-brasil-impulsiona-programas-de-integridade-e-lei-anticorrupcao-em-quatro-regioes-do-brasil)
-
-Ações desenvolvidas em Garuva (SC) e no Estado do Rio de Janeiro aprimoram mecanismos de prevenção de irregularidades e de responsabilização de empresas por atos lesivos à administração pública. Palmas (TO) e Recife (PE) também registraram avanços.
-
-tags:
-
-[Um ano de Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Um%20ano%20de%20Time%20Brasil)
-
-[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-publicado
-
-03/12/2026
-
-17h29
-
-Notícia
-
-ASSEMBLEIA GERAL
-
-[Rede Nacional de Integridade Pública realiza primeira Assembleia Geral e aprova Regimento Interno](https://www.gov.br/cgu/pt-br/assuntos/noticias/rede-nacional-de-integridade-publica-realiza-primeira-assembleia-geral-e-aprova-regimento-interno)
-
-Encontro marca uma nova etapa na estruturação da Rede, que já reúne 104 instituições de diferentes Poderes e esferas de governo
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-[Rede Nacional de Integridade Pública](https://www.gov.br/cgu/@@search?SearchableText=Rede%20Nacional%20de%20Integridade%20Pública)
-
-publicado
-
-03/12/2026
-
-12h36
-
-Notícia
-
-CHAMADA DE TRABALHOS
-
-[CGU abre chamada de trabalhos para publicação comemorativa dos 10 anos da Lei de Defesa dos Usuários de Serviços Públicos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-abre-chamada-de-trabalhos-para-publicacao-comemorativa-dos-10-anos-da-lei-de-defesa-dos-usuarios-de-servicos-publicos)
-
-Cadernos Técnicos da CGU receberão contribuições sobre os avanços da lei e os desafios para o fortalecimento das ouvidorias e da qualidade dos serviços públicos. Prazo para submissão vai até 28 de fevereiro de 2027.
-
-publicado
-
-03/12/2026
-
-12h17
-
-Notícia
-
-Evento
-
-[Ministério da Agricultura e Pecuária lança Plano de Integridade 2027-2028 com participação da CGU](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ministerio-da-agricultura-e-pecuaria-lanca-plano-de-integridade-2027-2028-com-participacao-da-cgu)
-
-Novo documento reúne 138 ações voltadas ao fortalecimento da transparência, da governança e da prevenção de riscos à integridade, com meta de avançar no Modelo de Maturidade em Integridade Pública
-
-tags:
-
-[MAPA](https://www.gov.br/cgu/@@search?SearchableText=MAPA)
-
-[Integridade Pública](https://www.gov.br/cgu/@@search?SearchableText=Integridade%20Pública)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-03/12/2026
-
-12h04
-
-Notícia
-
-UM ANO DE TIME BRASIL
-
-[Ações do Time Brasil fortalecem a transparência e ampliam o acesso à informação em cidades de três regiões do país](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/acoes-do-time-brasil-fortalecem-a-transparencia-e-ampliam-o-acesso-a-informacao-em-cidades-de-tres-regioes-do-pais)
-
-Iniciativas apoiadas pela CGU aprimoram a aplicação da Lei de Acesso à Informação, com definição de procedimentos, prazos e responsabilidades para garantir respostas à população
-
-tags:
-
-[Um ano de Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Um%20ano%20de%20Time%20Brasil)
-
-[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-publicado
-
-03/12/2026
-
-11h51
-
-Notícia
-
-INOVAÇÃO
-
-[Governo Federal propõe mecanismo inédito para impedir que organizações criminosas tenham acesso a recursos públicos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/governo-federal-propoe-mecanismo-inedito-para-impedir-que-organizacoes-criminosas-tenham-acesso-a-recursos-publicos)
-
-Projeto de Lei cria processo administrativo conduzido pela CGU para identificar vínculos com o crime organizado e impedir o acesso a contratos, benefícios e recursos públicos; decisões alcançarão contratos e licitações em todos os entes da Federação
-
-publicado
-
-02/12/2026
-
-16h06
-
-Notícia
-
-INTERNACIONAL
-
-[Brasil sedia evento para construção de estratégia regional anticorrupção com países andinos e amazônicos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/brasil-sedia-evento-para-construcao-de-estrategia-regional-anticorrupcao-com-paises-andinos-e-amazonicos)
-
-Iniciativa da CGU e do Coaf reúne representantes de cinco países em Brasília (DF); trabalho é realizado em parceria com a União Europeia
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[EL PACCTO](https://www.gov.br/cgu/@@search?SearchableText=EL%20PACCTO)
-
-[G20](https://www.gov.br/cgu/@@search?SearchableText=G20)
-
-publicado
-
-02/12/2026
-
-15h27
-
-Notícia
-
-UM ANO DE TIME BRASIL
-
-[Municípios de três regiões do Brasil adotam ferramentas da CGU para aprimorar corregedorias](https://www.gov.br/cgu/pt-br/assuntos/noticias/municipios-de-tres-regioes-do-brasil-adotam-ferramentas-da-cgu-para-aprimorar-corregedorias)
-
-Itatiaia (RJ), Santana (AP) e Palmas (TO) avançam na utilização do Banco de Sanções, ferramenta que contribui para o registro e o acompanhamento de penalidades aplicadas a servidores públicos
-
-tags:
-
-[Um ano de Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Um%20ano%20de%20Time%20Brasil)
-
-[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-publicado
-
-02/12/2026
-
-10h29
-
-Notícia
-
-CORREGEDORIA
-
-[CGU lança novo guia técnico para aprimoramento de apurações em processos disciplinares](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-novo-guia-tecnico-para-aprimoramento-de-apuracoes-em-processos-disciplinares)
-
-A primeira edição do Roteiro Técnico de Apuração Correcional (ROTA) organiza orientações para tratar tipos de ilícitos registrados com mais frequência no Sistema de Correição do Poder Executivo Federal (SisCor)
-
-publicado
-
-01/12/2026
-
-18h11
-
-Notícia
-
-INVESTIGAÇÃO
-
-[CGU e PF apuram suspeitas de fraudes na aplicação de recursos da educação na Paraíba](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-fraudes-na-aplicacao-de-recursos-da-educacao-na-paraiba)
-
-São investigadas irregularidades em contratos de aquisição de material didático e assessoria educacional
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[OGU](https://www.gov.br/cgu/@@search?SearchableText=OGU)
-
-publicado
-
-01/12/2026
-
-17h53
-
-Notícia
-
-UM ANO DE TIME BRASIL
-
-[Experiências municipais mostram avanços no Controle Interno com apoio do Time Brasil](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-municipais-mostram-avancos-no-controle-interno-com-apoio-do-time-brasil)
-
-Ações em Buritis (MG) e Bernardino de Campos (SP) incluem regulamentação de procedimentos de auditoria e estudo para utilização de sistema da CGU que auxilia na análise de licitações e contratos
-
-tags:
-
-[Um ano de Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Um%20ano%20de%20Time%20Brasil)
-
-[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-publicado
-
-01/12/2026
-
-15h52
-
-Notícia
-
-Dia Internacional Contra a Corrupção
-
-[Dia Internacional Contra a Corrupção: CGU reúne autoridades para discutir integridade e transparência](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/dia-internacional-contra-a-corrupcao-cgu-reune-autoridades-para-discutir-integridade-e-transparencia)
-
-A programação reforça a proposta de reunir diferentes instituições em torno de temas relacionados à integridade pública, à transparência e às estratégias de prevenção e enfrentamento à corrupção
-
-tags:
-
-[DICC](https://www.gov.br/cgu/@@search?SearchableText=DICC)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-01/12/2026
-
-13h21
-
-Notícia
-
-UM ANO DE TIME BRASIL
-
-[Municípios de quatro regiões do país fortalecem códigos de conduta e comissões de ética com Programa Time Brasil](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/municipios-de-quatro-regioes-do-pais-fortalecem-codigos-de-conduta-e-comissoes-de-etica-com-programa-time-brasil)
-
-Ao longo de um ano, o trabalho realizado em cinco cidades, no âmbito da iniciativa da CGU, incluem atualização de códigos de ética, criação de comissões e capacitação de servidores para promover uma atuação pública mais transparente e alinhada ao interesse coletivo
-
-tags:
-
-[Um ano de Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Um%20ano%20de%20Time%20Brasil)
-
-[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-publicado
-
-01/12/2026
-
-10h52
 
 Notícia
 

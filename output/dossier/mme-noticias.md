@@ -51,12 +51,12 @@ Aplicar
 
 SISTEMA ELÉTRICO
 
-[CMSE reforça medidas contra impacto do El Niño para garantir a segurança eletroenergética do país em 2027](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/cmse-reforca-medidas-contra-impacto-do-el-nino-para-garantir-da-seguranca-eletroenergetica-do-pais-em-2027)
+[CMSE reforça medidas contra impacto do El Niño para garantir a segurança eletroenergética do país em 2027](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/cmse-reforca-medidas-contra-impacto-do-el-nino-para-garantir-a-seguranca-eletroenergetica-do-pais-em-2027)
 
 09/12/2026
 
 -
-Antecipação de contratos de reserva de capacidade garantirá quase 1,8 GW adicionais ao sistema elétrico a partir de agosto de 2027 para recompor equilíbrio estrutural para atendimento de carga
+Antecipação de contratos de reserva de capacidade garantirá quase 1,8 GW adicionais ao sistema elétrico a partir de agosto de 2027 para recompor o equilíbrio estrutural para o atendimento de carga
 
 LUZ PARA TODOS
 

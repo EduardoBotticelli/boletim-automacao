@@ -49,9 +49,44 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+RECONHECIMENTO
+
+[Ministro André de Paula realiza primeira entrega da Medalha Mérito da Defesa Agropecuária](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-realiza-primeira-entrega-da-medalha-merito-da-defesa-agropecuaria)
+
+10/12/2026
+
+-
+Iniciativa do Mapa destaca a atuação de diferentes setores na promoção da sanidade e da segurança dos alimentos
+
+POLÍTICA PÚBLICA
+
+[Governo institui Programa Aldeia Produtiva para fortalecer a produção indígena](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/governo-institui-programa-aldeia-produtiva-para-fortalecer-a-producao-indigena)
+
+10/12/2026
+
+-
+Iniciativa conta com a participação do Mapa e busca ampliar a autonomia econômica, a geração de renda e a segurança alimentar nos territórios indígenas
+
+Tags:
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+INTEGRAÇÃO
+
+[Santa Maria de Jetibá é o primeiro município do Espírito Santo a obter equivalência direta ao Sisbi-POA](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/santa-maria-de-jetiba-e-o-primeiro-municipio-do-espirito-santo-a-obter-equivalencia-direta-ao-sisbi-poa)
+
+10/12/2026
+
+-
+Reconhecimento amplia o mercado para agroindústrias locais e possibilita a comercialização de produtos de origem animal em todo o território nacional
+
+Tags:
+
+[Espírito Santo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Esp%C3%ADrito%20Santo)
+
 FUNCAFÉ
 
-[Ministro André de Paula celebra os 40 anos do Fundo de Defesa da Economia Cafeeira](https://www.gov.br/agricultura/pt-br/assuntos/noticias/ministro-andre-de-paula-celebra-os-40-anos-do-fundo-de-defesa-da-economia-cafeeira)
+[Ministro André de Paula celebra os 40 anos do Fundo de Defesa da Economia Cafeeira](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-celebra-os-40-anos-do-fundo-de-defesa-da-economia-cafeeira)
 
 09/12/2026
 
@@ -518,45 +553,6 @@ AVISO DE PAUTA
 -
 Cerimônia será realizada nesta sexta-feira (27), em João Pessoa (PB), e reunirá produtores, profissionais e lideranças do setor sucroenergético
 
-NOTA CONJUNTA MAPA/MRE
-
-[Abertura de mercado agropecuário para o Brasil no Irã, na Nicarágua, no Peru e em São Cristóvão e Névis](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-ira-na-nicaragua-no-peru-e-em-sao-cristovao-e-nevis)
-
-26/11/2026
-
--
-Com estes anúncios, o agronegócio brasileiro alcança 733 aberturas de mercado em 102 destinos desde o início de 2023
-
-Tags:
-
-[Abertura de mercado](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Abertura%20de%20mercado)
-
-PREMIAÇÃO
-
-[Ministro André de Paula lança Prêmio de Reconhecimento Suinocultura 113](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-lanca-premio-de-reconhecimento-suinocultura-113)
-
-25/11/2026
-
--
-Premiação busca reconhecer produtores que adotam boas práticas de saúde e bem-estar animal. Também foi aberta exposição sobre a evolução dessas práticas na suinocultura brasileira
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-RGEN
-
-[Mapa lança Programa Nacional de Conservação ex situ de Recursos Genéticos](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-lanca-programa-nacional-de-conservacao-ex-situ-de-recursos-geneticos)
-
-25/11/2026
-
--
-Iniciativa busca prevenir a perda da diversidade genética, contribuir para a segurança alimentar e nutricional e promover o desenvolvimento sustentável da agropecuária brasileira
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
 «
 Anterior
 
@@ -576,7 +572,7 @@ Anterior
 
 ...
 
-[313](https://www.gov.br/agricultura/pt-br/assuntos/noticias?b_start:int=9360)
+[314](https://www.gov.br/agricultura/pt-br/assuntos/noticias?b_start:int=9390)
 
 [Próximo »](https://www.gov.br/agricultura/pt-br/assuntos/noticias?b_start:int=30)
 
