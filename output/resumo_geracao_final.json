@@ -1,39 +1,1069 @@
 {
   "status": "sucesso",
-  "data_execucao": "2026-12-10T13:53:45.962276+00:00",
-  "data_edicao": "2026-12-10",
-  "total_itens_boletim": 125,
-  "total_decisoes": 125,
-  "total_aprovados": 83,
+  "data_execucao": "2026-12-11T16:36:09.467925+00:00",
+  "data_edicao": "2026-12-11",
+  "total_itens_boletim": 176,
+  "total_decisoes": 176,
+  "total_aprovados": 122,
   "total_itens_manuais": 0,
-  "total_rejeitados": 42,
+  "total_rejeitados": 54,
   "publicadas_no_eml": [
     {
       "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "RETIFICAÇÃO (Secretaria de Inspeção do Trabalho)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=156",
-      "data_publicacao": "2026-12-10",
+      "titulo": "PORTARIA SRTE/CE/MTE Nº 2.171, de 9 de dezembro de 2026 (Superintendência Regional do Trabalho e Emprego no Estado do Ceará)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=191",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "trabalhista-empresarial"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "Despacho dE 10 de dezembro de 2026 (Secretaria de Inspeção do Trabalho)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=190",
+      "data_publicacao": "2026-12-11",
       "radares": [
         "trabalhista-empresarial",
         "regulatorio-oleo-gas"
       ]
     },
     {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "PORTARIA SAS/SRTE/CE/MTE Nº 2.162, de 8 de dezembro de 2026 (Superintendência Regional do Trabalho e Emprego no Estado do Ceará)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=158",
+      "fonte": "Planalto | Resenha Diaria",
+      "titulo": "Lei nº 15.580 de 09/12/2026",
+      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-09;15580",
       "data_publicacao": "2026-12-10",
       "radares": [
         "trabalhista-empresarial"
       ]
     },
     {
-      "fonte": "Destaques do D.O.U.",
-      "titulo": "EDITAL Nº 1, DE 9 DE DEZEMBRO DE 2026 (Empresa de Trens Urbanos de Porto Alegre S/A)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=10",
+      "fonte": "Receita Federal | Normas",
+      "titulo": "Ato Técnico Conjunto Sufis / CGIBS nº 15",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155075",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Receita Federal | Normas",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 11",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155072",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "A troca de PIS e Cofins pela CBS pode elevar o IRPJ e a CSLL",
+      "url": "https://us.list-manage.com/x3Ljkp_e9sc?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "PORTARIA INTERMINISTERIAL MDIC/MCTI Nº 208, DE 9 DE DEZEMBRO DE 2026 (Ministério do Desenvolvimento, Indústria, Comércio e Serviços)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=71",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "direito-tributario",
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "PORTARIA INTERMINISTERIAL MDIC/MCTI Nº 207, DE 8 DE DEZEMBRO DE 2026 (Ministério do Desenvolvimento, Indústria, Comércio e Serviços)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=70",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "direito-tributario",
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "Despacho (Secretaria Nacional de Geologia, Mineração e Transformação Mineral)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=143",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "direito-tributario",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 15, DE 9 DE DEZEMBRO DE 2026 (Secretaria Especial da Receita Federal do Brasil)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=118",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "STF restringe aplicação de multas punitivas na distribuição de lucros por contribuintes com débitos tributários",
+      "url": "https://info.tributario.com.br/gm/c/Me_kaOHet-hYjSMRElcZw4ztR_i8Jl0S_ekdvPk6pQ84GUSo4ce0a1Z2FohNCQIxSqh0J-IvzZk0QUMc0gUCpXmzIPHDQQY7ltAnYYaZNsGjpcaxPw7zNDC6P4XU4qe8XV5w2EZL0GrubTLjl1Nk0J_0S-tTvR6OtAx_tlX4b-6yl9wLkh-rvAsNfDlHiHhZTFW_xSHVjZuJY7k4xekFXoBGJaqtnjEAsHt7yRPFJ_5aptS-",
       "data_publicacao": "2026-12-10",
       "radares": [
-        "trabalhista-empresarial"
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Sescon-SP pede prorrogação do ISS retido à Prefeitura da capital paulista diante de falhas na emissão de guias",
+      "url": "https://info.tributario.com.br/gr/c/MShZhW1n_EK9-zPaacXC8LSIAqaiMGjw4x0UJq4bHq_WYH160o4zi7nxtxV1QHPfnP8KRGkl_lpBJAsW4ugPMVPglTLyYponV0UL07qzBfPII8gFi8sVKfBlz8AKDEsCCWphok65EmQGxAJN6a3BVdTSj6khygKKftS316luaOmplEYsR4dVNI3Fgan2M7mrEcoOUJJPbKaXRTVU9XuzUt0ywLdFwo5kYNMx2LoYZuOkA3Nfl631Hcc07g",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Relator aponta divergência com a Fazenda sobre cálculo da alíquota da CBS",
+      "url": "https://info.tributario.com.br/gh/cl/Mdxex7viixM78p9grZLql8w7qvpHiNDaHnE21fofD8YuQjlvHRgBQDeed02DHsOn-Yyy5bI1VQXD0T8MtKLLyZEOLf0Wmx4J_2t20LFf6ZOagJidg5AlwcUy5X8xQAR-zkF4I9TSWfwPWr0xVjdVrvTKYLpT-fy5v8lbXBgvH99ErRz5iRzscbBEecvygfkwDzG_gXfsVppvougVvJS_cI0xQM9paypKw6-DDTE",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal estende prazo de consulta pública sobre tributação de altas rendas e dividendos",
+      "url": "https://info.tributario.com.br/gk/cl/MZ5CSpDmUylDUZDuRlxIQ34Lv57Md5rKmeoyUMtXNPf8NWVytxg9TjvDsc2E8FRoLLN1tAdOQydezhSsN_hxaWi8TDUpezkc-H2gff7mfriSKS_7dCNAYKwFsbu6AyvqWXTNBhVKTGhM_6LZEN80eeBZnOuEFPxRXjzbJBALXiWQ-6ux6KW0shXAlxIgNefKLQVk-NyjC2QBTuAQe5W_Wi2DvY9saqtlzDo-7FniJw",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal e Comitê Gestor do IBS postergam recolhimento de CBS e IBS em remessas internacionais",
+      "url": "https://info.tributario.com.br/gp/c/MfB4cwqLsqjVKp_Q7SP6y_to4DaDvypRCwtfturfeU2dbp-3pPuXWww3OY2MJliIJZTFfA4HwHlBo1_Z9r5ChY4GXoh2Y6vAq0oRsz95nd9GFj6jBC4MbDygFgEVWXtLHKLhPTMwdMods4f4Rw6fDEddtBJdMqv1PykBkA5fcemShqxVJnbanXRmMdnHJvVZENqLSE95ObgsCNJjf2Gim5gckZ7_vc4eyO6HNAjnFXmldIA6",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal autoriza recolhimento pelo adquirente em operações com empresas do Simples Nacional",
+      "url": "https://info.tributario.com.br/gh/cl/Mcos2xWLoJf1B8HgiccHUy4x7baXwENAENPjTyRwAiKtn59KYui6vQl8mcPyGfU5CCRU6NT5CMEilXqSRSBglZMg7MOgFYyPwAPyKydxhPfVTVcHzN5aMJXINULCfkccsoIfOm2jGA_pohXloPH8c4rNv3mu12eE91JZIzHTcbrjlmg2tGPZp8GrBIxD1Wr0qeuyL99BxysTr-Pxhoe9fEae3KY51gN_6eSsQqk_fDGipfA8H0Y",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal amplia prazos de consultas públicas sobre tributação de lucros, dividendos e IPI da ZFM",
+      "url": "https://info.tributario.com.br/gk/c/MQw1zPdkTlN5OonWS9k-2ErxI_opYj6WFmYp7v-8PbpcT0_8sgvRj_03QMjJEE0a7eznYdUbbqQOTcCJpZTN-Aa71QO2dclRZpqLvcahxPBXkRcE0dhFaAvsQ-Tyu0vwkPCa7n1h7oouhnDb95wy0LxosqhjH4Yt7YV-YJfbagJT-zY2BqlTj_4D5q0IzH_lUt3buil3JKA2Uk-Cf20o3s0rM1M0P9wIPJf2wZhYb3l0zbg",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal amplia prazo para contribuições sobre lista de produtos do IPI na Zona Franca de Manaus",
+      "url": "https://info.tributario.com.br/gw/c/MRv-crzeE12gNny737TOl-RNb5xKfxVYDlPexe5O7lxMSDK3UVe4waphcjzzS4_2j7JFnz74uvh-ZCzCsRHRHIVTqw1VcBVKHEnfxHjvo2QJ3-1dLLn-rDnsnEQFuFDF1FVdzYyFIaNL7xtv9VFIkStEvGga3Vy6dh7cNNCAeOvBkMmtnjPNSmaSw5ieT0jN2J2elXEUrQY4F-5-v09voh7WkRLbEX6mQIHP4FRzrBZ5TmmH",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal altera regras da transação tributária individual e restringe compensação com prejuízo fiscal",
+      "url": "https://info.tributario.com.br/gr/cl/Me5acgeTlOEC3KijfzeOOtKfG_Oac9NLNYz8H4_lV0KkyPink3LRVixRjUu4m27hW0EWU3xUKzTxsaXPkdiPvi_BulTzsUrG6TyxcnNyiFIOEnFDm95yR2pgoj6nfate8gGgYlaUm5okT3j-VziEsX1eWRe8LLttNOqVwKCrPe-y2I72vjDVJExW41K_yfK4C7QhokWjdzKP2y6c5B4r3GfX47Rs9OgJixJVSCh59atWNGzo1Q",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "O Siscomex atualiza o fluxo para cadastro de representação de depositários",
+      "url": "https://info.tributario.com.br/gp/cl/Md7kqWViA4opF8P-JB3DO-5lMpxJzOrcFMNUZ8FLG5Qe0oQrHtz70CTyybmM9xEXVqgwjgU6ZynDVtVPtr1Q4Y9-zteHUlrL3pXhnkrEm0ojEHkjD7ZWcOlBzM0XMWxU2Kbk2JQYpPb_2P8mlD8LjY-5sV97at79fQiiuLFbMOIEQ8rvSa1Fp-BdirsynS6f8Jg4rjXN7YL0uv0ItBVW1PppSY9o",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Governo federal apresenta pacote fiscal com tributação de plataformas digitais e revisão de incentivos",
+      "url": "https://info.tributario.com.br/gr/c/MYy4d7TfD1OtVXQwRv0CddqgtSqVWzF-As3jn3M6hiH0Hhets2OXWNFNEVYqvKPSDhdUcT3LjhLBZZ4RxP9wcLsCtkWFN9SNTbS5xd2V9t3wwAzVJYUI1x3O0Nk_zBzfMMhWg9TN5kNVJU2Z_QUbEtGPfLz5w15RO2GGDO3XHiqwP9VZ7n8BFQoFVERcqigusHjYnExS6Ky02ABiRVhWZj2Najyb6qERh2VJIe3lVs73n7Dov2A",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "CARF valida cobrança de IRPJ e CSLL sobre deságio de dívidas em recuperação judicial",
+      "url": "https://info.tributario.com.br/gh/c/McnbiowIgq1IjWV3FGahJ6-KoFnP4aWVa5lSYWzgfpV4CISNcH0WLV8q10dmLIvjNrNo2sTFOgzwi_DBxKt42LMK1B7SJlDA0IWlNZUbSMvZF_jFiGyLzqVaaHPHf4DxB63U_xLvUIJogKKQtiXxV9vfiv6Q91ofdzftNyvMnm3i63ZKUOa6VDyXZz2RXR03d4xD37xbrSlJQqrv-sEfBjA3G9L9ooOhd_DpODro",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Alerj aprova projeto que reformula o regime de penalidades do ICMS no Estado do Rio",
+      "url": "https://info.tributario.com.br/gm/c/Mcl90-kxLRIzNdEaXPaZ265jkBLL8A6uQPj2ReGwQ68CXmXPdmBo1tyKX9tbQSKld1MDHHqqTDjgroTUvdTnXGZebOa0OMD6Fms3LX9bfXIsbQNsk7i-jSXMtQJ4G69IksNecBUanIEB80UsMKXzjeJwYdHppZ8JRNn4zGpYcoYutQ8Uo6re05kOnJRIgkfDdLKi3HBISwYbZw7oBc3CUU6621IPp-e6pjImsG45",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "A reforma tributária estabelece crédito presumido de IBS e CBS no transporte autônomo de carga",
+      "url": "https://info.tributario.com.br/gp/c/MYqTNhiIFVuEmCRUudKqzcmspFrS5tT2DlpWli295lY0n9ZAWcv54dODpeYadjpxdd8TuSsBpRrBhoiGK6DWADzEY2StfLzXiRQEWlOqYmtT0DYXsqeuW7oJ7Cz9-tZ-kuq8j21gygYzGocgRTiBmWSFWmKDTDuXQv8bxR0_rzQp9zNJDEXXxenqMF1WoIeLswcYLNnRP2iwRDU7jGbXGaZ_mQaOBgZFrBM8Fvlrvg",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "A contabilização do crédito presumido de CBS sobre estoques impõe reflexos no IRPJ e na CSLL",
+      "url": "https://info.tributario.com.br/gh/c/Mf0q-RoDaVEbCmaWcRlRB1uwCMMpl5HvnQnIMf3owsqXRQAP8DDCOR9vaocGB5cX34_Lp1LOIbUTZvK23CGolfJC2uqiclfud-8iMW50OLhREa4uj5BKfRoJHNCaZtaB_1_rVnKoW0pBuCD9IC2i9FsxeGVZPidziHbIMpQlUwyURfz7jdQ_f9wa6N1-2vlfcRmIPJ7mRgBC1Jva7uWwWL4FfKA_FdRV5J6e7kyzPdhIEw",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "A alíquota de referência da CBS pode distorcer compensações financeiras a estados e municípios",
+      "url": "https://info.tributario.com.br/gh/cl/MfhzWsJMaG7o9HI1CiKUf3AOzzbuakacE7-gZ4CNtolq9z7joCfiYwREHfGAdPGV4Yoymw_Z9Ng4c3HZBfECX8mUZNMqtVbD43TBPL2bISgYsHqSKbjSUSwut5SLs-F8HhdXTYC-TeqmzvXiGNZ1DusZhqL-vD5JBFAkxnSAvG7j09hGpudjGFQuzao9jYiG9TG3B7BUJZfhLctOqE35HSI8RkvJg0hYbx1cnEpXt-QYZg",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Receita Federal | Normas",
+      "titulo": "Portaria Coana nº 218",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155064",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Transporte teme travar no primeiro trimestre",
+      "url": "https://us.list-manage.com/r7KK1jSc3Vh?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Nota técnica da Receita Federal sobre adiamento da reforma",
+      "url": "https://us.list-manage.com/14AhhiDrmjc?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Cooperativas têm até 15 de dezembro",
+      "url": "https://us.list-manage.com/12lTmBGfW9l?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "As regras da boa-fé em 2027",
+      "url": "https://us.list-manage.com/34GuGQ4DeOx?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Aprovação da PEC sobre o IPI",
+      "url": "https://us.list-manage.com/99sqvXUyIW_?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Aprovação da alíquota da CBS pelo Senado",
+      "url": "https://mailchi.mp/reformatributaria/entenda-o-que-mudou-no-regulamento-20-da-cbs-1337705?e=08f264a7e5",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario"
+      ]
+    },
+    {
+      "fonte": "Planalto | Resenha Diaria",
+      "titulo": "Decreto nº 13.200 de 09/12/2026",
+      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2026-12-09;13200",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario",
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "SEMC destaca mercado regulado de carbono como vetor de competitividade no Indústria 5.0",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/semc-destaca-mercado-regulado-de-carbono-como-vetor-de-competitividade-no-industria-5-1.0",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "direito-tributario",
+        "ambiental-esg"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "DESPACHO DO SUPERINTENDENTE-geral (Conselho Administrativo de Defesa Econômica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=143",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "societario-ma",
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "Superintendência de Seguros Privados: 6 portarias na mesma edição, nº 80 a 8.620",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=128",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "DESPACHO COGER/SUSEP nº 155, de 7 de dezembro de 2026 (Superintendência de Seguros Privados)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=128",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "ATOS DECLARATÓRIOS CVM DE 10 DE DEZEMBRO DE 2026 (Comissão de Valores Mobiliários)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=128",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "Ministério da Fazenda | Notícias",
+      "titulo": "Brasil anuncia resultado de sua primeira emissão no mercado doméstico chinês",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-anuncia-resultado-de-sua-primeira-emissao-no-mercado-domestico-chines-1",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "CVM | Notícias",
+      "titulo": "Colegiado da CVM aceita proposta global de Termo de Compromisso com diretores da Azul S.A.",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/colegiado-da-cvm-aceita-proposta-global-de-termo-de-compromisso-com-diretores-da-azul-s-a",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Resolução BCB N° 618",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolução%20BCB&numero=618",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Resolução BCB N° 617",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolução%20BCB&numero=617",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Resolução BCB N° 616",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolução%20BCB&numero=616",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Resolução BCB N° 615",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolução%20BCB&numero=615",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Resolução BCB N° 614",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolução%20BCB&numero=614",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.474",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46474",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.473",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46473",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.472",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46472",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "B3 | Ofícios e Comunicados",
+      "titulo": "053-2026-PRE-Ofício Circular Nova versão do documento “Tarifação de Produtos de Renda Variável”",
+      "url": "https://www.b3.com.br/data/files/19/62/97/31/DA162A108844552AAC094EA8/OC%20053-2026%20PRE%20NOVA%20VERSAO%20DO%20DOCUMENTO%20-%20TARIFACAO%20DE%20PRODUTOS%20DE%20RENDA%20VARIAVEL%20(PT%29.pdf",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "B3 | Ofícios e Comunicados",
+      "titulo": "052-2026-PRE-Ofício Circular Nova versão do documento “Tarifação: regras de cálculo e tabelas de preço”",
+      "url": "https://www.b3.com.br/data/files/B9/35/70/97/B2162A108844552AAC094EA8/OC%20052-2026%20PRE%20NOVA%20VERSAO%20DO%20DOCUMENTO%20-%20TARIFACAO%20REGRAS%20DE%20CALCULO%20E%20TABELAS%20DE%20PRECO%20(PT%29.pdf",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "mercado-capitais-fundos"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Resoluções Homologatórias 3.622 e 3.623/2026",
+      "url": "https://us.list-manage.com/16uK5CN3RFq?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Resolução Normativa 1.186/2026",
+      "url": "https://us.list-manage.com/st28lm4k3HS?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Resolução Autorizativa 16.868/2026",
+      "url": "https://us.list-manage.com/x0gLKkmFdv9?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Resolução Autorizativa 16.867/2026",
+      "url": "https://us.list-manage.com/fxM8P1GqNEO?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Quinto termo aditivo",
+      "url": "https://us.list-manage.com/jpiyfPQ1k6D?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Portaria ANEEL 7.207/2026",
+      "url": "https://us.list-manage.com/ZrK0N6mqlPT?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Despacho ANEEL 4.762/2026",
+      "url": "https://us.list-manage.com/QsL7r2cIykn?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Despacho ANEEL 4.754/2026",
+      "url": "https://us.list-manage.com/dIJvyGWKjMJ?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Despacho ANEEL 4.708/2026",
+      "url": "https://us.list-manage.com/152guUL5HIm?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Despacho 4.747/2026",
+      "url": "https://us.list-manage.com/12DTl6TBYYS?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Deliberação 1.032/2026",
+      "url": "https://us.list-manage.com/dWFTxAMh0HA?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Decreto 13.200/2026",
+      "url": "https://us.list-manage.com/nt4tEvCBzpF?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Consulta Pública ANEEL 53/2026",
+      "url": "https://us.list-manage.com/QtNKsEQJctd?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Aviso de Tomada de Subsídios 6/2026",
+      "url": "https://us.list-manage.com/cAJvfd1rplY?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 3",
+      "titulo": "EXTRATO DE TERMO DE RECONHECIMENTO DE DÍVIDA Nº 1/2026 - UASG 303001 (Conselho Administrativo de Defesa Econômica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=131",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 3",
+      "titulo": "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA Nº 16/2026 (Conselho Administrativo de Defesa Econômica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=131",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 3",
+      "titulo": "EDITAL Nº 947, DE 10 DE DEZEMBRO DE 2026 (Conselho Administrativo de Defesa Econômica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=132",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços: 2 despachos de mesmo teor",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=71",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "RESOLUÇÃO NORMATIVA DA ANEEL Nº 1.190, DE 8 DE DEZEMBRO DE 2026 (Agência Nacional de Energia Elétrica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=148",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "PORTARIA SUFER Nº 10, DE 6 DE DEZEMBRO DE 2026 (Agência Nacional de Transportes Terrestres)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=192",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "PORTARIA SOF/MPO Nº 561, DE 10 DE DEZEMBRO DE 2026 (Secretaria de Orçamento Federal)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=170",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "Portaria Nº 70, DE 9 DE DEZEMBRO DE 2026 (Secretaria de Educação Profissional e Tecnológica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=71",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "PORTARIA Nº 616, DE 10 DE DEZEMBRO DE 2026 (Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=72",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "Portaria Nº 1.088, de 10 de dezembro de 2026 (Ministério dos Transportes)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=192",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "Portaria MPO nA 554 de 10 de dez (Ministério do Planejamento e Orçamento)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=165",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "Despacho Nº 222/2026 (Secretaria Nacional do Consumidor)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=133",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "contencioso-civel"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "Agência Nacional de Transportes Terrestres: 11 decisões na mesma edição, nº 721 a 1.635",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=196",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "ACÓRDÃO Nº 370, DE 9 DE DEZEMBRO DE 2026 (Agência Nacional de Telecomunicações)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=17",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "ANVISA | Notícias",
+      "titulo": "Anvisa suspende dispositivos médicos importados",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-suspende-dispositivos-medicos-importados",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "ANVISA | Notícias",
+      "titulo": "Anvisa determina recolhimento de todos os suplementos da marca Tomix",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-todos-os-suplementos-da-marca-tomix",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Prorrogação da desoneração de combustíveis pelo governo federal",
+      "url": "https://us.list-manage.com/11MMTBV2rUR?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Ministério dos Transportes suspende leilão da Rota Agro Central",
+      "url": "https://us.list-manage.com/OAfZLKO9SaC?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Leilão de parcerias público-privadas de esgoto no Ceará recebe propostas",
+      "url": "https://us.list-manage.com/IyYQiqb4Sdg?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Fiscalização sobre taxa de seca em transportadoras na Amazônia",
+      "url": "https://us.list-manage.com/8W41KeWiEW4?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "ANTAQ avalia possibilidade de prorrogação em contrato do Porto de Itajaí",
+      "url": "https://us.list-manage.com/19ijo_BYC9w?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Aeroporto de Brasília não atrai concorrentes para novo contrato",
+      "url": "https://us.list-manage.com/lr3b5wtzAL3?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "SENACON | Notícias",
+      "titulo": "MJSP amplia combate às apostas ilegais e bloqueia mais de 126 mil sites em 2026",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-amplia-combate-as-apostas-ilegais-e-bloqueia-mais-de-126-mil-sites-em-2026",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "propriedade-intelectual"
+      ]
+    },
+    {
+      "fonte": "ANVISA | Notícias",
+      "titulo": "Migração de petições de registro e alteração de registro de medicamentos clone ocorrerá em 4/1",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/migracao-de-peticoes-de-registro-e-alteracao-de-registro-de-medicamentos-clone-ocorrera-em-4-1",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "ANVISA | Notícias",
+      "titulo": "Anvisa atualiza entendimento sobre o uso do termo \"mancha\" em cosméticos",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-atualiza-entendimento-sobre-o-uso-do-termo-mancha-em-cosmeticos",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "ANTT | Notícias - Defeso Eleitoral",
+      "titulo": "ANTT realiza leilão da Rota do Pequi nesta sexta-feira (11) na B3",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-realiza-leilao-da-rota-do-pequi-nesta-sexta-feira-11-na-b3",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "ANTT | Notícias - Defeso Eleitoral",
+      "titulo": "ANTT comunica suspensão temporária do leilão da Rota Agro Central",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-comunica-suspensao-temporaria-do-leilao-da-rota-agro-central",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura",
+        "ambiental-esg"
+      ]
+    },
+    {
+      "fonte": "ANTAQ | Notícias",
+      "titulo": "Terceiro Selo Ouro reforça trajetória da ANTAQ em boas práticas regulatórias",
+      "url": "https://www.gov.br/antaq/pt-br/central-de-conteudos/noticias/2026/terceiro-selo-ouro-reforca-trajetoria-da-antaq-em-boas-praticas-regulatorias",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "ANEEL | Últimas Notícias",
+      "titulo": "ANEEL abre consulta pública sobre monitoramento do mercado de energia e fiscalização setorial",
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-sobre-monitoramento-do-mercado-de-energia-e-fiscalizacao-setorial",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "regulatorio-oleo-gas",
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "ANATEL | Notícias",
+      "titulo": "Anatel nega efeito suspensivo a pedido da Telefônica sobre regras de Internet das Coisas e missão crítica no PGMC",
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-nega-efeito-suspensivo-a-pedido-da-telefonica-sobre-regras-de-internet-das-coisas-e-missao-critica-no-pgmc",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "regulatorio-oleo-gas"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "DESPACHO Nº 4.752, DE 9 DE DEZEMBRO DE 2026 (Agência Nacional de Energia Elétrica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=159",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "DESPACHO Nº 4.731, DE 8 DE DEZEMBRO DE 2026 (Agência Nacional de Energia Elétrica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=159",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Projeto de lei que taxa títulos isentos e poupa debêntures é aprovado",
+      "url": "https://us.list-manage.com/WHE5_YujCtx?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "ONS | Notícias",
+      "titulo": "ONS: Sumário Executivo do PAR/PEL 2026, Ciclo 2027-2031, será apresentado no dia 16 de dezembro",
+      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13696",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "ONS | Notícias",
+      "titulo": "ONS promove workshop para discutir a implementação da REN nº 1.170/2026, que estabelece regras para redução e limitação de geração",
+      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13693",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "ONS | Notícias",
+      "titulo": "ONS e CCEE avançam no desenvolvimento da ferramenta PrevCargaDESSEM 3.0 e aprovam para uso oficial a partir do PMO de fevereiro de 2027",
+      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13689",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "ONS | Notícias",
+      "titulo": "ONS divulga análise preliminar de ocorrência que afetou Amazonas, Roraima e Pará",
+      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13687",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "RIB-PR publica cartilha que orienta a regularização das escolas estaduais",
+      "url": "https://us.list-manage.com/OGEygTbOMuw?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=hN48OnoIWZHVd8X1_bsZKxWcClWBsE_Hf10iFYnJ54rW5ooT88LzZp1CjshX",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "CAR: MGI realiza notificações de titulares de cadastro em cumprimento à decisão do STF",
+      "url": "https://us.list-manage.com/o0dT1HxHixa?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=o1sW19TxTD8ONTee93dZYCY-68BTXenn_MieXf4HXivHB6cmqFsHUItn2ZXc",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "A preferência na aquisição de imóveis locados: Entre a literalidade da lei e a interpretação recente dos Tribunais",
+      "url": "https://us.list-manage.com/lydkDQuknri?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=EBqvuK4WLMJGHfGReFTiYhPH_XuORs0s3D1jQ25RxeZz7xJRwTWvLrBMEAOd",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "CCEE | Noticias",
+      "titulo": "CCEE reforça preparação do mercado regulado para mudanças da Reforma Tributária",
+      "url": "https://www.ccee.org.br/-/ccee-reforca-preparacao-do-mercado-regulado-para-mudancas-da-reforma-tributaria",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "Usucapião extrajudicial. Proprietário tabular falecido. Herdeiro – fração ideal – cessão de direitos possessórios. Saisine . Continuidade.",
+      "url": "https://us.list-manage.com/psrJOJ3Puah?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=l-5X8XNfaE-uTqhvJkqukGYd5cEKhy70R7GeHQHNP1qumwlekIN-hySkqtJ3",
+      "data_publicacao": "2026-12-09",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "TJMS – TRIBUNAL DE JUSTIÇA DO ESTADO DE MATO GROSSO DO SUL CONSOLIDAÇÃO DE PROPRIEDADE FIDUCIÁRIA. NOTIFICAÇÃO EXTRAJUDICIAL. PURGAÇÃO DA MORA. TOTALIDADE DO SALDO DEVEDOR – PAGAMENTO – EXIGÊNCIA. CLÁUSULA DE VENCIMENTO ANTECIPADO. LEGALIDADE.",
+      "url": "https://us.list-manage.com/QFUOYWvggba?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=8yL1YNUzlSssku-_wt-50EBldb-uX6ECNoR0PqxiVzB3ngmALLZnTsOzCiii",
+      "data_publicacao": "2026-12-09",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "Boletim KollGEN – Edição n. 49 – outubro/26 [consolidado]",
+      "url": "https://us.list-manage.com/19T9oBCRH9F?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=fBauNJOiRiDy2nqK17sgcEYcHZiiigsugbj4X4xxzexYBuCz9fPsAuCJW5d_",
+      "data_publicacao": "2026-12-09",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "A venda ainda rompe o contrato de locação? Prazo, cláusula de vigência, registro e a disputa pela posse",
+      "url": "https://us.list-manage.com/uYyXAVC01nI?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=aMr8Y08Ys_AcDSDDQ1YyPgHgOlbSPhiI8C8Bq8swnNr9BLEPU6FLdUQeeTZx",
+      "data_publicacao": "2026-12-09",
+      "radares": [
+        "imobiliario-infraestrutura"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "PORTARIA MSP Nº 13, DE 9 DE DEZEMBRO DE 2026 (Ministério da Justiça)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=133",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "ambiental-esg"
+      ]
+    },
+    {
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "DESPACHO Nº 4.589, DE 9 DE DEZEMBRO DE 2026 (Agência Nacional de Energia Elétrica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=159",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "ambiental-esg"
+      ]
+    },
+    {
+      "fonte": "Ministério do Meio Ambiente | Notícias",
+      "titulo": "MMA finaliza primeira etapa da seleção de novas Salas Verdes em 16 de dezembro",
+      "url": "https://www.gov.br/mma/pt-br/noticias/mma-finaliza-primeira-etapa-da-selecao-de-novas-salas-verdes-em-16-de-dezembro",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "ambiental-esg"
+      ]
+    },
+    {
+      "fonte": "Ministério do Meio Ambiente | Notícias",
+      "titulo": "MMA apresenta sistema inédito de classificação e mapeamento dos habitats do fundo marinho brasileiro",
+      "url": "https://www.gov.br/mma/pt-br/noticias/mma-apresenta-sistema-inedito-de-classificacao-e-mapeamento-dos-habitats-do-fundo-marinho-brasileiro",
+      "data_publicacao": "2026-12-10",
+      "radares": [
+        "ambiental-esg"
       ]
     },
     {
@@ -42,738 +1072,67 @@
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-discute-como-a-transformacao-ecologica-contribui-para-a-sustentabilidade-das-contas-publicas",
       "data_publicacao": "2026-12-10",
       "radares": [
-        "direito-tributario",
         "ambiental-esg"
       ]
     },
     {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "DECRETO Nº 13.200, DE 9 DE DEZEMBRO DE 2026 (Atos do Poder Executivo)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=2",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "ATO COTEPE/ICMS Nº 132, DE 8 DE DEZEMBRO DE 2026 (Conselho Nacional de Política Fazendária)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=86",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "ATO COTEPE/ICMS Nº 131, DE 8 DE DEZEMBRO DE 2026 (Conselho Nacional de Política Fazendária)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=86",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "direito-tributario",
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Destaques do D.O.U.",
-      "titulo": "ATO COTEPE/PMPF Nº 32, DE 9 DEZEMBRO DE 2026 (Conselho Nacional de Política Fazendária)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=86",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Publicação de Regras de Habilitação pela Receita Federal",
-      "url": "https://us.list-manage.com/QNK_uUru0P8?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Proposta de Pacote Fiscal pelo Governo",
-      "url": "https://us.list-manage.com/V1aC7vEAvrf?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Previsão de Atos da Receita Federal e Comitê Gestor",
-      "url": "https://us.list-manage.com/Z62oga7VJGC?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Novas Instruções Normativas e Campos em Notas Fiscais",
-      "url": "https://us.list-manage.com/N5YJJcBNID0?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Atualizações na Nota Fiscal de Serviços Eletrônica",
-      "url": "https://us.list-manage.com/ECHCFKQ7_l9?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Atos da Receita Federal e Comitê Gestor",
-      "url": "https://us.list-manage.com/HDTH2jdFB4F?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Aprovação da Alíquota da CBS no Senado",
-      "url": "https://us.list-manage.com/qWPplFAMukq?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Aprovação da Alíquota da CBS no Senado",
-      "url": "https://mailchi.mp/reformatributaria/entenda-o-que-mudou-no-regulamento-20-da-cbs-1337673?e=08f264a7e5",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "direito-tributario"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "DESPACHOs DO SUPERINTENDENTE-geral (Conselho Administrativo de Defesa Econômica)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=113",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "societario-ma",
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "Superintendência de Seguros Privados: 2 portarias de mesmo teor, nº 292, 293",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=103",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "ATOS DECLARATÓRIOS CVM DE 9 DE DEZEMBRO DE 2026 (Comissão de Valores Mobiliários)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=102",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "ATO DECLARATÓRIO CVM Nº 26.235, DE 7 DE DEZEMBRO DE 2026 (Comissão de Valores Mobiliários)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=102",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "ATO DECLARATÓRIO CVM Nº 26.232, DE 4 DE DEZEMBRO DE 2026 (Comissão de Valores Mobiliários)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=102",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "ATA DA 9ª SESSÃO ORDINÁRIA realizada em 19 de novembro de 2026 (Secretaria de Política Agrícola)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=12",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "fonte": "CVM | Notícias",
-      "titulo": "CVM cancela registro de duas companhias securitizadoras",
-      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-cancela-registro-de-duas-companhias-securitizadoras",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "fonte": "Banco Central | Normas",
-      "titulo": "Instrução Normativa BCB N° 792",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instrução%20Normativa%20BCB&numero=792",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.470",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46470",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.467",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46467",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.466",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46466",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "mercado-capitais-fundos"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 3",
-      "titulo": "EXTRATO DE TERMO DE RECONHECIMENTO DE DÍVIDA Nº 1/2026 - UASG 303001 (Conselho Administrativo de Defesa Econômica)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=127",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 3",
-      "titulo": "EDITAL Nº 940, DE 8 DE DEZEMBRO DE 2026 (Conselho Administrativo de Defesa Econômica)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=127",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 3",
-      "titulo": "EDITAL DE NOTIFICAÇÃO Nº 158, DE 4 DE DEZEMBRO DE 2026 (Secretaria de Gestão do Trabalho e da Educação na Saúde)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=147",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "Secretaria de Regulação e Supervisão da Educação Superior: 9 portarias na mesma edição, nº 652 a 660",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=75",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "PORTARIA N° 1.351, DE 9 DE DEZEMBRO DE 2026 (Agência Nacional de Vigilância Sanitária)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "PORTARIA MAPA Nº 985, DE 8 DE DEZEMBRO DE 2026 (Ministério da Agricultura e Pecuária)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=6",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "PAUTA DA 277ª SESSÃO ORDINÁRIA DE JULGAMENTO a ser realizada em 16 de dezembro de 2026 (Conselho Administrativo de Defesa Econômica)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=113",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "INSTRUÇÃO NORMATIVA BCB Nº 792, DE 9 DE DEZEMBRO DE 2026 (Área de Fiscalização)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=165",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "DECISÃO SUPAS Nº 1.631, DE 9 DE DEZEMBRO DE 2026 (Agência Nacional de Transportes Terrestres)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=159",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "CIRCULAR Nº 123, DE 9 DE DEZEMBRO DE 2026 (Secretaria de Comércio Exterior)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=75",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "ATOS DE 4 DE DEZEMBRO DE 2026 (Agência Nacional de Telecomunicações)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=19",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "Agência Nacional de Transportes Terrestres: 2 decisões de mesmo teor, nº 719, 720",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=159",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "Agência Nacional de Energia Elétrica: 2 despachos de mesmo teor, nº 4.113, 4.115",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=122",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Terminal Hidroviário de Porto Murtinho é habilitado ao tráfego internacional",
-      "url": "https://us.list-manage.com/11GdZQW2kdx?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "STF valida obrigatoriedade de consulta prévia a comunidades tradicionais sem poder de veto",
-      "url": "https://us.list-manage.com/1B2CDInIdVy?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Senado aprova proposta sobre regras para táxis aéreos elétricos",
-      "url": "https://us.list-manage.com/fEkuxadcJCS?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Restrição de tráfego de veículos pesados na BR-156 no Amapá",
-      "url": "https://us.list-manage.com/u3DscL0wlvG?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Prorrogado acordo de gestão compartilhada de instalação portuária em Tefé",
-      "url": "https://us.list-manage.com/fd3ro1fqjJS?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Prorrogação de prazos de alíquotas de tributos sobre combustíveis",
-      "url": "https://us.list-manage.com/16XZjgM2882?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Porto do Itaqui e ferroviários cobram participação na renovação da FTL",
-      "url": "https://us.list-manage.com/13cDW1dwXwO?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Ministério dos Transportes promete esclarecimentos sobre leilão da Rota Agro Central",
-      "url": "https://us.list-manage.com/CP2X4NhIgyq?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Confaz divulga tabela de preços médios ponderados de combustíveis",
-      "url": "https://us.list-manage.com/l3aXW7trfcf?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "CMA Terminals arremata arrendamento de terminal no Porto de Fortaleza",
-      "url": "https://us.list-manage.com/tI6Nf065BwS?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "ANTT define locais de sessões presenciais para audiência pública da FTL",
-      "url": "https://us.list-manage.com/wlruqpYNWtY?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Alteração no cronograma de alienação de ações da concessionária Via Brasil",
-      "url": "https://us.list-manage.com/anbI2KE1yqN?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "MME | Notícias",
-      "titulo": "CMSE reforça medidas contra impacto do El Niño para garantir a segurança eletroenergética do país em 2027",
-      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/cmse-reforca-medidas-contra-impacto-do-el-nino-para-garantir-da-seguranca-eletroenergetica-do-pais-em-2027",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Ministério da Fazenda | Notícias",
-      "titulo": "Fazenda e Banco Mundial realizam workshop sobre leilões do PHBC com apoio técnico da PSR",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-banco-mundial-realizam-workshop-sobre-leiloes-do-phbc-com-apoio-tecnico-da-psr",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura",
-        "ambiental-esg"
-      ]
-    },
-    {
-      "fonte": "ANVISA | Notícias",
-      "titulo": "Anvisa atualiza formulário de Dossiê de Investigação Clínica de Dispositivo Médico (DICD)",
-      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-atualiza-formulario-de-dossie-de-investigacao-clinica-de-dispositivo-medico-dicd",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "ANVISA | Notícias",
-      "titulo": "Anvisa abre chamamento para revisar regras de tecnovigilância",
-      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-abre-chamamento-para-revisar-regras-de-tecnovigilancia",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "ANTT | Notícias - Defeso Eleitoral",
-      "titulo": "ANTT reúne gigantes europeias interessadas no trem de alta velocidade entre Rio e São Paulo",
-      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-reune-gigantes-europeias-interessadas-no-trem-de-alta-velocidade-entre-rio-e-sao-paulo",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "ANTT | Notícias - Defeso Eleitoral",
-      "titulo": "ANTT disponibiliza plataforma pública para acompanhamento de obras em rodovias concedidas",
-      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-disponibiliza-plataforma-publica-para-acompanhamento-de-obras-em-rodovias-concedidas",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "ANTT | Notícias - Defeso Eleitoral",
-      "titulo": "ANTT debate prorrogação da concessão da Ferrovia Transnordestina Logística com previsão de R$ 5,8 bilhões em investimentos",
-      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-debate-prorrogacao-da-concessao-da-ferrovia-transnordestina-logistica-com-previsao-de-r-5-8-bilhoes-em-investimentos",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "ANTAQ | Notícias",
-      "titulo": "Leilões portuários ampliam potencial logístico do Nordeste com R$ 576,34 milhões em investimentos",
-      "url": "https://www.gov.br/antaq/pt-br/central-de-conteudos/noticias/2026/leiloes-portuarios-ampliam-potencial-logistico-do-nordeste-com-r-576-34-milhoes-em-investimentos",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Quinto leilão reverso prevê ampliação da cobertura móvel para 151 localidades",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/quinto-leilao-reverso-preve-ampliacao-da-cobertura-movel-para-151-localidades",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas",
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Conselho Consultivo da Anatel aprova proposta de novo regimento interno e elege presidente e vice-presidente para 2027",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/conselho-consultivo-da-anatel-aprova-proposta-de-novo-regimento-interno-e-elege-presidente-e-vice-presidente-para-2027",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Com apoio da Anatel, programa Brasil Digital leva TV gratuita e conectividade a mais de 19,4 milhões de brasileiros",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/com-apoio-da-anatel-programa-brasil-digital-leva-tv-gratuita-e-conectividade-a-mais-de-19-4-milhoes-de-brasileiros",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel nega pedidos da Telefônica para suspender efeitos de novas regras sobre roaming rodoviário e uso do espectro",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-nega-pedidos-da-telefonica-para-suspender-efeitos-de-novas-regras-sobre-roaming-rodoviario-e-uso-do-espectro",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel e Fazenda prorrogam acordo de cooperação para a derrubada de 'bets' ilegais",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-e-fazenda-prorrogam-acordo-de-cooperacao-para-a-derrubada-de-bets-ilegais",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel debate avanço de modelos autônomos de IA e estrutura institucional para proteção cibernética",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-debate-avanco-de-modelos-autonomos-de-ia-e-estrutura-institucional-para-protecao-cibernetica",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Raízen inicia procedimentos para captar investidores na distribuição da Shell",
-      "url": "https://us.list-manage.com/z7VzJ2RsJbo?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "regulatorio-oleo-gas"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "PORTARIA MCID Nº 1.684, DE 9 DE DEZEMBRO DE 2026 (Ministério das Cidades)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=13",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "Despacho (Agência Nacional de Mineração)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=120",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "Despacho (Agência Nacional de Mineração)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=119",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "Agência Nacional de Energia Elétrica: 5 despachos na mesma edição, nº 4.561 a 4.726",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=122",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Câmara dos Deputados aprova projeto de ajuste fiscal com taxação de investimentos",
-      "url": "https://us.list-manage.com/QxSjEYXeNz_?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Kollemata | Decretos",
-      "titulo": "Nova lei altera cálculo do ITR de imóveis rurais atingidos por calamidade",
-      "url": "https://sinoreg-es.org.br/nova-lei-altera-calculo-do-itr-de-imoveis-rurais-atingidos-por-calamidade/",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "imobiliario-infraestrutura"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "PORTARIA Nº 8, DE 9 DE DEZEMBRO DE 2026 (Ministério Público do Distrito Federal e Territórios)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=168",
-      "data_publicacao": "2026-12-10",
-      "radares": [
-        "ambiental-esg",
-        "contencioso-civel"
-      ]
-    },
-    {
-      "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "Instituto Chico Mendes de Conservação da Biodiversidade: 8 portarias na mesma edição, nº 5.351 a 5.520",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=117",
+      "fonte": "Ministério da Agricultura | Notícias",
+      "titulo": "Governo institui Programa Aldeia Produtiva para fortalecer a produção indígena",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/governo-institui-programa-aldeia-produtiva-para-fortalecer-a-producao-indigena",
       "data_publicacao": "2026-12-10",
       "radares": [
         "ambiental-esg"
       ]
     },
     {
-      "fonte": "Ministério do Meio Ambiente | Notícias",
-      "titulo": "MMA promove o lançamento do SINAVEG e a assinatura de protocolo do TerraClass Brasil",
-      "url": "https://www.gov.br/mma/pt-br/noticias/mma-participa-de-lancamento-do-sinaveg-e-de-assinatura-de-protocolo-do-terraclass-brasil",
-      "data_publicacao": "2026-12-09",
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "DESPACHO DECISÓRIO CD/ANPD Nº 218/2026 (Agência Nacional de Proteção de Dados)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=143",
+      "data_publicacao": "2026-12-11",
       "radares": [
-        "ambiental-esg"
+        "propriedade-intelectual"
       ]
     },
     {
-      "fonte": "Ministério do Meio Ambiente | Notícias",
-      "titulo": "MMA fortalece comunidades rurais no enfrentamento às mudanças climáticas com formação de agentes ambientais populares",
-      "url": "https://www.gov.br/mma/pt-br/noticias/mma-fortalece-comunidades-rurais-no-enfrentamento-as-mudancas-climaticas-com-formacao-de-agentes-ambientais-populares",
-      "data_publicacao": "2026-12-09",
+      "fonte": "Planalto | Resenha Diaria",
+      "titulo": "Decreto nº 13.201 de 09/12/2026",
+      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2026-12-09;13201",
+      "data_publicacao": "2026-12-10",
       "radares": [
-        "ambiental-esg"
-      ]
-    },
-    {
-      "fonte": "Ministério do Meio Ambiente | Notícias",
-      "titulo": "Em Pirenópolis, MMA reconhece onze RPPNs e o Mosaico dos Veadeiros-Paranã",
-      "url": "https://www.gov.br/mma/pt-br/noticias/em-pirenopolis-mma-reconhece-onze-rppns-e-o-mosaico-dos-veadeiros-parana",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "ambiental-esg"
-      ]
-    },
-    {
-      "fonte": "Ministério do Meio Ambiente | Notícias",
-      "titulo": "Conama encerra 2026 com avanços na proteção ambiental e 16 resoluções aprovadas no ano",
-      "url": "https://www.gov.br/mma/pt-br/noticias/conama-encerra-2026-com-avancos-na-protecao-ambiental-e-16-resolucoes-aprovadas-no-ano",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "ambiental-esg"
-      ]
-    },
-    {
-      "fonte": "Ministério do Meio Ambiente | Notícias",
-      "titulo": "Comissão Tripartite Nacional cria grupo de trabalho para discutir regulamentação da Lei Geral do Licenciamento Ambiental",
-      "url": "https://www.gov.br/mma/pt-br/noticias/comissao-tripartite-nacional-cria-grupo-de-trabalho-para-discutir-regulamentacao-da-lei-geral-do-licenciamento-ambiental",
-      "data_publicacao": "2026-12-09",
-      "radares": [
-        "ambiental-esg"
+        "propriedade-intelectual"
       ]
     },
     {
       "fonte": "INPI | Notícias",
-      "titulo": "Confira o formulário inteligente de depósito de marcas",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/confira-o-formulario-inteligente-de-deposito-de-marcas",
-      "data_publicacao": "2026-12-09",
+      "titulo": "Atualização sobre o novo Formulário Inteligente para Depósitos de Marcas",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/atualizacao-sobre-o-novo-formulario-inteligente-para-depositos-de-marcas",
+      "data_publicacao": "2026-12-10",
       "radares": [
         "propriedade-intelectual"
       ]
     },
     {
       "fonte": "ANPD | Notícias",
-      "titulo": "ANPD publica Guia sobre Mecanismos de Aferição de Idade e estende prazo para plataformas se adaptarem",
-      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes",
-      "data_publicacao": "2026-12-09",
+      "titulo": "ANPD publica edital para seleção de instituição parceira no Sandbox Regulatório de jogos digitais",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-selecao-sandbox-jogos-digitais",
+      "data_publicacao": "2026-12-10",
       "radares": [
         "propriedade-intelectual"
       ]
     },
     {
-      "fonte": "Destaques do D.O.U.",
-      "titulo": "LEI Nº 15.579, DE 9 DE DEZEMBRO DE 2026 (Atos do Poder Legislativo)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=1",
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "DESPACHO Nº 4.699, DE 7 DE DEZEMBRO DE 2026 (Agência Nacional de Energia Elétrica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=159",
+      "data_publicacao": "2026-12-11",
+      "radares": [
+        "contencioso-civel"
+      ]
+    },
+    {
+      "fonte": "Planalto | Resenha Diaria",
+      "titulo": "Lei nº 15.579 de 09/12/2026",
+      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-09;15579",
       "data_publicacao": "2026-12-10",
       "radares": [
         "contencioso-civel"
@@ -783,148 +1142,239 @@
   "fora_do_email": [
     {
       "fonte": "Planalto | Resenha Diaria",
-      "titulo": "Decreto nº 13.199 de 08/12/2026",
-      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2026-12-08;13199",
+      "titulo": "Lei nº 15.578 de 09/12/2026",
+      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-09;15578",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.468",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46468",
+      "titulo": "Comunicado N° 46.475",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46475",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Banco Central | Normas",
-      "titulo": "Comunicado N° 46.465",
-      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46465",
+      "titulo": "Resolução BCB N° 621",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolução%20BCB&numero=621",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Resolução BCB N° 620",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolução%20BCB&numero=620",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Resolução BCB N° 619",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolução%20BCB&numero=619",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Banco Central | Normas",
+      "titulo": "Comunicado N° 46.471",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46471",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Destaques do D.O.U.",
-      "titulo": "PORTARIA MAPA Nº 985, DE 8 DE DEZEMBRO DE 2026 (Ministério da Agricultura e Pecuária)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=6",
+      "titulo": "PORTARIA Nº 4.381, DE 9 DE DEZEMBRO DE 2026 (Secretaria Nacional de Proteção e Defesa Civil)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=131",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Destaques do D.O.U.",
-      "titulo": "PORTARIA Nº 4.207, DE 27 DE NOVEMBRO DE 2026 (Secretaria Nacional de Proteção e Defesa Civil)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=104",
+      "titulo": "PORTARIA MSP Nº 3, DE 9 DE DEZEMBRO DE 2026 (Ministério da Justiça)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=133",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Destaques do D.O.U.",
-      "titulo": "LEI Nº 15.578, DE 9 DE DEZEMBRO DE 2026 (Atos do Poder Legislativo)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=1",
+      "titulo": "PORTARIA MSP Nº 5, DE 9 DE DEZEMBRO DE 2026 (Ministério da Justiça)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=133",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Destaques do D.O.U.",
-      "titulo": "LEI Nº 15.580, DE 9 DE DEZEMBRO DE 2026 (Atos do Poder Legislativo)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=1",
+      "titulo": "PORTARIA GM-MD N° 5.922, de 9 de dezembro de 2026 (Ministério da Defesa)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=26",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Destaques do D.O.U.",
-      "titulo": "EDITAL Nº 38/2026 (Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=86",
+      "titulo": "PORTARIA Nº 4.419, DE 10 DE DEZEMBRO DE 2026 (Secretaria Nacional de Proteção e Defesa Civil)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=132",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Destaques do D.O.U.",
-      "titulo": "EDITAL Nº 19/2026 (Ministério da Agricultura e Pecuária)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=2",
+      "titulo": "PORTARIA Nº 616, DE 10 DE DEZEMBRO DE 2026 (Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=72",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "EDITAL DE 9 DE NOVEMBRO DE 2026 (Conselho Regional de Química da 16ª Região)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=196",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "EDITAL Nº 5/2026 (Tribunal Regional do Trabalho da 8ª Região)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=182",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Destaques do D.O.U.",
+      "titulo": "AVISO DE CHAMADA PÚBLICA (Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=78",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Ministério da Fazenda | Notícias",
-      "titulo": "Financiamento da Política Nacional de Cuidados é tema de debate em seminário na Enap",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/financiamento-da-politica-nacional-de-cuidados-e-tema-de-debate-em-seminario-na-enap",
+      "titulo": "Receita Federal, BID e USP lançam obra sobre Sigilo Fiscal e Transparência",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-bid-e-usp-lancam-obra-sobre-sigilo-fiscal-e-transparencia",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Ministério da Fazenda | Notícias",
-      "titulo": "Painel Receita conquista 1º lugar no 31º Prêmio Tesouro Nacional",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/painel-receita-conquista-1o-lugar-no-31o-premio-tesouro-nacional",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "CVM | Notícias",
-      "titulo": "CVM promove 3º Encontro com o Mercado do GT de Tokenização",
-      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-promove-3o-encontro-com-o-mercado-do-gt-de-tokenizacao",
+      "titulo": "No aniversário de 34 anos, Secretaria de Política Econômica debate avanços e desafios",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/no-aniversario-de-34-anos-secretaria-de-politica-economica-debate-avancos-e-desafios",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "CGU | Notícias",
-      "titulo": "CGU, PF e MPF apuram possível desvio de R$ 16,8 milhões em recursos da saúde",
-      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-pf-e-mpf-apuram-possivel-desvio-de-r-16-8-milhoes-em-recursos-da-saude",
+      "titulo": "OGU disponibiliza nova versão da Plataforma do Conselho de Usuários",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ogu-disponibiliza-nova-versao-da-plataforma-do-conselho-de-usuarios",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "MME | Notícias",
-      "titulo": "MME debate ampliação do Luz para Todos em unidades de conservação",
-      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-debate-ampliacao-do-luz-para-todos-em-unidades-de-conservacao",
+      "fonte": "CGU | Notícias",
+      "titulo": "Integridade cabe no seu negócio: CGU e Sebrae lançam guia prático para micro e pequenas empresas",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/integridade-cabe-no-seu-negocio-cgu-e-sebrae-lancam-guia-pratico-para-micro-e-pequenas-empresas",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU apresenta terceiro e quarto volumes da Coleção Ouvidoria na Prática em live",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-apresenta-terceiro-e-quarto-volumes-da-colecao-ouvidoria-na-pratica-em-live",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU lança Guia sobre Avaliação de Serviços Públicos",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-guia-sobre-avaliacao-de-servicos-publicos",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU inicia testes para registro de manifestações no Fala.BR pelo WhatsApp e anuncia novas funcionalidades da plataforma",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-inicia-testes-para-registro-de-manifestacoes-no-fala-br-pelo-whatsapp-e-anuncia-novas-funcionalidades-da-plataforma",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU celebra Dia Internacional contra a Corrupção e apresenta balanço do Plano de Integridade com mais da metade das ações concluídas",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/dia-internacional-contra-a-corrupcao",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU registra segundo maior número anual de operações especiais com a PF da história",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-registra-segundo-maior-numero-anual-de-operacoes-especiais-com-a-pf-da-historia",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU promove debate sobre transparência das agendas públicas na 5ª edição do Desconflitando",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-promove-debate-sobre-transparencia-das-agendas-publicas-na-5a-edicao-do-desconflitando",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU lança Guia de Diretrizes para o Desenvolvimento de Ouvidorias Estratégicas",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-guia-de-diretrizes-para-o-desenvolvimento-de-ouvidorias-estrategicas",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "Educação cidadã passa a ter semana nacional no calendário oficial",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/educacao-cidada-passa-a-ter-semana-nacional-no-calendario-oficial",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU destaca papel estratégico das ouvidorias no 2º Encontro de Ouvidorias da Educação Federal",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-destaca-papel-estrategico-das-ouvidorias-no-2o-encontro-de-ouvidorias-da-educacao-federal",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU e PF investigam rede de lavagem de dinheiro ligada a desvios de recursos da saúde",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-rede-de-lavagem-de-dinheiro-ligada-a-desvios-de-recursos-da-saude",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU, PF e MPF apuram irregularidades em ações de manutenção rodoviária em MG e PA",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-pf-e-mpf-apuram-irregularidades-em-acoes-de-manutencao-rodoviaria-em-mg-e-pa",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "CGU | Notícias",
+      "titulo": "CGU e PF apuram irregularidades na locação de veículos e transporte de pessoas em PE",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-irregularidades-na-locacao-de-veiculos-e-transporte-de-pessoas-em-pe",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "ONS | Notícias",
-      "titulo": "ONS registra recorde de 8,1 milhões de downloads no Portal de Dados Abertos",
-      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13676",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANEEL | Últimas Notícias",
-      "titulo": "Energias da Floresta: ANEEL promove sessão de cinema sobre os desafios do acesso à energia na Amazônia",
-      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/energias-da-floresta-aneel-promove-sessao-de-cinema-sobre-os-desafios-do-acesso-a-energia-na-amazonia",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Ministério do Meio Ambiente | Notícias",
-      "titulo": "Conselho Nacional dos Povos e Comunidades Tradicionais empossa novos conselheiros para o biênio 2026–2028",
-      "url": "https://www.gov.br/mma/pt-br/noticias/conselho-nacional-dos-povos-e-comunidades-tradicionais-empossa-novos-conselheiros-para-o-bienio-202620132028",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Ministério do Meio Ambiente | Notícias",
-      "titulo": "Projeto Enraíza fortalece organizações comunitárias e amplia acesso a políticas públicas no Cerrado e no Pantanal",
-      "url": "https://www.gov.br/mma/pt-br/noticias/projeto-enraiza-fortalece-organizacoes-comunitarias-e-amplia-acesso-a-politicas-publicas-no-cerrado-e-no-pantanal",
+      "titulo": "ONS realiza webinar sobre a Sistemática da 1ª Temporada de Acesso de 2027",
+      "url": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13694",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Ministro André de Paula celebra os 40 anos do Fundo de Defesa da Economia Cafeeira",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/ministro-andre-de-paula-celebra-os-40-anos-do-fundo-de-defesa-da-economia-cafeeira",
+      "titulo": "Ministro André de Paula realiza primeira entrega da Medalha Mérito da Defesa Agropecuária",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-realiza-primeira-entrega-da-medalha-merito-da-defesa-agropecuaria",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Votação sobre a retomada das exportações brasileiras de carne de aves e mel à União Europeia",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/votacao-sobre-a-retomada-das-exportacoes-brasileiras-de-carne-de-aves-e-mel-a-uniao-europeia",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Ministério da Agricultura | Notícias",
-      "titulo": "Crédito rural para a agricultura empresarial soma R$ 182,2 bilhões nos cinco primeiros meses da safra 2026/2027",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027",
+      "titulo": "Santa Maria de Jetibá é o primeiro município do Espírito Santo a obter equivalência direta ao Sisbi-POA",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/santa-maria-de-jetiba-e-o-primeiro-municipio-do-espirito-santo-a-obter-equivalencia-direta-ao-sisbi-poa",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
@@ -936,100 +1386,37 @@
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "COAF | Notícias",
-      "titulo": "Foz do Iguaçu: Coaf inaugura terceira unidade regional",
-      "url": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/foz-do-iguacu-coaf-inaugura-terceira-unidade-regional",
+      "fonte": "Kollemata | Decretos",
+      "titulo": "Artigo – Estruturação da cessão de precatórios com fé pública e a nova arquitetura normativa do CNJ – Por Cintia Calais",
+      "url": "https://sinoreg-es.org.br/artigo-estruturacao-da-cessao-de-precatorios-com-fe-publica-e-a-nova-arquitetura-normativa-do-cnj-por-cintia-calais/",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "Kollemata | Decretos",
-      "titulo": "IBGE divulga Estatística do Registro Civil de 2025; número de nascimentos aumenta em 2025 após seis anos de queda",
-      "url": "https://sinoreg-es.org.br/ibge-divulga-estatistica-do-registro-civil-de-2025-numero-de-nascimentos-aumenta-em-2025-apos-seis-anos-de-queda/",
+      "titulo": "Artigo – Ars Notariae: Os notários na literatura e a literatura dos notários – Por Alexandre Gonçalves Kassama",
+      "url": "https://sinoreg-es.org.br/artigo-ars-notariae-os-notarios-na-literatura-e-a-literatura-dos-notarios-por-alexandre-goncalves-kassama/",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Kollemata | Decretos",
+      "titulo": "Dezembro é o mês preferido do brasileiro para se casar; veja o ranking",
+      "url": "https://sinoreg-es.org.br/dezembro-e-o-mes-preferido-do-brasileiro-para-se-casar-veja-o-ranking/",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel recebe três Selos Ouro de Boas Práticas Regulatórias",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-recebe-tres-selos-ouro-de-boas-praticas-regulatorias",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel participa de seminário sobre os três anos do Comitê Nacional de Cibersegurança",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-participa-de-seminario-sobre-os-tres-anos-do-comite-nacional-de-ciberseguranca",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANATEL | Notícias",
-      "titulo": "Anatel participa da X Conferência do eLAC2028 e de reuniões bilaterais com o Chile",
-      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-participa-da-x-conferencia-do-elac2028-e-de-reunioes-bilaterais-com-o-chile",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "SUSEP | Notícias",
-      "titulo": "Manutenção programada nos sistemas da Susep",
-      "url": "https://www.gov.br/susep/pt-br/central-de-conteudos/noticias/2026/dezembro/manutencao-programada-nos-sistemas-da-susep",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "SUSEP | Notícias",
-      "titulo": "Corregedoria da Susep alcança grupo de melhor avaliação no IDECOR 2026",
-      "url": "https://www.gov.br/susep/pt-br/central-de-conteudos/noticias/2026/dezembro/corregedoria-da-susep-alcanca-grupo-de-melhor-avaliacao-no-idecor-2026",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "SUSEP | Notícias",
-      "titulo": "Setor supervisionado pela Susep registra quase R$ 350 bilhões em receitas até outubro",
-      "url": "https://www.gov.br/susep/pt-br/central-de-conteudos/noticias/2026/dezembro/setor-supervisionado-pela-susep-registra-quase-r-350-bilhoes-em-receitas-ate-outubro",
+      "titulo": "Anatel divulga números temporários de telefone de suas unidades em todo o país",
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-divulga-numeros-temporarios-de-telefone-de-suas-unidades-em-todo-o-pais",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
       "fonte": "ANTT | Notícias - Defeso Eleitoral",
-      "titulo": "ANTT e RioSP inauguram exposição fotográfica sobre a Operação Romaria Segura 2026",
-      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-e-riosp-inauguram-exposicao-fotografica-sobre-a-operacao-romaria-segura-2026",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANTT | Notícias - Defeso Eleitoral",
-      "titulo": "PRÊMIO ANTT DESTAQUES 2026",
-      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/premio-antt-destaques-2026",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANTT | Notícias - Defeso Eleitoral",
-      "titulo": "ANTT celebra a excelência no transporte terrestre e premia os vencedores do Destaques 2026",
-      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-celebra-a-excelencia-no-transporte-terrestre-e-premia-os-vencedores-do-destaques-2026",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "ANTT | Notícias - Defeso Eleitoral",
-      "titulo": "ANTT coordena quase 1,8 mil ações educativas e alcança mais de 3,3 milhões de pessoas nas rodovias",
-      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-coordena-quase-1-8-mil-acoes-educativas-e-alcanca-mais-de-3-3-milhoes-de-pessoas-nas-rodovias-1",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Custo do frete rodoviário estabiliza em novembro de 2026",
-      "url": "https://us.list-manage.com/9TjA_HYPQSY?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Associação aponta desafios e queda de lucro para o mercado global de aviação em 2027",
-      "url": "https://us.list-manage.com/19ihFfCex0Y?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "titulo": "Áreas de escape já salvaram mais de 1,7 mil vidas em rodovias concedidas sob regulação da ANTT",
+      "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/areas-de-escape-ja-salvaram-mais-de-1-7-mil-vidas-em-rodovias-concedidas-sob-regulacao-da-antt",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
@@ -1055,23 +1442,79 @@
       "acao_revisao": "sem_radar"
     },
     {
+      "fonte": "Agência iNFRA",
+      "titulo": "Acordo da CVM com diretores da Azul",
+      "url": "https://us.list-manage.com/vUDoNGd7EV0?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "Agência iNFRA",
+      "titulo": "Crescimento da Latam em novembro sustentado por voos internacionais",
+      "url": "https://us.list-manage.com/G78zxbonDSp?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "IRIB realiza Assembleias Gerais Ordinária e Extraordinária",
+      "url": "https://us.list-manage.com/lde6wS8hdZN?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=ISKJM5aZKbc7v02dz2WJcYnwdRaBnqYoCHqIncp-PbzAaIB9s57PdS0s0ZGc",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "RDI em Debate: última live de 2026 será transmitida HOJE",
+      "url": "https://us.list-manage.com/qS2BeeaOo7i?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=6K_Q0Gx5ymoM0lwFwIOIpzuJUJ_8RgcNHp7mB8ZTMLX__EcTPqrO8jJI-0IN",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "V Jornada de Direito Processual Civil: prazo para envio de propostas de enunciados se encerrará no dia 21 de dezembro",
+      "url": "https://us.list-manage.com/i1nwD1AgxvN?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=0y5U1jPZKw2PGsjkoJICbqAl-CPDX3SUEDz1z_XqRch1Ggh-QfBZzOkOVoAA",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "IRIB e UNIREGISTRAL firmam parceria para oferecer descontos em diversos cursos!",
+      "url": "https://us.list-manage.com/89pIgO67eou?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=1BJAsIxbfKdQe9594X_1EQge2weO5xCwOYSdj8Bqy0teFkyWJURje46f1WGj",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "Mestrado e Doutorado em Direito na UNISC: inscrições abertas!",
+      "url": "https://us.list-manage.com/197vrGSlLXP?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=vgvJOlKq3YV9OMZ64fxpTjxwxhrcYhxmD7CxzCDl3ppGpMMK2QQtTKtU-RGc",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "IRIB e UNIREGISTRAL firmam parceria para oferecer descontos em diversos cursos!",
+      "url": "https://us.list-manage.com/PNweLHGnciC?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=YtRML1xOQkFgPMt24pT39BcnGzxlVbIn40YCEL54En3v1xML0S1BhJ6Lg26w",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
+      "fonte": "IRIB",
+      "titulo": "Mestrado e Doutorado em Direito na UNISC: inscrições abertas!",
+      "url": "https://us.list-manage.com/7d3Poa7cMsV?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=IV6RD1lQeo5s-K4KhHCmS__3o1rHFo9f8Onpv0IHputpIRsEUV61mZ_LmFqE",
+      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
+      "acao_revisao": "sem_radar"
+    },
+    {
       "fonte": "Tributário.com",
-      "titulo": "Receita Federal oficializa contratação da FGV para novo concurso da carreira tributária e aduaneira",
-      "url": "https://info.tributario.com.br/gr/c/MZh_UCclE1zrjBevlPolNpnLTni0a4DCAiAMw4GxcV3fSkmb2h298rc7gDm4Qs45ElauugwePjh_KJVZrnBKOpv2aZ_8XKw_nvAqfysIeIi_mnaA5k8kVdSwlXKfXHoTWWKUXb2YfPm5WccLSweqDH-nPrvMjlZ5pYSLmMficLKgUwMdAs0juY-ejXSt5xrl-75eWcmAZsGSEjXCzJwNdMSW21Ac2wjzNhj3ewPft-o",
+      "titulo": "Reforma tributária: 71% dos profissionais contábeis preveem aumento dos honorários",
+      "url": "https://info.tributario.com.br/gk/c/Mco5-fsQMkn1MLxUrVE_ipCabkNRXKxjgz5ygu3PXkmcZwtIKSiYoxhsRJAGUNG2PesshJQ6unp7e6Ze_3ltNpqRypCw7b6Bp4zvsQAA6VUBDsuL6Yp76fZfcwgD3CDp3riQ6sVQ2GsZWu3qx6bv4dK0kLVGwFM8szUYDys-7G3EQpv5yngNY9MkHNSewdNxckCaN4gTxAl4gW2qikaj4afHqm0OMDZMn80FxZtZ",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     },
     {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Alterações Corporativas no Setor Tributário",
-      "url": "https://us.list-manage.com/molT9aI4MmG?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
-      "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
-      "acao_revisao": "sem_radar"
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Alterações Corporativas no Mercado Tributário",
-      "url": "https://us.list-manage.com/2QXl5hVJqs9?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
+      "fonte": "Tributário.com",
+      "titulo": "A Sefaz do Acre normaliza sistemas e atendimento fiscal após ataque cibernético em central integrada",
+      "url": "https://info.tributario.com.br/gp/cl/Mf-RAYlL9H3LpnH07POKA_-xRKl3nyoEn39Jl1tN29G_w7YjzYfhUx7H8_ilxFQsFZn-kVnJKTUTN1pBpLUYU3lzbMywJUNM5hd2gWTk1Q07h9PHedxKJ7iyEA109LXBfUBP-_2FMMhBkBRAWJ2kxSfFRR2va076TC5F5SKJtCjbopofHuyMGB7AmfcaV6ATlWp_QtdMRi1vi1R9O5va7W-phKfetFB0LGoHa7Nj6JiA5jH28Q",
       "motivo": "Chegou sem Radar definido e nenhum Radar foi atribuído na revisão.",
       "acao_revisao": "sem_radar"
     }
@@ -1276,10 +1719,26 @@
   },
   "noticias_em_outras_publicacoes": [
     {
+      "radar": "direito-tributario",
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "PORTARIA INTERMINISTERIAL MDIC/MCTI Nº 208, DE 9 DE DEZEMBRO DE 2026 (Ministério do Desenvolvimento, Indústria, Comércio e Serviços)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=71",
+      "origem": "scraper",
+      "publicada_em": "OutrasPublicacoes"
+    },
+    {
+      "radar": "direito-tributario",
+      "fonte": "Diário Oficial da União | Seção 1",
+      "titulo": "PORTARIA INTERMINISTERIAL MDIC/MCTI Nº 207, DE 8 DE DEZEMBRO DE 2026 (Ministério do Desenvolvimento, Indústria, Comércio e Serviços)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=70",
+      "origem": "scraper",
+      "publicada_em": "OutrasPublicacoes"
+    },
+    {
       "radar": "societario-ma",
       "fonte": "Diário Oficial da União | Seção 1",
-      "titulo": "DESPACHOs DO SUPERINTENDENTE-geral (Conselho Administrativo de Defesa Econômica)",
-      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=113",
+      "titulo": "DESPACHO DO SUPERINTENDENTE-geral (Conselho Administrativo de Defesa Econômica)",
+      "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=143",
       "origem": "scraper",
       "publicada_em": "OutrasPublicacoes"
     }
@@ -1298,8 +1757,8 @@
       "previa": "email_trabalhista-empresarial.html",
       "total_itens": 3,
       "secoes_publicadas": [
-        "DestaquesDOU",
-        "DiarioOficialDaUniao"
+        "DiarioOficialDaUniao",
+        "Planalto"
       ]
     },
     {
@@ -1308,12 +1767,15 @@
       "template": "Template_Radar Tributário.msg",
       "arquivo": "email_direito-tributario.eml",
       "previa": "email_direito-tributario.html",
-      "total_itens": 13,
+      "total_itens": 32,
       "secoes_publicadas": [
-        "DestaquesDOU",
         "DiarioOficialUniao",
         "MinisterioFazenda",
-        "PortalReformaTributaria"
+        "OutrasPublicacoes",
+        "Planalto",
+        "PortalReformaTributaria",
+        "ReceitaFederal",
+        "TributarioCom"
       ]
     },
     {
@@ -1333,11 +1795,13 @@
       "template": "Template_Radar Mercado de Capitais e Fundos de Investimento.msg",
       "arquivo": "email_mercado-capitais-fundos.eml",
       "previa": "email_mercado-capitais-fundos.html",
-      "total_itens": 10,
+      "total_itens": 15,
       "secoes_publicadas": [
+        "B3",
         "BancoCentral",
         "CVM",
-        "DiarioOficialUniao"
+        "DiarioOficialUniao",
+        "MinisterioFazenda"
       ]
     },
     {
@@ -1346,19 +1810,21 @@
       "template": "Template_Radar Regulatório e Óleo e Gás.msg",
       "arquivo": "email_regulatorio-oleo-gas.eml",
       "previa": "email_regulatorio-oleo-gas.html",
-      "total_itens": 43,
+      "total_itens": 49,
       "secoes_publicadas": [
         "ANATEL",
+        "ANEEL",
         "ANTAQ",
         "ANTT",
         "ANVISA",
         "AgenciaINFRA",
         "CADE",
         "DiarioOficialUniao",
+        "INFRAEnergia",
         "MDIC",
         "MEC",
-        "MME",
-        "MinisterioFazenda"
+        "Planalto",
+        "SENACON"
       ]
     },
     {
@@ -1367,16 +1833,16 @@
       "template": "Template_Radar Negócios Imobiliários e Infraestrutura.msg",
       "arquivo": "email_imobiliario-infraestrutura.eml",
       "previa": "email_imobiliario-infraestrutura.html",
-      "total_itens": 24,
+      "total_itens": 38,
       "secoes_publicadas": [
-        "ANATEL",
-        "ANTAQ",
+        "ANEEL",
         "ANTT",
         "AgenciaINFRA",
+        "CCEE",
         "DiarioOficialUniao",
-        "Kollemata",
-        "MME",
-        "MinisterioFazenda"
+        "INFRAEnergia",
+        "IRIB",
+        "ONS"
       ]
     },
     {
@@ -1385,9 +1851,11 @@
       "template": "Template_Radar Ambiental e ESG.msg",
       "arquivo": "email_ambiental-esg.eml",
       "previa": "email_ambiental-esg.html",
-      "total_itens": 9,
+      "total_itens": 8,
       "secoes_publicadas": [
+        "ANTT",
         "DiarioOficialUniao",
+        "MAPA",
         "MinisterioFazenda",
         "MinisterioMeioAmbiente"
       ]
@@ -1398,10 +1866,13 @@
       "template": "Template_Radar Propriedade Intelectual_ Tecnologia e Privacidade.msg",
       "arquivo": "email_propriedade-intelectual.eml",
       "previa": "email_propriedade-intelectual.html",
-      "total_itens": 2,
+      "total_itens": 5,
       "secoes_publicadas": [
         "ANPD",
-        "INPI"
+        "DiarioOficialUniao",
+        "INPI",
+        "Planalto",
+        "SENACON"
       ]
     },
     {
@@ -1410,10 +1881,10 @@
       "template": "Template_Radar Solução de Conflitos.msg",
       "arquivo": "email_contencioso-civel.eml",
       "previa": "email_contencioso-civel.html",
-      "total_itens": 2,
+      "total_itens": 3,
       "secoes_publicadas": [
-        "DestaquesDOU",
-        "DiarioOficialUniao"
+        "DiarioOficialUniao",
+        "Planalto"
       ]
     }
   ]
