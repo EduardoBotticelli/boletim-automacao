@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T08:04:44-03:00",
+  "atualizado_em": "2026-12-11T16:28:29-03:00",
   "itens": [
     {
       "fonte": "RC Ambiental",
@@ -4936,6 +4936,94 @@
       "data": "2026-12-11",
       "descricao": "Estudo aborda o impacto da substituição das contribuições sociais sobre o lucro de empresas tributadas pelo regime real no ano de dois mil e vinte e sete.",
       "disponibilizado_em": "2026-12-11T08:04:44-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Aprovação da alíquota de referência da CBS pelo Senado",
+      "url": "https://mailchi.mp/reformatributaria/entenda-o-que-mudou-no-regulamento-20-da-cbs-1337704?e=0a40fae0de",
+      "data": "2026-12-10",
+      "descricao": "O Senado Federal fixou em 10,5% a alíquota de referência da CBS para o ano de 2027, o que representa um recuo frente ao patamar de 11,3% calculado anteriormente pelo Tribunal de Contas da União. O ajuste decorre do relatório do senador Eduardo Braga, que alterou critérios metodológicos ao adotar um hiato de conformidade de 12,5% e estipular o ano-base de 2024 para as projeções de arrecadação.",
+      "disponibilizado_em": "2026-12-11T16:28:29-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Publicação de atos conjuntos pelo Fisco",
+      "url": "https://us.list-manage.com/GivmoXLm5oT?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-10",
+      "descricao": "A Receita Federal tem previsão de emitir um total de 30 atos conjuntos até o encerramento do ano.",
+      "disponibilizado_em": "2026-12-11T16:28:29-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Pesquisa da ROIT sobre a preparação das empresas para a CBS",
+      "url": "https://us.list-manage.com/17SJprF5MRB?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-10",
+      "descricao": "Um levantamento conduzido pela ROIT entre 4 e 10 de novembro apontou que apenas 24% das empresas se consideram prontas para a CBS, enquanto 59% estão parcialmente preparadas e 17% ainda enfrentam grandes ajustes. Entre os respondentes, 13% adaptaram e testaram sistemas, 21% realizaram simulações de caixa e plano de ação, e 4% revisaram contratos com clientes e fornecedores.",
+      "disponibilizado_em": "2026-12-11T16:28:29-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Ação no STF movida por confederações empresariais",
+      "url": "https://us.list-manage.com/eF9sRphgnsc?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-10",
+      "descricao": "O Supremo Tribunal Federal avaliará a emissão de liminar para definir se a cobrança da CBS terá início em três semanas, em decorrência de ação ajuizada em novembro pela Confederação da Agricultura e Pecuária do Brasil, pela Confederação Nacional do Comércio de Bens, Serviços e Turismo e pela Confederação Nacional do Transporte.",
+      "disponibilizado_em": "2026-12-11T16:28:29-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Renegociação de contratos corporativos devido à CBS",
+      "url": "https://us.list-manage.com/lyTfyecLB1e?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-10",
+      "descricao": "A diretora comercial da ROIT, Betina Marques, declarou em podcast que as companhias já estão renegociando acordos comerciais com fornecedores por conta da transição para a CBS, visto que o crédito tributário passa a estar condicionado ao efetivo pagamento pelo vendedor, exigindo alterações em prazos, preços e multas contratuais.",
+      "disponibilizado_em": "2026-12-11T16:28:29-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Ampliação de Perguntas e Respostas da CSLL pela Receita",
+      "url": "https://us.list-manage.com/TAy7nPhmQVw?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-10",
+      "descricao": "A Receita Federal incorporou novas explicações ao seu canal de Perguntas e Respostas referente ao Adicional da CSLL.",
+      "disponibilizado_em": "2026-12-11T16:28:29-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Adiamento de recolhimento de CBS e IBS sobre importações",
+      "url": "https://us.list-manage.com/2VO2LDswa15?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-10",
+      "descricao": "O Fisco estipulou nova data para o pagamento de CBS e IBS incidentes sobre importações efetuadas por meio de remessas internacionais.",
+      "disponibilizado_em": "2026-12-11T16:28:29-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Entrada em produção de releases da Nota Fiscal de Serviço",
+      "url": "https://us.list-manage.com/SxVKpEfEIft?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-10",
+      "descricao": "Os releases 1, 2 e 3 da Nota Fiscal de Serviço vinculados à Nota Técnica 009 passaram a vigorar em produção com atraso de um dia.",
+      "disponibilizado_em": "2026-12-11T16:28:29-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Manifestação da Fazenda sobre neutralidade da CBS",
+      "url": "https://us.list-manage.com/gtP3vjci9lx?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-10",
+      "descricao": "O Ministério da Fazenda declarou formalmente a existência de acordo com o senador Eduardo Braga, atestando que a alíquota de 10,5% para a CBS preserva a neutralidade fiscal.",
+      "disponibilizado_em": "2026-12-11T16:28:29-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Promoção de socia na área tributária do Machado Meyer",
+      "url": "https://us.list-manage.com/9PhChCAWHT0?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-10",
+      "descricao": "Janaína Castro ascendeu ao cargo de sócia da prática tributária do escritório Machado Meyer, na unidade de Brasília.",
+      "disponibilizado_em": "2026-12-11T16:28:29-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Nova socia na área tributária do Demarest",
+      "url": "https://us.list-manage.com/zb7zEKc33E2?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-10",
+      "descricao": "Karen Sayuri Teruya integrará o quadro societário da divisão tributária do escritório Demarest a partir de 1º de janeiro de 2027.",
+      "disponibilizado_em": "2026-12-11T16:28:29-03:00"
     }
   ]
 }
