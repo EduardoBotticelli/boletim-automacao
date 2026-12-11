@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T17:03:46-03:00",
+  "atualizado_em": "2026-12-11T07:02:29-03:00",
   "itens": [
     {
       "fonte": "RC Ambiental",
@@ -4720,6 +4720,30 @@
       "data": "2026-12-10",
       "descricao": "O registro contábil de benefício fiscal relativo à contribuição sobre mercadorias armazenadas gera impactos diretos na apuração dos tributos sobre o lucro das empresas.",
       "disponibilizado_em": "2026-12-10T17:03:46-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Aprovação da alíquota da CBS pelo Senado",
+      "url": "https://mailchi.mp/reformatributaria/entenda-o-que-mudou-no-regulamento-20-da-cbs-1337705?e=08f264a7e5",
+      "data": "2026-12-10",
+      "descricao": "O Senado Federal aprovou a taxa de referência de 10,5% para a CBS em 2027, incorporando ajustes metodológicos relacionados ao hiato de conformidade e à seleção do ano-base de projeção de arrecadação.",
+      "disponibilizado_em": "2026-12-11T07:02:29-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Aprovação da PEC sobre o IPI",
+      "url": "https://us.list-manage.com/99sqvXUyIW_?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
+      "data": "2026-12-10",
+      "descricao": "O plenário aprovou em dois turnos a PEC 26 de 2026 para estender a vigência do IPI sobre mercadorias atingidas pelo Imposto Seletivo a partir de 2027, garantindo também o aproveitamento de saldos acumulados de PIS/Pasep e Cofins para abatimento de débitos da CBS.",
+      "disponibilizado_em": "2026-12-11T07:02:29-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Nota técnica da Receita Federal sobre adiamento da reforma",
+      "url": "https://us.list-manage.com/14AhhiDrmjc?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
+      "data": "2026-12-10",
+      "descricao": "A Receita informou ao STF, no âmbito da ADI 8.053, que um eventual adiamento de 1 ano na nova etapa tributária provocaria uma retração de R$ 65,46 bilhões na arrecadação federal de 2027.",
+      "disponibilizado_em": "2026-12-11T07:02:29-03:00"
     }
   ]
 }
