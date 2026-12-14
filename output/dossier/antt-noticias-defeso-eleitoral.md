@@ -49,6 +49,33 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+AVISO DE PAUTA
+
+[Com fiscalização da ANTT, nova ponte na BR-116 amplia segurança e capacidade de tráfego em Governador Valadares (MG)](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/com-fiscalizacao-da-antt-nova-ponte-na-br-116-amplia-seguranca-e-capacidade-de-trafego-em-governador-valadares-mg)
+
+11/12/2026
+
+-
+Com investimento de R$ 309 milhões, conjunto de obras inclui duplicação de 9,1 quilômetros da rodovia e novas estruturas para melhorar a mobilidade e a segurança viária na região
+
+FERROVIAS
+
+[ANTT divulga locais das últimas sessões da Audiência Pública sobre a Ferrovia Transnordestina](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-divulga-locais-das-ultimas-sessoes-da-audiencia-publica-sobre-a-ferrovia-transnordestina)
+
+11/12/2026
+
+-
+Encontros serão realizados em São Luís (MA) e Fortaleza (CE), nos dias 14 e 16 de dezembro; contribuições da sociedade podem ser enviadas até 15 de janeiro de 2027
+
+LEILÃO
+
+[Lucena Infraestrutura vence leilão da Rota do Pequi com deságio de 12,60%](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/lucena-infraestrutura-vence-leilao-da-rota-do-pequi-com-desagio-de-12-60)
+
+11/12/2026
+
+-
+Certame realizado pela ANTT prevê R$ 7,23 bilhões em investimentos e custos operacionais e melhorias em 211,6 quilômetros das rodovias BR-060 e BR-153, entre o Distrito Federal e Goiás
+
 NOTA À IMPRENSA
 
 [ANTT comunica suspensão temporária do leilão da Rota Agro Central](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-comunica-suspensao-temporaria-do-leilao-da-rota-agro-central)
@@ -291,33 +318,6 @@ PLANEJAMENTO
 
 -
 Plano Nacional de Logística reúne 112 objetivos e 31 eixos prioritários para orientar investimentos, modernizar a infraestrutura, melhorar o transporte de cargas e passageiros e ampliar a integração entre as regiões brasileiras
-
-BALANÇO DE NOVEMBRO
-
-[ANTT avança em investimentos, segurança viária e modernização dos transportes em novembro](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-avanca-em-investimentos-seguranca-viaria-e-modernizacao-dos-transportes-em-novembro)
-
-01/12/2026
-
--
-Com projeção de R$ 100 bilhões em investimentos nos próximos quatro anos, Agência encerra o mês com avanços nas concessões, na inovação tecnológica, na fiscalização e na proteção dos direitos dos usuários
-
-TRANSPARÊNCIA
-
-[ANTT aprova revisão e reajuste das tarifas de pedágio da Motiva Paraná](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-aprova-revisao-e-reajuste-das-tarifas-de-pedagio-da-motiva-parana)
-
-01/12/2026
-
--
-Atualização abrange as sete praças de pedágio da concessão, considera a variação do IPCA de 5,76% e contempla a destinação de recursos para obras de ampliação da infraestrutura rodoviária
-
-PRÊMIO ANTT DESTAQUES 2026
-
-[ANTT divulga finalistas do Prêmio ANTT Destaques 2026](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-divulga-finalistas-do-premio-antt-destaques-2026)
-
-30/11/2026
-
--
-Ao todo, são 81 finalistas em 27 categorias, três em cada uma, que abrangem os segmentos do setor de transportes terrestres regulados pela Agência. Vencedores serão anunciados no dia 8 de dezembro, durante cerimônia na sede da ANTT, em Brasília (DF)
 
 «
 Anterior

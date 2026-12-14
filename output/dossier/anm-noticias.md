@@ -1,5 +1,175 @@
 id="content-core">
 
+[Diretoria Colegiada revoga decisão que suspendia cobrança de royalties](https://www.gov.br/anm/pt-br/assuntos/noticias/diretoria-colegiada-revoga-decisao-que-suspendia-cobranca-de-royalties)
+
+Medida foi tornada sem efeito por unanimidade em razão dos riscos de prescrição e decadência de créditos e potenciais atrasos na distribuição da CFEM aos entes
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+11/12/2026
+
+16h21
+
+Notícia
+
+[35ª Reunião Extraordinária Pública da Diretoria Colegiada](https://www.gov.br/anm/pt-br/assuntos/noticias/35a-reuniao-extraordinaria-publica-da-diretoria-colegiada)
+
+Encontro deliberativo será realizado de forma remota e transmitido ao vivo pelo canal oficial da agência no YouTube
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+11/12/2026
+
+14h56
+
+Notícia
+
+[Minas Gerais e Pará concentram quase 80% dos repasses estaduais de CFEM](https://www.gov.br/anm/pt-br/assuntos/noticias/minas-gerais-e-para-concentram-quase-80-dos-repasses-estaduais-de-cfem)
+
+Agência registra distribuição de R$ 424,4 milhões a estados e municípios; parcela destinada aos governos estaduais soma R$ 84,9 milhões
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[CFEM](https://www.gov.br/anm/@@search?SearchableText=CFEM)
+
+[Arrecadação](https://www.gov.br/anm/@@search?SearchableText=Arrecadação)
+
+publicado
+
+11/12/2026
+
+14h38
+
+Notícia
+
+[Nova plataforma cruza dados para identificar lavra ilegal e abandono de mina](https://www.gov.br/anm/pt-br/assuntos/noticias/nova-plataforma-cruza-dados-para-identificar-lavra-ilegal-e-abandono-de-mina)
+
+Sistema de Análise Remota da Mineração (SARM) utiliza catálogo de imagens de satélite em alta resolução e integra bases para apoiar ações de fiscalização
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+11/12/2026
+
+11h06
+
+Notícia
+
+[Prêmio de reconhecimento às boas práticas regulatórias reúne autoridades em Brasília](https://www.gov.br/anm/pt-br/assuntos/noticias/premio-de-reconhecimento-as-boas-praticas-regulatorias-reune-autoridades-em-brasilia)
+
+Diretores e superintendentes acompanharam Prêmio ANTT Destaques 2026, que valoriza projetos inovadores para o transporte terrestre no país
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+11/12/2026
+
+10h52
+
+Notícia
+
+[No Senado, Agência reforça disposição ao diálogo com povos originários](https://www.gov.br/anm/pt-br/assuntos/noticias/no-senado-agencia-reforca-disposicao-ao-dialogo-com-povos-originarios)
+
+Audiência pública reuniu subsídios para nova lei que regulamente a consulta livre, prévia e informada de comunidades indígenas sobre projetos minerários
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+11/12/2026
+
+10h31
+
+Notícia
+
+[Regulação mineral pauta agenda técnica em Palmas](https://www.gov.br/anm/pt-br/assuntos/noticias/regulacao-mineral-pauta-agenda-tecnica-em-palmas)
+
+Visita à gerência do Tocantins integra o trabalho de aproximação entre a sede e as unidades regionais, com ampliação prevista para 2027.
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[Tocantins](https://www.gov.br/anm/@@search?SearchableText=Tocantins)
+
+[Amapá](https://www.gov.br/anm/@@search?SearchableText=Amapá)
+
+[Amazonas](https://www.gov.br/anm/@@search?SearchableText=Amazonas)
+
+[Pará](https://www.gov.br/anm/@@search?SearchableText=Pará)
+
+[Rondônia](https://www.gov.br/anm/@@search?SearchableText=Rondônia)
+
+[Roraima](https://www.gov.br/anm/@@search?SearchableText=Roraima)
+
+publicado
+
+11/12/2026
+
+10h13
+
+Notícia
+
 [Diretoria Colegiada marca reunião extraordinária pública para 16 de dezembro](https://www.gov.br/anm/pt-br/assuntos/noticias/diretoria-colegiada-marca-reuniao-extraordinaria-publica-para-16-de-dezembro)
 
 A sessão ocorrerá na data prevista para a 92ª Reunião Ordinária Pública, cancelada pelo colegiado.
@@ -567,174 +737,6 @@ publicado
 19/11/2026
 
 15h44
-
-Notícia
-
-[91ª Reunião Ordinária Pública da Diretoria Colegiada](https://www.gov.br/anm/pt-br/assuntos/noticias/91a-reuniao-ordinaria-publica-da-diretoria-colegiada)
-
-Encontro deliberativo será realizado de forma remota e transmitido ao vivo pelo canal oficial da agência no YouTube
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[ROP](https://www.gov.br/anm/@@search?SearchableText=ROP)
-
-publicado
-
-19/11/2026
-
-13h06
-
-Notícia
-
-[Regulação e minas inteligentes projetam caminho para setor nacional de agregados](https://www.gov.br/anm/pt-br/assuntos/noticias/regulacao-e-minas-inteligentes-projetam-caminho-para-setor-nacional-de-agregados)
-
-Representantes de países como China, Canadá, Bélgica e Espanha compartilham principais tendências e desafios internacionais no mercado de agregados da construção
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-18/11/2026
-
-13h29
-
-Notícia
-
-[Três cidades do Pará concentram quase um terço dos royalties repassados a municípios](https://www.gov.br/anm/pt-br/assuntos/noticias/tres-cidades-do-para-concentram-quase-um-terco-dos-royalties-repassados-a-municipios)
-
-Distribuição de novembro soma R$ 473,6 milhões. Agência prepara chamamento para reunir dados sobre a aplicação da receita mineral pelas prefeituras
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[CFEM](https://www.gov.br/anm/@@search?SearchableText=CFEM)
-
-[Distribuição CFEM](https://www.gov.br/anm/@@search?SearchableText=Distribuição%20CFEM)
-
-publicado
-
-18/11/2026
-
-13h02
-
-Notícia
-
-[Equilibrar interesses e crescimento ordenado desafiam mineração de agregados](https://www.gov.br/anm/pt-br/assuntos/noticias/equilibrar-interesses-e-crescimento-ordenado-desafiam-mineracao-de-agregados)
-
-Para especialistas, instrumentos de ordenamento territorial devem ser modernizados com participação social para garantir a sustentabilidade do segmento de areia, brita e cascalho
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[São Paulo](https://www.gov.br/anm/@@search?SearchableText=São%20Paulo)
-
-publicado
-
-17/11/2026
-
-16h02
-
-Notícia
-
-[Publicada a lista provisória dos municípios afetados beneficiários da CFEM](https://www.gov.br/anm/pt-br/assuntos/noticias/anm-publica-lista-provisoria-de-entes-federativos-afetados-beneficiarios-da-cfem-apos-analise-de-recursos-de-1a-instancia)
-
-Relação contempla municípios impactados por ferrovias, portos, dutovias e estruturas de mineração; prazo para novos recursos vai até 27 de novembro
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[CFEM](https://www.gov.br/anm/@@search?SearchableText=CFEM)
-
-publicado
-
-17/11/2026
-
-13h25
-
-Notícia
-
-[Nova edição do Horizonte Mineral destaca os desafios e avanços da regulação mineral](https://www.gov.br/anm/pt-br/assuntos/noticias/nova-edicao-do-horizonte-mineral-destaca-os-desafios-e-avancos-da-regulacao-mineral)
-
-Publicação da ANM reúne reportagens sobre participação social, construção de normas, inovação e aperfeiçoamento regulatório
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Publicação](https://www.gov.br/anm/@@search?SearchableText=Publicação)
-
-publicado
-
-16/11/2026
-
-13h33
-
-Notícia
-
-[Autoridades debatem papel de agregados como motor de desenvolvimento do Brasil](https://www.gov.br/anm/pt-br/assuntos/noticias/autoridades-debatem-papel-de-agregados-como-motor-de-desenvolvimento-do-brasil)
-
-Realizado em São Paulo, 1º Congresso Brasileiro de Agregados ressalta importância da mineração de areia e brita para impulsionar indústria da construção e infraestrutura do país
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[São Paulo](https://www.gov.br/anm/@@search?SearchableText=São%20Paulo)
-
-publicado
-
-16/11/2026
-
-12h59
 
 Notícia
 

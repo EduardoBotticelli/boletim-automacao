@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+RESILIÊNCIA CLIMÁTICA
+
+[MMA lança primeira avaliação sobre a implementação dos Indicadores de Adaptação de Belém](https://www.gov.br/mma/pt-br/noticias/mma-lanca-primeira-avaliacao-sobre-a-implementacao-dos-indicadores-de-adaptacao-de-belem)
+
+11/12/2026
+
+-
+Estudo mostra que 250 ações do Plano Clima Adaptação têm relação direta com 47 dos 59 indicadores adotados na COP30 e que o Brasil já tem base de dados para acompanhar 18 deles
+
+VEGETAÇÃO NATIVA
+
+[Brasil tem 8,3 milhões de hectares em processo de recuperação da vegetação nativa](https://www.gov.br/mma/pt-br/noticias/brasil-tem-8-3-milhoes-de-hectares-em-processo-de-recuperacao-da-vegetacao-nativa)
+
+11/12/2026
+
+-
+A área representa 69% da meta nacional até 2030 e contribui para o cumprimento dos compromissos climáticos do país. Novo sistema permite à sociedade acompanhar a recuperação da vegetação nos seis biomas brasileiros
+
 EDUCAÇÃO AMBIENTAL
 
 [MMA finaliza primeira etapa da seleção de novas Salas Verdes em 16 de dezembro](https://www.gov.br/mma/pt-br/noticias/mma-finaliza-primeira-etapa-da-selecao-de-novas-salas-verdes-em-16-de-dezembro)
@@ -294,24 +312,6 @@ AÇÃO FEDERAL
 
 -
 Projeto executado pelo ICMBio vai reforçar a proteção de 68 milhões de hectares e capacitar 1.650 bombeiros e brigadistas
-
-UNIÃO COM MUNICÍPIOS
-
-[Com queda de 75% no desmatamento, MMA reúne municípios prioritários para balanço das ações de 2026 em Belém](https://www.gov.br/mma/pt-br/noticias/com-queda-de-75-no-desmatamento-mma-reune-municipios-prioritarios-para-balanco-das-acoes-de-2026-em-belem)
-
-01/12/2026
-
--
-Encontro do Programa União com Municípios recebeu representantes de 75 prefeituras para avaliar resultados e fortalecer políticas de combate ao desmatamento na Amazônia
-
-MANEJO SUSTENTÁVEL
-
-[MMA lança plano para recuperar populações de tambaqui e fortalecer o manejo sustentável da pesca na Amazônia](https://www.gov.br/mma/pt-br/noticias/mma-lanca-plano-para-recuperar-populacoes-de-tambaqui-e-fortalecer-o-manejo-sustentavel-da-pesca-na-amazonia)
-
-01/12/2026
-
--
-Plano reúne 12 ações para conter o declínio da espécie, fortalece o manejo comunitário e não prevê a proibição da pesca. As restrições decorrentes da classificação como espécie ameaçada não se aplicam ao tambaqui de aquicultura licenciada
 
 «
 Anterior

@@ -49,6 +49,48 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+Fiscalização
+
+[ANP participa de operação em rodovia com a Polícia Rodoviária Federal, em Goiás](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-participa-de-operacao-em-rodovia-com-a-policia-rodoviaria-federal-em-goias)
+
+11/12/2026
+
+-
+Ao longo da semana, foram ainda realizadas ações de fiscalização no mercado de combustíveis em outros dez estados.
+
+Energia, Minerais e Combustíveis
+
+[NAVE-ANP: ANP publica edital da 2ª edição do seu programa de empreendedorismo](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/nave-anp-anp-publica-edital-da-2a-edicao-do-seu-programa-de-empreendedorismo)
+
+11/12/2026
+
+-
+Inscrições para starups interessadas estão abertas até 29/1/2027
+
+Energia, Minerais e Combustíveis
+
+[Biometano: Plataforma CGOB entra em operação](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/biometano-plataforma-cgob-entra-em-operacao)
+
+11/12/2026
+
+-
+Sistema permite que os Certificados de Garantia de Origem de Biometano comecem a ser emitidos
+
+Energia, Minerais e Combustíveis
+
+[Hidrogênio: registro obrigatório das plantas dispensadas de autorização da ANP deve ser feito por meio de formulário](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/hidrogenio-registro-obrigatorio-das-plantas-dispensadas-de-autorizacao-da-anp-deve-ser-feito-por-meio-de-formulario)
+
+11/12/2026
+
+Energia, Minerais e Combustíveis
+
+[ANP e Banco Mundial apresentam resultados da Campanha de Medição de Emissões de Metano no Brasil](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-e-banco-mundial-apresentam-resultados-da-campanha-de-medicao-de-emissoes-de-metano-no-brasil)
+
+11/12/2026
+
+-
+Iniciativa fornecerá subsídios técnicos para o desenvolvimento da regulamentação da Agência sobre o tema
+
 Energia, Minerais e Combustíveis
 
 [ANP recebe três Selos Ouro de Boas Práticas Regulatórias](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-recebe-tres-selos-ouro-de-boas-praticas-regulatorias)
@@ -246,45 +288,6 @@ Gás natural
 [Gas release: programa para ampliar concorrência no mercado de gás natural é tema de audiência pública](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/gas-release-programa-para-ampliar-concorrencia-no-mercado-de-gas-natural-e-tema-de-audiencia-publica)
 
 23/11/2026
-
-Energia, Minerais e Combustíveis
-
-[Regulamentação do Programa Nacional de Combustível Sustentável de Aviação (ProBioQAV) é debatida em audiência pública](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/regulamentacao-do-programa-nacional-de-combustivel-sustentavel-de-aviacao-probioqav-e-debatida-em-audiencia-publica)
-
-19/11/2026
-
--
-Proposta contribui para o avanço da descarbonização do setor aéreo
-
-Energia, Minerais e Combustíveis
-
-[Levantamento de Preços de Combustíveis (15 a 21/11) será publicado na segunda-feira (23/11)](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/levantamento-de-precos-de-combustiveis-15-a-21-11-sera-publicado-na-segunda-feira-23-11)
-
-19/11/2026
-
-Empresa, Indústria e Comércio
-
-[Gás natural: ANP nega pedido de reconsideração da ATGás sobre uso do método RCM na definição da Base Regulatória de Ativos](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/gas-natural-anp-nega-pedido-de-reconsideracao-da-atgas-sobre-uso-do-metodo-rcm-na-definicao-da-base-regulatoria-de-ativos)
-
-18/11/2026
-
--
-Também foram negados pedidos de duas transportadoras de efeito suspensivo da
-
-Energia, Minerais e Combustíveis
-
-[ANP realizará consulta pública sobre receitas e tarifas de transporte de gás natural para 2026-2030](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-realizara-consulta-publica-sobre-receitas-e-tarifas-de-transporte-de-gas-natural-para-2026-2030)
-
-18/11/2026
-
--
-Trata-se da terceira fase do plano de ação da Agência eferente às tarifas de transporte em gasodutos
-
-Energia, Minerais e Combustíveis
-
-[Oferta Permanente: ANP homologa resultados do 6º Ciclo de Concessão e do 4º Ciclo de Partilha](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/oferta-permanente-anp-homologa-resultados-do-6o-ciclo-de-concessao-e-do-4o-ciclo-de-partilha)
-
-17/11/2026
 
 «
 Anterior

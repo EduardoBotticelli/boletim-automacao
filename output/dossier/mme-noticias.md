@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+Energia, Minerais e Combustíveis
+
+[Plano Edifica prevê R$ 559,4 milhões para ampliar eficiência energética em edificações no Brasil](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/plano-edifica-preve-r-559-4-milhoes-para-ampliar-eficiencia-energetica-em-edificacoes-no-brasil)
+
+11/12/2026
+
+-
+Iniciativa reúne 30 medidas em cinco eixos estratégicos para viabilizar a adoção de padrões mínimos obrigatórios de eficiência energética no setor, com implementação gradual a partir de 2027
+
+LUZ PARA TODOS
+
+[MME firma sete novos contratos e formaliza aditivos no Luz para Todos para atender cerca de 80 mil famílias em 15 estados](https://www.gov.br/mme/pt-br/assuntos/noticias/mme-firma-sete-novos-contratos-e-formaliza-aditivos-no-luz-para-todos-para-atender-cerca-de-80-mil-familias-em-15-estados)
+
+11/12/2026
+
+-
+Programa levará energia elétrica e dignidade para a população em área rurais e localidades remotas do país
+
 SISTEMA ELÉTRICO
 
 [CMSE reforça medidas contra impacto do El Niño para garantir a segurança eletroenergética do país em 2027](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/cmse-reforca-medidas-contra-impacto-do-el-nino-para-garantir-a-seguranca-eletroenergetica-do-pais-em-2027)
@@ -301,24 +319,6 @@ ENERGIA ELÉTRICA
 -
 Entre julho e outubro de 2026, Brasil acrescentou 2.476 MW à capacidade de geração e 1.763 quilômetros à rede de transmissão
 
-Energia, Minerais e Combustíveis
-
-[MME prorroga consulta pública para modernizar diretrizes do Plano de Outorgas de Transmissão de Energia Elétrica](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-prorroga-consulta-publica-para-modernizar-diretrizes-do-plano-de-outorgas-de-transmissao-de-energia-eletrica)
-
-30/11/2026
-
--
-Interessados podem enviar contribuições até 10 de dezembro. Proposta prevê banco público de desenvolvedores habilitados para elaborar relatórios técnicos dos leilões de transmissão e aperfeiçoa regras de planejamento e emissão do POTEE
-
-Consulta Pública
-
-[MME abre consulta pública sobre flexibilidade operativa do Sistema Interligado Nacional](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-abre-consulta-publica-sobre-flexibilidade-operativa-do-sistema-interligado-nacional)
-
-30/11/2026
-
--
-Elaborada pela EPE, metodologia propõe o aprimoramento dos instrumentos do planejamento do setor elétrico a partir da avaliação da flexibilidade operativa do SIN, especialmente diante do crescimento das fontes solar e eólica; contribuições vão até 11 de janeiro de 2027
-
 «
 Anterior
 
@@ -338,7 +338,7 @@ Anterior
 
 ...
 
-[196](https://www.gov.br/mme/pt-br/assuntos/noticias?b_start:int=5850)
+[197](https://www.gov.br/mme/pt-br/assuntos/noticias?b_start:int=5880)
 
 [Próximo »](https://www.gov.br/mme/pt-br/assuntos/noticias?b_start:int=30)
 

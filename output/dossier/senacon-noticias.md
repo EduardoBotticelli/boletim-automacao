@@ -2,7 +2,29 @@ id="content-core">
 
 CONSUMIDOR
 
-[MJSP amplia combate às apostas ilegais e bloqueia mais de 126 mil sites em 2026](https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-amplia-combate-as-apostas-ilegais-e-bloqueia-mais-de-126-mil-sites-em-2026)
+[Senacon identifica diárias de até R$ 67,5 mil e avança para responsabilização de fornecedores por aumentos abusivos](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-identifica-diarias-de-ate-r-67-5-mil-e-avanca-para-responsabilizacao-de-fornecedores-por-aumentos-abusivos)
+
+Monitoramento iniciado com sete agentes do mercado de hospedagem foi ampliado e já alcança 40 fornecedores notificados; dados apontam 331 estabelecimentos e 594 acomodações listadas
+
+tags:
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[HOSPEDAGENS](https://www.gov.br/mj/@@search?SearchableText=HOSPEDAGENS)
+
+[POSSE PRESIDENCIAL](https://www.gov.br/mj/@@search?SearchableText=POSSE%20PRESIDENCIAL)
+
+publicado
+
+11/12/2026
+
+09h32
+
+Notícia
+
+CONSUMIDOR
+
+[MJSP amplia força tarefa de combate às apostas ilegais e bloqueios somam mais de 126 mil sites em 2026](https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-amplia-combate-as-apostas-ilegais-e-bloqueia-mais-de-126-mil-sites-em-2026)
 
 Após a proibição das apostas de quota fixa, em setembro, foram bloqueados 87.692 sites e removidos 183 aplicativos até 7 de dezembro
 
@@ -693,28 +715,6 @@ publicado
 22/10/2026
 
 16h57
-
-Notícia
-
-CONSUMIDOR
-
-[Senacon e ANP fiscalizam mercado de combustíveis para coibir aumentos abusivos de preços](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-e-anp-fiscalizam-mercado-de-combustiveis-para-coibir-aumentos-abusivos-de-precos)
-
-Operação conjunta, que contou com a participação do Procon Paraíba e o apoio da Senasp, fiscalizou 16 agentes econômicos na Paraíba, Rio Grande do Sul e Distrito Federal
-
-tags:
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[COMBUSTÍVEIS](https://www.gov.br/mj/@@search?SearchableText=COMBUSTÍVEIS)
-
-[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)
-
-publicado
-
-16/10/2026
-
-15h23
 
 Notícia
 

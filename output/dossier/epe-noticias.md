@@ -64,6 +64,25 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[EPE recebe delegação chinesa para intercâmbio técnico sobre transmissão em ultra-alta tensão e usinas hidrelétricas reversíveis](https://www.epe.gov.br/pt/imprensa/noticias/epe-recebe-delegacao-chinesa-para-intercambio-tecnico-sobre-transmissao-em-ultra-alta-tensao-e-usinas-hidreletricas-reversiveis)
+
+11/12/2026 -
+A EPE recebeu, na quinta-feira (10/12), em seu escritório no Rio de Janeiro, uma delegação de especialistas chineses para um intercâmbio técnico sobre tecnologias de transmissão de energia elétrica em ultra-alta tensão e usinas hidrelétricas reversíveis.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+
+[EPE Publica Segundo Levantamento sobre Produção e Consumo de Hidrogênio no Brasil](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-segundo-levantamento-sobre-producao-e-consumo-de-hidrogenio-no-brasil)
+
+11/12/2026 -
+A Empresa de Pesquisa Energética (EPE) publicou nesta sexta-feira, 11 de dezembro de 2026, a segunda edição do Fact Sheet sobre o Panorama Atual do Hidrogênio no Brasil
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
+[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
 [EPE, ONS e CCEE divulgam a previsão da carga para o planejamento da operação energética de 2027-2031](https://www.epe.gov.br/pt/imprensa/noticias/epe-ons-e-ccee-divulgam-a-previsao-da-carga-para-o-planejamento-da-operacao-energetica-de-2027-2031)
 
 08/12/2026 -
@@ -131,26 +150,6 @@ A Empresa de Pesquisa Energética (EPE) participou da Energy Planning Week 2026,
 [Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
 [Meio Ambiente](https://www.epe.gov.br/pt/imprensa/noticias/area-8)
 [Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-
-[EPE lança Caderno de avaliação da viabilidade para produção de SAF no Brasil](https://www.epe.gov.br/pt/imprensa/noticias/epe-lanca-caderno-de-avaliacao-da-viabilidade-para-producao-de-saf-no-brasil)
-
-07/12/2026 -
-A partir de 2027, o uso de combustíveis sustentáveis de aviação (SAF) passa a ser mandatório no mercado doméstico devido ao programa ProBioQAV. Além disso, o uso de SAF no mercado internacional também ganha força por meio do programa CORSIA e outros programas regionais como o ReFuelEU.
-
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[Brasil inaugura uma nova etapa do setor elétrico com a contratação de 3 GW em sistemas de armazenamento em baterias](https://www.epe.gov.br/pt/imprensa/noticias/brasil-inaugura-uma-nova-etapa-do-setor-eletrico-com-a-contratacao-de-3-gw-em-sistemas-de-armazenamento-em-baterias)
-
-04/12/2026 -
-O Brasil concluiu seu primeiro ciclo de contratação de sistemas de armazenamento de energia em baterias em larga escala. Os dois leilões realizados nesta semana contrataram aproximadamente 3 GW de disponibilidade de potência, distribuídos em 93 empreendimentos, com investimentos estimados em R$ 20,43 bilhões.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Leilões](https://www.epe.gov.br/pt/imprensa/noticias/area-2)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
 
 «
 

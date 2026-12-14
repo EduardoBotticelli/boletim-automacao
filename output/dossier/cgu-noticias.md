@@ -1,5 +1,123 @@
 id="content-core">
 
+PREMIAÇÃO
+
+[CGU divulga resultado final do 2º Concurso de Reúso de Dados Abertos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-divulga-resultado-final-do-2o-concurso-de-reuso-de-dados-abertos)
+
+Iniciativas transformam dados públicos em soluções inovadoras que abordam temas como a proteção a terras indígenas, mortalidade no Brasil e a autonomia fiscal de municípios; a premiação tem o objetivo de ampliar a transparência e o controle social
+
+tags:
+
+[Dados Abertos](https://www.gov.br/cgu/@@search?SearchableText=Dados%20Abertos)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+11/12/2026
+
+18h40
+
+Notícia
+
+PARTICIPAÇÃO SOCIAL
+
+[CTICC: CGU e sociedade civil fazem balanço das agendas de transparência, integridade e combate à corrupção](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cticc-cgu-e-sociedade-civil-fazem-balanco-das-agendas-de-transparencia-integridade-e-combate-a-corrupcao)
+
+Última reunião do ciclo 2023–2026 do CTICC destacou resultados, contribuições para políticas públicas e perspectivas para o fortalecimento da participação social
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+11/12/2026
+
+18h17
+
+Notícia
+
+DIA INTERNACIONAL CONTRA A CORRUPÇÃO
+
+[Integração entre órgãos é apontada como essencial para combater o crime organizado e recuperar recursos públicos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/integracao-entre-orgaos-e-apontada-como-essencial-para-combater-o-crime-organizado-e-recuperar-recursos-publicos)
+
+Painel da CGU destaca a importância da integração institucional, da prevenção e da recuperação de ativos no enfrentamento à corrupção e ao crime organizado
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+11/12/2026
+
+18h08
+
+Notícia
+
+NOTA DE ESCLARECIMENTO
+
+[CGU esclarece informações sobre publicação de relatórios de auditoria e reafirma caráter técnico do trabalho](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-esclarece-informacoes-sobre-publicacao-de-relatorios-de-auditoria-e-reafirma-carater-tecnico-do-trabalho)
+
+tags:
+
+[Nota](https://www.gov.br/cgu/@@search?SearchableText=Nota)
+
+[Nota de esclarecimento](https://www.gov.br/cgu/@@search?SearchableText=Nota%20de%20esclarecimento)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+11/12/2026
+
+17h27
+
+Notícia
+
+GOVERNO DIGITAL
+
+[CGU é reconhecida como uma das líderes em transformação digital no governo federal](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-reconhecida-como-uma-das-lideres-em-transformacao-digital-no-governo-federal)
+
+Premiação do Ministério da Gestão e da Inovação em Serviços Públicos (MGI) celebra iniciativas de transformação digital que geram impacto positivo para a população
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+11/12/2026
+
+17h22
+
+Notícia
+
+INTERNACIONAL
+
+[CGU representa o Brasil em reunião do Comitê Diretor da Parceria para Governo Aberto na República Dominicana](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-representa-o-brasil-em-reuniao-do-comite-diretor-da-parceria-para-governo-aberto-na-republica-dominicana)
+
+Encontro reuniu integrantes de governos e da sociedade civil de diversas partes do mundo para discutir o futuro do governo aberto, o fortalecimento da democracia e as prioridades da Parceria para os próximos anos
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[OGP](https://www.gov.br/cgu/@@search?SearchableText=OGP)
+
+[Governo Aberto](https://www.gov.br/cgu/@@search?SearchableText=Governo%20Aberto)
+
+[Copresidencia OGP](https://www.gov.br/cgu/@@search?SearchableText=Copresidencia%20OGP)
+
+publicado
+
+11/12/2026
+
+16h02
+
+Notícia
+
 PARTICIPAÇÃO SOCIAL
 
 [OGU disponibiliza nova versão da Plataforma do Conselho de Usuários](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ogu-disponibiliza-nova-versao-da-plataforma-do-conselho-de-usuarios)
@@ -453,106 +571,6 @@ publicado
 07/12/2026
 
 17h48
-
-Notícia
-
-INTERNACIONAL
-
-[Países andinos e amazônicos concluem consultas para construir estratégia regional anticorrupção](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/paises-andinos-e-amazonicos-concluem-consultas-para-construir-estrategia-regional-anticorrupcao)
-
-Declaração de Brasília validada por Brasil, Bolívia, Colômbia, Equador e Peru no evento realizado pela CGU e Coaf contém entendimento sobre condutas a serem adotadas de forma conjunta. Debate encerrou ciclo de programa da União Europeia
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-07/12/2026
-
-15h45
-
-Notícia
-
-UM ANO DE TIME BRASIL
-
-[Municípios de três estados fortalecem ouvidorias para ampliar o diálogo entre governo e cidadão](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/municipios-de-tres-estados-fortalecem-ouvidorias-para-ampliar-o-dialogo-entre-governo-e-cidadao)
-
-Iniciativas apoiadas pelo Programa Time Brasil, da CGU, incluem regulamentação dos serviços, organização de canais de atendimento e capacitação de servidores para melhorar o tratamento das manifestações da população
-
-tags:
-
-[Um ano de Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Um%20ano%20de%20Time%20Brasil)
-
-[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-07/12/2026
-
-10h41
-
-Notícia
-
-[CGU institui política de governança para soluções de inteligência artificial e ciência de dados](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-institui-politica-de-governanca-para-solucoes-de-inteligencia-artificial-e-ciencia-de-dados)
-
-Norma estabelece diretrizes para garantir transparência, segurança e supervisão humana no uso de tecnologias em atividades da Controladoria
-
-publicado
-
-04/12/2026
-
-18h00
-
-Notícia
-
-[CGU apresenta balanço de 12 anos da Lei Anticorrupção em seminário da OAB/DF](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-apresenta-balanco-de-12-anos-da-lei-anticorrupcao-em-seminario-da-oab-df-1)
-
-Balanço apontou R$ 4 bi em multas, R$ 21 bi em acordos de leniência e novo projeto de lei que barra contratos públicos a empresas ligadas a facções
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-04/12/2026
-
-15h00
-
-Notícia
-
-AVALIAÇÃO
-
-[CGU avalia cumprimento da Lei de Acesso à Informação em 816 entes na Escala Brasil Transparente 2025/2026](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-avalia-cumprimento-da-lei-de-acesso-a-informacao-em-816-entes-na-escala-brasil-transparente-2025-2026-1)
-
-Iniciativa analisou transparência ativa e passiva em todos os estados, no DF, nos municípios com mais de 50 mil habitantes e naqueles que preencheram autoavaliação proposta pela Controladoria
-
-tags:
-
-[Transparência e Acesso à Informação](https://www.gov.br/cgu/@@search?SearchableText=Transparência%20e%20Acesso%20à%20Informação)
-
-publicado
-
-04/12/2026
-
-12h49
-
-Notícia
-
-INVESTIGAÇÃO
-
-[CGU e PF investigam suspeita de fraudes no programa Farmácia Popular em município de MG](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg)
-
-Operação Red Friday apura prejuízo estimado em cerca de R$ 1,5 milhão
-
-publicado
-
-04/12/2026
-
-09h08
 
 Notícia
 

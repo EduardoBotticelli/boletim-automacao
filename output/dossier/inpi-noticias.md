@@ -1,5 +1,75 @@
 id="content-core">
 
+[Formulário Inteligente de Marcas passa por ajustes e receberá novas melhorias](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/formulario-inteligente-de-marcas-passa-por-ajustes-e-recebera-novas-melhorias)
+
+tags:
+
+[Formulário Inteligente de Marcas](https://www.gov.br/inpi/@@search?SearchableText=Formulário%20Inteligente%20de%20Marcas)
+
+publicado
+
+11/12/2026
+
+16h16
+
+Notícia
+
+[Encontro com usuários apresenta novo Fale Conosco](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/encontro-com-usuarios-apresenta-novo-fale-conosco)
+
+tags:
+
+[Fale Conosco](https://www.gov.br/inpi/@@search?SearchableText=Fale%20Conosco)
+
+[Sistemas](https://www.gov.br/inpi/@@search?SearchableText=Sistemas)
+
+publicado
+
+11/12/2026
+
+14h47
+
+Notícia
+
+[Evento sobre biodiversidade e PI na Amazônia reúne instituições nacionais e internacionais em Manaus](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/evento-sobre-biodiversidade-e-pi-na-amazonia-reune-instituicoes-nacionais-e-internacionais-em-manaus)
+
+Na ocasião, foi lançada a Plataforma Bilateral de Indicações Geográficas Brasil-Peru. Encontro foi promovido pelo INPI, OMPI, CBA e Sebrae
+
+tags:
+
+[biodiversidade](https://www.gov.br/inpi/@@search?SearchableText=biodiversidade)
+
+[bioeconomia](https://www.gov.br/inpi/@@search?SearchableText=bioeconomia)
+
+[conhecimentos tradicionais](https://www.gov.br/inpi/@@search?SearchableText=conhecimentos%20tradicionais)
+
+[patrimônio genético](https://www.gov.br/inpi/@@search?SearchableText=patrimônio%20genético)
+
+[inovação](https://www.gov.br/inpi/@@search?SearchableText=inovação)
+
+[propriedade intelectual](https://www.gov.br/inpi/@@search?SearchableText=propriedade%20intelectual)
+
+publicado
+
+11/12/2026
+
+11h06
+
+Notícia
+
+[INPI completa 56 anos com foco no desenvolvimento econômico e social do Brasil](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-completa-56-anos-com-foco-no-desenvolvimento-economico-e-social-do-brasil)
+
+tags:
+
+[INPI 56 anos](https://www.gov.br/inpi/@@search?SearchableText=INPI%2056%20anos)
+
+publicado
+
+11/12/2026
+
+09h51
+
+Notícia
+
 [Atualização sobre o novo Formulário Inteligente para Depósitos de Marcas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/atualizacao-sobre-o-novo-formulario-inteligente-para-depositos-de-marcas)
 
 Equipe técnica trabalha na correção de instabilidades identificadas na versão inicial da ferramenta e convida usuários a enviar relatos, dúvidas e sugestões para apoiar as próximas melhorias
@@ -415,72 +485,6 @@ publicado
 01/12/2026
 
 09h33
-
-Notícia
-
-[INPI participa de discussões sobre normas técnicas em reunião da OMPI](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-participa-da-14a-sessao-do-comite-de-normas-tecnicas-da-ompi)
-
-tags:
-
-[Normas Técnicas](https://www.gov.br/inpi/@@search?SearchableText=Normas%20Técnicas)
-
-[Propriedade Intelectual](https://www.gov.br/inpi/@@search?SearchableText=Propriedade%20Intelectual)
-
-publicado
-
-25/11/2026
-
-15h40
-
-Notícia
-
-[Novos procedimentos para exame de marcas de posição](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/novos-procedimentos-para-exame-de-marcas-de-posicao)
-
-tags:
-
-[marcas](https://www.gov.br/inpi/@@search?SearchableText=marcas)
-
-[marcas de posição](https://www.gov.br/inpi/@@search?SearchableText=marcas%20de%20posição)
-
-publicado
-
-25/11/2026
-
-10h02
-
-Notícia
-
-[INPI publica guia rápido para recuperar senha e atualizar cadastro no e-INPI](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-publica-guia-rapido-para-recuperar-senha-e-atualizar-cadastro-no-e-inpi)
-
-tags:
-
-[guias rápidos](https://www.gov.br/inpi/@@search?SearchableText=guias%20rápidos)
-
-publicado
-
-26/11/2026
-
-15h16
-
-Notícia
-
-[Dados do IBID e do GII indicam que economias mais complexas inovam mais](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/dados-do-ibid-e-do-gii-indicam-que-economias-mais-complexas-inovam-mais)
-
-tags:
-
-[inteligência em PI](https://www.gov.br/inpi/@@search?SearchableText=inteligência%20em%20PI)
-
-[estudos econômicos](https://www.gov.br/inpi/@@search?SearchableText=estudos%20econômicos)
-
-[IBID](https://www.gov.br/inpi/@@search?SearchableText=IBID)
-
-[GII](https://www.gov.br/inpi/@@search?SearchableText=GII)
-
-publicado
-
-25/11/2026
-
-12h52
 
 Notícia
 

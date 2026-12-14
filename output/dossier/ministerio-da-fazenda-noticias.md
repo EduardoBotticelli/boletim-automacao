@@ -49,6 +49,76 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+TERCEIRA EDIÇÃO
+
+[Seminário da Corregedoria do Ministério da Fazenda debate integridade e prevenção de ilícitos nos setores público e privado](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/seminario-da-corregedoria-do-ministerio-da-fazenda-debate-integridade-e-prevencao-de-ilicitos-nos-setores-publico-e-privado)
+
+11/12/2026
+
+-
+A terceira edição do encontro reuniu representantes de instituições públicas e privadas para discutir mecanismos de prevenção, detecção e resposta a irregularidades
+
+Tags:
+
+[CORREGEDORIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CORREGEDORIA)
+
+[SEMINÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEMIN%C3%81RIO)
+
+[INTEGRIDADE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INTEGRIDADE)
+
+REFORMA TRIBUTÁRIA
+
+[Liberadas novas APIs para Apuração de CBS](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs)
+
+11/12/2026
+
+-
+Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas
+
+Tags:
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+[APIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=APIS)
+
+[CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
+
+COOPERAÇÃO
+
+[Novo Porto Seco de Foz do Iguaçu é apresentado e amplia capacidade logística da fronteira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/novo-porto-seco-de-foz-do-iguacu-e-apresentado-e-amplia-capacidade-logistica-da-fronteira)
+
+11/12/2026
+
+-
+Com infraestrutura modernizada, maior capacidade operacional e novas tecnologias de controle aduaneiro, empreendimento prepara a região para o crescimento do comércio internacional nas próximas décadas
+
+Tags:
+
+[COOPERAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COOPERA%C3%87%C3%83O)
+
+[INFRAESTRUTURA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INFRAESTRUTURA)
+
+[LOGISTICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LOGISTICA)
+
+[MODERNIZAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MODERNIZA%C3%87%C3%83O)
+
+TRANSFORMAÇÃO ECOLÓGICA
+
+[Fazenda debate financiamento da Transformação Ecológica e caminhos para fortalecer a sustentabilidade das contas públicas](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-debate-financiamento-da-transformacao-ecologica-e-caminhos-para-fortalecer-a-sustentabilidade-das-contas-publicas)
+
+11/12/2026
+
+-
+Mesa técnica conduzida por Carolina Grottera reuniu especialistas para discutir o uso mais eficiente dos recursos públicos, o aperfeiçoamento de instrumentos de financiamento e a mobilização de investimentos para a transição ecológica
+
+Tags:
+
+[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
+
+[MESA TÉCNICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MESA%20T%C3%89CNICA)
+
+[FINANCIAMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FINANCIAMENTO)
+
 LIVRO DIGITAL
 
 [Receita Federal, BID e USP lançam obra sobre Sigilo Fiscal e Transparência](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-bid-e-usp-lancam-obra-sobre-sigilo-fiscal-e-transparencia)
@@ -506,76 +576,6 @@ Tags:
 [CÂMARA DOS DEPUTADOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=C%C3%82MARA%20DOS%20DEPUTADOS)
 
 [SEMINÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEMIN%C3%81RIO)
-
-DÍVIDA ATIVA DA UNIÃO
-
-[PGFN encerra 145 mil ações de cobrança de dívidas da União na Justiça Estadual](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual)
-
-04/12/2026
-
--
-Medida definida pela Portaria PGFN/MF nº 3.546/2026 agiliza o fim de processos sem perspectiva de recuperação
-
-Tags:
-
-[EXECUÇÕES FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EXECU%C3%87%C3%95ES%20FISCAIS)
-
-[RECUPERAÇÃO DE RECURSOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECUPERA%C3%87%C3%83O%20DE%20RECURSOS)
-
-[TRIBUNAIS ESTADUAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRIBUNAIS%20ESTADUAIS)
-
-[PORTAL REGULARIZE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PORTAL%20REGULARIZE)
-
-EDUCAÇÃO FINANCEIRA
-
-[Programa TD Impacta, iniciativa do Tesouro, anuncia seis soluções para ampliar educação financeira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/programa-td-impacta-iniciativa-do-tesouro-anuncia-seis-solucoes-para-ampliar-educacao-financeira)
-
-04/12/2026
-
--
-Lançado em 2024, plataforma já destinou cerca de R$ 13 milhões em apoio para mais de 50 soluções de impacto em todo o país
-
-Tags:
-
-[TD IMPACTA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TD%20IMPACTA)
-
-[EMPREENDEDORES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMPREENDEDORES)
-
-[B3](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=B3)
-
-[OLITEF](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OLITEF)
-
-SIMPLES NACIONAL
-
-[Receita Disponibiliza módulo de Receitas Anteriores do PGDAS-D](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-disponibiliza-modulo-de-receitas-anteriores-do-pgdas-d)
-
-03/12/2026
-
--
-Ferramenta reúne informações de períodos anteriores à opção pelo regime e auxilia na definição da alíquota efetiva das empresas optantes
-
-Tags:
-
-[PGDAS-D](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGDAS-D)
-
-[SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL%20)
-
-AGRICULTURA FAMILIAR
-
-[Tesouro divulga artigo sobre financiamentos do Pronaf e destaca protagonismo das mulheres no programa](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-divulga-artigo-sobre-financiamentos-do-pronaf-e-destaca-protagonismo-das-mulheres-no-programa)
-
-02/12/2026
-
--
-Mulheres responderam por mais de metade dos financiamentos do Pronaf em 2025 nas regiões Norte e Sudeste; estudo mostra forte participação feminina na agricultura familiar e grande expansão do programa
-
-Tags:
-
-[TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL)
-
-[PRONAF](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRONAF)
-
-[PROTAGONISMO FEMININO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROTAGONISMO%20FEMININO)
 
 «
 Anterior

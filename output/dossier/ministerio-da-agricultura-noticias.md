@@ -49,6 +49,98 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+HABILITAÇÕES
+
+[China habilita mais sete estabelecimentos brasileiros para exportação de carnes](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes)
+
+11/12/2026
+
+-
+Com as novas autorizações, chega a 11 o número de unidades aprovadas pelo país asiático desde a última auditoria sanitária
+
+BALANÇO 2023-2026
+
+[SPA encerra quadriênio com recordes no crédito rural e avanços nas políticas agrícolas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/spa-encerra-quadrienio-com-recordes-no-credito-rural-e-avancos-nas-politicas-agricolas)
+
+11/12/2026
+
+-
+Entre 2023 e 2026, ações de planejamento, seguro rural, comercialização e gestão de riscos fortaleceram os instrumentos de apoio ao produtor brasileiro
+
+Tags:
+
+[Balanço](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Balan%C3%A7o)
+
+[SPA](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=SPA)
+
+[Mapa](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mapa)
+
+AVISO DE PAUTA
+
+[Ministro André de Paula lança Prêmio AgroMulher](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-lanca-premio-agromulher)
+
+11/12/2026
+
+-
+Iniciativa busca reconhecer, valorizar e dar visibilidade à atuação de mulheres que contribuem para o desenvolvimento do agro brasileiro
+
+Tags:
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+DEFESA AGROPECUÁRIA
+
+[Seminário discute avanços e desafios da Lei do Autocontrole e o futuro da defesa agropecuária](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/seminario-discute-avancos-e-desafios-da-lei-do-autocontrole-e-o-futuro-da-defesa-agropecuaria)
+
+11/12/2026
+
+-
+Encontro promovido pela Secretaria de Defesa Agropecuária reuniu gestores, superintendentes federais de Agricultura e representantes do setor privado para debater a implementação da legislação e a modernização dos serviços
+
+Tags:
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+TECNOLOGIA
+
+[Mapa participa da assinatura do Protocolo de Intenções para ampliação do TerraClass Brasil](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-participa-da-assinatura-do-protocolo-de-intencoes-para-ampliacao-do-terraclass-brasil)
+
+11/12/2026
+
+-
+Iniciativa prevê a integração de dados e a ampliação do monitoramento do uso e da cobertura da terra para os seis biomas brasileiros
+
+Tags:
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+MAPA NO MUNDO
+
+[Brasil promove cachaça na África do Sul e busca ampliar oportunidades no mercado internacional](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-promove-cachaca-na-africa-do-sul-e-busca-ampliar-oportunidades-no-mercado-internacional)
+
+11/12/2026
+
+-
+Seminário realizado em Pretória reuniu representantes dos setores de hotelaria e gastronomia para apresentar a cadeia produtiva da bebida e ampliar sua presença no mercado sul-africano
+
+MAPA NO MUNDO
+
+[Brasil e Argélia avançam em negociações comerciais para o setor de ovinocultura](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-e-argelia-avancam-em-negociacoes-comerciais-para-o-setor-de-ovinocultura)
+
+11/12/2026
+
+-
+Missão brasileira ao país norte-africano buscou viabilizar o fornecimento de animais para o próximo Ramadã e estabelecer uma parceria comercial de longo prazo
+
+AVISO DE PAUTA
+
+[Ministro André de Paula inaugura novo Centro de Análise e Previsão do Tempo do Inmet](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-inaugura-novo-centro-de-analise-e-previsao-do-tempo-do-inmet)
+
+11/12/2026
+
+-
+Modernização das instalações, em Brasília, recebeu investimento de R$ 4,8 milhões e integra parceria para ampliar a rede de monitoramento meteorológico no país
+
 RECONHECIMENTO
 
 [Ministro André de Paula realiza primeira entrega da Medalha Mérito da Defesa Agropecuária](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-realiza-primeira-entrega-da-medalha-merito-da-defesa-agropecuaria)
@@ -459,99 +551,6 @@ Tags:
 [Pernambuco](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Pernambuco)
 
 [Paraíba](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Para%C3%ADba)
-
-AÇÃO CONJUNTA
-
-[Mapa e Indea fiscalizam aviação agrícola e uso de agrotóxicos em seis municípios de Mato Grosso](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-indea-fiscalizam-aviacao-agricola-e-uso-de-agrotoxicos-em-seis-municipios-de-mato-grosso)
-
-27/11/2026
-
--
-Operação realizada no entorno do Território Indígena do Xingu fiscalizou 21 estabelecimentos e resultou em 13 autos de infração e na apreensão de cerca de 1,9 mil litros e 380 quilos de agrotóxicos
-
-Tags:
-
-[Mato Grosso](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mato%20Grosso)
-
-PNPIAF
-
-[Mapa participa da regulamentação do Programa Nacional de Pesquisa e Inovação para a Agricultura Familiar e a Agroecologia](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-participa-da-regulamentacao-do-programa-nacional-de-pesquisa-e-inovacao-para-a-agricultura-familiar-e-a-agroecologia)
-
-27/11/2026
-
--
-Iniciativa reúne ministérios, Embrapa e instituições de pesquisa para integrar ciência, tecnologia e inovação às demandas da agricultura familiar
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-AVISO DE PAUTA
-
-[Mapa e ApexBrasil promovem Encontro Nacional do Agro e dos Adidos Agrícolas 2026 em Brasília](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-apexbrasil-promovem-encontro-nacional-do-agro-e-dos-adidos-agricolas-2026-em-brasilia)
-
-27/11/2026
-
--
-Evento reúne autoridades, adidos agrícolas e representantes do setor produtivo para alinhar estratégias de comércio exterior e prevê a assinatura de convênios que somam R$ 26,81 milhões
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-NOTA CONJUNTA MAPA/MRE
-
-[Declarações do Presidente da França sobre as carnes brasileiras](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/declaracoes-do-presidente-da-franca-sobre-as-carnes-brasileiras)
-
-26/11/2026
-
-COMEMORAÇÃO
-
-[Área de Tecnologia da Informação do Mapa completa 50 anos de história com avanços na modernização dos serviços](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/area-de-tecnologia-da-informacao-do-mapa-completa-50-anos-de-historia-com-avancos-na-modernizacao-dos-servicos)
-
-26/11/2026
-
--
-Criada em 1976, Subsecretaria passou por reestruturação e hoje é responsável pela governança e pela gestão das soluções de Tecnologia da Informação e Comunicação do Ministério
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-PSR
-
-[Workshop do Seguro Rural apresenta resultados e perspectivas para 2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/workshop-do-seguro-rural-apresenta-resultados-e-perspectivas-para-2027)
-
-26/11/2026
-
--
-Encontro reuniu representantes dos setores público e privado para discutir o fortalecimento do seguro rural e os impactos da nova legislação
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-GESTÃO
-
-[Mapa lança Plano de Integridade para o biênio 2027-2028](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-lanca-plano-de-integridade-para-o-bienio-2027-2028)
-
-26/11/2026
-
--
-Documento reúne 138 medidas voltadas ao fortalecimento da governança, da transparência e da promoção de uma gestão pública ética e eficiente
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-AVISO DE PAUTA
-
-[Ministro André de Paula participa da 3ª edição do Prêmio Canasplan 2026](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-3a-edicao-do-premio-canasplan-2026)
-
-26/11/2026
-
--
-Cerimônia será realizada nesta sexta-feira (27), em João Pessoa (PB), e reunirá produtores, profissionais e lideranças do setor sucroenergético
 
 «
 Anterior
