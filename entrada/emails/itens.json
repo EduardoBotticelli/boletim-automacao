@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T07:09:26-03:00",
+  "atualizado_em": "2026-12-14T08:02:22-03:00",
   "itens": [
     {
       "fonte": "RC Ambiental",
@@ -5672,6 +5672,30 @@
       "data": "2026-12-12",
       "descricao": "O novo sistema tributário prevê a concessão de crédito presumido de IBS e CBS para profissionais autônomos que atuam no transporte de cargas.",
       "disponibilizado_em": "2026-12-14T07:09:26-03:00"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Cemig aprova plano de investimentos para o período de 2027 a 2031",
+      "url": "https://us.list-manage.com/17M2Hp2plc5?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-14",
+      "descricao": "A Cemig aprovou um planejamento financeiro no valor de R$ 40,5 bilhões direcionado aos anos de 2027 a 2031, com subordinação a uma reavaliação no primeiro trimestre de 2027.",
+      "disponibilizado_em": "2026-12-14T08:02:22-03:00"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "ANEEL aprova nova cobrança na conta de luz baseada no horário de consumo",
+      "url": "https://us.list-manage.com/10q9TG8SdG6?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-14",
+      "descricao": "A ANEEL chancelou a criação de um modelo tarifário denominado Tarifa Hora Certa, cuja aplicação ocorrerá de forma progressiva entre os meses de abril de 2028 e abril de 2031, abrangendo 5,75 milhões de consumidores de baixa tensão com consumo mensal superior a 500 kWh.",
+      "disponibilizado_em": "2026-12-14T08:02:22-03:00"
+    },
+    {
+      "fonte": "iNFRA Energia",
+      "titulo": "Tribunal mineiro suspende projetos de terras raras avaliados em bilhões",
+      "url": "https://us.list-manage.com/Vw6NOaSGhLg?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
+      "data": "2026-12-14",
+      "descricao": "A Justiça de Minas Gerais determinou a paralisação de dois empreendimentos de terras raras no país, estimados em R$ 5 bilhões, em decorrência de falhas apontadas em análises de perigo de contaminação devidas à vizinhança com um depósito radioativo desativado.",
+      "disponibilizado_em": "2026-12-14T08:02:22-03:00"
     }
   ]
 }
