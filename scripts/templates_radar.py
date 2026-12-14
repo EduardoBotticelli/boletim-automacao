@@ -659,6 +659,27 @@ def analisar(html_template):
 # ---------------------------------------------------------------------------
 
 
+def _maiusculas_texto_visivel(fragmento):
+    """Converte para maiúsculas apenas os nós de texto visível de um fragmento HTML."""
+
+    def _converter_texto(texto):
+        return re.sub(
+            r"&[A-Za-z0-9#]+;|[^&]+",
+            lambda m: m.group(0)
+            if m.group(0).startswith("&")
+            else m.group(0).upper(),
+            texto,
+        )
+
+    return re.sub(
+        r"(<[^>]+>)|([^<]+)",
+        lambda m: m.group(1)
+        if m.group(1) is not None
+        else _converter_texto(m.group(2)),
+        fragmento,
+    )
+
+
 def _escapar(valor):
     return _html.escape(str(valor or ""), quote=True)
 
@@ -934,8 +955,20 @@ def preencher(
         cursor = estrutura.posicao_data + len(_PLACEHOLDER_DATA)
 
     # 2. Sumário.
+    cabecalho_capitalizado = False
     for indice in sorted(estrutura.linhas_sumario):
         inicio_linha, fim_linha, _ = estrutura.linhas_sumario[indice]
+        if not cabecalho_capitalizado:
+            emitir_ate(inicio_linha)
+            if partes:
+                partes[-1] = re.sub(
+                    r"navegue pelas fontes",
+                    lambda m: m.group(0).upper(),
+                    partes[-1],
+                    count=1,
+                    flags=re.IGNORECASE,
+                )
+            cabecalho_capitalizado = True
         if indice in linhas_esvaziadas:
             emitir_ate(inicio_linha)
             cursor = fim_linha
@@ -960,7 +993,18 @@ def preencher(
                 emitir_ate(celula.inicio)
                 partes.append(
                     _celula_sem_noticia(
-                        html_template[celula.inicio : celula.fim], aviso
+                        _maiusculas_texto_visivel(
+                            html_template[celula.inicio : celula.fim]
+                        ),
+                        aviso,
+                    )
+                )
+                cursor = celula.fim
+            else:
+                emitir_ate(celula.inicio)
+                partes.append(
+                    _maiusculas_texto_visivel(
+                        html_template[celula.inicio : celula.fim]
                     )
                 )
                 cursor = celula.fim
