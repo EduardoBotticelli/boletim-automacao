@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T17:01:42-03:00",
+  "atualizado_em": "2026-12-15T07:02:44-03:00",
   "itens": [
     {
       "fonte": "RC Ambiental",
@@ -6064,6 +6064,22 @@
       "data": "2026-12-14",
       "descricao": "O escritório Machado Meyer adota uma nova identidade visual, refletindo uma mudança estratégica para destacar relações mais profundas com clientes e visão comercial.",
       "disponibilizado_em": "2026-12-14T17:01:42-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Créditos de PIS/Cofins",
+      "url": "https://mailchi.mp/reformatributaria/crditos-de-piscofins-na-cbs-entenda-como-utilizar-saldos-acumulados-1337734?e=08f264a7e5",
+      "data": "2026-12-14",
+      "descricao": "A Receita Federal emitiu diretrizes para o aproveitamento de saldos credores de PIS/Pasep e Cofins na dedução de valores devidos da CBS, criando o PUC e liberando APIs para apuração assistida.",
+      "disponibilizado_em": "2026-12-15T07:02:44-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "DFe",
+      "url": "https://us.list-manage.com/ApG9XO9Bwgg?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
+      "data": "2026-12-14",
+      "descricao": "Fisco e Comitê Gestor do IBS oficializaram diretrizes para a emissão e o tratamento de 18 modelos de documentos fiscais eletrônicos atrelados à transição tributária.",
+      "disponibilizado_em": "2026-12-15T07:02:44-03:00"
     }
   ]
 }
