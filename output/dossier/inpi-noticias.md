@@ -1,5 +1,21 @@
 id="content-core">
 
+[INTA reconhece avanços do INPI e destaca sua liderança na América Latina e no Caribe](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inta-reconhece-avancos-do-inpi-e-destaca-sua-lideranca-na-america-latina-e-no-caribe)
+
+tags:
+
+[INPI](https://www.gov.br/inpi/@@search?SearchableText=INPI)
+
+[INTA](https://www.gov.br/inpi/@@search?SearchableText=INTA)
+
+publicado
+
+14/12/2026
+
+14h17
+
+Notícia
+
 [Formulário Inteligente de Marcas passa por ajustes e receberá novas melhorias](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/formulario-inteligente-de-marcas-passa-por-ajustes-e-recebera-novas-melhorias)
 
 tags:
@@ -27,6 +43,24 @@ publicado
 11/12/2026
 
 14h47
+
+Notícia
+
+[INPI divulga resultado final da seleção de bolsista de Linguística](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-resultado-final-da-selecao-de-bolsista-de-linguistica)
+
+tags:
+
+[bolsista](https://www.gov.br/inpi/@@search?SearchableText=bolsista)
+
+[linguística](https://www.gov.br/inpi/@@search?SearchableText=linguística)
+
+[marcas](https://www.gov.br/inpi/@@search?SearchableText=marcas)
+
+publicado
+
+15/12/2026
+
+07h41
 
 Notícia
 
@@ -455,36 +489,6 @@ publicado
 26/11/2026
 
 09h32
-
-Notícia
-
-[INPI inicia capacitação de organizações amazônicas para registro de marcas coletivas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-inicia-capacitacao-de-organizacoes-amazonicas-para-registro-de-marcas-coletivas)
-
-tags:
-
-[Marcas](https://www.gov.br/inpi/@@search?SearchableText=Marcas)
-
-[Amazônia](https://www.gov.br/inpi/@@search?SearchableText=Amazônia)
-
-publicado
-
-26/11/2026
-
-08h58
-
-Notícia
-
-[INPI divulga resultado provisório da seleção de bolsista de Linguística](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-resultado-provisorio-da-selecao-de-bolsista-de-linguistica)
-
-tags:
-
-[bolsista](https://www.gov.br/inpi/@@search?SearchableText=bolsista)
-
-publicado
-
-01/12/2026
-
-09h33
 
 Notícia
 

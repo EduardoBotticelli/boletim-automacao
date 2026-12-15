@@ -7,6 +7,10 @@ Dezembro
 - Reunião de Diretoria nº 1.197: 18 de dezembro, sexta-feira, 9h.
 Fechamento de pauta: 11 de dezembro , 15 de dezembro, terça-feira, 9h. (nova data)
 
+- Reunião de Diretoria Extraordinária nº 73 : 16 de dezembro de 2026, quarta-feira, 9h30 10h30 (novo horário)
+
+[Pauta](https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-rd-extraordinaria-73.pdf) (publicação em 14/12/2026,)
+
 - Reunião de Diretoria nº 1.196: 4 de dezembro, sexta-feira, 9h.
 Fechamento de pauta: 27 de novembro , 30 de novembro, segunda-feira, 9h. (nova data)
 

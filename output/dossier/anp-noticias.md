@@ -49,6 +49,21 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+Energia, Minerais e Combustíveis
+
+[Edital da 2ª edição do NAVE-ANP é apresentado em webinar](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/edital-da-2a-edicao-do-nave-anp-e-apresentado-em-webinar)
+
+14/12/2026
+
+-
+Evento reuniu representantes de startups interessadas em participar do Programa
+
+Energia, Minerais e Combustíveis
+
+[ANP realizará Reunião de Diretoria Extraordinária em 16/12](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-realizara-reuniao-de-diretoria-extraordinaria-em-16-12)
+
+14/12/2026
+
 Fiscalização
 
 [ANP participa de operação em rodovia com a Polícia Rodoviária Federal, em Goiás](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-participa-de-operacao-em-rodovia-com-a-policia-rodoviaria-federal-em-goias)
@@ -276,18 +291,6 @@ Energia, Minerais e Combustíveis
 
 -
 Proposta prevê três modalidades de experimentação para testar novas tecnologias, produtos, serviços e modelos de negócios em ambiente supervisionado
-
-Energia, Minerais e Combustíveis
-
-[Prazo da consulta pública sobre receitas e tarifas de transporte de gás natural para 2026-2030 termina em 2/12](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/prazo-da-consulta-publica-sobre-receitas-e-tarifas-de-transporte-de-gas-natural-para-2026-2030-termina-em-2-12)
-
-23/11/2026
-
-Gás natural
-
-[Gas release: programa para ampliar concorrência no mercado de gás natural é tema de audiência pública](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/gas-release-programa-para-ampliar-concorrencia-no-mercado-de-gas-natural-e-tema-de-audiencia-publica)
-
-23/11/2026
 
 «
 Anterior

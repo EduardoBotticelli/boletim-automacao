@@ -64,6 +64,15 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[EPE destaca avanços na incorporação dos riscos climáticos ao planejamento do setor elétrico](https://www.epe.gov.br/pt/imprensa/noticias/epe-destaca-avancos-na-incorporacao-dos-riscos-climaticos-ao-planejamento-do-setor-eletrico)
+
+14/12/2026 -
+A Empresa de Pesquisa Energética (EPE) participou, no dia 11 de dezembro, do Workshop sobre Resiliência no Setor Elétrico, promovido pela PSR e pelo Conselho Empresarial Brasileiro para o Desenvolvimento Sustentável (CEBDS), na Praia do Flamengo, no Rio de Janeiro.
+
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+
 [EPE recebe delegação chinesa para intercâmbio técnico sobre transmissão em ultra-alta tensão e usinas hidrelétricas reversíveis](https://www.epe.gov.br/pt/imprensa/noticias/epe-recebe-delegacao-chinesa-para-intercambio-tecnico-sobre-transmissao-em-ultra-alta-tensao-e-usinas-hidreletricas-reversiveis)
 
 11/12/2026 -
@@ -139,16 +148,6 @@ A Empresa de Pesquisa Energética (EPE) participou da Energy Planning Week 2026,
 
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-
-[EPE participa do Workshop Licenciamento Ambiental de SAH](https://www.epe.gov.br/pt/imprensa/noticias/epe-participa-do-workshop-licenciamento-ambiental-de-sah)
-
-07/12/2026 -
-​A Superintendente ​de Meio Ambiente da EPE participou do Workshop, promovido pela IHA e pelo BNDES, sobre licenciamento ambiental de Sistemas de Armazenamento Hidráulico (SAH), no dia 3/12/26.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Meio Ambiente](https://www.epe.gov.br/pt/imprensa/noticias/area-8)
 [Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
 
 «

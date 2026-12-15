@@ -49,6 +49,93 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+REFORMA TRIUBTÁRIA
+
+[Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs)
+
+14/12/2026
+
+-
+Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS
+
+Tags:
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+[PIS/PASEP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PIS/PASEP)
+
+[COFINS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COFINS)
+
+[PEDIDO DE UTILIZAÇÃO DE CRÉDITOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PEDIDO%20DE%20UTILIZA%C3%87%C3%83O%20DE%20CR%C3%89DITOS%20)
+
+RELATÓRIO
+
+[Prisma Fiscal: projeção de déficit primário do Governo Central em 2026 recua para R$ 52,790 bilhões em dezembro](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prisma-fiscal-projecao-de-deficit-primario-do-governo-central-em-2026-recua-para-r-52-790-bilhoes-em-dezembro)
+
+14/12/2026
+
+-
+Levantamento foi divulgado nesta segunda-feira (14/12) pela Secretaria de Política Econômica do Ministério da Fazenda
+
+Tags:
+
+[PRISMA FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRISMA%20FISCAL)
+
+[GOVERO CENTRAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GOVERO%20CENTRAL)
+
+[GOVERNO GERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GOVERNO%20GERAL)
+
+REFORMA TRIBUTÁRIA
+
+[Receita Federal divulga comunicado sobre Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs)
+
+14/12/2026
+
+-
+Documento divulga orientações operacionais para implementação da devolução personalizada da CBS, na modalidade Cashback Desconto, pelos prestadores de serviços de fornecimento domiciliar de energia elétrica, abastecimento de água, esgotamento sanitário, gás canalizado e telecomunicações
+
+Tags:
+
+[REFORMA TRIUBTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIUBT%C3%81RIA%20)
+
+[CASHBACK](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CASHBACK%20)
+
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
+
+TRANSFORMAÇÃO ECOLÓGICA
+
+[Ministério da Fazenda e Banco Mundial avançam no desenho de leilões de até R$ 18,3 bilhões em créditos fiscais para hidrogênio de baixo carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-e-banco-mundial-avancam-no-desenho-de-leiloes-de-ate-r-18-3-bilhoes-em-creditos-fiscais-para-hidrogenio-de-baixo-carbono)
+
+14/12/2026
+
+-
+O próximo marco concreto será a elaboração do edital do leilão e de seus elementos, que estarão sob Consulta Pública no primeiro semestre de 2027
+
+Tags:
+
+[BANCO MUNDIAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BANCO%20MUNDIAL)
+
+[LEILÕES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LEIL%C3%95ES)
+
+[PHBC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PHBC)
+
+REFORMA TRIBUTÁRIA
+
+[Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos)
+
+14/12/2026
+
+-
+Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo
+
+Tags:
+
+[ATO CONJUNTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATO%20CONJUNTO)
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+[BENS E CONSUMO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BENS%20E%20CONSUMO)
+
 TERCEIRA EDIÇÃO
 
 [Seminário da Corregedoria do Ministério da Fazenda debate integridade e prevenção de ilícitos nos setores público e privado](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/seminario-da-corregedoria-do-ministerio-da-fazenda-debate-integridade-e-prevencao-de-ilicitos-nos-setores-publico-e-privado)
@@ -493,89 +580,6 @@ Tags:
 [CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
 
 [SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
-
-LIDERANÇAS FEMININAS
-
-[Tesouro Nacional apresenta avanços na promoção da equidade de gênero](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-apresenta-avancos-na-promocao-da-equidade-de-genero)
-
-07/12/2026
-
--
-Durante o 1º Seminário Internacional Lideranças Femininas, Finanças e Futuro, foi destacado, por exemplo, que as mulheres ocupam 60% dos cargos no Gabinete do órgão
-
-Tags:
-
-[WOMEN LEADERS IN FINANCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=WOMEN%20LEADERS%20IN%20FINANCE)
-
-[SEMINÁRIO INTERNACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEMIN%C3%81RIO%20INTERNACIONAL)
-
-[LIDERANÇAS FEMININAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LIDERAN%C3%87AS%20FEMININAS)
-
-TRIBUTAÇÃO
-
-[Ambiente de produção (Beta) da DeRE passou a receber nesta sexta-feira (4/12) os eventos mensais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passou-a-receber-nesta-sexta-feira-4-12-os-eventos-mensais)
-
-04/12/2026
-
--
-Os contribuintes já podem transmitir, desde as 9h, os eventos relativos a novembro de 2026, com entrega até 15 de dezembro
-
-Tags:
-
-[DERE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DERE)
-
-[IBS E CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS%20E%20CBS)
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-TRIBUTAÇÃO
-
-[Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria)
-
-04/12/2026
-
--
-Atualização das regras da Nota Fiscal eletrônica visa permitir que sistemas se adaptem gradualmente antes da entrada em vigor das validações mais rigorosas
-
-MERCADO DE CARBONO
-
-[Fazenda assina acordos e detalha infraestrutura do mercado regulado de carbono em evento na B3](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-assina-acordos-e-detalha-infraestrutura-do-mercado-regulado-de-carbono-em-evento-na-b3)
-
-04/12/2026
-
--
-Parcerias com B3, CVM e CDSC e o avanço do Registro Central com o Serpro marcam a preparação da base tecnológica e regulatória do SBCE
-
-Tags:
-
-[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
-
-[B3](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=B3)
-
-[CVM](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CVM)
-
-[CDSC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CDSC)
-
-[SERPRO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SERPRO)
-
-MERCADO DE CARBONO
-
-[Sistema Brasileiro de Comércio de Emissões é política de Estado, diz secretária extraordinária do Mercado de Carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/sistema-brasileiro-de-comercio-de-emissoes-e-politica-de-estado-diz-secretaria-extraordinaria-do-mercado-de-carbono)
-
-04/12/2026
-
--
-Secretária extraordinária do Mercado de Carbono, Cristina Reis, participou de seminário na Câmara dos Deputados
-
-Tags:
-
-[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
-
-[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
-
-[CÂMARA DOS DEPUTADOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=C%C3%82MARA%20DOS%20DEPUTADOS)
-
-[SEMINÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEMIN%C3%81RIO)
 
 «
 Anterior

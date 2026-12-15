@@ -1,5 +1,53 @@
 id="content-core">
 
+[Agência convoca 81 candidatos para curso de formação e define lotação de 16 novos técnicos](https://www.gov.br/anm/pt-br/assuntos/noticias/agencia-convoca-81-candidatos-para-curso-de-formacao-e-define-lotacao-de-16-novos-tecnicos)
+
+Medidas integram os esforços de recomposição do quadro de servidores e de fortalecimento das áreas prioritárias da instituição
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+15/12/2026
+
+07h48
+
+Notícia
+
+[Minas Gerais e Pará concentram quase 80% dos repasses estaduais de CFEM](https://www.gov.br/anm/pt-br/assuntos/noticias/minas-gerais-e-para-concentram-quase-80-dos-repasses-estaduais-de-cfem)
+
+Agência registra distribuição de R$ 424,4 milhões a estados e municípios; parcela destinada aos governos estaduais soma R$ 84,9 milhões
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[CFEM](https://www.gov.br/anm/@@search?SearchableText=CFEM)
+
+[Arrecadação](https://www.gov.br/anm/@@search?SearchableText=Arrecadação)
+
+publicado
+
+14/12/2026
+
+12h44
+
+Notícia
+
 [Diretoria Colegiada revoga decisão que suspendia cobrança de royalties](https://www.gov.br/anm/pt-br/assuntos/noticias/diretoria-colegiada-revoga-decisao-que-suspendia-cobranca-de-royalties)
 
 Medida foi tornada sem efeito por unanimidade em razão dos riscos de prescrição e decadência de créditos e potenciais atrasos na distribuição da CFEM aos entes
@@ -41,32 +89,6 @@ publicado
 11/12/2026
 
 14h56
-
-Notícia
-
-[Minas Gerais e Pará concentram quase 80% dos repasses estaduais de CFEM](https://www.gov.br/anm/pt-br/assuntos/noticias/minas-gerais-e-para-concentram-quase-80-dos-repasses-estaduais-de-cfem)
-
-Agência registra distribuição de R$ 424,4 milhões a estados e municípios; parcela destinada aos governos estaduais soma R$ 84,9 milhões
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[CFEM](https://www.gov.br/anm/@@search?SearchableText=CFEM)
-
-[Arrecadação](https://www.gov.br/anm/@@search?SearchableText=Arrecadação)
-
-publicado
-
-11/12/2026
-
-14h38
 
 Notícia
 
@@ -716,30 +738,6 @@ publicado
 
 Notícia
 
-[Titulares de direitos minerários recebem alertas sobre pendências na DIEF-CFEM de 2025](https://www.gov.br/anm/pt-br/assuntos/noticias/titulares-de-direitos-minerarios-recebem-alertas-sobre-pendencias-na-dief-cfem-de-2025)
-
-Mensagens enviadas por e-mail oferecem a oportunidade de autorregularização antes da instauração do processo de cobrança
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[CFEM](https://www.gov.br/anm/@@search?SearchableText=CFEM)
-
-publicado
-
-19/11/2026
-
-15h44
-
-Notícia
-
 «
 Anterior
 
@@ -759,6 +757,6 @@ Anterior
 
 ...
 
-[30](https://www.gov.br/anm/pt-br/assuntos/noticias?b_start:int=870)
+[31](https://www.gov.br/anm/pt-br/assuntos/noticias?b_start:int=900)
 
 [Próximo »](https://www.gov.br/anm/pt-br/assuntos/noticias?b_start:int=30)

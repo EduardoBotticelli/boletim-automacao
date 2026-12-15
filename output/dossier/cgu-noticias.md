@@ -1,5 +1,193 @@
 id="content-core">
 
+INVESTIGAÇÃO
+
+[CGU e PF apuram suspeitas de fraudes em contratos para atendimento a pessoas com deficiência](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-fraudes-em-contratos-para-atendimento-a-pessoas-com-deficiencia)
+
+Operação Oclusão investiga indícios de irregularidades em licitações, desvio de benefícios assistenciais e uso de empresas de fachada
+
+publicado
+
+15/12/2026
+
+08h34
+
+Notícia
+
+DIA INTERNACIONAL CONTRA A CORRUPÇÃO
+
+[Revista da CGU celebra 20 anos com edição especial e reconhecimento acadêmico](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/revista-da-cgu-celebra-20-anos-com-edicao-especial-e-reconhecimento-academico)
+
+Edição comemorativa reúne estudos que contribuem para fortalecer o controle e a integridade pública
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+14/12/2026
+
+18h16
+
+Notícia
+
+EDUCAÇÃO CIDADÃ
+
+[CGU participa da campanha Papai Noel dos Correios em escola pública do Distrito Federal](https://www.gov.br/cgu/pt-br/assuntos/noticias/cgu-participa-da-campanha-papai-noel-dos-correios-em-escola-publica-do-distrito-federal)
+
+Em acordo com a direção da escola, os professores trabalharão em sala de aula temas como cidadania, participação social, ética e integridade, utilizando os materiais educativos da CGU como apoio às atividades pedagógicas
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+[Educação Cidadã](https://www.gov.br/cgu/@@search?SearchableText=Educação%20Cidadã)
+
+publicado
+
+14/12/2026
+
+18h14
+
+Notícia
+
+INTERNACIONAL
+
+[CGU representa o Brasil na plenária de dezembro do Grupo de Trabalho sobre Suborno da OCDE](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-representa-o-brasil-na-plenaria-de-dezembro-do-grupo-de-trabalho-sobre-suborno-da-ocde)
+
+Delegação brasileira atuou como examinadora na avaliação do México e participou do Diálogo Global sobre a coordenação de casos de suborno transnacional multijurisdicionais
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+14/12/2026
+
+18h05
+
+Notícia
+
+REGIMENTO INTERNO
+
+[Rede Nacional de Integridade Pública realiza primeira Assembleia Geral e aprova Regimento Interno](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/rede-nacional-de-integridade-publica-realiza-primeira-assembleia-geral-e-aprova-regimento-interno)
+
+Encontro marca uma nova etapa na estruturação da Rede, que já reúne 104 instituições de diferentes Poderes e esferas de governo
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[Rede Nacional de Integridade Pública](https://www.gov.br/cgu/@@search?SearchableText=Rede%20Nacional%20de%20Integridade%20Pública)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+[Regimento Interno](https://www.gov.br/cgu/@@search?SearchableText=Regimento%20Interno)
+
+[Assembleia](https://www.gov.br/cgu/@@search?SearchableText=Assembleia)
+
+publicado
+
+14/12/2026
+
+17h33
+
+Notícia
+
+[CGU destaca importância de transformar programas de integridade em resultados concretos durante evento no Serpro](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-destaca-importancia-de-transformar-programas-de-integridade-em-resultados-concretos-durante-evento-no-serpro)
+
+Em palestra pelo Dia Internacional contra a Corrupção, secretária Patrícia Alvares ressaltou que a integridade pública deve ir além das normas e contribuir para mudanças efetivas nas práticas institucionais
+
+tags:
+
+[Serpro](https://www.gov.br/cgu/@@search?SearchableText=Serpro)
+
+[OCDE](https://www.gov.br/cgu/@@search?SearchableText=OCDE)
+
+[Integridade](https://www.gov.br/cgu/@@search?SearchableText=Integridade)
+
+publicado
+
+14/12/2026
+
+15h13
+
+Notícia
+
+INSTRUÇÃO NORMATIVA
+
+[CGU publica regulamentação do Programa de Melhoria Continuada das Unidades de Ouvidoria do Sistema de Ouvidoria do Executivo Federal](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-publica-regulamentacao-do-programa-de-melhoria-continuada-das-unidades-de-ouvidoria-do-sistema-de-ouvidoria-do-executivo-federal-1)
+
+Instrução Normativa integra autodiagnóstico e avaliação das unidades de ouvidoria e prevê planos de ação para o seu aprimoramento
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[OGU](https://www.gov.br/cgu/@@search?SearchableText=OGU)
+
+[Promouv](https://www.gov.br/cgu/@@search?SearchableText=Promouv)
+
+publicado
+
+14/12/2026
+
+15h07
+
+Notícia
+
+ATUAÇÃO CORRECIONAL
+
+[CGU reforça papel estratégico das corregedorias na promoção da integridade e no combate a ilícitos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-reforca-papel-estrategico-das-corregedorias-na-promocao-da-integridade-e-no-combate-a-ilicitos)
+
+Durante seminário do Ministério da Fazenda, corregedora-geral da União destacou o papel preventivo das unidades correcionais e reconheceu o avanço do órgão em maturidade correcional
+
+tags:
+
+[Integridade em Foco](https://www.gov.br/cgu/@@search?SearchableText=Integridade%20em%20Foco)
+
+[CRGMM](https://www.gov.br/cgu/@@search?SearchableText=CRGMM)
+
+[CRG](https://www.gov.br/cgu/@@search?SearchableText=CRG)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+14/12/2026
+
+10h56
+
+Notícia
+
+TRANSPARÊNCIA PÚBLICA
+
+[Nova página do e-Agendas facilita consulta a compromissos públicos de autoridades federais](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/nova-pagina-do-e-agendas-facilita-consulta-a-compromissos-publicos-de-autoridades-federais)
+
+Ferramenta da CGU oferece busca mais intuitiva e permite refinar resultados com filtros, facilitando o acesso da sociedade às informações sobre agendas de autoridades do Poder Executivo Federal
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+[Integridade Pública](https://www.gov.br/cgu/@@search?SearchableText=Integridade%20Pública)
+
+[e-Agendas](https://www.gov.br/cgu/@@search?SearchableText=e-Agendas)
+
+publicado
+
+14/12/2026
+
+10h51
+
+Notícia
+
 PREMIAÇÃO
 
 [CGU divulga resultado final do 2º Concurso de Reúso de Dados Abertos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-divulga-resultado-final-do-2o-concurso-de-reuso-de-dados-abertos)
@@ -371,206 +559,6 @@ publicado
 09/12/2026
 
 08h35
-
-Notícia
-
-NOVA GESTÃO
-
-[Secretaria Federal de Controle Interno da CGU tem nova composição da equipe dirigente](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/secretaria-federal-de-controle-interno-da-cgu-tem-nova-composicao-da-equipe-dirigente)
-
-Servidores são Auditores Federais de Finanças e Controle com ampla experiência na CGU e outros órgãos
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SFC](https://www.gov.br/cgu/@@search?SearchableText=SFC)
-
-publicado
-
-08/12/2026
-
-19h07
-
-Notícia
-
-FÓRUM
-
-[CGU participa do Fórum Nacional de Ouvidoras e Ouvidores Públicos Federais](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-participa-do-forum-nacional-de-ouvidoras-e-ouvidores-publicos-federais)
-
-O evento promoveu a troca de experiências sobre o fortalecimento das unidades de ouvidoria e o uso de novas tecnologias
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[OGU](https://www.gov.br/cgu/@@search?SearchableText=OGU)
-
-publicado
-
-08/12/2026
-
-16h02
-
-Notícia
-
-INTEGRIDADE PÚBLICA
-
-[CGU apresenta Taxonomia de Riscos à Integridade para fortalecer a gestão da integridade pública](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-apresenta-taxonomia-de-riscos-a-integridade-para-fortalecer-a-gestao-da-integridade-publica)
-
-Novo instrumento reúne seis eixos temáticos e 13 categorias de riscos, oferecendo uma linguagem comum para apoiar órgãos e entidades do Poder Executivo Federal na identificação e classificação de riscos à integridade
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-[Taxonomia de riscos](https://www.gov.br/cgu/@@search?SearchableText=Taxonomia%20de%20riscos)
-
-publicado
-
-08/12/2026
-
-14h42
-
-Notícia
-
-DIÁLOGO INTERFEDERATIVO
-
-[CGU realiza a 8ª Reunião da Rede Nacional de Promoção da Integridade Privada e registra novas adesões](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-realiza-a-8a-reuniao-da-rede-nacional-de-promocao-da-integridade-privada-e-registra-novas-adesoes)
-
-Entre os destaques esteve a expansão do Sistema de Avaliação de Monitoramento de Programas de Integridade (SAMPI), ferramenta que a CGU disponibiliza aos membros da Rede
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-08/12/2026
-
-11h39
-
-Notícia
-
-DIÁLOGO INTERFEDERATIVO
-
-[RedeLAI promove debate sobre transparência de emendas parlamentares com entes federativos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/redelai-promove-debate-sobre-transparencia-de-emendas-parlamentares-com-entes-federativos)
-
-Encontro apresentou os recentes avanços do Portal da Transparência do Governo Federal e as experiências dos membros da Rede no acompanhamento desses recursos
-
-tags:
-
-[Portal da Transparência](https://www.gov.br/cgu/@@search?SearchableText=Portal%20da%20Transparência)
-
-[Emendas parlamentares](https://www.gov.br/cgu/@@search?SearchableText=Emendas%20parlamentares)
-
-[RedeLAI](https://www.gov.br/cgu/@@search?SearchableText=RedeLAI)
-
-[Transparência e Acesso à Informação](https://www.gov.br/cgu/@@search?SearchableText=Transparência%20e%20Acesso%20à%20Informação)
-
-publicado
-
-07/12/2026
-
-18h42
-
-Notícia
-
-EVENTO
-
-[CGU participa da abertura da 3ª Semana de Integridade da ANA](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-participa-da-abertura-da-3a-semana-de-integridade-da-ana)
-
-Evento promoveu o diálogo e a troca de experiências sobre ética, transparência e integridade nos setores de recursos hídricos e saneamento básico
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-[ANA](https://www.gov.br/cgu/@@search?SearchableText=ANA)
-
-publicado
-
-07/12/2026
-
-18h30
-
-Notícia
-
-PRÊMIO
-
-[CGU e Conaci fortalecem parceria em educação cidadã com a recepção dos vencedores do Prêmio Estudantes em Movimento](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-conaci-fortalecem-parceria-em-educacao-cidada-com-a-recepcao-dos-vencedores-do-premio-estudantes-em-movimento)
-
-Encontro reuniu 50 estudantes, professores e profissionais da educação de nove estados brasileiros no pré-lançamento do programa CGU de Portas Abertas
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-[CONACI](https://www.gov.br/cgu/@@search?SearchableText=CONACI)
-
-publicado
-
-07/12/2026
-
-18h26
-
-Notícia
-
-CGU DE PORTAS ABERTAS
-
-[CGU recebe universitários em pré-lançamento do programa CGU de Portas Abertas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-recebe-universitarios-em-pre-lancamento-do-programa-cgu-de-portas-abertas)
-
-Encontro reuniu estudantes da UnB e da UFMG para apresentar a atuação da Controladoria e promover uma conversa sobre a carreira de servidor público
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
-
-[CGU de Portas Abertas](https://www.gov.br/cgu/@@search?SearchableText=CGU%20de%20Portas%20Abertas)
-
-publicado
-
-07/12/2026
-
-18h22
-
-Notícia
-
-Integridade Pública
-
-[CGU disponibiliza painel Integridade em Dados para ampliar transparência sobre iniciativas de integridade pública](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica)
-
-Ferramenta interativa reúne informações sobre o Sitai, a Rede Nacional de Integridade Pública e os programas Time Brasil e Educação Cidadã
-
-tags:
-
-[Integridade Publica](https://www.gov.br/cgu/@@search?SearchableText=Integridade%20Publica)
-
-[SITAI](https://www.gov.br/cgu/@@search?SearchableText=SITAI)
-
-[Rede Nacional de Integridade Publica](https://www.gov.br/cgu/@@search?SearchableText=Rede%20Nacional%20de%20Integridade%20Publica)
-
-[Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Time%20Brasil)
-
-[Educação Cidadã](https://www.gov.br/cgu/@@search?SearchableText=Educação%20Cidadã)
-
-[Um ano de Time Brasil](https://www.gov.br/cgu/@@search?SearchableText=Um%20ano%20de%20Time%20Brasil)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-07/12/2026
-
-17h48
 
 Notícia
 

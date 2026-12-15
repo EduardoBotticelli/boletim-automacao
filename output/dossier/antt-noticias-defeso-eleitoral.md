@@ -49,6 +49,33 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+CONCESSÕES FERROVIÁRIAS
+
+[ANTT apresenta projeto de nova concessão da Malha Oeste em painel do TCU](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-apresenta-projeto-de-nova-concessao-da-malha-oeste-em-painel-do-tcu)
+
+14/12/2026
+
+-
+Proposta em discussão prevê contrato de 57 anos, modernização da infraestrutura ferroviária e ampliação da capacidade de transporte de cargas entre Mato Grosso do Sul e São Paulo
+
+SEGURANÇA VIÁRIA
+
+[Ação retira 420 toneladas de rochas e reforça a segurança na BR-277](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/acao-retira-420-toneladas-de-rochas-e-reforca-a-seguranca-na-br-277)
+
+14/12/2026
+
+-
+Serviço realizado na Serra do Mar, sob fiscalização da ANTT, removeu fragmentos rochosos instáveis e vegetação da encosta para reduzir os riscos de deslizamentos e quedas de materiais sobre a rodovia
+
+CONCESSÕES RODOVIÁRIAS
+
+[Minas Gerais terá mais de R$ 120 bilhões em investimentos rodoviários nos próximos dez anos](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/minas-gerais-tera-mais-de-r-120-bilhoes-em-investimentos-rodoviarios-nos-proximos-dez-anos)
+
+14/12/2026
+
+-
+Diretor-geral da ANTT destaca, durante a 2ª edição do Eloos Cidades e Infraestrutura, a transformação da malha rodoviária mineira, com duplicações, novos corredores de transporte e projetos de integração urbana
+
 AVISO DE PAUTA
 
 [Com fiscalização da ANTT, nova ponte na BR-116 amplia segurança e capacidade de tráfego em Governador Valadares (MG)](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/com-fiscalizacao-da-antt-nova-ponte-na-br-116-amplia-seguranca-e-capacidade-de-trafego-em-governador-valadares-mg)
@@ -291,33 +318,6 @@ PARTICIPAÇÃO SOCIAL
 
 -
 Sociedade poderá enviar sugestões até 15 de janeiro de 2027; Agência também realizará quatro sessões públicas em Brasília e no Nordeste
-
-CONCESSÕES
-
-[ANTT destaca 11 leilões previstos para 2027 e expectativa de alcançar 50% da malha federal concedida até 2030](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-destaca-11-leiloes-previstos-para-2027-e-expectativa-de-alcancar-50-da-malha-federal-concedida-ate-2030)
-
-02/12/2026
-
--
-Diretor Felipe Queiroz participou do EXAME Fórum de Infraestrutura, em São Paulo, e abordou a expansão das concessões e a modernização regulatória do setor
-
-ÉTICA E INTEGRIDADE
-
-[Comissão de Ética da ANTT registra 331 manifestações em 2026 e reforça atuação preventiva](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/comissao-de-etica-da-antt-registra-331-manifestacoes-em-2026-e-reforca-atuacao-preventiva)
-
-02/12/2026
-
--
-Com foco na orientação dos agentes públicos e na prevenção de conflitos de interesses, Comissão também promoveu ações educativas e debates sobre os desafios da inteligência artificial na administração pública
-
-PLANEJAMENTO
-
-[ANTT participa da construção do planejamento nacional de transportes até 2050](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-participa-da-construcao-do-planejamento-nacional-de-transportes-ate-2050)
-
-02/12/2026
-
--
-Plano Nacional de Logística reúne 112 objetivos e 31 eixos prioritários para orientar investimentos, modernizar a infraestrutura, melhorar o transporte de cargas e passageiros e ampliar a integração entre as regiões brasileiras
 
 «
 Anterior

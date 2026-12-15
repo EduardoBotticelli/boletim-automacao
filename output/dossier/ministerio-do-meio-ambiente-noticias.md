@@ -49,6 +49,36 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+AVISO DE PAUTA
+
+[MMA, BNDES, MDA e Conab anunciam investimentos em 40 projetos de produção sustentável na Amazônia Legal](https://www.gov.br/mma/pt-br/noticias/mma-bndes-mda-e-conab-anunciam-investimentos-em-40-projetos-de-producao-sustentavel-na-amazonia-legal)
+
+14/12/2026
+
+AVISO DE PAUTA
+
+[MMA apresenta no Jardim Botânico do Rio de Janeiro novos dados sobre espécies ameaçadas de extinção e lança catálogo da biodiversidade brasileira](https://www.gov.br/mma/pt-br/noticias/mma-apresenta-no-jardim-botanico-do-rio-de-janeiro-novos-dados-sobre-especies-ameacadas-de-extincao-e-lanca-catalogo-da-biodiversidade-brasileira)
+
+14/12/2026
+
+-
+Ministro João Paulo Capobianco concede entrevista coletiva nesta quinta-feira (17/12), às 9h, sobre as novas iniciativas de conservação da biodiversidade
+
+NOTA DE PESAR
+
+[Nota de pesar pelo falecimento do cacique Raoni Metyktire](https://www.gov.br/mma/pt-br/noticias/nota-de-pesar-pelo-falecimento-do-cacique-raoni-metyktire)
+
+14/12/2026
+
+COOPERAÇÃO INTERNACIONAL
+
+[Brasil sedia diálogo internacional sobre redução de metano e óxido nitroso na agropecuária e nos resíduos](https://www.gov.br/mma/pt-br/noticias/brasil-sedia-dialogo-internacional-sobre-reducao-de-metano-e-oxido-nitroso-na-agropecuaria-e-nos-residuos)
+
+14/12/2026
+
+-
+Encontro encerra o primeiro ciclo de três anos de cooperação entre MMA, Mapa e a Coalizão Clima e Ar Limpo do Programa das Nações Unidas para o Meio Ambiente e abre nova etapa de fortalecimento institucional
+
 RESILIÊNCIA CLIMÁTICA
 
 [MMA lança primeira avaliação sobre a implementação dos Indicadores de Adaptação de Belém](https://www.gov.br/mma/pt-br/noticias/mma-lanca-primeira-avaliacao-sobre-a-implementacao-dos-indicadores-de-adaptacao-de-belem)
@@ -276,42 +306,6 @@ BIOECONOMIA
 
 -
 Pagamentos começou na terça-feira (1º); organizações terão prazo de 90 dias para apresentar prestação de contas pelo sistema SocioBioNet
-
-UNIDADE DE CONSERVAÇÃO
-
-[Parque Nacional do Iguaçu celebra 40 anos de reconhecimento como Patrimônio Mundial Natural pela Unesco](https://www.gov.br/mma/pt-br/noticias/parque-nacional-do-iguacu-celebra-40-anos-de-reconhecimento-como-patrimonio-mundial-natural-pela-unesco)
-
-02/12/2026
-
--
-Unidade de conservação foi a primeira do Brasil a receber reconhecimento internacional pela beleza extraordinária de suas paisagens e pela relevância de sua biodiversidade
-
-INCÊNDIOS FLORESTAIS
-
-[Governo Federal intensifica ações de prevenção e combate aos incêndios florestais no Pará](https://www.gov.br/mma/pt-br/noticias/governo-federal-intensifica-acoes-de-prevencao-e-combate-aos-incendios-florestais-no-para)
-
-01/12/2026
-
--
-Ao todo, 646 profissionais de diferentes órgãos federais, além de veículos, embarcações e aeronaves, estão mobilizados para o combate aos incêndios. É o maior efetivo já destinado ao apoio à população no estado
-
-POVOS E COMUNIDADES
-
-[MMA conclui em Mato Grosso ciclo de seminários de implementação do Plano Nacional dos Povos e Comunidades Tradicionais](https://www.gov.br/mma/pt-br/noticias/mma-conclui-em-mato-grosso-ciclo-de-seminarios-de-implementacao-do-plano-nacional-dos-povos-e-comunidades-tradicionais)
-
-01/12/2026
-
--
-Encontro em Cuiabá foi marcado pela posse do Conselho Estadual de Povos e Comunidades Tradicionais e pelo reconhecimento oficial da Comunidade Tradicional Taboca, dos Taboqueanos do Araguaia
-
-AÇÃO FEDERAL
-
-[Fundo Amazônia anuncia R$ 93,8 milhões para ampliar combate a incêndios florestais na Amazônia](https://www.gov.br/mma/pt-br/noticias/fundo-amazonia-anuncia-r-93-8-milhoes-para-ampliar-combate-a-incendios-florestais-na-amazonia)
-
-01/12/2026
-
--
-Projeto executado pelo ICMBio vai reforçar a proteção de 68 milhões de hectares e capacitar 1.650 bombeiros e brigadistas
 
 «
 Anterior

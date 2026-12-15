@@ -49,6 +49,32 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+BALANÇO 2023-2026
+
+[Mapa amplia políticas de desenvolvimento rural e fortalece a agropecuária sustentável](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-amplia-politicas-de-desenvolvimento-rural-e-fortalece-a-agropecuaria-sustentavel)
+
+14/12/2026
+
+-
+Balanço da Secretaria de Desenvolvimento Rural destaca ações de sustentabilidade, inovação, conectividade, infraestrutura e valorização das cadeias produtivas
+
+Tags:
+
+[Balanço](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Balan%C3%A7o)
+
+[SDR](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=SDR)
+
+[Mapa](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mapa)
+
+CAPACITAÇÃO
+
+[Mapa e MDA lançam trilha formativa sobre sistemas agroflorestais](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-mda-lancam-trilha-formativa-sobre-sistemas-agroflorestais)
+
+14/12/2026
+
+-
+Lançamento será realizado nesta segunda-feira (14), com transmissão ao vivo pelo YouTube. Inscrições gratuitas para o primeiro curso estão abertas na plataforma Enagro Virtual
+
 HABILITAÇÕES
 
 [China habilita mais sete estabelecimentos brasileiros para exportação de carnes](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes)
@@ -139,7 +165,7 @@ AVISO DE PAUTA
 11/12/2026
 
 -
-Modernização das instalações, em Brasília, recebeu investimento de R$ 4,8 milhões e integra parceria para ampliar a rede de monitoramento meteorológico no país
+Modernização recebeu investimento de R$ 4,8 milhões e integra o conjunto de ações do Mapa para reduzir os impactos do EI Niño na agropecuária
 
 RECONHECIMENTO
 
@@ -527,30 +553,6 @@ Evento reuniu adidos agrícolas brasileiros, representantes do governo e entidad
 Tags:
 
 [Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-PRÊMIO
-
-[Consultoria Jurídica do Mapa conquista Selo Consultivo Diamante da AGU](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/consultoria-juridica-do-mapa-conquista-selo-consultivo-diamante-da-agu)
-
-28/11/2026
-
--
-Reconhecimento destaca a excelência, a eficiência e as boas práticas na atuação de assessoramento jurídico da Pasta
-
-RECONHECIMENTO
-
-[Ministro André de Paula é homenageado na 3ª edição do Prêmio Canasplan, na Paraíba](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-e-homenageado-na-3a-edicao-do-premio-canasplan-na-paraiba)
-
-27/11/2026
-
--
-Premiação reconhece personalidades que contribuem para o fortalecimento do setor sucroenergético brasileiro
-
-Tags:
-
-[Pernambuco](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Pernambuco)
-
-[Paraíba](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Para%C3%ADba)
 
 «
 Anterior

@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+COMBUSTÍVEL DO FUTURO
+
+[Brasil emite primeiro certificado de origem de biometano e inaugura novo mercado de ativos ambientais](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/brasil-emite-primeiro-certificado-de-origem-de-biometano-e-inaugura-novo-mercado-de-ativos-ambientais)
+
+14/12/2026
+
+-
+Entrada em operação da Plataforma CGOB marca avanço na implementação da Lei do Combustível do Futuro e fortalece as condições para a expansão da produção de biometano no país
+
+Energia, Minerais e Combustíveis
+
+[MME assume coordenação de instâncias estratégicas do CIMCE](https://www.gov.br/mme/pt-br/assuntos/noticias/mme-assume-coordenacao-de-instancias-estrategicas-do-cimce)
+
+14/12/2026
+
+-
+Nova estrutura altera governança responsável por apoiar a execução da Política Nacional de Minerais Críticos e Estratégicos
+
 Energia, Minerais e Combustíveis
 
 [Plano Edifica prevê R$ 559,4 milhões para ampliar eficiência energética em edificações no Brasil](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/plano-edifica-preve-r-559-4-milhoes-para-ampliar-eficiencia-energetica-em-edificacoes-no-brasil)
@@ -300,24 +318,6 @@ ENERGIA ELÉTRICA
 
 -
 Empreendimento em Manaus foi concluído com 11 meses de antecedência e mobilizou cerca de 250 postos de trabalho diretos e indiretos
-
-Energia, Minerais e Combustíveis
-
-[MME acompanha avanços das obras e ações de eficiência energética do Projeto Noronha Verde](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-acompanha-avancos-das-obras-e-acoes-de-eficiencia-energetica-do-projeto-noronha-verde)
-
-30/11/2026
-
--
-Missão técnica avaliou usinas solares, iniciativas de educação ambiental e estratégias para reduzir o uso de óleo diesel na ilha
-
-ENERGIA ELÉTRICA
-
-[Novas instalações do setor elétrico ampliam oferta de energia e reforçam segurança do abastecimento](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/novas-instalacoes-do-setor-eletrico-ampliam-oferta-de-energia-e-reforcam-seguranca-do-abastecimento)
-
-30/11/2026
-
--
-Entre julho e outubro de 2026, Brasil acrescentou 2.476 MW à capacidade de geração e 1.763 quilômetros à rede de transmissão
 
 «
 Anterior
