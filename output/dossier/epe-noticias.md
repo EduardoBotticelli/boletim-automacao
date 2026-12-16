@@ -64,6 +64,34 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[EPE publica novas projeções de preços internacionais de gás natural até 2036](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-novas-projecoes-de-precos-internacionais-de-gas-natural-ate-2036)
+
+16/12/2026 -
+A EPE publica a nova edição do Caderno de Estudos sobre Preços de Gás Natural – Projeções Internacionais, que apresenta análises atualizadas do mercado mundial de gás natural e projeções de preços para a Europa e a Ásia até 2036.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[EPE e delegação dos Países Baixos discutem oportunidades de cooperação na transição energética](https://www.epe.gov.br/pt/imprensa/noticias/epe-e-delegacao-dos-paises-baixos-discutem-oportunidades-de-cooperacao-na-transicao-energetica)
+
+15/12/2026 -
+A Empresa de Pesquisa Energética (EPE) recebeu, em 10 de dezembro, no Rio de Janeiro, uma delegação dos Países Baixos para discutir as perspectivas do setor energético brasileiro e explorar oportunidades de cooperação bilateral.
+
+[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
+[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
+
+[EPE lança Painel de Data Centers na Rede de Distribuição](https://www.epe.gov.br/pt/imprensa/noticias/epe-lanca-painel-de-data-centers-na-rede-de-distribuicao)
+
+15/12/2026 -
+A EPE vem acompanhando sistematicamente o aumento das solicitações de conexão de grandes cargas associadas a data centers. Informações sobre a localização, a demanda elétrica e as perspectivas de expansão desses empreendimentos são fundamentais para subsidiar o planejamento e o adequado dimensionamento da infraestrutura necessária ao atendimento futuro da carga.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Estatísticas](https://www.epe.gov.br/pt/imprensa/noticias/area-7)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
+
 [EPE destaca avanços na incorporação dos riscos climáticos ao planejamento do setor elétrico](https://www.epe.gov.br/pt/imprensa/noticias/epe-destaca-avancos-na-incorporacao-dos-riscos-climaticos-ao-planejamento-do-setor-eletrico)
 
 14/12/2026 -
@@ -125,30 +153,6 @@ A Empresa de Pesquisa Energética (EPE) participou, nesta segunda-feira (7/12), 
 
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-
-[EPE destaca papel estratégico do armazenamento e da resposta da demanda na expansão do sistema elétrico brasileiro](https://www.epe.gov.br/pt/imprensa/noticias/epe-destaca-papel-estrategico-do-armazenamento-e-da-resposta-da-demanda-na-expansao-do-sistema-eletrico-brasileiro)
-
-08/12/2026 -
-O presidente da Empresa de Pesquisa Energética (EPE), Thiago Prado, participou, na segunda-feira (7/12), do Seminário sobre Transição Energética, promovido pela Academia Nacional de Engenharia (ANE) e pela Academia Brasileira de Ciências (ABC), no Rio de Janeiro.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-
-[EPE, ONS e CCEE atualizam cronograma de validação com agentes do “Novo Modelo” computacional do setor elétrico](https://www.epe.gov.br/pt/imprensa/noticias/epe-ons-e-ccee-atualizam-cronograma-de-validacao-com-agentes-do-novo-modelo-computacional-do-setor-eletrico-)
-
-07/12/2026 -
-A EPE, o ONS e a CCEE atualizaram o cronograma de trabalho da fase de validação com agentes do Novo Modelo Computacional do Setor Elétrico Brasileiro, que passa a prever atividades até 22 de dezembro.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-
-[EPE participa da Energy Planning Week 2026, na Alemanha](https://www.epe.gov.br/pt/imprensa/noticias/epe-participa-da-energy-planning-week-2026-na-alemanha)
-
-07/12/2026 -
-A Empresa de Pesquisa Energética (EPE) participou da Energy Planning Week 2026, realizada entre os dias 1º e 4 de dezembro, em Bonn, na Alemanha. Organizado pela Agência Internacional de Energias Renováveis (Irena) e pela iniciativa GET.transform, o evento reuniu representantes de governos, instituições de planejamento energético, organismos internacionais, instituições financeiras, setor privado e comunidade acadêmica para discutir os desafios e as oportunidades do planejamento energético em um contexto de transformação dos sistemas de energia.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
 
 «
 

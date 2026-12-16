@@ -51,6 +51,110 @@ Aplicar
 
 BALANÇO 2023-2026
 
+[Defesa Agropecuária avança em sanidade, modernização e proteção das cadeias produtivas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/defesa-agropecuaria-avanca-em-sanidade-modernizacao-e-protecao-das-cadeias-produtivas)
+
+15/12/2026
+
+-
+Reconhecimento internacional como país livre de febre aftosa sem vacinação, expansão dos sistemas de inspeção e modernização dos serviços estão entre os principais resultados de 2023 a 2026
+
+Tags:
+
+[Balanço](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Balan%C3%A7o)
+
+[SDA](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=SDA)
+
+[Mapa](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mapa)
+
+RECONHECIMENTO
+
+[Mapa lança Prêmio AgroMulher para reconhecer protagonismo feminino no agro](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-lanca-premio-agromulher-para-reconhecer-protagonismo-feminino-no-agro)
+
+15/12/2026
+
+-
+Premiação dará visibilidade a mulheres que contribuem para o desenvolvimento da agropecuária brasileira; primeira edição será realizada em 2027
+
+Tags:
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+PROMAQ
+
+[Mapa entrega 24 máquinas a municípios paulistas por meio do Promaq](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-entrega-24-maquinas-a-municipios-paulistas-por-meio-do-promaq)
+
+15/12/2026
+
+-
+Equipamentos foram destinados a prefeituras de 24 municípios; desde 2025, o programa já disponibilizou 175 máquinas para o estado de São Paulo
+
+Tags:
+
+[São Paulo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=S%C3%A3o%20Paulo)
+
+METEOROLOGIA
+
+[Ministro André de Paula inaugura novo centro de previsão do tempo do Inmet e reforça ações contra impactos do El Niño](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-inaugura-novo-centro-de-previsao-do-tempo-do-inmet-e-reforca-acoes-contra-impactos-do-el-nino)
+
+15/12/2026
+
+-
+Novo espaço é a primeira etapa de projeto que prevê a instalação de 220 estações meteorológicas automáticas a partir de 2027
+
+Tags:
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+PROMAQ
+
+[Mapa destina oito tratores agrícolas a municípios paranaenses pelo Promaq](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-oito-tratores-agricolas-a-municipios-paranaenses-pelo-promaq)
+
+15/12/2026
+
+-
+Com investimento de mais de R$ 1 milhão, os equipamentos vão fortalecer a agricultura familiar e ampliar o acesso à mecanização agrícola
+
+Tags:
+
+[Paraná](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Paran%C3%A1)
+
+AVISO DE PAUTA
+
+[Ministro André de Paula realiza lançamento de nova solução da Plataforma Agro Brasil + Sustentável](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-realiza-lancamento-de-nova-solucao-da-plataforma-agro-brasil-sustentavel)
+
+15/12/2026
+
+-
+Entrega marca uma nova etapa da iniciativa do Mapa e facilita o atendimento do setor produtivo às exigências socioambientais dos mercados internacionais
+
+Tags:
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+BALANÇA COMERCIAL
+
+[Exportações do agronegócio brasileiro batem recorde em novembro e somam US$ 164,6 bilhões no ano](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-somam-us-164-6-bilhoes-no-ano)
+
+15/12/2026
+
+-
+Com US$ 15,4 bilhões em vendas externas no mês, setor registra crescimento de 16,3% em relação a novembro de 2025 e alcança maior valor da série histórica para o período
+
+NOTA CONJUNTA MAPA/MRE
+
+[Abertura de mercado agropecuário para o Brasil no Equador, Filipinas e Marrocos](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-equador-filipinas-e-marrocos)
+
+15/12/2026
+
+-
+Com estes anúncios, o agronegócio brasileiro alcança 736 aberturas de mercado desde o início de 2023
+
+Tags:
+
+[Abertura de mercados](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Abertura%20de%20mercados)
+
+BALANÇO 2023-2026
+
 [Mapa amplia políticas de desenvolvimento rural e fortalece a agropecuária sustentável](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-amplia-politicas-de-desenvolvimento-rural-e-fortalece-a-agropecuaria-sustentavel)
 
 14/12/2026
@@ -463,96 +567,6 @@ Comitiva conheceu pesquisas e tecnologias voltadas à adaptação de fruteiras, 
 Tags:
 
 [Pernambuco](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Pernambuco)
-
-COOPERAÇÃO
-
-[Mapa, MGI e Sistema CNA firmam parceria para ampliar acesso de produtores rurais à ferramenta Meu Imóvel Rural](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-mgi-e-sistema-cna-firmam-parceria-para-ampliar-acesso-de-produtores-rurais-a-ferramenta-meu-imovel-rural)
-
-07/12/2026
-
--
-Acordo de Cooperação foi assinado nesta segunda-feira (7), na sede da CNA, em Brasília (DF), e prevê ações de orientação e disseminação da plataforma
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-CARAVANA
-
-[Passageiros internacionais aprovam iniciativa do Mapa para orientar sobre produtos que podem ser trazidos na bagagem](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/passageiros-internacionais-aprovam-iniciativa-do-mapa-para-orientar-sobre-produtos-que-podem-ser-trazidos-na-bagagem)
-
-07/12/2026
-
--
-Caravana Mala Legal realizou atividades interativas no Aeroporto de Guarulhos para esclarecer as regras de entrada de produtos de origem animal e vegetal no Brasil
-
-Tags:
-
-[São Paulo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=S%C3%A3o%20Paulo)
-
-REUNIÃO
-
-[Ministro André de Paula recebe Conselho Diretor da Abiove e ouve prioridades da indústria para 2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-recebe-conselho-diretor-da-abiove-e-ouve-prioridades-da-industria-para-2027)
-
-04/12/2026
-
--
-Reunião abordou desafios das cadeias da soja e do biodiesel, processamento nacional e propostas para ampliar a produção de biocombustíveis
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-AVISO DE PAUTA
-
-[Ministro André de Paula realiza visita técnica à Embrapa Semiárido em Petrolina (PE)](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-realiza-visita-tecnica-a-embrapa-semiarido-em-petrolina-pe)
-
-04/12/2026
-
--
-Agenda integra a programação do Encontro Nacional do Agro e dos Adidos Agrícolas 2026
-
-Tags:
-
-[Pernambuco](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Pernambuco)
-
-NOTA CONJUNTA MAPA/MRE/MDIC
-
-[I Reunião do Conselho de Comércio do Acordo Provisório de Comércio MERCOSUL-União Europeia](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/i-reuniao-do-conselho-de-comercio-do-acordo-provisorio-de-comercio-mercosul-uniao-europeia)
-
-04/12/2026
-
-Tags:
-
-[NOTA CONJUNTA](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=NOTA%20CONJUNTA)
-
-ACT
-
-[Mapa e Embrapa Agricultura Digital firmam parceria para modernizar Catálogo Nacional de Bioinsumos](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-embrapa-agricultura-digital-firmam-parceria-para-modernizar-catalogo-nacional-de-bioinsumos)
-
-03/12/2026
-
--
-Acordo de Cooperação Técnica prevê o aprimoramento de plataforma digital para ampliar o acesso a informações sobre bioinsumos e fortalecer a inovação e a sustentabilidade na agropecuária brasileira
-
-NOTA À IMPRENSA
-
-[Arábia Saudita – Investigação antidumping sobre as importações de carne de frango](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/arabia-saudita-2013-investigacao-antidumping-sobre-as-importacoes-de-carne-de-frango)
-
-02/12/2026
-
-AGRONEGÓCIO
-
-[Ministro André de Paula participa da abertura do Encontro Nacional do Agro e dos Adidos Agrícolas 2026](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-abertura-do-encontro-nacional-do-agro-e-dos-adidos-agricolas-2026)
-
-01/12/2026
-
--
-Evento reuniu adidos agrícolas brasileiros, representantes do governo e entidades do setor para fortalecer a promoção comercial e ampliar a presença dos produtos brasileiros no mercado internacional
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
 
 «
 Anterior

@@ -1,5 +1,113 @@
 id="content-core">
 
+[Base de dados da Agenda Regulatória está disponível para consulta pública](https://www.gov.br/anm/pt-br/assuntos/noticias/base-de-dados-da-agenda-regulatoria-esta-disponivel-para-consulta-publica)
+
+Iniciativa amplia a transparência e facilita o acesso às informações sobre o planejamento regulatório do setor mineral
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[Dados](https://www.gov.br/anm/@@search?SearchableText=Dados)
+
+publicado
+
+15/12/2026
+
+17h31
+
+Notícia
+
+[Plataforma Brasil Participativo está temporariamente indisponível](https://www.gov.br/anm/pt-br/assuntos/noticias/plataforma-brasil-participativo-esta-temporariamente-indisponivel)
+
+Sistema utilizado pela ANM está fora do ar desde segunda-feira (14/12); Casa Civil trabalha no restabelecimento do serviço.
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+publicado
+
+15/12/2026
+
+17h01
+
+Notícia
+
+[Bahia concentra um terço dos alvarás de pesquisa de terras raras no Brasil](https://www.gov.br/anm/pt-br/assuntos/noticias/bahia-concentra-um-terco-dos-alvaras-de-pesquisa-de-terras-raras-no-brasil)
+
+Com forte presença de vanádio, cobalto, cobre e lítio, estado desponta como uma das principais fronteiras nacionais de minerais críticos e estratégicos
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[Bahia](https://www.gov.br/anm/@@search?SearchableText=Bahia)
+
+publicado
+
+15/12/2026
+
+13h46
+
+Notícia
+
+[Portal Único agiliza exportação e importação de diamantes brutos](https://www.gov.br/anm/pt-br/assuntos/noticias/portal-unico-agiliza-exportacao-e-importacao-de-diamantes-brutos)
+
+Responsável pela certificação na exportação de diamantes brutos oriundos do Brasil, ANM integra plataforma que reduz prazos e simplifica operações de importação e exportação
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+15/12/2026
+
+10h56
+
+Notícia
+
+[Brasil discute como rastrear diamantes brutos no comércio internacional](https://www.gov.br/anm/pt-br/assuntos/noticias/brasil-discute-como-rastrear-diamantes-brutos-no-comercio-internacional)
+
+Plenária do Processo de Kimberley discutiu o aprimoramento da certificação internacional de diamantes brutos, a revisão do conceito de diamantes de conflito e os desafios relacionados aos diamantes sintéticos
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+15/12/2026
+
+10h39
+
+Notícia
+
 [Agência convoca 81 candidatos para curso de formação e define lotação de 16 novos técnicos](https://www.gov.br/anm/pt-br/assuntos/noticias/agencia-convoca-81-candidatos-para-curso-de-formacao-e-define-lotacao-de-16-novos-tecnicos)
 
 Medidas integram os esforços de recomposição do quadro de servidores e de fortalecimento das áreas prioritárias da instituição
@@ -617,124 +725,6 @@ publicado
 27/11/2026
 
 15h33
-
-Notícia
-
-[Brasil e Coreia do Sul realizam primeira reunião técnica e abordam minerais críticos e parcerias](https://www.gov.br/anm/pt-br/assuntos/noticias/brasil-e-corea-do-sul-realizam-primeira-reuniao-tecnica-e-abordam-minerais-criticos-e-parcerias)
-
-Encontro entre a ANM e a KOMIR ocorre após a assinatura do memorando de entendimento em julho e busca estreitar intercâmbio entre países no setor mineral
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-26/11/2026
-
-14h44
-
-Notícia
-
-[Sistema de Gestão de Segurança de Barragens (SIGBM) está temporariamente indisponível para adequações de segurança](https://www.gov.br/anm/pt-br/assuntos/noticias/sistema-de-gestao-de-seguranca-de-barragens-sigbm-esta-temporariamente-indisponivel-para-adequacoes-de-seguranca)
-
-Sistema está fora do ar desde 16 de novembro e passa por adequações técnicas para reforçar sua segurança.
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Noticias_Sistemas](https://www.gov.br/anm/@@search?SearchableText=Noticias_Sistemas)
-
-publicado
-
-24/11/2026
-
-14h45
-
-Notícia
-
-[Alunos da rede pública de João Pessoa se divertem e aprendem com fósseis](https://www.gov.br/anm/pt-br/assuntos/noticias/alunos-da-rede-publica-de-joao-pessoa-se-divertem-e-aprendem-com-fosseis)
-
-Com apoio de materiais disponibilizados pela ANM, professor usa paleontologia para encantar crianças e ensinar conceitos de Biologia, História, Geografia e Artes
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Paraíba](https://www.gov.br/anm/@@search?SearchableText=Paraíba)
-
-publicado
-
-24/11/2026
-
-12h11
-
-Notícia
-
-[Tecnologia e expertise: como funciona o apoio às ações contra lavra em áreas protegidas](https://www.gov.br/anm/pt-br/assuntos/noticias/tecnologia-e-expertise-como-funciona-o-apoio-as-acoes-contra-lavra-em-areas-protegidas)
-
-Atuação da agência no combate à lavra ilegal em unidades de conservação e terras indígenas passa por suporte técnico à Polícia Federal, Ibama e ICMBio
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-23/11/2026
-
-12h35
-
-Notícia
-
-[Projeto vai mapear rejeitos de garimpos de ouro e avaliar potencial de recuperação do metal no Brasil](https://www.gov.br/anm/pt-br/assuntos/noticias/projeto-vai-mapear-rejeitos-de-garimpos-de-ouro-e-avaliar-potencial-de-recuperacao-do-metal-no-brasil)
-
-Iniciativa do Fórum Intergovernamental sobre Mineração, Minerais, Metais e Desenvolvimento Sustentável prevê estudos para descontaminar rejeitos, recuperar ouro e reduzir impactos ambientais da mineração artesanal
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Ouro](https://www.gov.br/anm/@@search?SearchableText=Ouro)
-
-[Sustentabilidade](https://www.gov.br/anm/@@search?SearchableText=Sustentabilidade)
-
-publicado
-
-19/11/2026
-
-17h57
 
 Notícia
 

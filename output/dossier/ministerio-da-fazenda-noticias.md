@@ -49,6 +49,156 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+SIMPLES NACIONAL
+
+[Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina no domingo (20/12)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro)
+
+15/12/2026
+
+-
+Microempresas e empresas de pequeno porte têm até domingo (20/12) para rever suas escolhas quanto ao regime de tributação aplicável a partir de janeiro de 2027
+
+Tags:
+
+[SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL)
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA%20)
+
+[PRAZOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRAZOS)
+
+REFORMA TRIBUTÁRIA
+
+[Receita Federal divulga documentação da nova API do Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS-D)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-programa-gerador-do-documento-de-arrecadacao-do-simples-nacional-pgdas-d)
+
+15/12/2026
+
+-
+Serviço estará disponível em 1º de fevereiro de 2027 para a entrega das declarações referentes a janeiro de 2027. Iniciativa contribui para a adaptação dos sistemas às mudanças introduzidas pela Reforma Tributária sobre o Consumo
+
+Tags:
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+[PGDAS-D](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGDAS-D)
+
+[SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL)
+
+COMBATE À SONEGAÇÃO
+
+[Investigação da PGFN e órgãos estaduais leva à falência de empresa por fraude fiscal de R$ 150 milhões](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/investigacao-da-pgfn-e-orgaos-estaduais-leva-a-falencia-de-empresa-por-fraude-fiscal-de-r-150-milhoes)
+
+15/12/2026
+
+-
+Atuação integrada comprovou esvaziamento patrimonial durante recuperação judicial
+
+Tags:
+
+[FRAUDE FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FRAUDE%20FISCAL)
+
+[ATUAÇÃO CONJUNTA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATUA%C3%87%C3%83O%20CONJUNTA)
+
+[PORTAL REGULARIZE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PORTAL%20REGULARIZE)
+
+[RECUPERAÇÃO DE ATIVOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECUPERA%C3%87%C3%83O%20DE%20ATIVOS)
+
+REFORMA TRIBUTÁRIA
+
+[Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico-1)
+
+15/12/2026
+
+-
+Espaço oferece guia interativo para ajudar o cidadão a identificar se está sujeito à obrigatoriedade e uma seção de perguntas e respostas
+
+Tags:
+
+[CNPJ TÉCNICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CNPJ%20T%C3%89CNICO)
+
+[IBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS%20)
+
+[CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+MERCADO DE CARBONO
+
+[Ministério da Fazenda realiza workshop de engajamento de Organismos de Verificação e Validação preparatório para 2ª fase da implementação do SBCE](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-realiza-workshop-de-engajamento-de-organismos-de-verificacao-e-validacao-preparatorio-para-2a-fase-da-implementacao-do-sbce)
+
+15/12/2026
+
+-
+Evento integra a preparação para a apresentação dos planos de monitoramento a partir de 2027
+
+Tags:
+
+[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
+
+[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
+
+[OVVs](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OVVs)
+
+[MRV](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MRV)
+
+[WORKSHOP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=WORKSHOP)
+
+ECONOMIA CIRCULAR
+
+[Série de publicações orienta sobre financiamento da economia circular no Brasil](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/serie-de-publicacoes-orienta-sobre-financiamento-da-economia-circular-no-brasil)
+
+15/12/2026
+
+-
+A série é uma iniciativa do projeto Promoção de uma Economia Circular para uma Transformação Econômica Socioecológica no Brasil (PromEC)
+
+Tags:
+
+[PROMEC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROMEC)
+
+[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
+
+[INSTRUMENTOS FINANCEIROS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INSTRUMENTOS%20FINANCEIROS)
+
+[ECONOMIA CIRCULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ECONOMIA%20CIRCULAR)
+
+COMBATE À SONEGAÇÃO
+
+[Operação Blefe apura indícios de crimes tributário e financeiro no setor de apostas online](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/operacao-blefe-apura-indicios-de-crimes-tributario-e-financeiro-no-setor-de-apostas-online)
+
+15/12/2026
+
+-
+Receita Federal e Ministério Público Federal cumprem 16 mandados de busca e apreensão em três estados, além do bloqueio de 228 milhões de reais
+
+Tags:
+
+[COMBATE À SONEGAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMBATE%20%C3%80%20SONEGA%C3%87%C3%83O%20)
+
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
+
+[MINISTÉRIO PÚBLICO FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MINIST%C3%89RIO%20P%C3%9ABLICO%20FEDERAL)
+
+[OPERAÇÃO BLEFE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OPERA%C3%87%C3%83O%20BLEFE)
+
+[APOSTAS ONLINE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=APOSTAS%20ONLINE)
+
+ENTES SUBNACIONAIS
+
+[Tesouro honra em novembro R$ 972,27 milhões em dívidas garantidas pela União](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-honra-em-novembro-r-972-27-milhoes-em-dividas-garantidas-pela-uniao)
+
+15/12/2026
+
+-
+Desde 2016, União realizou pagou R$ 91,32 bilhões para honrar garantias em operações de crédito de estados e municípios
+
+Tags:
+
+[ENTES SUBNACIONAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ENTES%20SUBNACIONAIS)
+
+[GARANTIAS HONRADAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GARANTIAS%20HONRADAS)
+
+[DÍVIDAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=D%C3%8DVIDAS)
+
 REFORMA TRIUBTÁRIA
 
 [Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs)
@@ -438,148 +588,6 @@ Tags:
 [REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
 
 [INFLUENCIADORES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INFLUENCIADORES)
-
-PANDA BONDS
-
-[Brasil anuncia emissão de títulos no mercado doméstico chinês](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-anuncia-emissao-de-titulos-no-mercado-domestico-chines)
-
-08/12/2026
-
--
-Emissão está em linha com o Plano Anual de Financiamento 2026
-
-Tags:
-
-[PANDA BONDS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PANDA%20BONDS)
-
-[EMISSÃO DE TÍTULOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMISS%C3%83O%20DE%20T%C3%8DTULOS)
-
-[TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL)
-
-[CHINA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CHINA)
-
-REGULAMENTAÇÃO
-
-[Receita Federal padroniza procedimentos para habilitação a regimes especiais e benefícios fiscais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais)
-
-07/12/2026
-
--
-A nova regra foi introduzida na semana passada pela Instrução Normativa RFB nº 2.352/2026
-
-Tags:
-
-[BENEFÍCIOS FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BENEF%C3%8DCIOS%20FISCAIS)
-
-[REGIMES ESPECIAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REGIMES%20ESPECIAIS)
-
-[PROCEDIMENTOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROCEDIMENTOS)
-
-REFORMA TRIBUTÁRIA
-
-[Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria)
-
-07/12/2026
-
--
-A partir desta segunda-feira, 7/12, a NFS-e inclui aluguéis e condomínios. Calculadora oficial faz a conta dos novos tributos
-
-Tags:
-
-[NFS-E](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=NFS-E)
-
-[IBS E CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS%20E%20CBS)
-
-[SERPRO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SERPRO)
-
-[CALCULADORA DE TRIBUTOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CALCULADORA%20DE%20TRIBUTOS)
-
-CONCURSO
-
-[Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira)
-
-07/12/2026
-
--
-Contrato prevê a organização do concurso público com 146 vagas para auditor fiscal e analista tributário; próxima etapa será a elaboração do edital e o planejamento das fases do concurso
-
-Tags:
-
-[CONCURSO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONCURSO)
-
-[FGV](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FGV)
-
-[AUDITOR FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AUDITOR%20FISCAL)
-
-[ANALISTA TRIBUTÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ANALISTA%20TRIBUT%C3%81RIO)
-
-PLANO FISCAL
-
-[Nova etapa de plano fiscal equilibra contas e amplia investimentos sem cortar direitos](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos)
-
-07/12/2026
-
--
-Medidas combinam combate a fraudes e privilégios, redução de desperdícios e corte de 30% nas emendas parlamentares e no custeio administrativo em caso de aumento da dívida pública. Parte dos recursos liberados será destinada a investimentos para ampliar a produção e gerar empregos de qualidade
-
-Tags:
-
-[PACOTE FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PACOTE%20FISCAL)
-
-[COMBATE A FRAUDES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMBATE%20A%20FRAUDES)
-
-[REDUÇÃO DE DESPERDÍCIOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REDU%C3%87%C3%83O%20DE%20DESPERD%C3%8DCIOS)
-
-DIREITOS DO CONTRIBUINTE
-
-[Receita orienta contribuintes sobre direitos de sustentação oral ou retirada de pauta de processos em julgamento](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-orienta-contribuintes-sobre-direitos-de-sustentacao-oral-ou-retirada-de-pauta-de-processos-em-julgamento)
-
-07/12/2026
-
--
-Solicitação poderá ser feita apenas nos processos incluídos em sessões realizadas entre 20 de dezembro e 20 de janeiro
-
-Tags:
-
-[PROCESSOS FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROCESSOS%20FISCAIS)
-
-[SESSÃO DE JULGAMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SESS%C3%83O%20DE%20JULGAMENTO)
-
-[RETIRADA DE PAUTA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RETIRADA%20DE%20PAUTA)
-
-TRIBUTAÇÃO
-
-[Receita Federal atualiza o Perguntas e Respostas do Adicional da Contribuição Social sobre o Lucro Líquido](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-atualiza-o-perguntas-e-respostas-do-adicional-da-contribuicao-social-sobre-o-lucro-liquido)
-
-07/12/2026
-
--
-Nova versão da publicação incorpora esclarecimentos sobre a aplicação da Lei nº 15.079, de 2024, e da Instrução Normativa RFB nº 2.228, de 2024.
-
-Tags:
-
-[ADCSLL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ADCSLL)
-
-[ATUALIZAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATUALIZA%C3%87%C3%83O)
-
-[NOVAS REGRAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=NOVAS%20REGRAS)
-
-MERCADO DE CARBONO
-
-[Ministério da Fazenda abre consultas públicas sobre regras do mercado regulado de carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-abre-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono)
-
-07/12/2026
-
--
-Contribuições para as minutas dos decretos do PB-MRV e do PBCE podem ser enviadas até 5 de fevereiro de 2027 na plataforma Brasil Participativo
-
-Tags:
-
-[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
-
-[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
-
-[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
 
 «
 Anterior

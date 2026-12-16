@@ -51,6 +51,15 @@ Aplicar
 
 Energia, Minerais e Combustíveis
 
+[ANP atualiza Painel Dinâmico de Emissões de GEE com dados de 2025](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-atualiza-painel-dinamico-de-emissoes-de-gee-com-dados-de-2025)
+
+15/12/2026
+
+-
+Resultados refletem a entrada em operação de novas unidades de produção e avanços nas medições diretas
+
+Energia, Minerais e Combustíveis
+
 [Edital da 2ª edição do NAVE-ANP é apresentado em webinar](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/edital-da-2a-edicao-do-nave-anp-e-apresentado-em-webinar)
 
 14/12/2026
@@ -282,15 +291,6 @@ Energia, Minerais e Combustíveis
 [Royalties: valores referentes à produção de setembro foram distribuídos hoje a estados e municípios](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/royalties-valores-referentes-a-producao-de-setembro-foram-distribuidos-hoje-a-estados-e-municipios)
 
 26/11/2026
-
-Energia, Minerais e Combustíveis
-
-[Norma sobre regulação experimental é debatida em audiência pública](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/norma-sobre-regulacao-experimental-e-debatida-em-audiencia-publica)
-
-26/11/2026
-
--
-Proposta prevê três modalidades de experimentação para testar novas tecnologias, produtos, serviços e modelos de negócios em ambiente supervisionado
 
 «
 Anterior

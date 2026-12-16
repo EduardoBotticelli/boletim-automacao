@@ -51,6 +51,33 @@ Aplicar
 
 AVISO DE PAUTA
 
+[Fundo Amazônia anuncia R$ 66 milhões para novos projetos em reunião com doadores internacionais no RJ](https://www.gov.br/mma/pt-br/noticias/fundo-amazonia-anuncia-r-66-milhoes-para-novos-projetos-em-reuniao-com-doadores-internacionais-no-rj)
+
+15/12/2026
+
+-
+Recursos vão apoiar o combate aos incêndios florestais e ao desmatamento em sete países amazônicos e acelerar a análise do Cadastro Ambiental Rural no Brasil (CAR)
+
+EDUCAÇÃO AMBIENTAL
+
+[Prorrogadas inscrições para primeira etapa da seleção de novas Salas Verdes até 23 de dezembro](https://www.gov.br/mma/pt-br/noticias/prorrogadas-inscricoes-para-primeira-etapa-da-selecao-de-novas-salas-verdes-ate-23-de-dezembro)
+
+15/12/2026
+
+-
+Instituições públicas e privadas interessadas em desenvolver ações de educação ambiental devem solicitar acesso ao sistema para participar da chamada pública
+
+AVISO DE PAUTA
+
+[Mercado de carbono: MMA e Fazenda apresentam propostas para projetos em terras da União](https://www.gov.br/mma/pt-br/noticias/mercado-de-carbono-mma-e-fazenda-apresentam-propostas-para-projetos-em-terras-da-uniao)
+
+15/12/2026
+
+-
+Quais áreas poderão receber projetos de geração de créditos de carbono e em que condições? Jornalistas poderão questionar os gestores responsáveis pelo estudo nesta terça-feira (15), em Brasília
+
+AVISO DE PAUTA
+
 [MMA, BNDES, MDA e Conab anunciam investimentos em 40 projetos de produção sustentável na Amazônia Legal](https://www.gov.br/mma/pt-br/noticias/mma-bndes-mda-e-conab-anunciam-investimentos-em-40-projetos-de-producao-sustentavel-na-amazonia-legal)
 
 14/12/2026
@@ -279,33 +306,6 @@ SUSTENTABILIDADE
 
 -
 Revitalização da Casa do Ucides vai beneficiar cerca de 100 famílias extrativistas da Reserva Extrativista Marinha de Soure, na ilha do Marajó, no Pará
-
-RESILIÊNCIA CLIMÁTICA
-
-[MMA anuncia cidades brasileiras em desafio global contra calor extremo e lança guia de soluções baseadas na natureza](https://www.gov.br/mma/pt-br/noticias/mma-anuncia-cidades-brasileiras-em-desafio-global-contra-calor-extremo-e-lanca-guia-de-solucoes-baseadas-na-natureza)
-
-03/12/2026
-
--
-Anúncios ocorreram no 3º Encontro Nacional da Iniciativa AdaptaCidades, em Brasília, e reforçam o apoio do Governo Federal aos municípios na adaptação à mudança do clima
-
-CIÊNCIA E TECNOLOGIA
-
-[MMA participa de entrega do 10º Prêmio em Estudos de Economia e Mercado Florestal](https://www.gov.br/mma/pt-br/noticias/mma-participa-de-entrega-do-10o-premio-em-estudos-de-economia-e-mercado-florestal)
-
-03/12/2026
-
--
-O ministro João Paulo Capobianco participou da cerimônia com premiados; cinco trabalhos foram reconhecidos por aplicarem ativos florestais em diferentes áreas
-
-BIOECONOMIA
-
-[PSA Pirarucu destina R$ 4 milhões a 46 organizações comunitárias no Amazonas](https://www.gov.br/mma/pt-br/noticias/psa-pirarucu-destina-r-4-milhoes-a-46-organizacoes-comunitarias-no-amazonas)
-
-02/12/2026
-
--
-Pagamentos começou na terça-feira (1º); organizações terão prazo de 90 dias para apresentar prestação de contas pelo sistema SocioBioNet
 
 «
 Anterior

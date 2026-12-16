@@ -2,6 +2,34 @@ id="content-core">
 
 INVESTIGAÇÃO
 
+[CGU e PF apuram suspeitas de irregularidades em licitações em Roraima](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-irregularidades-em-licitacoes-em-roraima)
+
+Operação Talude investiga indícios de direcionamento de certames
+
+publicado
+
+16/12/2026
+
+09h24
+
+Notícia
+
+CORREIÇÃO
+
+[CGU conclui quarta rodada de autoavaliação do Modelo de Maturidade Correcional na União](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-conclui-quarta-rodada-de-autoavaliacao-do-modelo-de-maturidade-correcional-na-uniao)
+
+Iniciativa mobilizou 80% do Sistema de Correição do Poder Executivo Federal e evidenciou avanços no fortalecimento da atividade
+
+publicado
+
+15/12/2026
+
+17h47
+
+Notícia
+
+INVESTIGAÇÃO
+
 [CGU e PF apuram suspeitas de fraudes em contratos para atendimento a pessoas com deficiência](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-fraudes-em-contratos-para-atendimento-a-pessoas-com-deficiencia)
 
 Operação Oclusão investiga indícios de irregularidades em licitações, desvio de benefícios assistenciais e uso de empresas de fachada
@@ -531,34 +559,6 @@ publicado
 10/12/2026
 
 11h17
-
-Notícia
-
-INVESTIGAÇÃO
-
-[CGU e PF apuram irregularidades na locação de veículos e transporte de pessoas em PE](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-irregularidades-na-locacao-de-veiculos-e-transporte-de-pessoas-em-pe)
-
-Operação Transvectio investiga suspeitas de fraudes em licitações e contratos nos municípios de João Alfredo e Machados
-
-publicado
-
-10/12/2026
-
-09h11
-
-Notícia
-
-INVESTIGAÇÃO
-
-[CGU, PF e MPF apuram possível desvio de R$ 16,8 milhões em recursos da saúde](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-pf-e-mpf-apuram-possivel-desvio-de-r-16-8-milhoes-em-recursos-da-saude)
-
-Operação Hemostasia investiga suspeitas de irregularidades em Londrina (PR)
-
-publicado
-
-09/12/2026
-
-08h35
 
 Notícia
 

@@ -1,5 +1,37 @@
 id="content-core">
 
+[INPI inicia envio de alertas sobre vencimento do alto renome de marcas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-inicia-envio-de-alertas-sobre-vencimento-do-reconhecimento-de-alto-renome-de-marcas)
+
+tags:
+
+[Marcas](https://www.gov.br/inpi/@@search?SearchableText=Marcas)
+
+[Alto renome](https://www.gov.br/inpi/@@search?SearchableText=Alto%20renome)
+
+publicado
+
+15/12/2026
+
+15h19
+
+Notícia
+
+[Brasil e Uruguai criam programa-piloto de tramitação prioritária de marcas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/brasil-e-uruguai-estabelecem-programa-piloto-de-tramitacao-prioritaria-de-marcas)
+
+tags:
+
+[Marcas](https://www.gov.br/inpi/@@search?SearchableText=Marcas)
+
+[Parceria](https://www.gov.br/inpi/@@search?SearchableText=Parceria)
+
+publicado
+
+15/12/2026
+
+12h07
+
+Notícia
+
 [INTA reconhece avanços do INPI e destaca sua liderança na América Latina e no Caribe](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inta-reconhece-avancos-do-inpi-e-destaca-sua-lideranca-na-america-latina-e-no-caribe)
 
 tags:
@@ -453,42 +485,6 @@ publicado
 26/11/2026
 
 16h54
-
-Notícia
-
-[INPI é o primeiro órgão federal a receber reconhecimento no Prêmio Melhores em Gestão](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-o-primeiro-orgao-federal-a-receber-reconhecimento-no-premio-melhores-em-gestao)
-
-Instituto conquistou a categoria Bronze na premiação promovida pela Fundação Nacional da Qualidade (FNQ)
-
-tags:
-
-[qualidade](https://www.gov.br/inpi/@@search?SearchableText=qualidade)
-
-[gestão](https://www.gov.br/inpi/@@search?SearchableText=gestão)
-
-[inovação](https://www.gov.br/inpi/@@search?SearchableText=inovação)
-
-publicado
-
-26/11/2026
-
-13h26
-
-Notícia
-
-[INPI e OMPI promovem workshop regional sobre propriedade intelectual, recursos genéticos e conhecimentos tradicionais](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-e-ompi-promovem-workshop-regional-sobre-propriedade-intelectual-recursos-geneticos-e-conhecimentos-tradicionais)
-
-tags:
-
-[OMPI](https://www.gov.br/inpi/@@search?SearchableText=OMPI)
-
-[Propriedade Intelectual](https://www.gov.br/inpi/@@search?SearchableText=Propriedade%20Intelectual)
-
-publicado
-
-26/11/2026
-
-09h32
 
 Notícia
 

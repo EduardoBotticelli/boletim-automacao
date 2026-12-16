@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+CARGAS
+
+[ANTT realiza Audiência Pública para discutir penalidades relacionadas aos seguros obrigatórios no transporte de cargas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-realiza-audiencia-publica-para-discutir-penalidades-relacionadas-aos-seguros-obrigatorios-no-transporte-de-cargas)
+
+15/12/2026
+
+-
+Propostas prevêem multas de até R$1.500 por seguro e buscam fortalecer a fiscalização e a segurança jurídica no setor de transporte rodoviário de cargas
+
+RODOVIAS | BR-116/MG
+
+[Recursos do pedágio da Ecovias Rio Minas viabilizam nova ponte sobre o Rio Doce em Governador Valadares](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/recursos-do-pedagio-da-ecovias-rio-minas-viabilizam-nova-ponte-sobre-o-rio-doce-em-governador-valadares)
+
+15/12/2026
+
+-
+Estrutura inaugurada nesta terça-feira (15/12) reforça a segurança viária e a mobilidade urbana e integra um pacote de R$ 309 milhões em melhorias na BR-116, sob fiscalização da ANTT
+
 CONCESSÕES FERROVIÁRIAS
 
 [ANTT apresenta projeto de nova concessão da Malha Oeste em painel do TCU](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-apresenta-projeto-de-nova-concessao-da-malha-oeste-em-painel-do-tcu)
@@ -300,24 +318,6 @@ SEGURANÇA VIÁRIA
 
 -
 Obrigação prevista nos contratos de concessão e fiscalizada pela Agência, serviço permanente de atendimento a animais nas pistas registrou mais de 800 ocorrências em apenas nove meses no Lote 1 do Paraná
-
-GESTÃO E GOVERNANÇA
-
-[ANTT apresenta experiência de Planejamento Estratégico Participativo no VitrineGov 2026](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-apresenta-experiencia-de-planejamento-estrategico-participativo-no-vitrinegov-2026)
-
-03/12/2026
-
--
-Iniciativa da Agência, que integra a plataforma desde 2025, foi destaque em encontro virtual dedicado ao compartilhamento de boas práticas e soluções inovadoras na gestão pública
-
-PARTICIPAÇÃO SOCIAL
-
-[ANTT abre prazo para contribuições sobre a prorrogação da concessão da Ferrovia Transnordestina](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-abre-prazo-para-contribuicoes-sobre-a-prorrogacao-da-concessao-da-ferrovia-transnordestina)
-
-03/12/2026
-
--
-Sociedade poderá enviar sugestões até 15 de janeiro de 2027; Agência também realizará quatro sessões públicas em Brasília e no Nordeste
 
 «
 Anterior

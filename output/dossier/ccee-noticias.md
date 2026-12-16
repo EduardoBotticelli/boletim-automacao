@@ -36,17 +36,17 @@ Resultados por página
 
 NOTICIAS
 
-[Você sabe o que é o mercado livre de energia? CCEE lança websérie para explicar as mudanças no setor](https://www.ccee.org.br/-/voce-sabe-o-que-e-o-mercado-livre-de-energia-ccee-lanca-webserie-para-explicar-as-mudancas-no-setor)
+[CCEE Academy realiza treinamento InCompany com equipes da ENEVA e Petrobras](https://www.ccee.org.br/-/ccee-academy-realiza-treinamento-incompany-com-equipes-da-eneva-e-petrobras)
 
-Primeiro episódio vai às ruas da Avenida Paulista para esclarecer as principais dúvidas sobre o ambiente de contratação livre
+Programas presenciais reuniram 52 profissionais em atividades voltadas à gestão de contratos, regulação e operação do mercado de energia
 
-Publicado em: 14/12/2026
+Publicado em: 15/12/2026
 
 1 de 1
 
 Loading...
 
-[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=14%2F12%2F2026&dtFim=15%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
+[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=15%2F12%2F2026&dtFim=16%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
 
 Menu de Navegação
 
