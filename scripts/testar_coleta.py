@@ -3010,7 +3010,7 @@ def teste_anp_pautas_atas_extrai_todos_pdfs_contexto_e_fora_de_ordem():
     - datas '(publicação em DD/MM/AAAA)' logo apos cada PDF prevalecem sobre datas vizinhas;
     - atas recem-publicadas fora de ordem cronologica (em reunioes antigas) e
       documentos sem data informada nao sao descartados;
-    - no dossie real salvo de 02/12, todos os 57 PDFs unicos de 2026 sao extraidos.
+    - no dossie real salvo da ANP, todos os documentos unicos do ano sao extraidos sem depender de quantidade historica fixa.
     """
     import datetime
     from urllib.parse import urlparse
@@ -3027,11 +3027,13 @@ def teste_anp_pautas_atas_extrai_todos_pdfs_contexto_e_fora_de_ordem():
   * [Pauta]({base}/pauta-1190.pdf) (publicação em 19/09/2026)
   * [Ata]({base}/ata-1190.pdf) (publicação em 02/12/2026)
   * [Resoluções de Diretoria aprovadas]({base}/rd-1190.pdf) (publicação em 30/09/2026)
+  * [Pauta]({base}/pauta-1190.pdf) (publicação em 19/09/2026)
 * [1]({base}?p=1)
 * [Próximo]({base}?p=2)
 """
     pubs = cd.publicacoes_da_listagem(trecho_sintetico, base, ini, fim, indice_documentos=True)
     por_arq = {p["url"].rsplit("/", 1)[-1]: p for p in pubs}
+    assert len(pubs) == len(por_arq) == 5
     assert set(por_arq) == {"pauta-1196.pdf", "pauta-1196-sup.pdf", "pauta-1190.pdf", "ata-1190.pdf", "rd-1190.pdf"}
     assert por_arq["pauta-1196.pdf"]["titulo"] == "Reunião de Diretoria nº 1.196 — Pauta"
     assert por_arq["pauta-1196.pdf"]["data"] == "2026-11-30"
@@ -3042,21 +3044,47 @@ def teste_anp_pautas_atas_extrai_todos_pdfs_contexto_e_fora_de_ordem():
     # Documento sem data continua sinalizado para envio/inspecao na pagina de indice.
     assert por_arq["pauta-1196-sup.pdf"]["data"] == ""
 
-    # Fixture real do dossie de 02/12, quando presente no repositorio.
+    # Fixture real do dossie atual, quando presente no repositorio.
+    # Nao depende de quantidade historica fixa: compara os documentos extraidos
+    # com todos os links de documento unicos presentes no proprio dossie salvo.
     dossie_real = BASE / "output" / "dossier" / "anp-pautas-e-atas-da-diretoria-colegiada.md"
     if dossie_real.exists():
+        import re
+
         md = dossie_real.read_text(encoding="utf-8")
-        base_real = (
+        prefixo_anp = (
             "https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/"
-            "pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026"
+            "pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/"
         )
-        caminho_real = urlparse(base_real).path.lower() + "/"
-        reais = [
-            p for p in cd.publicacoes_da_listagem(md, base_real, ini, fim, indice_documentos=True)
-            if urlparse(p["url"]).path.rstrip("/").lower().startswith(caminho_real)
-        ]
-        assert len(reais) == 57, f"esperava os 57 PDFs unicos de 2026, veio {len(reais)}"
-        assert sum(1 for p in reais if p["na_janela"]) == 0
+        m_ano = re.search(re.escape(prefixo_anp) + r"(20\d{2})/", md)
+        if m_ano:
+            base_real = f"{prefixo_anp}{m_ano.group(1)}"
+            caminho_real = urlparse(base_real).path.lower() + "/"
+            esperados_doc = {
+                m.group(2).split("#")[0].rstrip("/").lower()
+                for m in cd.LINK_MD.finditer(md)
+                if urlparse(m.group(2)).path.rstrip("/").lower().startswith(caminho_real)
+                and cd.DOCUMENTO_EXT.search(urlparse(m.group(2)).path)
+                and not cd.TITULO_NAVEGACAO_CURTO.match(" ".join(m.group(1).split()))
+                and len(" ".join(m.group(1).split())) >= 3
+            }
+            reais = [
+                p for p in cd.publicacoes_da_listagem(md, base_real, ini, fim, indice_documentos=True)
+                if urlparse(p["url"]).path.rstrip("/").lower().startswith(caminho_real)
+            ]
+            chaves_reais = [p["url"].split("#")[0].rstrip("/").lower() for p in reais]
+            assert esperados_doc, "dossie real da ANP deveria conter documentos do ano"
+            assert len(reais) == len(set(chaves_reais)), "documentos duplicados nao foram deduplicados"
+            assert set(chaves_reais) == esperados_doc, (
+                f"divergencia nos documentos extraidos do dossie ANP: "
+                f"faltando={sorted(esperados_doc - set(chaves_reais))}, "
+                f"extras={sorted(set(chaves_reais) - esperados_doc)}"
+            )
+            for p in reais:
+                esperado_na_janela = bool(
+                    p["data"] and ini <= datetime.date.fromisoformat(p["data"]) <= fim
+                )
+                assert p["na_janela"] is esperado_na_janela, p
 
 
 def teste_ons_sharepoint_vazio_vira_conteudo_nao_extraido_sem_falso_sem_novidades():
