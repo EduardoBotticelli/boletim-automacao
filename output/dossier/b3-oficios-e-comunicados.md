@@ -114,11 +114,11 @@ Ofícios revogados
 
 Todos os Ofícios Circulares revogados pela B3 recebem a indicação de revogação tanto em sua descrição do site B3 quanto em seu texto original.
 
-Para obter cópias dos Ofícios Circulares publicados antes de 2003 que não estejam publicados no site B3, envie um e-mail para [(email protected)](https://www.b3.com.br/cdn-cgi/l/email-protection#0960676f66496b3a276a6664276b7b) indicando o número do ofício desejado.
+Para obter cópias dos Ofícios Circulares publicados antes de 2003 que não estejam publicados no site B3, envie um e-mail para [(email protected)](https://www.b3.com.br/cdn-cgi/l/email-protection#2d44434b426d4f1e034e4240034f5f) indicando o número do ofício desejado.
 
 Cadastre-se
 
-Envie um e-mail para [(email protected)](https://www.b3.com.br/cdn-cgi/l/email-protection#e8878e818b81879b8d8b87859d86818b898c879ba88adbc68b8785c68a9a) e receba as comunicações de Ofícios Circulares e Comunicados Externos.
+Envie um e-mail para [(email protected)](https://www.b3.com.br/cdn-cgi/l/email-protection#422d242b212b2d3127212d2f372c2b2123262d310220716c212d2f6c2030) e receba as comunicações de Ofícios Circulares e Comunicados Externos.
 
 Documentos históricos
 

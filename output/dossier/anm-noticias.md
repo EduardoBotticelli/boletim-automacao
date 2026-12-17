@@ -1,5 +1,75 @@
 id="content-core">
 
+[Novo instituto de energia e mineração abre diálogo para cooperação técnica](https://www.gov.br/anm/pt-br/assuntos/noticias/novo-instituto-de-energia-e-mineracao-abre-dialogo-para-cooperacao-tecnica)
+
+Presidido pelo deputado Arnaldo Jardim, relator do marco legal dos minerais críticos e estratégicos, IBEM escolhe a ANM para sua primeira agenda com uma agência reguladora
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+16/12/2026
+
+22h22
+
+Notícia
+
+[Estados poderão usar fluxo de CFEM para abater suas dívidas com a União](https://www.gov.br/anm/pt-br/assuntos/noticias/estados-poderao-usar-fluxo-de-cfem-para-abater-suas-dividas-com-a-uniao)
+
+Validação de cálculos de recebimento de royalties da mineração até 2055 permite que São Paulo, Goiás e Minas Gerais usem projeções para aderir ao Propag
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[CFEM](https://www.gov.br/anm/@@search?SearchableText=CFEM)
+
+publicado
+
+16/12/2026
+
+15h09
+
+Notícia
+
+[Diretoria julga recursos e abre caminho para repasse de R$650 mi a afetados](https://www.gov.br/anm/pt-br/assuntos/noticias/diretoria-julga-recursos-e-abre-caminho-para-repasse-de-r-650-mi-a-afetados)
+
+Com a decisão, Agência poderá homologar as listas finais e emitir ordens bancárias para repassar valores a 14 estados e 2.473 municípios em dezembro
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[CFEM](https://www.gov.br/anm/@@search?SearchableText=CFEM)
+
+publicado
+
+16/12/2026
+
+12h49
+
+Notícia
+
 [Base de dados da Agenda Regulatória está disponível para consulta pública](https://www.gov.br/anm/pt-br/assuntos/noticias/base-de-dados-da-agenda-regulatoria-esta-disponivel-para-consulta-publica)
 
 Iniciativa amplia a transparência e facilita o acesso às informações sobre o planejamento regulatório do setor mineral
@@ -657,74 +727,6 @@ publicado
 01/12/2026
 
 10h18
-
-Notícia
-
-[Ação contra garimpo ilegal no Maranhão teve mais de um ano de planejamento](https://www.gov.br/anm/pt-br/assuntos/noticias/acao-contra-garimpo-ilegal-no-maranhao-teve-mais-de-um-ano-de-planejamento)
-
-Operação conjunta de ANM, Ibama e Polícia Federal resulta em prisões e inutiliza equipamentos usados na extração clandestina de ouro em Centro Guilherme (MA)
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Fiscalização](https://www.gov.br/anm/@@search?SearchableText=Fiscalização)
-
-publicado
-
-27/11/2026
-
-16h39
-
-Notícia
-
-[Sumário Mineral 2026 reúne dados sobre 23 substâncias e traça panorama da mineração brasileira em 2025](https://www.gov.br/anm/pt-br/assuntos/noticias/sumario-mineral-2026-reune-dados-sobre-23-substancias-e-traca-panorama-da-mineracao-brasileira-em-2025)
-
-Publicação da ANM, agora também em inglês, apresenta indicadores de produção, reservas, investimentos, comércio exterior e arrecadação da CFEM
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-27/11/2026
-
-16h06
-
-Notícia
-
-[Novo Informe Mineral aponta crescimento da produção e das exportações brasileiras no segundo trimestre de 2026](https://www.gov.br/anm/pt-br/assuntos/noticias/novo-informe-mineral-aponta-crescimento-da-producao-e-das-exportacoes-brasileiras-no-segundo-trimestre-de-2026)
-
-Publicação reúne indicadores econômicos da mineração, com dados sobre geração de empregos e comércio exterior
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-27/11/2026
-
-15h33
 
 Notícia
 

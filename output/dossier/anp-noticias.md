@@ -51,6 +51,27 @@ Aplicar
 
 Energia, Minerais e Combustíveis
 
+[ANP publica orientações sobre autorizações para abastecimento de veículos com gás natural e biometano](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-publica-orientacoes-sobre-autorizacoes-para-abastecimento-de-veiculos-com-gas-natural-e-biometano)
+
+16/12/2026
+
+Energia, Minerais e Combustíveis
+
+[Oferta Permanente de Partilha: ANP aprova estudos de quatro blocos exploratórios no Polígono do Pré-Sal](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/oferta-permanente-de-partilha-anp-aprova-estudos-de-quatro-blocos-exploratorios-no-poligono-do-pre-sal)
+
+16/12/2026
+
+Energia, Minerais e Combustíveis
+
+[ANP aprova regras para certificação do combustível sustentável de aviação (SAF)](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-regras-para-certificacao-do-combustivel-sustentavel-de-aviacao-saf)
+
+16/12/2026
+
+-
+Medidas regulamentam o Programa Nacional de Combustível Sustentável de Aviação (ProBioQAV) no âmbito da ANP
+
+Energia, Minerais e Combustíveis
+
 [ANP atualiza Painel Dinâmico de Emissões de GEE com dados de 2025](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-atualiza-painel-dinamico-de-emissoes-de-gee-com-dados-de-2025)
 
 15/12/2026
@@ -268,30 +289,6 @@ Energia, Minerais e Combustíveis
 -
 Evento foi parte da programação da Mossoró Oil & Gas Energy
 
-Energia, Minerais e Combustíveis
-
-[Revisão da norma de instalações de movimentação de produtos será tema de consulta e audiência públicas](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/revisao-da-norma-de-instalacoes-de-movimentacao-de-produtos-sera-tema-de-consulta-e-audiencia-publicas)
-
-27/11/2026
-
--
-Proposta simplifica procedimentos de autorização, atualiza exigências e busca reduzir barreiras à entrada de novos agentes
-
-Energia, Minerais e Combustíveis
-
-[ANP fará consulta e audiência públicas sobre acesso a documentos fiscais eletrônicos de agentes do abastecimento](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-fara-consulta-e-audiencia-publicas-sobre-acesso-a-documentos-fiscais-eletronicos-de-agentes-do-abastecimento)
-
-27/11/2026
-
--
-Proposta integra as ações para implantação da plataforma PISTA, que permitirá aprimorar o monitoramento e a fiscalização do mercado de combustíveis
-
-Energia, Minerais e Combustíveis
-
-[Royalties: valores referentes à produção de setembro foram distribuídos hoje a estados e municípios](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/royalties-valores-referentes-a-producao-de-setembro-foram-distribuidos-hoje-a-estados-e-municipios)
-
-26/11/2026
-
 «
 Anterior
 
@@ -311,7 +308,7 @@ Anterior
 
 ...
 
-[112](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados?b_start:int=3330)
+[113](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados?b_start:int=3360)
 
 [Próximo »](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados?b_start:int=30)
 

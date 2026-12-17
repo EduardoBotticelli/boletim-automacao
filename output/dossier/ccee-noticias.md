@@ -36,17 +36,17 @@ Resultados por página
 
 NOTICIAS
 
-[CCEE Academy realiza treinamento InCompany com equipes da ENEVA e Petrobras](https://www.ccee.org.br/-/ccee-academy-realiza-treinamento-incompany-com-equipes-da-eneva-e-petrobras)
+[Mercado Livre de Energia: E quem já pode migrar? CCEE responde às principais dúvidas em novo episódio de websérie](https://www.ccee.org.br/-/mercado-livre-de-energia-e-quem-ja-pode-migrar-ccee-responde-as-principais-duvidas-em-novo-episodio-de-webserie)
 
-Programas presenciais reuniram 52 profissionais em atividades voltadas à gestão de contratos, regulação e operação do mercado de energia
+Segundo vídeo apresenta as condições de acesso ao ambiente livre e esclarece questões práticas sobre a mudança no fornecimento de energia
 
-Publicado em: 15/12/2026
+Publicado em: 16/12/2026
 
 1 de 1
 
 Loading...
 
-[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=15%2F12%2F2026&dtFim=16%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
+[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=16%2F12%2F2026&dtFim=17%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
 
 Menu de Navegação
 

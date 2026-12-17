@@ -64,6 +64,40 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[EPE publica Atlas de Eficiência Energética Brasil 2026](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-atlas-de-eficiencia-energetica-brasil-2026)
+
+16/12/2026 -
+O Atlas de Eficiência Energética Brasil 2026 tem por objetivo principal o monitoramento do progresso da eficiência energética no Brasil por meio de uma análise de indicadores, com dados até o ano de 2025. Nesta versão, o documento analisa a evolução do indicador de eficiência energética ODEX, além de trazer o acompanhamento das iniciativas e dos investimentos na área.​​
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
+[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[Novos contratos e aditivos do Luz para Todos atenderão cerca de 80 mil famílias](https://www.epe.gov.br/pt/imprensa/noticias/novos-contratos-e-aditivos-do-luz-para-todos-atenderao-cerca-de-80-mil-familias)
+
+16/12/2026 -
+No dia 11 de novembro, a Empresa de Pesquisa Energética (EPE) prestigiou a cerimônia de assinatura de sete novos contratos do Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica (Luz Para Todos), realizada pelo Ministério de Minas e Energia e pela Empresa Brasileira de Participações em Energia Nuclear e Binacional S.A. (ENBPar) em Brasília. A EPE foi representada no evento pelo Assessor da Presidência Márcio Costa.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+
+[EPE lança Nota Técnica no Workshop sobre Licenciamento Ambiental de BESS](https://www.epe.gov.br/pt/imprensa/noticias/epe-lanca-nota-tecnica-no-workshop-sobre-licenciamento-ambiental-de-bess)
+
+16/12/2026 -
+A Empresa de Pesquisa Energética (EPE) lançou a Nota Técnica “Sistemas de Armazenamento de Energia em Baterias: Questões Socioambientais e Tendências no Licenciamento Ambiental" no Workshop Licenciamento Ambiental de BESS, promovido pelo Ministério de Minas e Energia (MME), EPE e Associação Brasileira de Soluções de Armazenamento de Energia (Absae) no dia 14 de dezembro.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Meio Ambiente](https://www.epe.gov.br/pt/imprensa/noticias/area-8)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[Responsabilidade social da EPE é reconhecida com Selo Prata do programa Patrocinadores do Futuro](https://www.epe.gov.br/pt/imprensa/noticias/responsabilidade-social-da-epe-e-reconhecida-com-selo-prata-do-programa-patrocinadores-do-futuro)
+
+16/12/2026 -
+Em 2026, as boas práticas de responsabilidade social adotadas pela Empresa de Pesquisa Energética (EPE), no âmbito do Regime de Previdência Complementar, foram reconhecidas com o Selo Prata​ do programa Patrocinadores do Futuro, instituído pelo Ministério da Previdência Social (MPS).
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+
 [EPE publica novas projeções de preços internacionais de gás natural até 2036](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-novas-projecoes-de-precos-internacionais-de-gas-natural-ate-2036)
 
 16/12/2026 -
@@ -119,40 +153,6 @@ A Empresa de Pesquisa Energética (EPE) publicou nesta sexta-feira, 11 de dezemb
 [Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
 [Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
 [Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[EPE, ONS e CCEE divulgam a previsão da carga para o planejamento da operação energética de 2027-2031](https://www.epe.gov.br/pt/imprensa/noticias/epe-ons-e-ccee-divulgam-a-previsao-da-carga-para-o-planejamento-da-operacao-energetica-de-2027-2031)
-
-08/12/2026 -
-A EPE, o ONS e a CCEE divulgaram nesta segunda-feira (07/12) as Previsões de Carga para o Planejamento Anual da Operação Energética – 2027-2031. A perspectiva é de crescimento médio anual de 4,5% da carga do Sistema Interligado Nacional (SIN) no período.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-
-[EPE recebe missão técnica da Cepal sobre governança e pobreza energética](https://www.epe.gov.br/pt/imprensa/noticias/epe-recebe-missao-tecnica-da-cepal-sobre-governanca-e-pobreza-energetica)
-
-08/12/2026 -
-Representantes de Colômbia, Costa Rica, Guatemala, Panamá e República Dominicana vieram ao Rio de Janeiro conhecer de perto como está organizado o setor energético brasileiro. Entre 2 e 4 de dezembro, eles participaram da missão técnica “Gobernanza, políticas y pobreza energética", organizada pela Comissão Econômica para a América Latina e o Caribe (Cepal) com a Empresa de Pesquisa Energética (EPE) e o Ministério de Minas e Energia (MME). A missão deu sequência ao I Diálogo Regional de Pobreza Energética, que também foi organizado pelas mesmas instituições no Rio nos dias 30 de novembro e 1º de dezembro.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-
-[EPE divulga regramento para avaliação de estudos de mínimo custo global referente à 1ª Temporada de Acesso 2027](https://www.epe.gov.br/pt/imprensa/noticias/epe-divulga-regramento-para-avaliacao-de-estudos-de-minimo-custo-global-referente-a-1-temporada-de-acesso-2027)
-
-08/12/2026 -
-A Empresa de Pesquisa Energética (EPE) disponibilizou Informe Técnico que estabelece o regramento para a avaliação dos Estudos de Mínimo Custo Global (EMCG) no âmbito da 1ª Temporada de Acesso de 2027. O novo regramento define critérios para a dispensa ou exigência de EMCG para empreendimentos que pretendem participar da 1ª Temporada de Acesso de 2027, cujo início do cadastramento está previsto para 04/01/2027.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-
-[EPE destaca importância da resiliência climática no planejamento da transmissão de energia](https://www.epe.gov.br/pt/imprensa/noticias/epe-destaca-importancia-da-resiliencia-climatica-no-planejamento-da-transmissao-de-energia)
-
-08/12/2026 -
-A Empresa de Pesquisa Energética (EPE) participou, nesta segunda-feira (7/12), do Encontro de Diálogos Regulatórios “Segurança Energética e Resiliência Climática: O Futuro da Transmissão", promovido pela ISA Energia Brasil, em parceria com a Agência Infra, no SESI Lab, em Brasília.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
 
 «
 
@@ -613,5 +613,7 @@ A Empresa de Pesquisa Energética (EPE) participou, nesta segunda-feira (7/12), 
 228
 
 229
+
+230
 
 »

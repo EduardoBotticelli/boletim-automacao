@@ -49,6 +49,51 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+FERROVIAS
+
+[ANTT aprova modelo para recuperar e ampliar o uso de 575,7 km de ferrovias federais](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-aprova-modelo-para-recuperar-e-ampliar-o-uso-de-575-7-km-de-ferrovias-federais)
+
+16/12/2026
+
+-
+Segundo chamamento público contempla quatro trechos em Goiás, Minas Gerais, São Paulo e Paraíba, com foco na recuperação da infraestrutura, na ampliação do transporte de cargas e na continuidade dos serviços existentes
+
+FERROVIAS | REGULAÇÃO E NOVOS PROJETOS
+
+[ANTT promove debate sobre recuperação de ferrovias e entrada de novos operadores](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-promove-debate-sobre-recuperacao-de-ferrovias-e-entrada-de-novos-operadores)
+
+16/12/2026
+
+-
+11ª edição do Infra Talks discute o chamamento público, instrumento previsto no Marco Legal das Ferrovias para recuperar trechos ociosos ou subutilizados e atrair investimentos para a malha ferroviária brasileira
+
+CONCESSÕES RODOVIÁRIAS
+
+[Com R$ 127,7 bilhões em recursos previstos nas concessões federais, Minas Gerais ganha fórum permanente de infraestrutura de transportes](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/com-r-127-7-bilhoes-em-recursos-previstos-nas-concessoes-federais-minas-gerais-ganha-forum-permanente-de-infraestrutura-de-transportes)
+
+16/12/2026
+
+-
+ANTT participou do encontro inaugural da iniciativa, que aproxima órgãos reguladores, concessionárias e transportadores de cargas; estado reúne 20 contratos de concessão, 6,5 mil quilômetros de rodovias e previsão de 1.080 quilômetros de duplicações
+
+RODOVIAS | REGULAÇÃO E DIREITOS DOS USUÁRIOS
+
+[ANTT ajusta regra e estabelece novo marco para a contagem dos 30 dias do pedágio eletrônico](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-ajusta-regra-e-estabelece-novo-marco-para-a-contagem-dos-30-dias-do-pedagio-eletronico)
+
+16/12/2026
+
+-
+Prazo para pagamento será contado a partir da confirmação do processamento do registro da passagem do veículo, e não mais da passagem pelo pórtico; mudança alinha norma da Agência às regras nacionais de trânsito
+
+AVISO DE PAUTA
+
+[ANTT realiza leilão do Corredor Ferroviário Minas-Rio nesta quinta-feira (17), na B3](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-realiza-leilao-do-corredor-ferroviario-minas-rio-nesta-quinta-feira-17-na-b3)
+
+16/12/2026
+
+-
+Primeiro chamamento público para autorização ferroviária do país abre caminho para a recuperação de até 733 quilômetros de ferrovias, com capacidade estimada de transporte de 8 milhões de toneladas de cargas por ano
+
 CARGAS
 
 [ANTT realiza Audiência Pública para discutir penalidades relacionadas aos seguros obrigatórios no transporte de cargas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-realiza-audiencia-publica-para-discutir-penalidades-relacionadas-aos-seguros-obrigatorios-no-transporte-de-cargas)
@@ -273,51 +318,6 @@ PARTICIPAÇÃO SOCIAL
 
 -
 Encontro será realizado em 7 de dezembro, às 14h, e discutirá a proposta de prorrogação do contrato de concessão da Ferrovia Transnordestina Logística
-
-ENGENHARIA E MOBILIDADE
-
-[Nova Serra das Araras conclui fabricação de 565 vigas para os 24 novos viadutos da Dutra](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/nova-serra-das-araras-conclui-fabricacao-de-565-vigas-para-os-24-novos-viadutos-da-dutra)
-
-04/12/2026
-
--
-Etapa concluída após 756 dias de trabalho mobilizou 220 profissionais e marca o avanço de uma das maiores obras rodoviárias do país, prevista no contrato de concessão regulado e fiscalizado pela ANTT
-
-MANUTENÇÃO PROGRAMADA
-
-[ANTT realizará manutenção programada em sistemas digitais entre os dias 4 e 6 de dezembro](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-realizara-manutencao-programada-em-sistemas-digitais-entre-os-dias-4-e-6-de-dezembro)
-
-04/12/2026
-
--
-Serviços relacionados ao transporte de cargas, de passageiros e outros sistemas da Agência ficarão temporariamente indisponíveis durante o fim de semana. Usuários devem antecipar consultas e operações
-
-TRANSPORTE DE PASSAGEIROS
-
-[Decisão do TCU preserva todas as linhas de ônibus em operação; ANTT vai apresentar estudos ao Tribunal](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/decisao-do-tcu-preserva-todas-as-linhas-de-onibus-em-operacao-antt-vai-apresentar-estudos-ao-tribunal)
-
-03/12/2026
-
--
-Vai viajar de ônibus no fim de ano? As linhas interestaduais seguem normais. A ANTT reforça que a ampliação do transporte interestadual deve avançar com segurança para quem viaja e para quem presta o serviço
-
-CONCESSÕES QUE TRANSFORMAM
-
-[Com R$ 16 bilhões em investimentos, rodovias do Paraná avançam em infraestrutura e segurança viária](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/com-r-16-bilhoes-em-investimentos-rodovias-do-parana-avancam-em-infraestrutura-e-seguranca-viaria)
-
-03/12/2026
-
--
-Sob fiscalização da ANTT, concessão da Motiva Paraná reúne grandes obras, tecnologias de monitoramento e uma ampla estrutura de atendimento 24 horas para oferecer mais segurança e qualidade nas viagens
-
-SEGURANÇA VIÁRIA
-
-[ANTT garante estrutura de resgate de animais nas rodovias concedidas para prevenir acidentes e salvar vidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-garante-estrutura-de-resgate-de-animais-nas-rodovias-concedidas-para-prevenir-acidentes-e-salvar-vidas)
-
-03/12/2026
-
--
-Obrigação prevista nos contratos de concessão e fiscalizada pela Agência, serviço permanente de atendimento a animais nas pistas registrou mais de 800 ocorrências em apenas nove meses no Lote 1 do Paraná
 
 «
 Anterior

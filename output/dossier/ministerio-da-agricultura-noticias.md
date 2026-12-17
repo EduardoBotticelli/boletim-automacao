@@ -49,6 +49,136 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+CIÊNCIA
+
+[Mapa lança Panorama de Inovação Agropecuária com diagnósticos de 17 unidades federativas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-lanca-panorama-de-inovacao-agropecuaria-com-diagnosticos-de-17-unidades-federativas)
+
+16/12/2026
+
+-
+Iniciativa reúne análise dos ecossistemas estaduais de inovação e diretrizes para a elaboração de planos de ação nas cinco regiões do Brasil
+
+Tags:
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+BALANÇO 2023-2026
+
+[Brasil amplia acesso do agronegócio aos mercados internacionais e diversifica exportações](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-amplia-acesso-do-agronegocio-aos-mercados-internacionais-e-diversifica-exportacoes)
+
+16/12/2026
+
+-
+Exportações do setor somaram US$ 664,5 bilhões entre 2023 e novembro de 2026. No período, o país conquistou 736 aberturas de mercado em 102 destinos
+
+Tags:
+
+[Balanço](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Balan%C3%A7o)
+
+[SCRI](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=SCRI)
+
+[Mapa](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mapa)
+
+CONCURSO PÚBLICO
+
+[Mapa nomeia 52 novos servidores aprovados no CPNU 1 para reforçar a Defesa Agropecuária](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-nomeia-52-novos-servidores-aprovados-no-cpnu-1-para-reforcar-a-defesa-agropecuaria)
+
+16/12/2026
+
+-
+Nomeações contemplam cargos de fiscalização agropecuária, inspeção sanitária e atuação nos Laboratórios Federais de Defesa Agropecuária
+
+Tags:
+
+[Bahia](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Bahia)
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+[Paraná](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Paran%C3%A1)
+
+[Roraima](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Roraima)
+
+[Rio Grande do Sul](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20Grande%20do%20Sul)
+
+[Paraíba](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Para%C3%ADba)
+
+[Tocantins](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Tocantins)
+
+[Pará](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Par%C3%A1)
+
+[Pernambuco](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Pernambuco)
+
+[Rio Grande do Norte](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20Grande%20do%20Norte)
+
+[Rondônia](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rond%C3%B4nia)
+
+[Rio de Janeiro](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20de%20Janeiro)
+
+[Acre](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Acre)
+
+[Amazonas](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Amazonas)
+
+[Alagoas](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Alagoas)
+
+[Ceará](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Cear%C3%A1)
+
+[Amapá](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Amap%C3%A1)
+
+[Goiás](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Goi%C3%A1s)
+
+[Espírito Santo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Esp%C3%ADrito%20Santo)
+
+[Minas Gerais](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Minas%20Gerais)
+
+[Piauí](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Piau%C3%AD)
+
+[Maranhão](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Maranh%C3%A3o)
+
+[São Paulo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=S%C3%A3o%20Paulo)
+
+[Mato Grosso](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mato%20Grosso)
+
+[Mato Grosso do Sul](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mato%20Grosso%20do%20Sul)
+
+[Santa Catarina](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Santa%20Catarina)
+
+[Sergipe](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Sergipe)
+
+BOLETIM
+
+[Estoques de CPR ultrapassam R$ 600 bilhões em novembro](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/estoques-de-cpr-ultrapassam-r-600-bilhoes-em-novembro)
+
+16/12/2026
+
+-
+Boletim do Mapa registra 339 mil cédulas, com ticket médio de R$ 1,78 milhão; emissões somaram R$ 164 bilhões nos cinco primeiros meses da safra 2026/27
+
+AB+S
+
+[Mapa lança solução digital para apoiar exportações do agro diante das novas exigências internacionais](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-lanca-solucao-digital-para-apoiar-exportacoes-do-agro-diante-das-novas-exigencias-internacionais)
+
+16/12/2026
+
+-
+Novo módulo da Plataforma Agro Brasil + Sustentável automatiza análises socioambientais, agiliza a emissão de relatórios e facilita o atendimento aos requisitos dos mercados externos
+
+Tags:
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
+BORRACHA NATURAL
+
+[Ministro André de Paula e Câmara Setorial debatem próximos passos da Política Nacional de Fomento da Borracha Natural](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-e-camara-setorial-debatem-proximos-passos-da-politica-nacional-de-fomento-da-borracha-natural)
+
+16/12/2026
+
+-
+Nova política busca valorizar os produtores, fortalecer a indústria nacional e ampliar a competitividade de toda a cadeia produtiva
+
+Tags:
+
+[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
+
 BALANÇO 2023-2026
 
 [Defesa Agropecuária avança em sanidade, modernização e proteção das cadeias produtivas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/defesa-agropecuaria-avanca-em-sanidade-modernizacao-e-protecao-das-cadeias-produtivas)
@@ -385,188 +515,6 @@ Tags:
 [Santa Catarina](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Santa%20Catarina)
 
 [Sergipe](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Sergipe)
-
-COMÉRCIO
-
-[Ministro André de Paula participa da entrega do Portal Único de Comércio Exterior](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-entrega-do-portal-unico-de-comercio-exterior)
-
-08/12/2026
-
--
-Plataforma simplifica processos de exportação e importação, reduz custos e amplia a competitividade do setor produtivo brasileiro
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-CAFEICULTURA
-
-[Mapa e Embratur discutem parceria para celebrar os 300 anos do café no Brasil](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-embratur-discutem-parceria-para-celebrar-os-300-anos-do-cafe-no-brasil)
-
-08/12/2026
-
--
-Iniciativa prevê ações de promoção internacional do café brasileiro, participação em feiras e valorização de experiências turísticas nas regiões produtoras durante as comemorações de 2027
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-POLÍTICA AGRÍCOLA
-
-[Governo Federal institui Política Nacional de Fomento da Borracha Natural Brasileira](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/governo-federal-institui-politica-nacional-de-fomento-da-borracha-natural-brasileira)
-
-08/12/2026
-
--
-Decreto nº 13.198 foi publicado no Diário Oficial da União (DOU) desta terça-feira (8) e prevê a elaboração do Plano Nacional de Desenvolvimento da Cadeia da Borracha Natural Brasileira
-
-Tags:
-
-[Bahia](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Bahia)
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-[Paraná](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Paran%C3%A1)
-
-[Roraima](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Roraima)
-
-[Rio Grande do Sul](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20Grande%20do%20Sul)
-
-[Paraíba](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Para%C3%ADba)
-
-[Tocantins](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Tocantins)
-
-[Pará](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Par%C3%A1)
-
-[Pernambuco](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Pernambuco)
-
-[Rio Grande do Norte](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20Grande%20do%20Norte)
-
-[Rondônia](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rond%C3%B4nia)
-
-[Rio de Janeiro](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20de%20Janeiro)
-
-[Acre](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Acre)
-
-[Amazonas](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Amazonas)
-
-[Alagoas](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Alagoas)
-
-[Ceará](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Cear%C3%A1)
-
-[Amapá](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Amap%C3%A1)
-
-[Goiás](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Goi%C3%A1s)
-
-[Espírito Santo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Esp%C3%ADrito%20Santo)
-
-[Minas Gerais](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Minas%20Gerais)
-
-[Piauí](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Piau%C3%AD)
-
-[Maranhão](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Maranh%C3%A3o)
-
-[São Paulo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=S%C3%A3o%20Paulo)
-
-[Mato Grosso](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mato%20Grosso)
-
-[Mato Grosso do Sul](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mato%20Grosso%20do%20Sul)
-
-[Santa Catarina](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Santa%20Catarina)
-
-[Sergipe](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Sergipe)
-
-PROMAQ
-
-[Mapa destina mais de R$ 1,7 milhão em máquinas agrícolas a municípios de Santa Catarina](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-mais-de-r-1-7-milhao-em-maquinas-agricolas-a-municipios-de-santa-catarina)
-
-08/12/2026
-
--
-Entrega de 18 equipamentos, entre tratores e caminhões, beneficiou municípios catarinenses por meio do Promaq
-
-Tags:
-
-[Santa Catarina](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Santa%20Catarina)
-
-ASSINATURA
-
-[Mapa e ABDI celebram ACT que fortalece parceria para inovação e transformação digital da agropecuária](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-abdi-celebram-act-que-fortalece-parceria-para-inovacao-e-transformacao-digital-da-agropecuaria)
-
-07/12/2026
-
--
-Assinatura ocorreu durante evento Indústria 5.0 - O Encontro da Nova Indústria Brasil
-
-Tags:
-
-[Bahia](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Bahia)
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-[Paraná](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Paran%C3%A1)
-
-[Roraima](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Roraima)
-
-[Rio Grande do Sul](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20Grande%20do%20Sul)
-
-[Paraíba](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Para%C3%ADba)
-
-[Tocantins](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Tocantins)
-
-[Pará](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Par%C3%A1)
-
-[Pernambuco](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Pernambuco)
-
-[Rio Grande do Norte](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20Grande%20do%20Norte)
-
-[Rondônia](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rond%C3%B4nia)
-
-[Rio de Janeiro](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20de%20Janeiro)
-
-[Acre](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Acre)
-
-[Amazonas](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Amazonas)
-
-[Alagoas](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Alagoas)
-
-[Ceará](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Cear%C3%A1)
-
-[Amapá](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Amap%C3%A1)
-
-[Goiás](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Goi%C3%A1s)
-
-[Espírito Santo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Esp%C3%ADrito%20Santo)
-
-[Minas Gerais](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Minas%20Gerais)
-
-[Piauí](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Piau%C3%AD)
-
-[Maranhão](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Maranh%C3%A3o)
-
-[São Paulo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=S%C3%A3o%20Paulo)
-
-[Mato Grosso](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mato%20Grosso)
-
-[Mato Grosso do Sul](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mato%20Grosso%20do%20Sul)
-
-[Santa Catarina](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Santa%20Catarina)
-
-[Sergipe](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Sergipe)
-
-AGRONEGÓCIO
-
-[Encontro do Agro e Adidos Agrícolas 2026 tem visita técnica à Embrapa Semiárido, em Petrolina](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/encontro-do-agro-e-adidos-agricolas-2026-tem-visita-tecnica-a-embrapa-semiarido-em-petrolina)
-
-07/12/2026
-
--
-Comitiva conheceu pesquisas e tecnologias voltadas à adaptação de fruteiras, ao manejo sustentável do solo e ao desenvolvimento da agricultura no Semiárido
-
-Tags:
-
-[Pernambuco](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Pernambuco)
 
 «
 Anterior

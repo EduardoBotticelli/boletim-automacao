@@ -49,6 +49,154 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+MODERNIZAÇÃO
+
+[PGFN atualiza identidade visual do Regularize](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-atualiza-identidade-visual-do-regularize)
+
+16/12/2026
+
+-
+Atualização visual dos logotipos faz parte da iniciativa da procuradoria para maior identificação; Comprei e Dívida Aberta já passaram pela atualização; Inscreve Fácil será a o próximo portal a passar pela adoção da nova logotipo
+
+Tags:
+
+[PGFN](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGFN)
+
+[REGULARIZE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REGULARIZE)
+
+[IDENTIDADE VISUAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IDENTIDADE%20VISUAL)
+
+MERCADO DE CARBONO
+
+[Mercado Regulado de Carbono: uma política feita de escuta ativa e construção coletiva](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mercado-regulado-de-carbono-uma-politica-feita-de-escuta-ativa-e-construcao-coletiva)
+
+16/12/2026
+
+-
+Secretaria Extraordinária do Mercado de Carbono apresenta balanço de 2026, agenda regulatória e plano de engajamento, com ferramenta de consulta on-line, cursos e convite a entidades multiplicadora
+
+Tags:
+
+[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
+
+[AGENDA REGULATÓRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AGENDA%20REGULAT%C3%93RIA)
+
+[WEBINÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=WEBIN%C3%81RIO)
+
+[POLÍTICA PARTICIPATIVA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=POL%C3%8DTICA%20PARTICIPATIVA)
+
+REFORMA TRIBUTÁRIA
+
+[Prazo para conferir e informar receitas anteriores para o Simples Nacional termina no domingo (20/12)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prazo-para-conferir-e-informar-receitas-anteriores-para-o-simples-nacional-termina-no-domingo-20-12)
+
+16/12/2026
+
+-
+Empresas que ingressarão no Simples Nacional em janeiro de 2027 devem verificar os dados de receita bruta e folha de salários para assegurar o cálculo correto dos tributos
+
+Tags:
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA%20)
+
+[PGDAS-D](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGDAS-D)
+
+[SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL%20)
+
+MERCADO DE CARBONO
+
+[Fazenda e MMA lançam relatório com recomendações para créditos de carbono em terras públicas federais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-mma-lancam-relatorio-com-recomendacoes-para-creditos-de-carbono-em-terras-publicas-federais)
+
+16/12/2026
+
+-
+Documento reúne recomendações para aumentar a segurança jurídica e garantir salvaguardas socioambientais
+
+Tags:
+
+[CRÉDITOS DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CR%C3%89DITOS%20DE%20CARBONO)
+
+[ÁREAS DA UNIÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=%C3%81REAS%20DA%20UNI%C3%83O)
+
+[GRUPO DE TRABALHO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GRUPO%20DE%20TRABALHO)
+
+[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
+
+REFORMA TRIBUTÁRIA
+
+[Portal Tributação sobre o Consumo ficará indisponível até 31/12, mas acesso ao sistema de opção pelo regime regular permanece disponível](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/portal-tributacao-sobre-o-consumo-ficara-indisponivel-ate-31-12-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel)
+
+16/12/2026
+
+-
+Contribuintes poderão continuar acessando o sistema de Opção pelo Regime Regular do IBS e da CBS por meio do Portal do Simples Nacional e do Portal de Serviços da Receita Federal
+
+Tags:
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+[SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL)
+
+[REGIME REGULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REGIME%20REGULAR)
+
+[IBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS)
+
+[CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
+
+REFORMA TRIBUTÁRIA
+
+[Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027)
+
+16/12/2026
+
+-
+Regime transitório dá mais tempo para quitar o saldo definitivo dos novos tributos, e o contribuinte deve recolher um valor estimado no mês seguinte ao de cada apuração
+
+Tags:
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+[ARRECADAÇÃO E COBRANÇA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ARRECADA%C3%87%C3%83O%20E%20COBRAN%C3%87A)
+
+[TRIBUTOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRIBUTOS)
+
+ENTES FEDERATIVOS
+
+[Tesouro lança nova versão do Raio-X das Empresas dos Estados com dados inéditos sobre diversidade e inclusão](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-lanca-nova-versao-do-raio-x-das-empresas-dos-estados-com-dados-ineditos-sobre-diversidade-e-inclusao)
+
+16/12/2026
+
+-
+Portal ganha visualizações mais dinâmicas e passa a divulgar informações sobre gênero, raça, pessoas com deficiência e participação em cargos de liderança nas empresas estatais estaduais e distritais
+
+Tags:
+
+[SICONFI](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SICONFI)
+
+[EMPRESAS ESTATAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMPRESAS%20ESTATAIS)
+
+[FORÇA DE TRABALHO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FOR%C3%87A%20DE%20TRABALHO)
+
+[TRANSPARÊNCIA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSPAR%C3%8ANCIA%20P%C3%9ABLICA)
+
+PREMIAÇÃO
+
+[Prêmio de Excelência em Governança Regulatória e Sancionatória prorroga prazo para envio de trabalhos até 22 de janeiro de 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/premio-de-excelencia-em-governanca-regulatoria-e-sancionatoria-prorroga-prazo-para-envio-de-trabalhos-ate-22-de-janeiro-de-2027)
+
+16/12/2026
+
+-
+Os três primeiros colocados receberão prêmios em dinheiro e certificado institucional e divulgação nos sites do CRSFN, CRSNSP e IASP
+
+Tags:
+
+[PRÊMIO DE EXCELÊNCIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PR%C3%8AMIO%20DE%20EXCEL%C3%8ANCIA)
+
+[CRSFN](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CRSFN)
+
+[CRSNSP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CRSNSP%20)
+
+[IASP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IASP)
+
 SIMPLES NACIONAL
 
 [Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina no domingo (20/12)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro)
@@ -305,7 +453,7 @@ Tags:
 
 REFORMA TRIBUTÁRIA
 
-[Liberadas novas APIs para Apuração de CBS](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs)
+[Receita Federal libera novas APIs para consulta de dados e emissão de DARF relativas a apuração da CBS](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs)
 
 11/12/2026
 
@@ -447,148 +595,6 @@ Tags:
 
 [TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
 
-BRASIL QUE CUIDA
-
-[Financiamento da Política Nacional de Cuidados é tema de debate em seminário na Enap](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/financiamento-da-politica-nacional-de-cuidados-e-tema-de-debate-em-seminario-na-enap)
-
-09/12/2026
-
--
-Encontro reuniu representantes do governo, de organismos internacionais e da sociedade civil para discutir os desafios de consolidação e sustentabilidade da política
-
-Tags:
-
-[INFRAESTRUTURA DE CUIDADOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INFRAESTRUTURA%20DE%20CUIDADOS)
-
-[DESENVOLVIMENTO ECONÔMICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DESENVOLVIMENTO%20ECON%C3%94MICO)
-
-[PARTICIPAÇÃO DE MULHERES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PARTICIPA%C3%87%C3%83O%20DE%20MULHERES)
-
-[MERCADO DE TRABALHO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20TRABALHO)
-
-TRANSFORMAÇÃO ECOLÓGICA
-
-[Fazenda e Banco Mundial realizam workshop sobre leilões do PHBC com apoio técnico da PSR](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-banco-mundial-realizam-workshop-sobre-leiloes-do-phbc-com-apoio-tecnico-da-psr)
-
-09/12/2026
-
--
-Encontro reuniu representantes do mercado para discutir a proposta de desenho do mecanismo competitivo do Programa de Desenvolvimento do Hidrogênio de Baixa Emissão de Carbono (PHBC)
-
-Tags:
-
-[WORKSHOP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=WORKSHOP)
-
-[LEILÕES DO PHBC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LEIL%C3%95ES%20DO%20PHBC)
-
-[BAIXO CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BAIXO%20CARBONO)
-
-[CRÉDITOS FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CR%C3%89DITOS%20FISCAIS)
-
-PREMIAÇÃO
-
-[Painel Receita conquista 1º lugar no 31º Prêmio Tesouro Nacional](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/painel-receita-conquista-1o-lugar-no-31o-premio-tesouro-nacional)
-
-09/12/2026
-
--
-Solução da Receita Federal que transforma dados declarados em inteligência de negócios para as empresas venceu a categoria Soluções em Gestão Fiscal
-
-Tags:
-
-[PAINEL RECEITA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PAINEL%20RECEITA)
-
-[PREMIAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PREMIA%C3%87%C3%83O)
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-PRAZO AMPLIADO
-
-[Receita Federal prorroga até domingo consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-ate-domingo-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos)
-
-08/12/2026
-
--
-As contribuições poderão ser encaminhadas até domingo (13/12)
-
-Tags:
-
-[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
-
-[TRIBUTAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRIBUTA%C3%87%C3%83O)
-
-[ALTAS RENDAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ALTAS%20RENDAS)
-
-REFORMA TRIBUTÁRIA
-
-[Receita prorroga consulta pública sobre produtos da Zona Franca para definição das alíquotas do IPI](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-prorroga-consulta-publica-sobre-produtos-da-zona-franca-para-definicao-das-aliquotas-do-ipi)
-
-08/12/2026
-
--
-Prazo inicial de 9 de dezembro foi estendido para 14 de dezembro, segunda-feira próxima
-
-Tags:
-
-[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
-
-[ALÍQUOTAS DO IPI](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AL%C3%8DQUOTAS%20DO%20IPI)
-
-[ZONA FRANCA DE MANAUS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ZONA%20FRANCA%20DE%20MANAUS)
-
-REGULARIZAÇÃO FISCAL
-
-[Receita Federal amplia opções de negociação e simplifica procedimentos da transação tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria)
-
-08/12/2026
-
--
-Novas medidas trazem mais flexibilidade para quitar débitos e regularizar a situação fiscal, ampliam o alcance da negociação e fortalecem a segurança dos acordos
-
-Tags:
-
-[TRANSAÇÃO TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSA%C3%87%C3%83O%20TRIBUT%C3%81RIA)
-
-[ACORDOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ACORDOS)
-
-[QUITAÇÃO DE DÉBITOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=QUITA%C3%87%C3%83O%20DE%20D%C3%89BITOS)
-
-[SEGURANÇA JURÍDICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEGURAN%C3%87A%20JUR%C3%8DDICA)
-
-COOPERAÇÃO INTERNACIONAL
-
-[Brasil e Japão avançam na cooperação aduaneira para reconhecimento mútuo do programa Operador Econômico Autorizado (OEA) dos dois países](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-e-japao-avancam-na-cooperacao-aduaneira-para-reconhecimento-mutuo-do-programa-operador-economico-autorizado-oea-dos-dois-paises)
-
-08/12/2026
-
--
-Iniciativa representa mais um passo no fortalecimento da cooperação bilateral em matéria de facilitação do comércio e segurança da cadeia de suprimentos internacional
-
-Tags:
-
-[OEA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OEA)
-
-[COOPERAÇÃO ADUANEIRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COOPERA%C3%87%C3%83O%20ADUANEIRA)
-
-[JAPÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=JAP%C3%83O)
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-ENCONTRO
-
-[Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria)
-
-08/12/2026
-
--
-Em Brasília, o secretário Robinson Barreirinhas e o assessor do ministro da Fazenda João Nobre apresentaram a criadores de conteúdo os efeitos esperados da Reforma, como cashback de cerca de R$ 10 bilhões para a população de baixa renda, simplificação de cadastros e desoneração da indústria
-
-Tags:
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-[INFLUENCIADORES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INFLUENCIADORES)
-
 «
 Anterior
 
@@ -608,7 +614,7 @@ Anterior
 
 ...
 
-[87](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=2580)
+[88](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=2610)
 
 [Próximo »](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=30)
 

@@ -49,6 +49,33 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+CMSE
+
+[CMSE aprova metodologia e orientações sobre aversão ao risco dos modelos computacionais do setor elétrico](https://www.gov.br/mme/pt-br/assuntos/noticias/cmse-aprova-metodologia-e-orientacoes-sobre-aversao-ao-risco-dos-modelos-computacionais-do-setor-eletrico)
+
+16/12/2026
+
+-
+Novas diretrizes orientam os estudos técnicos para garantir a segurança energética e avaliar os impactos econômicos e tarifários
+
+COMBUSTÍVEL DO FUTURO
+
+[Brasil avança na estruturação do mercado de combustível sustentável para a aviação](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/brasil-avanca-na-estruturacao-do-mercado-de-combustivel-sustentavel-para-a-aviacao)
+
+16/12/2026
+
+-
+Novas regras para certificação do SAF colocam o país na vanguarda de regulação do setor, com mecanismos inovadores de comercialização e alinhamento aos padrões internacionais
+
+Consulta Pública
+
+[MME abre consulta pública para padronizar coleta, cálculo e publicação dos fatores de emissão de CO2 no setor elétrico](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-abre-consulta-publica-para-padronizar-coleta-calculo-e-publicacao-dos-fatores-de-emissao-de-co2-no-setor-eletrico)
+
+16/12/2026
+
+-
+Interessados têm até 4 de janeiro para enviar contribuições; iniciativa é realizada em parceria com o Ministério da Ciência, Tecnologia e Inovação
+
 COMBUSTÍVEL DO FUTURO
 
 [Brasil emite primeiro certificado de origem de biometano e inaugura novo mercado de ativos ambientais](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/brasil-emite-primeiro-certificado-de-origem-de-biometano-e-inaugura-novo-mercado-de-ativos-ambientais)
@@ -291,33 +318,6 @@ Energia, Minerais e Combustíveis
 
 -
 Reunião em Montevidéu contou com autoridades de países sul-americanos e marcou a assinatura de declaração para fortalecer a cooperação regional no setor mineral
-
-AVISO DE PAUTA
-
-[Alexandre Silveira participa, em São Paulo, do primeiro leilão de baterias da história do Brasil](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/alexandre-silveira-participa-em-sao-paulo-do-primeiro-leilao-de-baterias-da-historia-do-brasil)
-
-01/12/2026
-
--
-Nova tecnologia tem como objetivo ampliar segurança energética, reduzir desperdício de energia renovável e desenvolver a indústria nacional
-
-Energia, Minerais e Combustíveis
-
-[Brasil sedia I Diálogo Regional sobre Pobreza Energética e Transição Justa na América Latina e no Caribe](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/brasil-sedia-i-dialogo-regional-sobre-pobreza-energetica-e-transicao-justa-na-america-latina-e-no-caribe)
-
-01/12/2026
-
--
-Evento, fruto da parceria com a CEPAL no Rio de Janeiro, reuniu autoridades do setor energético para debater políticas públicas baseadas em evidências, inclusão social e cooperação regional
-
-ENERGIA ELÉTRICA
-
-[Com investimento de R$ 234 milhões, nova linha de transmissão fortalece infraestrutura elétrica no Norte do país](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-investimento-de-r-234-milhoes-nova-linha-de-transmissao-fortalece-infraestrutura-eletrica-no-norte-do-pais)
-
-01/12/2026
-
--
-Empreendimento em Manaus foi concluído com 11 meses de antecedência e mobilizou cerca de 250 postos de trabalho diretos e indiretos
 
 «
 Anterior
