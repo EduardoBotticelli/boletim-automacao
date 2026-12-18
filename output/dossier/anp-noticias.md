@@ -51,6 +51,15 @@ Aplicar
 
 Energia, Minerais e Combustíveis
 
+[ANP contribui para construção de projeto de lei sobre atividade de formulação de gasolina e diesel](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-contribui-para-construcao-de-projeto-de-lei-sobre-atividade-de-formulacao-de-gasolina-e-diesel)
+
+17/12/2026
+
+-
+PL foi aprovado, em 16/12, pela Comissão de Minas e Energia da Câmara dos Deputados e segue em tramitação
+
+Energia, Minerais e Combustíveis
+
 [ANP publica orientações sobre autorizações para abastecimento de veículos com gás natural e biometano](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-publica-orientacoes-sobre-autorizacoes-para-abastecimento-de-veiculos-com-gas-natural-e-biometano)
 
 16/12/2026
@@ -279,15 +288,6 @@ Energia, Minerais e Combustíveis
 [Conteúdo local: ANP faz consulta e audiência públicas sobre excedentes de conteúdo local](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/conteudo-local-anp-faz-consulta-e-audiencia-publicas-sobre-excedentes-de-conteudo-local)
 
 27/11/2026
-
-Energia, Minerais e Combustíveis
-
-[ANP discute segurança operacional em instalações terrestres no X SOMAT](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-discute-seguranca-operacional-em-instalacoes-terrestres-no-x-somat)
-
-27/11/2026
-
--
-Evento foi parte da programação da Mossoró Oil & Gas Energy
 
 «
 Anterior

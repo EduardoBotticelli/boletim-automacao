@@ -1,5 +1,19 @@
 id="content-core">
 
+[INPI disponibiliza depósito de pedidos de patentes via API em 15/1](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-disponibiliza-deposito-de-pedidos-de-patentes-via-api-em-15-1)
+
+tags:
+
+[módulo de serviços de patentes](https://www.gov.br/inpi/@@search?SearchableText=módulo%20de%20serviços%20de%20patentes)
+
+publicado
+
+17/12/2026
+
+16h56
+
+Notícia
+
 [INPI inicia envio de alertas sobre vencimento do alto renome de marcas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-inicia-envio-de-alertas-sobre-vencimento-do-reconhecimento-de-alto-renome-de-marcas)
 
 tags:
@@ -469,22 +483,6 @@ publicado
 27/11/2026
 
 10h00
-
-Notícia
-
-[Em evento sobre integridade, Ouvidoria reconhece servidores e unidades elogiados no Fala.BR](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/em-evento-sobre-integridade-ouvidoria-reconhece-servidores-e-unidades-elogiados-no-fala.br)
-
-tags:
-
-[gestão](https://www.gov.br/inpi/@@search?SearchableText=gestão)
-
-[integridade](https://www.gov.br/inpi/@@search?SearchableText=integridade)
-
-publicado
-
-26/11/2026
-
-16h54
 
 Notícia
 

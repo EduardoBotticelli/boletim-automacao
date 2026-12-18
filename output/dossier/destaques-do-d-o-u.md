@@ -15,7 +15,7 @@ Enquanto isso, você pode consultar as publicações do Diário Oficial da Uniã
 (DOU) pelas alternativas abaixo:
 
 
-[Acessar busca alternativa](https://pesquisa.in.gov.br/imprensa/core/start.action) [Baixar edições em PDF de hoje (incluindo edições extras)](https://pesquisa.in.gov.br/imprensa/core/jornalList.action?edicao.dtInicio=17%2F12&edicao.ano=2026&edicao.dtFim=17%2F12&d-7825134-p=1)
+[Acessar busca alternativa](https://pesquisa.in.gov.br/imprensa/core/start.action) [Baixar edições em PDF de hoje (incluindo edições extras)](https://pesquisa.in.gov.br/imprensa/core/jornalList.action?edicao.dtInicio=18%2F12&edicao.ano=2026&edicao.dtFim=18%2F12&d-7825134-p=1)
 
 Imprensa Nacional
 

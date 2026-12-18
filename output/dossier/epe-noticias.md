@@ -64,6 +64,15 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[Estudo da EPE aponta demanda de 165,2 bilhões de litros de combustíveis em 2026](https://www.epe.gov.br/pt/imprensa/noticias/estudo-da-epe-aponta-demanda-de-165-2-bilhoes-de-litros-de-combustiveis-em-2026)
+
+17/12/2026 -
+A Empresa de Pesquisa Energética (EPE) publicou a edição de dezembro de 2026 das Perspectivas para o Mercado Brasileiro de Combustíveis no Curto Prazo. Segundo a publicação, a demanda do mercado total – óleo diesel, gasolina C, etanol hidratado, querosene de aviação (QAV) e gás liquefeito de petróleo (GLP) – deve alcançar 165,2 bilhões de litros em 2026, alta de 1,2% em relação a 2025, e 168,2 bilhões de litros em 2027, crescimento de 1,8%.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
 [EPE publica Atlas de Eficiência Energética Brasil 2026](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-atlas-de-eficiencia-energetica-brasil-2026)
 
 16/12/2026 -
@@ -143,16 +152,6 @@ A EPE recebeu, na quinta-feira (10/12), em seu escritório no Rio de Janeiro, um
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
 [Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-
-[EPE Publica Segundo Levantamento sobre Produção e Consumo de Hidrogênio no Brasil](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-segundo-levantamento-sobre-producao-e-consumo-de-hidrogenio-no-brasil)
-
-11/12/2026 -
-A Empresa de Pesquisa Energética (EPE) publicou nesta sexta-feira, 11 de dezembro de 2026, a segunda edição do Fact Sheet sobre o Panorama Atual do Hidrogênio no Brasil
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
 
 «
 

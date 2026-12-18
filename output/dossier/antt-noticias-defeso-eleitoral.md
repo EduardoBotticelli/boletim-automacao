@@ -49,6 +49,51 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+FERROVIAS | CHAMAMENTO PÚBLICO
+
+[Consórcio Logístico Integrado Minas-Angra vence primeiro chamamento público ferroviário da ANTT](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/consorcio-logistico-integrado-minas-angra-vence-primeiro-chamamento-publico-ferroviario-da-antt)
+
+17/12/2026
+
+-
+Leilão realizado na B3 inaugura novo modelo de exploração da infraestrutura ferroviária no Brasil, com a arrematação de 625,868 quilômetros de malha e a possibilidade de incorporação de outros 107 quilômetros
+
+CONCESSÕES RODOVIÁRIAS | SEGURANÇA VIÁRIA
+
+[ANTT participa de mobilização nacional de combate ao excesso de velocidade nas rodovias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-participa-de-mobilizacao-nacional-de-combate-ao-excesso-de-velocidade-nas-rodovias)
+
+17/12/2026
+
+-
+Terceira edição do Dia D Pela Vida nas Rodovias aconteceu nesta quinta-feira (17/12), com abertura nacional na BR-040, em Nova Lima (MG), e ações educativas em diferentes regiões do país
+
+RODOVIAS | BR-116/SP/PR
+
+[ANTT avança na modernização da Régis Bittencourt com isenção de pedágio para motociclistas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-avanca-na-modernizacao-da-regis-bittencourt-com-isencao-de-pedagio-para-motociclistas)
+
+17/12/2026
+
+-
+Agência autorizou a assinatura do termo aditivo e aprovou a nova estrutura tarifária, que viabilizará obras e investimentos nos 383,3 quilômetros da rodovia entre São Paulo e Curitiba
+
+GOVERNANÇA E REGULAÇÃO | INOVAÇÃO
+
+[ANTT aprimora regras do sandbox regulatório para testar inovações com mais segurança e transparência](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-aprimora-regras-do-sandbox-regulatorio-para-testar-inovacoes-com-mais-seguranca-e-transparencia)
+
+17/12/2026
+
+-
+Nova resolução aperfeiçoa os critérios de seleção de participantes, reforça a gestão de riscos e aprimora o acompanhamento de soluções inovadoras no setor de transportes terrestres
+
+AVISO DE PAUTA
+
+[ANTT realiza leilão Rota 2 de Julho nesta sexta-feira (18), com R$ 14,3 bilhões em investimentos na Bahia](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-realiza-leilao-rota-2-de-julho-nesta-sexta-feira-18-com-r-14-3-bilhoes-em-investimentos-na-bahia)
+
+17/12/2026
+
+-
+Nova concessão das BRs 116 e 324 prevê mais de 300 quilômetros de duplicações, implantação do pedágio eletrônico Free Flow e melhorias na infraestrutura e na segurança viária
+
 FERROVIAS
 
 [ANTT aprova modelo para recuperar e ampliar o uso de 575,7 km de ferrovias federais](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-aprova-modelo-para-recuperar-e-ampliar-o-uso-de-575-7-km-de-ferrovias-federais)
@@ -273,51 +318,6 @@ CAPACITAÇÃO
 
 -
 Projeto Trajeto Azul prepara equipes para oferecer atendimento mais inclusivo e humanizado a pessoas com TEA e suas famílias. Iniciativa alcança mais de 82% das equipes previstas na malha administrada pela concessionária
-
-CONCESSÕES QUE TRANSFORMAM
-
-[Quando cada minuto importa: os bastidores do atendimento a um acidente grave em uma rodovia concedida](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/quando-cada-minuto-importa-os-bastidores-do-atendimento-a-um-acidente-grave-em-uma-rodovia-concedida)
-
-08/12/2026
-
--
-Ocorrência na BR-414, em Goiás, mostra como a estrutura operacional exigida pela ANTT nos contratos de concessão garante atendimento permanente aos usuários e mobilização de equipes em situações de emergência
-
-SUSTENTABILIDADE E INOVAÇÃO
-
-[ANTT amplia testes de práticas sustentáveis nas rodovias federais concedidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-amplia-testes-de-praticas-sustentaveis-nas-rodovias-federais-concedidas)
-
-07/12/2026
-
--
-Agência homologou a seleção das concessionárias Nova 381 e Nova 364 para o ambiente experimental do Programa de Sustentabilidade para Infraestrutura (PSI), que busca fortalecer a responsabilidade socioambiental e a adaptação da infraestrutura de transportes às mudanças climáticas
-
-REGULAÇÃO ECONÔMICA
-
-[ANTT atualiza metodologia do WACC regulatório para atrair investimentos e garantir equilíbrio nas tarifas de pedágio](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-atualiza-metodologia-do-wacc-regulatorio-para-atrair-investimentos-e-garantir-equilibrio-nas-tarifas-de-pedagio)
-
-07/12/2026
-
--
-Nova metodologia aprovada pela Diretoria Colegiada moderniza o cálculo da taxa de retorno das concessões rodoviárias federais, amplia a segurança para o setor e contribui para a definição de tarifas justas aos usuários
-
-INTEGRAÇÃO INTERNACIONAL
-
-[Em Lisboa, ANTT destaca R$ 310 bilhões em investimentos rodoviários e defende integração logística entre Mercosul e União Europeia](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/em-lisboa-antt-destaca-r-310-bilhoes-em-investimentos-rodoviarios-e-defende-integracao-logistica-entre-mercosul-e-uniao-europeia)
-
-04/12/2026
-
--
-Diretor-geral Guilherme Theo Sampaio apresenta avanços do modelo brasileiro de concessões, oportunidades para investidores europeus e iniciativas da Agência para modernizar o transporte internacional
-
-PARTICIPAÇÃO SOCIAL
-
-[ANTT divulga local da sessão da Audiência Pública nº 17/2026 em Teresina (PI)](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-divulga-local-da-sessao-da-audiencia-publica-no-17-2026-em-teresina-pi)
-
-04/12/2026
-
--
-Encontro será realizado em 7 de dezembro, às 14h, e discutirá a proposta de prorrogação do contrato de concessão da Ferrovia Transnordestina Logística
 
 «
 Anterior

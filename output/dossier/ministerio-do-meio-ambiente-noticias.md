@@ -49,6 +49,96 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+NOTA À IMPRENSA
+
+[Governo Federal mobiliza equipes para monitorar impactos de vazamento de produto químico em Minas Gerais](https://www.gov.br/mma/pt-br/noticias/governo-federal-mobiliza-equipes-para-monitorar-impactos-de-vazamento-de-produto-quimico-em-minas-gerais)
+
+17/12/2026
+
+-
+Ibama alerta para risco de contaminação da Bacia do Rio Doce após derramamento de até 5 mil litros de substância altamente tóxica em Lajinha (MG)
+
+BIODIVERSIDADE
+
+[MMA e Jardim Botânico lançam catálogo com 190 mil espécies da biodiversidade brasileira e novo Livro Vermelho da flora](https://www.gov.br/mma/pt-br/noticias/mma-e-jardim-botanico-lancam-catalogo-com-190-mil-especies-da-biodiversidade-brasileira-e-novo-livro-vermelho-da-flora)
+
+17/12/2026
+
+-
+Também foram lançadas plataforma para consultar espécies ameaçadas de extinção por município e pesquisa que identifica potenciais refúgios climáticos nos seis biomas brasileiros. Ministro João Paulo Capobianco recebeu balanço das políticas de biodiversidade, florestas e direitos animais
+
+EDUCAÇÃO AMBIENTAL
+
+[MMA recebe inscrições de vídeos para a 16ª Mostra Nacional do Circuito Tela Verde até 31 de dezembro](https://www.gov.br/mma/pt-br/noticias/mma-recebe-inscricoes-de-videos-para-a-16a-mostra-nacional-do-circuito-tela-verde-ate-31-de-dezembro)
+
+17/12/2026
+
+-
+Produções audiovisuais independentes sobre temas socioambientais serão selecionadas para exibição gratuita em espaços educativos de todo o país
+
+BIODIVERSIDADE
+
+[Conabio recomenda por unanimidade a atualização da lista nacional da fauna ameaçada de extinção](https://www.gov.br/mma/pt-br/noticias/conabio-recomenda-por-unanimidade-a-atualizacao-da-lista-nacional-da-fauna-ameacada-de-extincao)
+
+17/12/2026
+
+-
+Comissão também aprovou estratégia para conservar e restaurar ecossistemas abertos nativos de todos os biomas brasileiros, com ações previstas até 2038
+
+DESENVOLVIMENTO SUSTENTÁVEL
+
+[MMA e BNDES firmam acordo para estruturar projetos de uso sustentável das florestas públicas no entorno da BR-319](https://www.gov.br/mma/pt-br/noticias/mma-e-bndes-firmam-acordo-para-estruturar-projetos-de-uso-sustentavel-das-florestas-publicas-no-entorno-da-br-319)
+
+17/12/2026
+
+-
+Parceria prevê até R$ 15 milhões em estudos e até cinco projetos-piloto para conter o desmatamento ao longo da rodovia que liga Manaus a Porto Velho
+
+COMBATE AO DESMATAMENTO
+
+[Fundo Amazônia aprova R$ 66 milhões para monitoramento florestal em sete países amazônicos e para agilizar o CAR no Brasil](https://www.gov.br/mma/pt-br/noticias/fundo-amazonia-aprova-r-66-milhoes-para-monitoramento-florestal-em-sete-paises-amazonicos-e-para-agilizar-o-car-no-brasil)
+
+17/12/2026
+
+-
+Projetos foram anunciados em reunião com doadores internacionais, na qual o ministro João Paulo Capobianco apresentou os resultados do fundo desde a retomada, em 2023
+
+AÇÕES AFIRMATIVAS
+
+[MMA lança Plano de Ação com 37 iniciativas para promover equidade e diversidade nas políticas ambientais](https://www.gov.br/mma/pt-br/noticias/mma-lanca-plano-de-acao-com-37-iniciativas-para-promover-equidade-e-diversidade-nas-politicas-ambientais)
+
+17/12/2026
+
+-
+Medidas buscam ampliar a presença de mulheres no setor florestal e a representação de grupos historicamente discriminados em conselhos e comitês
+
+BIODIVERSIDADE
+
+[MMA avança em políticas de biodiversidade, florestas e direitos animais](https://www.gov.br/mma/pt-br/noticias/mma-avanca-em-politicas-de-biodiversidade-florestas-e-direitos-animais)
+
+17/12/2026
+
+-
+Eventos de balanço de gestão sobre as temáticas iniciou em Brasília com o lançamento de três publicações e segue no Rio de Janeiro com o Livro Vermelho da Flora do Brasil, o Catálogo da Vida do Brasil e o Mapa da Mata Atlântica
+
+PROTEÇÃO AMBIENTAL
+
+[MMA fortalece gestão de mais de 1 milhão de hectares de áreas protegidas no Cerrado e na Mata Atlântica](https://www.gov.br/mma/pt-br/noticias/mma-fortalece-gestao-de-mais-de-1-milhao-de-hectares-de-areas-protegidas-no-cerrado-e-na-mata-atlantica)
+
+17/12/2026
+
+-
+Projeto GEF Áreas Privadas apoiou a criação de 18 reservas particulares que somam cerca de 2,5 mil hectares nos dois biomas
+
+BIOECONOMIA
+
+[Fundo Amazônia destina R$ 96,6 milhões para fortalecer organizações comunitárias na Amazônia Legal](https://www.gov.br/mma/pt-br/noticias/fundo-amazonia-destina-r-96-6-milhoes-para-fortalecer-organizacoes-comunitarias-na-amazonia-legal)
+
+17/12/2026
+
+-
+Recursos vão apoiar iniciativas elaboradas pelas próprias comunidades, ampliando a geração de renda, a capacidade produtiva e o acesso a mercados de mais de 4 mil pessoas nos nove estados da região
+
 AVISO DE PAUTA
 
 [Fundo Amazônia anuncia R$ 66 milhões para novos projetos em reunião com doadores internacionais no RJ](https://www.gov.br/mma/pt-br/noticias/fundo-amazonia-anuncia-r-66-milhoes-para-novos-projetos-em-reuniao-com-doadores-internacionais-no-rj)
@@ -223,90 +313,6 @@ COMBATE AOS INCÊNDIOS
 -
 Nesta segunda-feira (7/12), representantes de diversos ministérios reuniram-se em Santarém (PA) com autoridades locais. O encontro contou com representantes de 18 municípios paraenses, que puderam expor suas demandas e esclarecer dúvidas sobre a logística do apoio federal ao Pará
 
-AVISO DE PAUTA
-
-[Representantes do Governo Federal vão a Santarém (PA) acompanhar a situação dos incêndios no Pará](https://www.gov.br/mma/pt-br/noticias/representantes-do-governo-federal-vao-a-santarem-pa-acompanhar-a-situacao-dos-incendios-no-para)
-
-07/12/2026
-
-REDD+
-
-[CONAREDD+ aprova indicadores para monitoramento de salvaguardas de REDD+ no Brasil e a elegibilidade do Estado do Piauí](https://www.gov.br/mma/pt-br/noticias/conaredd-aprova-indicadores-para-monitoramento-de-salvaguardas-de-redd-no-brasil-e-a-elegibilidade-do-estado-do-piaui)
-
-07/12/2026
-
--
-Deliberações ocorreram durante a 8ª Reunião Ordinária da Comissão, que também discutiu avanços na revisão da Estratégia Nacional para REDD+
-
-ARBORIZAÇÃO URBANA
-
-[Política Nacional de Arborização Urbana avança na Câmara com contribuição do MMA](https://www.gov.br/mma/pt-br/noticias/politica-nacional-de-arborizacao-urbana-avanca-na-camara-com-contribuicao-do-mm)
-
-07/12/2026
-
--
-Proposta aprovada pela Comissão de Constituição e Justiça e de Cidadania estabelece diretrizes para ampliar e proteger a cobertura arbórea nas cidades brasileiras e fortalece a implementação do Plano Nacional de Arborização Urbana
-
-COMBATE A INCÊNDIOS
-
-[Em reunião em Santarém (PA), neste domingo (6/12), representantes do Governo Federal alinham as próximas ações de apoio ao Pará](https://www.gov.br/mma/pt-br/noticias/em-reuniao-em-santarem-pa-neste-domingo-6-12-representantes-do-governo-federal-alinham-as-proximas-acoes-de-apoio-ao-para)
-
-06/12/2026
-
--
-Representantes de diversas pastas e órgãos coordenaram o planejamento voltado ao combate e à repressão aos incêndios florestais no oeste do Pará. A reunião definiu as próximas etapas da presença federal no território, com a continuidade e intensificação das atividades
-
-INTEGRIDADE EMPRESARIAL
-
-[MMA integra Pacto Brasil pela Integridade Empresarial e incentiva empresas a adotar práticas responsáveis](https://www.gov.br/mma/pt-br/noticias/mma-integra-pacto-brasil-pela-integridade-empresarial-e-incentiva-empresas-a-adotar-praticas-responsaveis)
-
-04/12/2026
-
--
-Parceria com a Controladoria-Geral da União busca ampliar a divulgação de medidas de integridade e estimular práticas de prevenção à corrupção e de responsabilidade socioambiental
-
-CONAMA
-
-[MMA abre consulta pública sobre proposta para ampliar a transparência do licenciamento ambiental no país](https://www.gov.br/mma/pt-br/noticias/mma-abre-consulta-publica-sobre-proposta-para-ampliar-a-transparencia-do-licenciamento-ambiental-no-pais)
-
-04/12/2026
-
--
-Proposta de resolução do Conama estabelece requisitos mínimos para a integração e a disponibilização de informações sobre processos de licenciamento ambiental no Portal Nacional de Licenciamento Ambiental (PNLA)
-
-LEGISLATIVO
-
-[Câmara aprova projeto que cria a Política Nacional de Bioeconomia](https://www.gov.br/mma/pt-br/noticias/camara-aprova-projeto-que-cria-a-politica-nacional-de-bioeconomia)
-
-04/12/2026
-
--
-Proposta prevê recursos de fundos constitucionais para financiar o setor, fortalece a sociobioeconomia e estabelece mecanismos de incentivo à produção sustentável baseada na biodiversidade brasileira; texto segue para análise do Senado
-
-AVISO DE PAUTA
-
-[MMA, ICMBio e Ibama entregam certificados para novas RPPNs em Pirenópolis (GO)](https://www.gov.br/mma/pt-br/noticias/mma-icmbio-e-ibama-entregam-certificados-para-novas-rppns-em-pirenopolis-go)
-
-04/12/2026
-
-ADAPTAÇÃO
-
-[Encontro Nacional do AdaptaCidades destaca avanços da agenda de adaptação climática no Brasil e protagonismo internacional](https://www.gov.br/mma/pt-br/noticias/encontro-nacional-do-adaptacidades-destaca-avancos-da-agenda-de-adaptacao-climatica-no-brasil-e-protagonismo-internacional)
-
-03/12/2026
-
--
-Evento apresentou resultados da iniciativa, discutiu o fortalecimento da governança climática e debateu estratégias para ampliar o financiamento de ações de adaptação nos territórios; Capobianco destacou compromisso do governo brasileiro em implementar políticas públicas para a área
-
-SUSTENTABILIDADE
-
-[Com apoio do MMA, unidade de beneficiamento na Ilha do Marajó fortalece a cadeia do caranguejo-uçá](https://www.gov.br/mma/pt-br/noticias/com-apoio-do-mma-unidade-de-beneficiamento-na-ilha-do-marajo-fortalece-a-cadeia-do-caranguejo-uca)
-
-03/12/2026
-
--
-Revitalização da Casa do Ucides vai beneficiar cerca de 100 famílias extrativistas da Reserva Extrativista Marinha de Soure, na ilha do Marajó, no Pará
-
 «
 Anterior
 
@@ -326,7 +332,7 @@ Anterior
 
 ...
 
-[61](https://www.gov.br/mma/pt-br/noticias?b_start:int=1800)
+[62](https://www.gov.br/mma/pt-br/noticias?b_start:int=1830)
 
 [Próximo »](https://www.gov.br/mma/pt-br/noticias?b_start:int=30)
 

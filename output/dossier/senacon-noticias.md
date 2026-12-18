@@ -2,6 +2,28 @@ id="content-core">
 
 CONSUMIDOR
 
+[Senacon e Prefeitura de Montes Claros firmam parceria para fortalecer a educação e a defesa do consumidor](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-e-prefeitura-de-montes-claros-firmam-parceria-para-fortalecer-a-educacao-e-a-defesa-do-consumidor)
+
+ACT prevê capacitações, campanhas educativas e compartilhamento de conhecimentos para ampliar a proteção dos consumidores e fortalecer a atuação do Procon Municipal
+
+tags:
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[EDUCAÇÃO](https://www.gov.br/mj/@@search?SearchableText=EDUCAÇÃO)
+
+[DEFESA DO CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=DEFESA%20DO%20CONSUMIDOR)
+
+publicado
+
+17/12/2026
+
+15h08
+
+Notícia
+
+CONSUMIDOR
+
 [Senacon identifica diárias de até R$ 67,5 mil e avança para responsabilização de fornecedores por aumentos abusivos](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-identifica-diarias-de-ate-r-67-5-mil-e-avanca-para-responsabilizacao-de-fornecedores-por-aumentos-abusivos)
 
 Monitoramento iniciado com sete agentes do mercado de hospedagem foi ampliado e já alcança 40 fornecedores notificados; dados apontam 331 estabelecimentos e 594 acomodações listadas
@@ -691,30 +713,6 @@ publicado
 23/10/2026
 
 17h46
-
-Notícia
-
-CONSUMIDOR
-
-[Senacon, Ministério Público e Procons gaúchos cobram melhorias nos serviços da Corsan/Aegea](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-ministerio-publico-e-procons-gauchos-cobram-melhorias-nos-servicos-da-corsan-aegea)
-
-Companhia assume compromissos com Procons e consumidores; Senacon fará monitoramento das medidas
-
-tags:
-
-[MJSP](https://www.gov.br/mj/@@search?SearchableText=MJSP)
-
-[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[PROCONS](https://www.gov.br/mj/@@search?SearchableText=PROCONS)
-
-publicado
-
-22/10/2026
-
-16h57
 
 Notícia
 

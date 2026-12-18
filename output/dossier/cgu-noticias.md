@@ -1,5 +1,71 @@
 id="content-core">
 
+INTEGRIDADE PÚBLICA
+
+[Ministério da Igualdade Racial apresenta novo Plano de Integridade e promove diálogo sobre equidade no setor público](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ministerio-da-igualdade-racial-apresenta-novo-plano-de-integridade-e-promove-dialogo-sobre-equidade-no-setor-publico)
+
+Secretária de Integridade Pública da CGU mediou painel sobre o papel das instituições e das lideranças no enfrentamento às desigualdades
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+[MIR](https://www.gov.br/cgu/@@search?SearchableText=MIR)
+
+publicado
+
+17/12/2026
+
+12h40
+
+Notícia
+
+CONFORMIDADE
+
+[SeCI alcança 30 mil solicitações para prevenção de conflitos de interesses](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/seci-alcanca-30-mil-solicitacoes-para-prevencao-de-conflitos-de-interesses)
+
+Marco reforça a importância do sistema como ferramenta de orientação aos agentes públicos sobre possíveis situações de conflito de interesses, especialmente no exercício de atividades privadas
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+[SeCI](https://www.gov.br/cgu/@@search?SearchableText=SeCI)
+
+publicado
+
+17/12/2026
+
+12h28
+
+Notícia
+
+INTEGRIDADE PÚBLICA
+
+[CGU realiza 5ª edição do Desconflitando e discute o papel das agendas públicas na integridade](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-realiza-5a-edicao-do-desconflitando-e-discute-o-papel-das-agendas-publicas-na-integridade)
+
+Encontro reuniu representantes da sociedade civil e de relações institucionais para debater transparência, controle social e legitimidade na representação de interesses
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+[Desconflitando](https://www.gov.br/cgu/@@search?SearchableText=Desconflitando)
+
+publicado
+
+17/12/2026
+
+10h25
+
+Notícia
+
 INVESTIGAÇÃO
 
 [CGU e PF apuram suspeitas de irregularidades em licitações em Roraima](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-irregularidades-em-licitacoes-em-roraima)
@@ -513,52 +579,6 @@ publicado
 10/12/2026
 
 16h58
-
-Notícia
-
-OUVIDORIA
-
-[CGU destaca papel estratégico das ouvidorias no 2º Encontro de Ouvidorias da Educação Federal](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-destaca-papel-estrategico-das-ouvidorias-no-2o-encontro-de-ouvidorias-da-educacao-federal)
-
-OGU compartilhou reflexões sobre a contribuição das ouvidorias para a integridade, a transparência e o aprimoramento da gestão pública
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-10/12/2026
-
-12h25
-
-Notícia
-
-INVESTIGAÇÃO
-
-[CGU e PF investigam rede de lavagem de dinheiro ligada a desvios de recursos da saúde](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-rede-de-lavagem-de-dinheiro-ligada-a-desvios-de-recursos-da-saude)
-
-Operação Segundo Ato foca em atingir a estrutura financeira utilizada pelo grupo investigado para ocultar e dissimular a origem, a movimentação e o destino de recursos públicos
-
-publicado
-
-10/12/2026
-
-12h21
-
-Notícia
-
-INVESTIGAÇÃO
-
-[CGU, PF e MPF apuram irregularidades em ações de manutenção rodoviária em MG e PA](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-pf-e-mpf-apuram-irregularidades-em-acoes-de-manutencao-rodoviaria-em-mg-e-pa)
-
-Operação Lago Turvo investiga suspeitas de esquema envolvendo superfaturamento em compras e serviços para recuperação de estradas
-
-publicado
-
-10/12/2026
-
-11h17
 
 Notícia
 

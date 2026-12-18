@@ -1,5 +1,12 @@
 id="content-core">
 
+[Consulta e Audiência Públicas nº 32/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-32-2026)
+
+Objetivo: Obter contribuições sobre minuta de Resolução que altera a Resolução da ANP nº 790/2019, normativo que regulamenta o novo modelo do Programa de Monitoramento da Qualidade de Combustíveis (PMQC).
+
+Consulta Pública: 18/12/2026 a 01/02/2027
+Audiência Pública: 16/02/2027
+
 [Consulta e Audiência Públicas nº 31/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-31-2026)
 
 Objetivo: Obtenção de subsídios sobre a minuta de Resolução que altera a Resolução da ANP nº 948/2023 no que se refere ao tratamento da fidelidade à bandeira por revendedores de combustíveis.

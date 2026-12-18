@@ -49,6 +49,60 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+Agricultura e Pecuária
+
+[FAKE NEWS](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/fake-news)
+
+17/12/2026
+
+BALANÇO 2023-2026
+
+[Secretaria-Executiva moderniza estruturas e amplia capacidade de gestão do Mapa](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/secretaria-executiva-moderniza-estruturas-e-amplia-capacidade-de-gestao-do-mapa)
+
+17/12/2026
+
+-
+Balanço dos quatro anos destaca nova estrutura de previsão do tempo do Inmet, gestão de riscos climáticos, transformação digital, investimentos na Embrapa e avanços na qualificação profissional
+
+Tags:
+
+[Balanço](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Balan%C3%A7o)
+
+[SE](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=SE)
+
+[Mapa](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mapa)
+
+PRONER
+
+[Mapa destina mais de R$ 1,3 milhão para construção de ponte entre municípios catarinenses](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-mais-de-r-1-3-milhao-para-construcao-de-ponte-entre-municipios-catarinenses)
+
+17/12/2026
+
+-
+Obra na localidade de Garuvinha, entre Navegantes e Luiz Alves, vai melhorar a mobilidade, ampliar a segurança e facilitar o escoamento da produção agropecuária
+
+Tags:
+
+[Santa Catarina](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Santa%20Catarina)
+
+MAPA NO MUNDO
+
+[Brasil participa da Food Africa 2026, no Egito](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-participa-da-food-africa-2026-no-egito)
+
+17/12/2026
+
+-
+Feira reuniu 12 expositores brasileiros em um dos principais mercados de destino do agronegócio nacional no continente africano
+
+MAPA NO MUNDO
+
+[Brasil aproxima cafeicultura de mercado em expansão em Bangladesh](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-aproxima-cafeicultura-de-mercado-em-expansao-em-bangladesh)
+
+17/12/2026
+
+-
+Encontro promovido pelo Mapa reuniu representantes do setor cafeeiro brasileiro e 15 empresas de Bangladesh, país onde o mercado de café cresce, em média, 15% ao ano
+
 CIÊNCIA
 
 [Mapa lança Panorama de Inovação Agropecuária com diagnósticos de 17 unidades federativas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-lanca-panorama-de-inovacao-agropecuaria-com-diagnosticos-de-17-unidades-federativas)
@@ -410,112 +464,6 @@ RECONHECIMENTO
 -
 Iniciativa do Mapa destaca a atuação de diferentes setores na promoção da sanidade e da segurança dos alimentos
 
-POLÍTICA PÚBLICA
-
-[Governo institui Programa Aldeia Produtiva para fortalecer a produção indígena](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/governo-institui-programa-aldeia-produtiva-para-fortalecer-a-producao-indigena)
-
-10/12/2026
-
--
-Iniciativa conta com a participação do Mapa e busca ampliar a autonomia econômica, a geração de renda e a segurança alimentar nos territórios indígenas
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-INTEGRAÇÃO
-
-[Santa Maria de Jetibá é o primeiro município do Espírito Santo a obter equivalência direta ao Sisbi-POA](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/santa-maria-de-jetiba-e-o-primeiro-municipio-do-espirito-santo-a-obter-equivalencia-direta-ao-sisbi-poa)
-
-10/12/2026
-
--
-Reconhecimento amplia o mercado para agroindústrias locais e possibilita a comercialização de produtos de origem animal em todo o território nacional
-
-Tags:
-
-[Espírito Santo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Esp%C3%ADrito%20Santo)
-
-FUNCAFÉ
-
-[Ministro André de Paula celebra os 40 anos do Fundo de Defesa da Economia Cafeeira](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-celebra-os-40-anos-do-fundo-de-defesa-da-economia-cafeeira)
-
-09/12/2026
-
--
-Evento também marcou os 30 anos do Conselho Deliberativo da Política do Café e o início das comemorações dos 300 anos da cafeicultura no Brasil
-
-NOTA CONJUNTA MAPA/MRE
-
-[Votação sobre a retomada das exportações brasileiras de carne de aves e mel à União Europeia](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/votacao-sobre-a-retomada-das-exportacoes-brasileiras-de-carne-de-aves-e-mel-a-uniao-europeia)
-
-09/12/2026
-
-BOLETIM
-
-[Crédito rural para a agricultura empresarial soma R$ 182,2 bilhões nos cinco primeiros meses da safra 2026/2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027)
-
-09/12/2026
-
--
-CPR registram crescimento de 3,4% e representam 49,1% do total concedido. Recursos equalizáveis já contratados somam R$ 33,7 bilhões, de uma programação de R$ 97,6 bilhões
-
-Tags:
-
-[Bahia](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Bahia)
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-[Paraná](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Paran%C3%A1)
-
-[Roraima](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Roraima)
-
-[Rio Grande do Sul](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20Grande%20do%20Sul)
-
-[Paraíba](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Para%C3%ADba)
-
-[Tocantins](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Tocantins)
-
-[Pará](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Par%C3%A1)
-
-[Pernambuco](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Pernambuco)
-
-[Rio Grande do Norte](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20Grande%20do%20Norte)
-
-[Rondônia](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rond%C3%B4nia)
-
-[Rio de Janeiro](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20de%20Janeiro)
-
-[Acre](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Acre)
-
-[Amazonas](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Amazonas)
-
-[Alagoas](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Alagoas)
-
-[Ceará](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Cear%C3%A1)
-
-[Amapá](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Amap%C3%A1)
-
-[Goiás](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Goi%C3%A1s)
-
-[Espírito Santo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Esp%C3%ADrito%20Santo)
-
-[Minas Gerais](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Minas%20Gerais)
-
-[Piauí](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Piau%C3%AD)
-
-[Maranhão](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Maranh%C3%A3o)
-
-[São Paulo](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=S%C3%A3o%20Paulo)
-
-[Mato Grosso](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mato%20Grosso)
-
-[Mato Grosso do Sul](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mato%20Grosso%20do%20Sul)
-
-[Santa Catarina](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Santa%20Catarina)
-
-[Sergipe](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Sergipe)
-
 «
 Anterior
 
@@ -535,7 +483,7 @@ Anterior
 
 ...
 
-[314](https://www.gov.br/agricultura/pt-br/assuntos/noticias?b_start:int=9390)
+[315](https://www.gov.br/agricultura/pt-br/assuntos/noticias?b_start:int=9420)
 
 [Próximo »](https://www.gov.br/agricultura/pt-br/assuntos/noticias?b_start:int=30)
 

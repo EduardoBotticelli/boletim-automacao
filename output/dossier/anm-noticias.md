@@ -1,5 +1,75 @@
 id="content-core">
 
+[Servidora leva conhecimento sobre fósseis a alunos da rede pública do RJ](https://www.gov.br/anm/pt-br/assuntos/noticias/servidora-leva-conhecimento-sobre-fosseis-a-alunos-da-rede-publica-do-rj)
+
+Ciclo de palestras distribuiu livros, mascotes e conscientizou quase 300 estudantes sobre espécies que habitaram região de Itaboraí há milhões de anos
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+17/12/2026
+
+16h15
+
+Notícia
+
+[ANM e Abin assinam plano para proteger o patrimônio mineral brasileiro](https://www.gov.br/anm/pt-br/assuntos/noticias/anm-e-abin-assinam-plano-para-proteger-o-patrimonio-mineral-brasileiro)
+
+Agência Nacional de Mineração passa a integrar o Sistema Brasileiro de Inteligência em meio à disputa global por minerais estratégicos
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[ABIN](https://www.gov.br/anm/@@search?SearchableText=ABIN)
+
+publicado
+
+17/12/2026
+
+15h13
+
+Notícia
+
+[Está disponível a listas finais de municípios afetados pela mineração para o ciclo 2026–2027](https://www.gov.br/anm/pt-br/assuntos/noticias/esta-disponivel-a-listas-finais-de-municipios-afetados-pela-mineracao-para-o-ciclo-202620132027)
+
+Levantamento contempla 2.473 municípios e o Distrito Federal e estabelece os índices que servirão de base para a distribuição da CFEM
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[CFEM](https://www.gov.br/anm/@@search?SearchableText=CFEM)
+
+publicado
+
+17/12/2026
+
+11h46
+
+Notícia
+
 [Novo instituto de energia e mineração abre diálogo para cooperação técnica](https://www.gov.br/anm/pt-br/assuntos/noticias/novo-instituto-de-energia-e-mineracao-abre-dialogo-para-cooperacao-tecnica)
 
 Presidido pelo deputado Arnaldo Jardim, relator do marco legal dos minerais críticos e estratégicos, IBEM escolhe a ANM para sua primeira agenda com uma agência reguladora
@@ -657,76 +727,6 @@ publicado
 03/12/2026
 
 15h13
-
-Notícia
-
-[Agência disponibiliza novos instrumentos para fortalecer a qualidade regulatória](https://www.gov.br/anm/pt-br/assuntos/noticias/agencia-disponibiliza-novos-instrumentos-para-fortalecer-a-qualidade-regulatoria)
-
-Modelo de Relatório de Análise de Impacto Regulatório e guia orientativo para apoiar a elaboração de análises mais consistentes e transparentes são as publicações
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Análise de Impacto Regulatório (AIR)](https://www.gov.br/anm/@@search?SearchableText=Análise%20de%20Impacto%20Regulatório%20(AIR%29)
-
-publicado
-
-03/12/2026
-
-10h16
-
-Notícia
-
-[Atualização do SEI para a versão 5.0 suspende serviços digitais neste fim de semana](https://www.gov.br/anm/pt-br/assuntos/noticias/atualizacao-do-sei-para-a-versao-5-0-suspende-servicos-digitais-neste-fim-de-semana)
-
-Protocolo Digital, REPEM e peticionamento eletrônico ficarão fora do ar entre 4 e 7 de dezembro; usuários devem antecipar demandas.
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Noticias_Sistemas](https://www.gov.br/anm/@@search?SearchableText=Noticias_Sistemas)
-
-publicado
-
-01/12/2026
-
-12h20
-
-Notícia
-
-[Fiscalização, arrecadação e geoinformação unem forças contra ‘esquentamento’](https://www.gov.br/anm/pt-br/assuntos/noticias/fiscalizacao-arrecadacao-e-geoinformacao-unem-forcas-contra-2018esquentamento2019)
-
-Integração entre superintendências e cruzamento de dados ajudam agência a identificar inconsistências e coibir práticas que ocultam origem ilícita da produção
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-01/12/2026
-
-10h18
 
 Notícia
 

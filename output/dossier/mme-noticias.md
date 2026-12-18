@@ -49,6 +49,33 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+Energia, Minerais e Combustíveis
+
+[Setor de distribuição de energia elétrica gera quase 10 mil empregos formais nos últimos 4 anos e prepara novo ciclo de contratações](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/setor-de-distribuicao-de-energia-eletrica-gera-quase-10-mil-empregos-formais-nos-ultimos-4-anos-e-prepara-novo-ciclo-de-contratacoes)
+
+17/12/2026
+
+-
+Ministro Alexandre Silveira destaca saldo positivo e prevê cerca de 100 mil novos postos de trabalho nos próximos anos com a renovação das concessões das distribuidoras
+
+Energia, Minerais e Combustíveis
+
+[Gás para Empregar: cenário internacional reforça importância do fortalecimento do mercado brasileiro](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/gas-para-empregar-cenario-internacional-reforca-importancia-do-fortalecimento-do-mercado-brasileiro)
+
+17/12/2026
+
+-
+Ampliação da oferta nacional de gás natural favorece novos investimentos em infraestrutura, a competitividade industrial e o crescimento econômico dos estados brasileiros
+
+Energia, Minerais e Combustíveis
+
+[Coordenado pelo MME, GT-19 encerra trabalhos sobre infraestrutura para pequenos e microrreatores nucleares no Brasil](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/coordenado-pelo-mme-gt-19-encerra-trabalhos-sobre-infraestrutura-para-pequenos-e-microrreatores-nucleares-no-brasil)
+
+17/12/2026
+
+-
+Grupo reuniu representantes de órgãos públicos, associações e empresas para avaliar aspectos técnicos, regulatórios e institucionais relacionados à implantação dessas tecnologias no país
+
 CMSE
 
 [CMSE aprova metodologia e orientações sobre aversão ao risco dos modelos computacionais do setor elétrico](https://www.gov.br/mme/pt-br/assuntos/noticias/cmse-aprova-metodologia-e-orientacoes-sobre-aversao-ao-risco-dos-modelos-computacionais-do-setor-eletrico)
@@ -182,7 +209,7 @@ Premiação
 07/12/2026
 
 -
-Premiação do MDIC reconhece a qualidade dos processos de elaboração de normas voltadas à agricultura familiar, à produção de alimentos e à eficiência energética no Brasil
+Premiação do MDIC reconhece a qualidade dos processos de elaboração de normas voltadas ao aprimoramento da política nacional de biodiesel, à produção de alimentos e à eficiência energética no Brasil
 
 Transmissão
 
@@ -291,33 +318,6 @@ Energia, Minerais e Combustíveis
 
 -
 Com exigência de montagem, testes e engenharia no país, certame contratou 69 projetos de 17 empresas em nove estados, com forte concorrência, deságio médio de 53,58% e economia de R$ 33,57 bilhões para os consumidores
-
-Energia, Minerais e Combustíveis
-
-[Brasil e Países Baixos ampliam agenda de cooperação bilateral em energia e minerais](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/brasil-e-paises-baixos-ampliam-agenda-de-cooperacao-bilateral-em-energia-e-minerais)
-
-03/12/2026
-
--
-Parceria entre os países busca aproximar cadeias produtivas, incentivar o desenvolvimento de novas tecnologias e ampliar oportunidades de investimentos
-
-LRCAP 2026 – ARMAZENAMENTO NACIONAL
-
-[Leilão inédito de baterias contrata 2 GW para modernizar o setor elétrico](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/leilao-inedito-de-baterias-contrata-para-modernizar-o-setor-eletrico)
-
-02/12/2026
-
--
-Com regras de conteúdo nacional certificadas pelo BNDES, o certame integra o Novo PAC. A tecnologia amplia o aproveitamento de fontes renováveis a partir de 2028
-
-Energia, Minerais e Combustíveis
-
-[MME participa de encontro do MERCOSUL sobre mineração e geologia](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-participa-de-encontro-do-mercosul-sobre-mineracao-e-geologia)
-
-02/12/2026
-
--
-Reunião em Montevidéu contou com autoridades de países sul-americanos e marcou a assinatura de declaração para fortalecer a cooperação regional no setor mineral
 
 «
 Anterior

@@ -49,6 +49,116 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+MERCADO DE CARBONO
+
+[Na ExpoCatadores 2026, Fazenda defende integração do setor de resíduos ao mercado de carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/na-expocatadores-2026-fazenda-defende-integracao-do-setor-de-residuos-ao-mercado-de-carbono)
+
+17/12/2026
+
+-
+Secretária extraordinária do Mercado de Carbono, Cristina Reis participou de painel sobre impactos da crise climática nas cooperativas e associações, financiamento global e crédito de carbono
+
+Tags:
+
+[EXPOCATADORES 2026](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EXPOCATADORES%202026)
+
+[REGULAMENTAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REGULAMENTA%C3%87%C3%83O)
+
+[CRÉDITOS DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CR%C3%89DITOS%20DE%20CARBONO)
+
+[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
+
+DESENVOLVIMENTO SUSTENTÁVEL
+
+[Consulta pública da 2ª edição da Taxonomia Sustentável Brasileira é prorrogada até 29/12](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/consulta-publica-da-2a-edicao-da-taxonomia-sustentavel-brasileira-e-prorrogada-ate-29-12)
+
+17/12/2026
+
+-
+A medida foi adotada porque a plataforma Brasil Participativo, onde a consulta está hospedada, encontra-se fora do ar desde segunda-feira (14/12)
+
+Tags:
+
+[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
+
+[TAXONOMIA SUSTENTÁVEL BRASILEIRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TAXONOMIA%20SUSTENT%C3%81VEL%20BRASILEIRA)
+
+AVISO DE PAUTA
+
+[Receita Federal comenta nesta sexta-feira (18/12) a arrecadação do mês de novembro](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-comenta-nesta-sexta-feira-18-12-a-arrecadacao-do-mes-de-novembro)
+
+17/12/2026
+
+-
+Coletiva será realizada, às 11h, com transmissão ao vivo pelo YouTube
+
+Tags:
+
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
+
+[ARRECADAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ARRECADA%C3%87%C3%83O)
+
+[COLETIVA DE IMPRENSA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COLETIVA%20DE%20IMPRENSA)
+
+TECNOLOGIA
+
+[Plataforma digital conecta indústrias do Distrito Federal](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/plataforma-digital-conecta-industrias-do-distrito-federal)
+
+17/12/2026
+
+-
+Circul.AI busca estimular a simbiose industrial, estratégia que permite transformar resíduos e recursos subutilizados de uma empresa em insumos para outra,
+
+Tags:
+
+[INOVAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INOVA%C3%87%C3%83O)
+
+[PLATAFORMA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PLATAFORMA)
+
+[TECNOLOGIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TECNOLOGIA)
+
+[PROMEC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROMEC)
+
+[FIBRA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FIBRA)
+
+[CIRCUL.AI](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CIRCUL.AI)
+
+MERCADO DE CARBONO
+
+[Consulta pública sobre a Portaria de Atividades, Fontes e Gases será prorrogada](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/consulta-publica-sobre-a-portaria-de-atividades-fontes-e-gases-sera-prorrogada)
+
+17/12/2026
+
+-
+Medida decorre da instabilidade no funcionamento da plataforma Brasil Participativo
+
+Tags:
+
+[CONSULTA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONSULTA%20P%C3%9ABLICA)
+
+[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
+
+[PORTARIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PORTARIA)
+
+TRANSFORMAÇÃO ECOLÓGICA
+
+[Ministério da Fazenda participa do Fórum Norte de Economia Circular e debate financiamento da transformação ecológica na Amazônia](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-participa-do-forum-norte-de-economia-circular-e-debate-financiamento-da-transformacao-ecologica-na-amazonia)
+
+17/12/2026
+
+-
+Realizado em Belém, evento reuniu representantes do poder público, setor produtivo, pesquisadores e comunidades para discutir políticas públicas e soluções sustentáveis para a região
+
+Tags:
+
+[ECONOMIA CIRCULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ECONOMIA%20CIRCULAR)
+
+[FINANÇAS SUTENTÁVEIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FINAN%C3%87AS%20SUTENT%C3%81VEIS)
+
+[DIÁLOGO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DI%C3%81LOGO)
+
+[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
+
 MODERNIZAÇÃO
 
 [PGFN atualiza identidade visual do Regularize](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-atualiza-identidade-visual-do-regularize)
@@ -486,114 +596,6 @@ Tags:
 [LOGISTICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LOGISTICA)
 
 [MODERNIZAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MODERNIZA%C3%87%C3%83O)
-
-TRANSFORMAÇÃO ECOLÓGICA
-
-[Fazenda debate financiamento da Transformação Ecológica e caminhos para fortalecer a sustentabilidade das contas públicas](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-debate-financiamento-da-transformacao-ecologica-e-caminhos-para-fortalecer-a-sustentabilidade-das-contas-publicas)
-
-11/12/2026
-
--
-Mesa técnica conduzida por Carolina Grottera reuniu especialistas para discutir o uso mais eficiente dos recursos públicos, o aperfeiçoamento de instrumentos de financiamento e a mobilização de investimentos para a transição ecológica
-
-Tags:
-
-[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
-
-[MESA TÉCNICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MESA%20T%C3%89CNICA)
-
-[FINANCIAMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FINANCIAMENTO)
-
-LIVRO DIGITAL
-
-[Receita Federal, BID e USP lançam obra sobre Sigilo Fiscal e Transparência](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-bid-e-usp-lancam-obra-sobre-sigilo-fiscal-e-transparencia)
-
-10/12/2026
-
--
-Publicação, dividida em dois volumes, está disponível na internet para ser baixada gratuitamente
-
-Tags:
-
-[PARCERIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PARCERIA)
-
-[ADMINISTRAÇÃO TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ADMINISTRA%C3%87%C3%83O%20TRIBUT%C3%81RIA)
-
-[COMUNIDADE ACADÊMICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMUNIDADE%20ACAD%C3%8AMICA)
-
-[PUBLICAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PUBLICA%C3%87%C3%83O)
-
-MERCADO DE CARBONO
-
-[SEMC destaca mercado regulado de carbono como vetor de competitividade no Indústria 5.0](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/semc-destaca-mercado-regulado-de-carbono-como-vetor-de-competitividade-no-industria-5-1.0)
-
-10/12/2026
-
--
-Secretaria detalha o Programa Brasileiro de Mensuração, Relato e Verificação (PB-MRV) e debate impactos do CBAM na indústria brasileira
-
-Tags:
-
-[INDÚSTRIA 5.0](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IND%C3%9ASTRIA%205.0)
-
-[SBCE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SBCE)
-
-[REGULAMENTAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REGULAMENTA%C3%87%C3%83O)
-
-[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
-
-CELEBRAÇÃO
-
-[No aniversário de 34 anos, Secretaria de Política Econômica debate avanços e desafios](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/no-aniversario-de-34-anos-secretaria-de-politica-economica-debate-avancos-e-desafios)
-
-10/12/2026
-
--
-Seminário “SPE - 34 anos - Celebrando Conquistas e Preparando o Caminho para o Futuro” foi realizado na segunda-feira, 7/12
-
-Tags:
-
-[SPE/MF](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SPE/MF)
-
-[SEMINÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEMIN%C3%81RIO)
-
-[RESULTADO FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RESULTADO%20FISCAL)
-
-[PAINÉIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PAIN%C3%89IS)
-
-TESOURO NACIONAL
-
-[Brasil anuncia resultado de sua primeira emissão no mercado doméstico chinês](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-anuncia-resultado-de-sua-primeira-emissao-no-mercado-domestico-chines-1)
-
-10/12/2026
-
--
-Conforme previsto no Plano Anual de Financiamento de 2026, a emissão está alinhada à estratégia de ampliar e diversificar a base de investidores e as moedas de captação
-
-Tags:
-
-[PANDA BONDS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PANDA%20BONDS)
-
-[EMISSÃO DE TÍTULOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMISS%C3%83O%20DE%20T%C3%8DTULOS)
-
-[TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL)
-
-TRANSFORMAÇÃO ECOLÓGICA
-
-[Ministério da Fazenda discute como a Transformação Ecológica contribui para a sustentabilidade das contas públicas](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-discute-como-a-transformacao-ecologica-contribui-para-a-sustentabilidade-das-contas-publicas)
-
-10/12/2026
-
--
-Mesa técnica reunirá especialistas em Brasília, nesta quinta (10/12), para discutir a mobilização de novos recursos, o aperfeiçoamento dos instrumentos já existentes e a contribuição da Transformação Ecológica para o equilíbrio fiscal
-
-Tags:
-
-[ESTUDO DE FINANCIAMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ESTUDO%20DE%20FINANCIAMENTO)
-
-[DESENVOLVIMENTO SUSTENTÁVEL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DESENVOLVIMENTO%20SUSTENT%C3%81VEL)
-
-[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
 
 «
 Anterior
