@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T17:03:43-03:00",
+  "atualizado_em": "2026-12-21T17:05:36-03:00",
   "itens": [
     {
       "fonte": "Agência iNFRA",
@@ -6056,6 +6056,374 @@
       "data": "2026-12-21",
       "descricao": "Análise elaborada por Eurico Santi discute a legalidade e a conformidade constitucional do adiamento da Contribuição sobre Bens e Serviços.",
       "disponibilizado_em": "2026-12-21T17:03:43-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Ato conjunto RFB/CGIBS Nº 11/2026: regulamentação necessária ou excesso do poder regulamentar ?",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NTc4Mjk0NzEwLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMDUxZDIwMGU2Y2QxN2MxMiJ9",
+      "data": "2026-12-21",
+      "descricao": "Análise sobre os limites normativos do ato conjunto emitido pela Receita Federal e pelo Comitê Gestor do IBS.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal amplia lista de incentivos fiscais da Dirbi e inclui regras para a CBS",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NTg4NzgwNDczLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiNGJlZTdjYWI4ZmI3YWNhNyJ9",
+      "data": "2026-12-21",
+      "descricao": "A Receita Federal expandiu o rol de benefícios tributários reportados na Dirbi e estabeleceu diretrizes aplicáveis à Contribuição sobre Bens e Serviços.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Ministérios da Fazenda e do Planejamento preparam estrutura de governança para avaliar incentivos fiscais federais",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NTk4MjE3NjYxLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiYTExNjU1MDMwMDU4OTZmMiJ9",
+      "data": "2026-12-21",
+      "descricao": "As pastas ministeriais estruturam um modelo de gestão voltado à mensuração e análise de renúncias fiscais da União.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Governo da Bahia encerra prazo para adesão a edital de transação tributária com descontos de até 95%",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NjA2NjA2MjczLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMjk4MDZhYWFlZGFhZmRmMCJ9",
+      "data": "2026-12-21",
+      "descricao": "A administração estadual baiana finalizou o período de adesão para acordo de transação fiscal que oferece abatimentos de até 95%.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal comenta arrecadação de novembro de 2026 nesta sexta-feira (18/12)",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NjE2MDQzNDYwLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiNGUxNWMwMjBlNzUyMTMzMyJ9",
+      "data": "2026-12-21",
+      "descricao": "O Fisco agendou para o dia 18 de dezembro de 2026 a apresentação dos dados referentes às receitas tributárias de novembro.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal consolida regras de retenção na fonte de IR e CSLL em nova instrução normativa",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NjI0NDMyMDc0LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiOTFhZGExM2JlZTY1MWEwZiJ9",
+      "data": "2026-12-21",
+      "descricao": "Publicação de ato normativo pela Receita Federal reunindo as normas aplicáveis ao recolhimento retido do Imposto de Renda e da CSLL.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "SEF/MG automatiza dilação de prazo para recolhimento do ICMS-ST nas entradas interestaduais",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NjQ0MzU1MDI3LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMTc1YWRmOWM3ZTU3Nzk1YSJ9",
+      "data": "2026-12-21",
+      "descricao": "A Secretaria da Fazenda de Minas Gerais informatizou o processo de prorrogação do pagamento do ICMS sob substituição tributária em operações vindas de outros estados.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "O início da cobrança integral da CBS enfrenta questionamento sobre a anterioridade nonagesimal",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NjUzNzkyMjEzLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiOTY1MTU5MTQzYjU0MjEzOCJ9",
+      "data": "2026-12-21",
+      "descricao": "Discussões jurídicas apontam dúvidas quanto à observância do prazo de noventa dias para a vigência plena da Contribuição sobre Bens e Serviços.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal e Comitê Gestor do IBS regulamentam não incidência de tributos no retorno de bens do exterior",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NjY0Mjc3OTc3LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiZTVmOTJjNTljZGQxZGYwOSJ9",
+      "data": "2026-12-21",
+      "descricao": "As autoridades fiscais editaram regras conjuntas para afastar a tributação sobre mercadorias que retornam ao país após remessa internacional.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Secex alerta exportadores sobre prazo limite para prorrogação de drawback suspensão",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NjczNzE1MTY1LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiY2M2MWMzMTVjMGI3OThhMiJ9",
+      "data": "2026-12-21",
+      "descricao": "A Secretaria de Comércio Exterior emitiu aviso direcionado aos exportadores acerca da data final para estender o regime aduaneiro especial.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "STJ avalia critérios de competência e prevenção de litígios decorrentes do IBS e da CBS",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NjgyMTAzNzc2LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiNzU0NTlmMDdlYTA4YjQ4NiJ9",
+      "data": "2026-12-21",
+      "descricao": "A Corte Superior analisa parâmetros de jurisdição e formas de evitar conflitos judiciais relacionados aos novos tributos do consumo.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "A Segunda Turma do STJ autoriza dedução de remuneração variável de executivos no IRPJ",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3Njk2NzgzODQzLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiNzQxOTE5MGU1OGQyMTg2OCJ9",
+      "data": "2026-12-21",
+      "descricao": "O colegiado permitiu que empresas abatam pagamentos de bônus e remunerações variáveis a diretores na apuração do Imposto de Renda Pessoa Jurídica.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal dispensa alteração cadastral no CNPJ para produtores rurais de São Paulo e Alagoas",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NzA2MjIxMDYwLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMTcxNzBhNzkxNWNkNWQ4YSJ9",
+      "data": "2026-12-21",
+      "descricao": "O Fisco desobrigou trabalhadores do setor agropecuário localizados nesses dois estados de realizarem modificações nos registros do cadastro nacional.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal veda compensação cruzada entre CBS e outros tributos federais",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NzE1NjU4MjQ3LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiOTI5OTg0NGNjOTgyMDM5ZCJ9",
+      "data": "2026-12-21",
+      "descricao": "A administração tributária proibiu o uso de créditos da Contribuição sobre Bens e Serviços para quitação de demais exações federais de espécies diferentes.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "STJ exclui bonificações da base de cálculo do PIS/Cofins",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NzM3Njc4MzQ4LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiY2I4ZTlmZTZiOTVkNjA0NSJ9",
+      "data": "2026-12-21",
+      "descricao": "O Tribunal Superior determinou a retirada de valores referentes a premiações e bonificações comerciais do faturamento tributável pelas contribuições sociais.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "A Receita Federal e o Comitê Gestor do IBS disciplinam prazos de pagamento e recolhimento por estimativa para 2027",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NzQ5MjEyNjkzLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMWFkMjQ1MWM4ZGEyNTk1NyJ9",
+      "data": "2026-12-21",
+      "descricao": "Regulamentação conjunta fixa os calendários de quitação e as regras de recolhimento estimado válidos para o exercício de 2027.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal estabelece prazos para declaração de receitas anteriores de novos optantes do Simples Nacional",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NzYxNzk1NjA2LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiN2MwNmFkNTA4NjNlODU4ZiJ9",
+      "data": "2026-12-21",
+      "descricao": "O Fisco definiu cronogramas para que empresas recém-ingressas no regime simplificado reportem faturamento prévio.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal suspende Portal Tributação sobre o Consumo até 2026 e remaneja serviços",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3NzcyMjgxMzY3LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiNGVmYWFmODZhNGM1YjU4MiJ9",
+      "data": "2026-12-21",
+      "descricao": "A plataforma digital voltada aos novos impostos teve suas atividades paralisadas temporariamente até o final de 2026, com migração de funções.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "O STF mantém início da cobrança da CBS em 2027 e rejeita prorrogação de testes da reforma tributária",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3Nzg0ODY0MjgwLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiZjE5NTAxMWM4MjcxNGM0ZCJ9",
+      "data": "2026-12-21",
+      "descricao": "O Supremo Tribunal Federal preservou o cronograma que inaugura a CBS em 2027 e negou pedido para estender a fase de testes da reforma.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Comitê Gestor do IBS regulamenta regras temporárias para alterações orçamentárias e créditos suplementares",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3Nzk2Mzk4NjI2LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiYWFhM2MzNzQ1ZTdmZTk2MCJ9",
+      "data": "2026-12-21",
+      "descricao": "O colegiado responsável pelo imposto sobre bens e serviços editou normas provisórias para remanejamentos no orçamento e abertura de créditos adicionais.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Secretaria da Economia de Goiás registra 4,5 mil adesões à Nota Fiscal Goiana após ciclo de educação fiscal",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3ODA4OTgxNTQ2LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiOWRhNjFiODA2Mjc3NWE0YyJ9",
+      "data": "2026-12-21",
+      "descricao": "O órgão estadual goiano contabilizou quatro mil e quinhentos novos cadastros no programa de incentivo fiscal após campanhas educativas.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal disponibiliza especificações da nova API do PGDAS-D voltada à reforma tributária",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3ODE4NDE4NzQ0LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMzc4ZGZiMWRkM2EwMzljNiJ9",
+      "data": "2026-12-21",
+      "descricao": "O Fisco divulgou os parâmetros técnicos de integração via interface de programação para adaptação do sistema do Simples Nacional às mudanças constitucionais.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal e Comitê Gestor do IBS definem margens e fatores de redução para CBS e IBS em serviços financeiros importados",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3ODI2ODA3MzY5LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiNDc3NWFiNzJkMTJhOTBmMSJ9",
+      "data": "2026-12-21",
+      "descricao": "Fixação de percentuais redutores e bases de cálculo específicas para a incidência dos tributos sobre a importação de serviços do setor financeiro.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Alesp debate desafios técnicos e administrativos para a implementação da Reforma Tributária",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3ODM3MjkzMTQzLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiYjE0MjVjZDQ2MjVmMmQ5ZiJ9",
+      "data": "2026-12-21",
+      "descricao": "A Assembleia Legislativa paulista realizou discussões sobre as dificuldades operacionais e de gestão decorrentes das alterações constitucionais nos tributos.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Comitê Gestor do IBS e Receita Federal regulamentam notas de ajuste vinculadas ao índice provisório da CBS e do IBS",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3ODQ4ODI3NDkwLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMzc5ZDU4YWJhMzg5ZWYwYiJ9",
+      "data": "2026-12-21",
+      "descricao": "Normatização conjunta estabeleceu o uso de documentos fiscais corretivos baseados em parâmetros temporários de alíquotas.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "A Lei nº 15.588/2026 institui a CIDE-Digital, eleva a CSLL bancária e tributa títulos imobiliários e do agronegócio",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3ODU5MzEzMjY4LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiM2Q1ZmE2YzM1NTM5NWQyOSJ9",
+      "data": "2026-12-21",
+      "descricao": "Nova legislação federal criou a contribuição sobre serviços digitais, aumentou a alíquota da CSLL para instituições financeiras e passou a tributar ativos financeiros rurais e imobiliários.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "A Lei 15.588/2026 institui a CIDE-Digital sem fixar critério de rateio para contratos globais",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3ODY4NzUwNDcyLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiYjkzM2VkODA1OGNkNjQ2NSJ9",
+      "data": "2026-12-21",
+      "descricao": "O texto legal que criou a nova CIDE omitiu regras de divisão de valores aplicáveis a acordos internacionais abrangentes.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "STJ fixa deferimento de habilitação na Receita Federal como marco para IRPJ e CSLL sobre crédito ilíquido",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3ODgwMjg0ODM1LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiYjhhYzQ1MTdmODE2YWI3ZSJ9",
+      "data": "2026-12-21",
+      "descricao": "A Corte definiu que a incidência tributária do IRPJ e da CSLL sobre créditos ainda não liquidados ocorre a partir da aprovação do pedido administrativo pelo Fisco.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Rondônia prorroga prazo de adesão ao Refaz ICMS com descontos de até 95%",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3ODkwNzcwNjM3LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiNmMyZjFkMmUxM2M3ZWJhNyJ9",
+      "data": "2026-12-21",
+      "descricao": "O governo do estado de Rondônia estendeu o período para regularização fiscal via programa de parcelamento com reduções de até 95% em penalidades e juros.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal unifica serviços digitais do MEI em aplicativo institucional e descontinuará sistema exclusivo",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3OTAzMzUzNTY1LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiN2UwZTZhYmNkYzliOWY2MyJ9",
+      "data": "2026-12-21",
+      "descricao": "O Fisco centralizou as ferramentas eletrônicas voltadas ao microempreendedor individual em uma única aplicação oficial, encerrando a plataforma anterior.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Senado aprova diferimento de IBS e CBS sobre vendas de produtos rurais in natura",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3OTEzODM5MzQ5LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiM2MyOWY3YTJmOGU5ZTA1MSJ9",
+      "data": "2026-12-21",
+      "descricao": "A casa legislativa federal chancelou o adiamento do recolhimento dos novos tributos nas operações com mercadorias agrícolas em estado natural.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "A Câmara dos Deputados aprova critério temporal para incidência de IBS e CBS sobre passagens aéreas",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3OTI4NTE5NDMzLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiNTc5ZTViOTQwODE0ZGY4OSJ9",
+      "data": "2026-12-21",
+      "descricao": "Os deputados federal definiram as regras de marco temporal para a aplicação dos impostos do consumo sobre bilhetes de transporte aéreo.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal orienta pessoas físicas sobre a exigência do CNPJ técnico para IBS e CBS",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3OTYzMTIyNDk3LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMTUxNDRkN2IzZGJmMmJiYiJ9",
+      "data": "2026-12-21",
+      "descricao": "Instruções do Fisco destinadas aos contribuintes pessoas físicas acerca da obrigação de obtenção do registro corporativo para os novos tributos.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Fazenda de Santa Catarina define índices municipais de partilha do IBS para 2027",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3OTcyNTU5NzA5LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiNjE3M2NhZTZjZjQwNWQ5MiJ9",
+      "data": "2026-12-21",
+      "descricao": "A secretaria fazendária catarinense estabeleceu os percentuais de distribuição de receitas do imposto entre as cidades do estado para o ano de 2027.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "O regime específico de bares e restaurantes permite deduzir taxa de delivery e gorjeta da base da CBS",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3OTg0MDk0MDY0LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMzk2ZDEwNDUzMWM0M2EzYiJ9",
+      "data": "2026-12-21",
+      "descricao": "As normas do setor de alimentação autorizam o abatimento de valores cobrados por entrega domiciliar e taxas de serviço do montante tributável pela contribuição.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Ato conjunto da Receita Federal e do Comitê Gestor disciplina hipóteses de retificação e cancelamento da Duimp",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM3OTk0NTc5ODQ3LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMWUwZDBiMTAwMzRjYjE3MyJ9",
+      "data": "2026-12-21",
+      "descricao": "Regras editadas em conjunto detalham as situações em que a Declaração Única de Importação pode ser alterada ou anulada.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal e Comitê Gestor do IBS definem critérios de atualização monetária pelo IPCA",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM4MDA0MDE3MDUzLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiYTJlNzI1NGI0OWJhZjU2NSJ9",
+      "data": "2026-12-21",
+      "descricao": "Fixação de parâmetros para a correção de valores tributários utilizando o Índice Nacional de Preços ao Consumidor Amplo.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "STF reconhece ADI de entidade de classe para fins de ressalva à modulação do Difal de ICMS",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM4MDEzNDU0MjQ0LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiOGM4YWNjNDQ3OGY2YzkxZSJ9",
+      "data": "2026-12-21",
+      "descricao": "O Supremo admitiu Ação Direta de Inconstitucionalidade ajuizada por associação representativa para garantir exceções nos efeitos temporais de decisão sobre o diferencial de alíquota.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Sefaz-SP determina emissão de CT-e e recolhimento de ICMS por filial em trajetos iniciados no estado",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM4MDIzOTQwMDEwLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiNDBhY2Y1MzA5YjNiYjIzMCJ9",
+      "data": "2026-12-21",
+      "descricao": "A Fazenda paulista exigiu que o conhecimento de transporte eletrônico seja emitido pelo estabelecimento local responsável pelo início do serviço de carga.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Sefaz-SP fixa incidência de ITCMD sobre a instituição gratuita de direito real de habitação",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM4MDMyMzI4NjIzLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiY2UyNjJlYzJmZjVmODJjYiJ9",
+      "data": "2026-12-21",
+      "descricao": "O Fisco de São Paulo determinou a cobrança do imposto estadual de doações e transmissões sobre a concessão não onerosa de habitação.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal constitui R$ 2,5 bilhões em créditos tributários no encerramento da Operação Panaceia",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM4MDQzODYyOTY3LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiNDczZjJkOTQxNjE2N2E3ZiJ9",
+      "data": "2026-12-21",
+      "descricao": "O término de fiscalização temática conduzida pelo Fisco resultou no lançamento de dois bilhões e quinhentos milhões de reais em débitos fiscais.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal e Comitê Gestor do IBS disciplinam emissão da NFSe no âmbito da reforma tributária",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM4MDUyMjUxNTgyLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMTdmZmEyZDIwMGU4YjllOSJ9",
+      "data": "2026-12-21",
+      "descricao": "Regulamentação conjunta estabeleceu o padrão nacional para a geração de notas fiscais de serviços eletrônicas decorrente das novas regras tributárias.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "CARF veda compensação de imposto pago no exterior sem controle contábil na Parte B do LALUR",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM4MDYwNjQwMTk1LFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMmJiYzcxMzg1ZTQ1ODg0MiJ9",
+      "data": "2026-12-21",
+      "descricao": "O tribunal administrativo fiscal proibiu o aproveitamento de tributos quitados fora do país quando ausente o registro específico na escrituração do LALUR.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Governo de Santa Catarina prorroga vencimento do ICMS para empresas atingidas por desastres climáticos",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM4MDcwMDc3MzgzLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiNzcwM2IzNzVlNGM5MWVkYyJ9",
+      "data": "2026-12-21",
+      "descricao": "A administração catarinense adiou a data de pagamento do imposto estadual para companhias afetadas por eventos de intempéries.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Receita Federal encerra prazo para cancelamento de opções do Simples Nacional e do regime regular de IBS e CBS",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM4MDc5NTE0NTczLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiMzJhNTRiZGI2NjE2OTBjOSJ9",
+      "data": "2026-12-21",
+      "descricao": "Expiração do prazo concedido pelo Fisco para que contribuintes desfaçam escolhas pelo enquadramento simplificado e pelos regimes ordinários dos novos tributos.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "O STJ publica acórdão do Tema 1.412 e veda PIS e Cofins sobre descontos comerciais no varejo",
+      "url": "https://info.tributario.com.br/tf/cl/eyJ2Ijoie1wiYVwiOjExOTk0NzEsXCJsXCI6MjA3NDYxNjM4MDg3OTAzMTgzLFwiclwiOjIwNzQ2MTY2NzY4Mzk2MDY1MX0iLCJzIjoiYTVjNGNlNWQ1ZWJiYzRiOCJ9",
+      "data": "2026-12-21",
+      "descricao": "A Corte Superior divulgou decisão vinculante que proíbe a incidência das contribuições sociais sobre abatimentos concedidos em operações de comércio varejista.",
+      "disponibilizado_em": "2026-12-21T17:05:36-03:00"
     }
   ]
 }
