@@ -18,7 +18,7 @@ Geração (1)
 
 Mercado (1)
 
-1 Documentos listados
+2 Documentos listados
 
 Ordenados por
 
@@ -36,17 +36,25 @@ Resultados por página
 
 NOTICIAS
 
-[CCEE recebe homenagem da ABSAE pelo leilão de armazenamento](https://www.ccee.org.br/-/ccee-recebe-homenagem-da-absae-pelo-leilao-de-armazenamento)
+[Confira a apresentação e o vídeo do Encontro do PLD realizado em 16/12](https://www.ccee.org.br/-/confira-a-apresentacao-e-o-video-do-encontro-do-pld-realizado-em-16-12)
 
-Reconhecimento é fruto do sucesso do primeiro certame de baterias do Brasil
+Evento apresentou análises de comportamento do preço e projeções
 
-Publicado em: 17/12/2026
+Publicado em: 18/12/2026
+
+NOTICIAS
+
+[Mercado Livre de Energia: o que muda depois da migração?](https://www.ccee.org.br/-/mercado-livre-de-energia-o-que-muda-depois-da-migracao-)
+
+Último episódio da websérie da CCEE apresenta a experiência de uma empresa que aderiu ao modelo
+
+Publicado em: 18/12/2026
 
 1 de 1
 
 Loading...
 
-[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=17%2F12%2F2026&dtFim=18%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
+[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=18%2F12%2F2026&dtFim=21%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
 
 Menu de Navegação
 

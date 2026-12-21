@@ -49,6 +49,148 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+CONTAS PÚBLICAS
+
+[Tesouro Nacional estima necessidade de R$ 2,17 trilhões para financiar o Governo Federal em 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-estima-necessidade-de-r-2-17-trilhoes-para-financiar-o-governo-federal-em-2027)
+
+18/12/2026
+
+-
+Plano Anual de Financiamento para o ano que vem foi divulgado nesta sexta-feira (18/12)
+
+Tags:
+
+[PLANO ANUAL DE FINANCIAMENTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PLANO%20ANUAL%20DE%20FINANCIAMENTO)
+
+[DÍVIDA PÚBLICA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=D%C3%8DVIDA%20P%C3%9ABLICA%20FEDERAL)
+
+[GESTÃO DA DÍVIDA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GEST%C3%83O%20DA%20D%C3%8DVIDA)
+
+[TÍTULOS PÚBLICOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=T%C3%8DTULOS%20P%C3%9ABLICOS)
+
+REFORMA TRIBUTÁRIA
+
+[Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria)
+
+18/12/2026
+
+-
+Em oito páginas de perguntas e respostas, o material explica o novo tributo federal, vigente a partir de 1º de janeiro de 2027, e leva o leitor direto ao artigo da lei que sustenta cada resposta
+
+Tags:
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+[CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
+
+[CARTILHA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CARTILHA)
+
+[PERGUNTAS E RESPOSTAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PERGUNTAS%20E%20RESPOSTAS)
+
+IMPOSTO DE RENDA
+
+[Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 na terça-feira, 22/12](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-na-terca-feira-22-12)
+
+18/12/2026
+
+-
+Lote contempla 141 mil restituições, que somam R$ 498,5 milhões. O pagamento está previsto para o dia 30/12
+
+Tags:
+
+[RESTITUIÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RESTITUI%C3%87%C3%83O)
+
+[LOTE RESIDUAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LOTE%20RESIDUAL)
+
+[PENDÊNCIAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PEND%C3%8ANCIAS)
+
+[E-CAC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=E-CAC)
+
+CONCURSO
+
+[Receita Federal publica edital de concurso para a Carreira Tributária e Aduaneira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira)
+
+18/12/2026
+
+-
+O concurso público disponibiliza 146 vagas, sendo 30 para Auditor-Fiscal e 116 para Analista-Tributário
+
+Tags:
+
+[CONCURSO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONCURSO)
+
+[AUDITOR FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=AUDITOR%20FISCAL)
+
+[ANALISTA TRIBUTÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ANALISTA%20TRIBUT%C3%81RIO)
+
+PUBLICAÇÕES
+
+[Tesouro Nacional publica a 12ª edição do Manual de Contabilidade Aplicada ao Setor Público](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico)
+
+18/12/2026
+
+-
+Nova edição do MCASP incorpora atualizações das normas contábeis nacionais e internacionais e será aplicada a partir de 2027, exceto benefícios a empregados, que entram em vigor em 2028
+
+Tags:
+
+[MCASP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MCASP)
+
+[CONTABILIDADE PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONTABILIDADE%20P%C3%9ABLICA)
+
+[PADRONIZAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PADRONIZA%C3%87%C3%83O)
+
+[BENEFÍCIOS A EMPREGADOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BENEF%C3%8DCIOS%20A%20EMPREGADOS)
+
+INSTITUCIONAL
+
+[Fazenda aprova novo regimento interno da Receita Federal](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-aprova-novo-regimento-interno-da-receita-federal)
+
+18/12/2026
+
+-
+Novo regimento interno começará a valer a partir de 30 de dezembro deste ano
+
+Tags:
+
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
+
+[REGIMENTO INTERNO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REGIMENTO%20INTERNO%20)
+
+REFORMA TRIBUTÁRIA
+
+[Receita Federal amplia lista de benefícios tributários da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária (Dirbi)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-declaracao-de-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria-dirbi-1)
+
+18/12/2026
+
+-
+Atualização inclui 38 novos itens na declaração, contempla a Contribuição sobre Bens e Serviços (CBS) e estabelece novas obrigações a partir de janeiro de 2027
+
+Tags:
+
+[DECLARAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DECLARA%C3%87%C3%83O)
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+[CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
+
+CONCORRÊNCIA
+
+[Congresso Nacional aprova projeto de lei que fortalece a concorrência nos mercados digitais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/congresso-nacional-aprova-projeto-de-lei-que-fortalece-a-concorrencia-nos-mercados-digitais)
+
+18/12/2026
+
+-
+Proposta elaborada pela equipe técnica do Ministério da Fazenda e com participação de diversas áreas do Governo amplia os instrumentos de defesa da concorrência
+
+Tags:
+
+[BIG TECHS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BIG%20TECHS%20)
+
+[PROJETO DE LEI](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROJETO%20DE%20LEI%20)
+
+[CONCORRÊNCIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CONCORR%C3%8ANCIA%20)
+
 MERCADO DE CARBONO
 
 [Na ExpoCatadores 2026, Fazenda defende integração do setor de resíduos ao mercado de carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/na-expocatadores-2026-fazenda-defende-integracao-do-setor-de-residuos-ao-mercado-de-carbono)
@@ -456,146 +598,6 @@ Tags:
 [GARANTIAS HONRADAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GARANTIAS%20HONRADAS)
 
 [DÍVIDAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=D%C3%8DVIDAS)
-
-REFORMA TRIUBTÁRIA
-
-[Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs)
-
-14/12/2026
-
--
-Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS
-
-Tags:
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-[PIS/PASEP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PIS/PASEP)
-
-[COFINS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COFINS)
-
-[PEDIDO DE UTILIZAÇÃO DE CRÉDITOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PEDIDO%20DE%20UTILIZA%C3%87%C3%83O%20DE%20CR%C3%89DITOS%20)
-
-RELATÓRIO
-
-[Prisma Fiscal: projeção de déficit primário do Governo Central em 2026 recua para R$ 52,790 bilhões em dezembro](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prisma-fiscal-projecao-de-deficit-primario-do-governo-central-em-2026-recua-para-r-52-790-bilhoes-em-dezembro)
-
-14/12/2026
-
--
-Levantamento foi divulgado nesta segunda-feira (14/12) pela Secretaria de Política Econômica do Ministério da Fazenda
-
-Tags:
-
-[PRISMA FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRISMA%20FISCAL)
-
-[GOVERO CENTRAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GOVERO%20CENTRAL)
-
-[GOVERNO GERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GOVERNO%20GERAL)
-
-REFORMA TRIBUTÁRIA
-
-[Receita Federal divulga comunicado sobre Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs)
-
-14/12/2026
-
--
-Documento divulga orientações operacionais para implementação da devolução personalizada da CBS, na modalidade Cashback Desconto, pelos prestadores de serviços de fornecimento domiciliar de energia elétrica, abastecimento de água, esgotamento sanitário, gás canalizado e telecomunicações
-
-Tags:
-
-[REFORMA TRIUBTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIUBT%C3%81RIA%20)
-
-[CASHBACK](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CASHBACK%20)
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-TRANSFORMAÇÃO ECOLÓGICA
-
-[Ministério da Fazenda e Banco Mundial avançam no desenho de leilões de até R$ 18,3 bilhões em créditos fiscais para hidrogênio de baixo carbono](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-e-banco-mundial-avancam-no-desenho-de-leiloes-de-ate-r-18-3-bilhoes-em-creditos-fiscais-para-hidrogenio-de-baixo-carbono)
-
-14/12/2026
-
--
-O próximo marco concreto será a elaboração do edital do leilão e de seus elementos, que estarão sob Consulta Pública no primeiro semestre de 2027
-
-Tags:
-
-[BANCO MUNDIAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BANCO%20MUNDIAL)
-
-[LEILÕES](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LEIL%C3%95ES)
-
-[PHBC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PHBC)
-
-REFORMA TRIBUTÁRIA
-
-[Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos)
-
-14/12/2026
-
--
-Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo
-
-Tags:
-
-[ATO CONJUNTO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATO%20CONJUNTO)
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-[BENS E CONSUMO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BENS%20E%20CONSUMO)
-
-TERCEIRA EDIÇÃO
-
-[Seminário da Corregedoria do Ministério da Fazenda debate integridade e prevenção de ilícitos nos setores público e privado](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/seminario-da-corregedoria-do-ministerio-da-fazenda-debate-integridade-e-prevencao-de-ilicitos-nos-setores-publico-e-privado)
-
-11/12/2026
-
--
-A terceira edição do encontro reuniu representantes de instituições públicas e privadas para discutir mecanismos de prevenção, detecção e resposta a irregularidades
-
-Tags:
-
-[CORREGEDORIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CORREGEDORIA)
-
-[SEMINÁRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SEMIN%C3%81RIO)
-
-[INTEGRIDADE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INTEGRIDADE)
-
-REFORMA TRIBUTÁRIA
-
-[Receita Federal libera novas APIs para consulta de dados e emissão de DARF relativas a apuração da CBS](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs)
-
-11/12/2026
-
--
-Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas
-
-Tags:
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-[APIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=APIS)
-
-[CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
-
-COOPERAÇÃO
-
-[Novo Porto Seco de Foz do Iguaçu é apresentado e amplia capacidade logística da fronteira](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/novo-porto-seco-de-foz-do-iguacu-e-apresentado-e-amplia-capacidade-logistica-da-fronteira)
-
-11/12/2026
-
--
-Com infraestrutura modernizada, maior capacidade operacional e novas tecnologias de controle aduaneiro, empreendimento prepara a região para o crescimento do comércio internacional nas próximas décadas
-
-Tags:
-
-[COOPERAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COOPERA%C3%87%C3%83O)
-
-[INFRAESTRUTURA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INFRAESTRUTURA)
-
-[LOGISTICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=LOGISTICA)
-
-[MODERNIZAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MODERNIZA%C3%87%C3%83O)
 
 «
 Anterior

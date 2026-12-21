@@ -49,6 +49,60 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+MANCHAS DE ÓLEO
+
+[Governo Federal amplia monitoramento do litoral do Nordeste e não identifica agravamento da ocorrência de óleo](https://www.gov.br/mma/pt-br/noticias/governo-federal-amplia-monitoramento-do-litoral-do-nordeste-e-nao-identifica-agravamento-da-ocorrencia-de-oleo)
+
+20/12/2026
+
+-
+Em Pitimbu (PB), município mais atingido, os resíduos de óleo cobrem menos de 1% da superfície de areia vistoriada. ICMBio passa a contribuir com os relatórios diários de acompanhamento
+
+MANCHAS DE ÓLEO
+
+[Governo Federal não registra novas ocorrências de óleo no litoral do Nordeste nas últimas 24 horas](https://www.gov.br/mma/pt-br/noticias/governo-federal-nao-registra-novas-ocorrencias-de-oleo-no-litoral-do-nordeste-nas-ultimas-24-horas)
+
+19/12/2026
+
+-
+Sobrevoo de 276 quilômetros no litoral paraibano e buscas da Marinha não identificaram novas manchas nas áreas inspecionadas. Monitoramento e limpeza das praias continuam durante o fim de semana
+
+TERRITÓRIOS DA FLORESTA
+
+[Programa Territórios da Floresta avança com publicação de novos editais no Diário Oficial da União](https://www.gov.br/mma/pt-br/noticias/programa-territorios-da-floresta-avanca-com-publicacao-de-novos-editais-no-diario-oficial-da-uniao)
+
+19/12/2026
+
+-
+Publicações fortalecem o reconhecimento dos territórios tradicionais e avançam na destinação de florestas públicas federais às comunidades
+
+MANCHAS DE ÓLEO
+
+[Governo Federal intensifica monitoramento de manchas de óleo no Nordeste e terá reuniões diárias para avaliar resposta](https://www.gov.br/mma/pt-br/noticias/governo-federal-intensifica-monitoramento-de-manchas-de-oleo-no-nordeste-e-tera-reunioes-diarias-para-avaliar-resposta)
+
+18/12/2026
+
+-
+Cerca de cinco toneladas de resíduos oleosos foram recolhidas em Pitimbu (PB), município mais atingido. Ibama, Marinha e ANP investigam a origem do material e farão avaliações diárias da ocorrência até segunda-feira (21/12)
+
+NOTA À IMPRENSA
+
+[Ministro Capobianco determina convocação imediata de grupo para avaliar manchas de óleo no litoral do Nordeste](https://www.gov.br/mma/pt-br/noticias/ministro-capobianco-determina-convocacao-imediata-de-grupo-para-avaliar-manchas-de-oleo-no-litoral-do-nordeste)
+
+18/12/2026
+
+-
+Marinha, Ibama e ANP deverão avaliar a extensão da ocorrência e a necessidade de implementação do Plano Nacional de Contingência. Equipes já atuam em Pernambuco, na Paraíba e no Rio Grande do Norte
+
+AVISO DE PAUTA
+
+[Ministro concede entrevista coletiva em SP sobre manchas de óleo no litoral do Nordeste](https://www.gov.br/mma/pt-br/noticias/ministro-concede-entrevista-coletiva-em-sp-sobre-manchas-de-oleo-no-litoral-do-nordeste)
+
+18/12/2026
+
+-
+Coletiva será realizada às 16h, após reunião com representantes do Ibama, da Marinha do Brasil e da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP)
+
 NOTA À IMPRENSA
 
 [Governo Federal mobiliza equipes para monitorar impactos de vazamento de produto químico em Minas Gerais](https://www.gov.br/mma/pt-br/noticias/governo-federal-mobiliza-equipes-para-monitorar-impactos-de-vazamento-de-produto-quimico-em-minas-gerais)
@@ -258,60 +312,6 @@ POVOS E COMUNIDADES TRADICIONAIS
 
 -
 Pela primeira vez, colegiado preenche todas as cadeiras da sociedade civil, com representação dos 29 segmentos de povos e comunidades tradicionais
-
-AGENTES AMBIENTAIS POPULARES
-
-[MMA fortalece comunidades rurais no enfrentamento às mudanças climáticas com formação de agentes ambientais populares](https://www.gov.br/mma/pt-br/noticias/mma-fortalece-comunidades-rurais-no-enfrentamento-as-mudancas-climaticas-com-formacao-de-agentes-ambientais-populares)
-
-09/12/2026
-
--
-Projeto desenvolvido no Rio Grande do Sul prevê a capacitação de 150 agentes ambientais populares e inclui diagnóstico socioambiental e recuperação de áreas degradadas em assentamentos da reforma agrária atingidos pelas inundações de 2024
-
-POVOS E COMUNIDADES TRADICIONAIS
-
-[Projeto Enraíza fortalece organizações comunitárias e amplia acesso a políticas públicas no Cerrado e no Pantanal](https://www.gov.br/mma/pt-br/noticias/projeto-enraiza-fortalece-organizacoes-comunitarias-e-amplia-acesso-a-politicas-publicas-no-cerrado-e-no-pantanal)
-
-09/12/2026
-
--
-Seminário de encerramento, realizado em Brasília, apresentou resultados das ações desenvolvidas por cinco organizações de povos e comunidades tradicionais e destacou avanços na gestão territorial e no fortalecimento comunitário
-
-SISNAMA
-
-[Comissão Tripartite Nacional cria grupo de trabalho para discutir regulamentação da Lei Geral do Licenciamento Ambiental](https://www.gov.br/mma/pt-br/noticias/comissao-tripartite-nacional-cria-grupo-de-trabalho-para-discutir-regulamentacao-da-lei-geral-do-licenciamento-ambiental)
-
-09/12/2026
-
--
-Reunião também debateu o fortalecimento da gestão ambiental nos municípios, a cooperação federativa na agenda climática e a conservação da biodiversidade
-
-CONAMA
-
-[Conama encerra 2026 com avanços na proteção ambiental e 16 resoluções aprovadas no ano](https://www.gov.br/mma/pt-br/noticias/conama-encerra-2026-com-avancos-na-protecao-ambiental-e-16-resolucoes-aprovadas-no-ano)
-
-09/12/2026
-
--
-Na última reunião do ano, Conselho aprovou seis novas resoluções sobre proteção do solo e das nascentes, qualidade do ar, gestão de resíduos sólidos e transparência ambiental. Desde sua recomposição, em 2023, são 24 resoluções aprovadas
-
-COMBATE AOS INCÊNDIOS
-
-[Governo Federal dobra efetivo federal e amplia operação integrada de combate aos incêndios no Pará](https://www.gov.br/mma/pt-br/noticias/governo-federal-dobra-efetivo-federal-e-amplia-operacao-integrada-de-combate-aos-incendios-no-para)
-
-08/12/2026
-
--
-Em agenda em Santarém, ministros anunciam mobilização conjunta de quase 3 mil profissionais e reforço das ações de assistência humanitária, saúde e investigação de crimes ambientais
-
-COMBATE AOS INCÊNDIOS
-
-[Governo Federal amplia diálogo com prefeitos e autoridades do Pará para intensificar ações de apoio ao estado](https://www.gov.br/mma/pt-br/noticias/governo-federal-amplia-dialogo-com-prefeitos-e-autoridades-do-para-para-intensificar-acoes-de-apoio-ao-estado)
-
-07/12/2026
-
--
-Nesta segunda-feira (7/12), representantes de diversos ministérios reuniram-se em Santarém (PA) com autoridades locais. O encontro contou com representantes de 18 municípios paraenses, que puderam expor suas demandas e esclarecer dúvidas sobre a logística do apoio federal ao Pará
 
 «
 Anterior

@@ -49,6 +49,48 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+BALANÇO 2023-2026
+
+[Ministro André de Paula destaca avanços no setor agropecuário e enfatiza crescimento exponencial do agro nos últimos quatro anos](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-destaca-avancos-no-setor-agropecuario-em-seu-mandato-e-enfatiza-crescimento-exponencial-do-agro-nos-ultimos-quatro-anos)
+
+18/12/2026
+
+-
+Abertura de 736 mercados internacionais, modernização da defesa agropecuária, ampliação do crédito rural, investimentos em infraestrutura e inovação estão entre os resultados do Mapa no período
+
+Tags:
+
+[Balanço](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Balan%C3%A7o)
+
+[Mapa](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mapa)
+
+VBP
+
+[Valor Bruto da Produção agropecuária está estimado em R$ 1,49 trilhão em novembro](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/valor-bruto-da-producao-agropecuaria-esta-estimado-em-r-1-49-trilhao-em-novembro)
+
+18/12/2026
+
+-
+Soja, milho e bovinos têm maior participação no indicador, que registra recuo de 2,4% em relação a 2025
+
+CONSULTA PÚBLICA
+
+[Mapa abre consulta pública sobre programa de conformidade para embalagens de madeira no comércio internacional](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-abre-consulta-publica-sobre-programa-de-conformidade-para-embalagens-de-madeira-no-comercio-internacional)
+
+18/12/2026
+
+-
+Proposta prevê procedimentos para embalagens e suportes de madeira utilizados no comércio exterior. Interessados poderão enviar contribuições por 60 dias
+
+COMÉRCIO EXTERIOR
+
+[Da abertura de mercados à geração de negócios: Mapa amplia presença do agro brasileiro no mundo](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/da-abertura-de-mercados-a-geracao-de-negocios-mapa-amplia-presenca-do-agro-brasileiro-no-mundo)
+
+18/12/2026
+
+-
+Em 2026, 281 empresas brasileiras participaram de 32 feiras internacionais com apoio do Ministério, que registraram US$ 34,2 milhões em negócios imediatos. Inscrições para 2027 já estão abertas
+
 Agricultura e Pecuária
 
 [FAKE NEWS](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/fake-news)
@@ -427,42 +469,6 @@ Iniciativa prevê a integração de dados e a ampliação do monitoramento do us
 Tags:
 
 [Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-MAPA NO MUNDO
-
-[Brasil promove cachaça na África do Sul e busca ampliar oportunidades no mercado internacional](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-promove-cachaca-na-africa-do-sul-e-busca-ampliar-oportunidades-no-mercado-internacional)
-
-11/12/2026
-
--
-Seminário realizado em Pretória reuniu representantes dos setores de hotelaria e gastronomia para apresentar a cadeia produtiva da bebida e ampliar sua presença no mercado sul-africano
-
-MAPA NO MUNDO
-
-[Brasil e Argélia avançam em negociações comerciais para o setor de ovinocultura](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-e-argelia-avancam-em-negociacoes-comerciais-para-o-setor-de-ovinocultura)
-
-11/12/2026
-
--
-Missão brasileira ao país norte-africano buscou viabilizar o fornecimento de animais para o próximo Ramadã e estabelecer uma parceria comercial de longo prazo
-
-AVISO DE PAUTA
-
-[Ministro André de Paula inaugura novo Centro de Análise e Previsão do Tempo do Inmet](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-inaugura-novo-centro-de-analise-e-previsao-do-tempo-do-inmet)
-
-11/12/2026
-
--
-Modernização recebeu investimento de R$ 4,8 milhões e integra o conjunto de ações do Mapa para reduzir os impactos do EI Niño na agropecuária
-
-RECONHECIMENTO
-
-[Ministro André de Paula realiza primeira entrega da Medalha Mérito da Defesa Agropecuária](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-realiza-primeira-entrega-da-medalha-merito-da-defesa-agropecuaria)
-
-10/12/2026
-
--
-Iniciativa do Mapa destaca a atuação de diferentes setores na promoção da sanidade e da segurança dos alimentos
 
 «
 Anterior

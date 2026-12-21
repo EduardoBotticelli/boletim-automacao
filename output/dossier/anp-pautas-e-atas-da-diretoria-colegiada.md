@@ -7,7 +7,11 @@ Dezembro
 - Reunião de Diretoria nº 1.197: 18 de dezembro, sexta-feira, 9h.
 Fechamento de pauta: 11 de dezembro , 15 de dezembro, terça-feira, 9h. (nova data)
 
-[Assista à Reunião de Diretoria nº 1.197 no canal da ANP no YouTube](https://www.youtube.com/watch?v=iI6hjSO2xLc)
+Nota : a Reunião de Diretoria nº 1.197 foi suspensa hoje, às 15h15, e terá prosseguimento no dia 21 de dezembro de 2026, segunda-feira, às 10h.
+
+[Assista à retomada da Reunião de Diretoria nº 1.197 pelo Teams](https://teams.microsoft.com/meet/2120636268286875?p=VUa8E50MwQ30U8S04x)
+
+[Gravação da Reunião de Diretoria nº 1.197](https://www.youtube.com/watch?v=iI6hjSO2xLc)
 
 [Pauta atualizada com extrapauta 3](https://www.gov.br/anp/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/pautas-atas-e-calendario-de-reunioes-da-diretoria-colegiada/2026/arquivos-rd-2026/pauta-1197-com-extrapauta-3.pdf) (publicação em 18/12/2026)
 

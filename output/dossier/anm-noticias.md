@@ -1,5 +1,51 @@
 id="content-core">
 
+[Alerta aos empreendedores de barragens de mineração sobre chuvas intensas em diferentes regiões](https://www.gov.br/anm/pt-br/assuntos/noticias/alerta-aos-empreendedores-de-barragens-de-mineracao-sobre-chuvas-intensas-em-diferentes-regioes)
+
+Previsões meteorológicas indicam chuvas intensas em diferentes regiões do país, especialmente no Sul e Sudeste. Agência reforça a importância da manutenção, do monitoramento e da preparação para emergências
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+publicado
+
+18/12/2026
+
+11h08
+
+Notícia
+
+[Municípios e estados afetados recebem R$ 651,4 milhões em CFEM](https://www.gov.br/anm/pt-br/assuntos/noticias/municipios-e-estados-afetados-recebem-r-651-4-milhoes-em-cfem)
+
+Distribuição beneficia 4.960 municípios e integra o maior volume mensal de repasses da compensação financeira dos últimos três anos
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[CFEM](https://www.gov.br/anm/@@search?SearchableText=CFEM)
+
+publicado
+
+18/12/2026
+
+09h28
+
+Notícia
+
 [Servidora leva conhecimento sobre fósseis a alunos da rede pública do RJ](https://www.gov.br/anm/pt-br/assuntos/noticias/servidora-leva-conhecimento-sobre-fosseis-a-alunos-da-rede-publica-do-rj)
 
 Ciclo de palestras distribuiu livros, mascotes e conscientizou quase 300 estudantes sobre espécies que habitaram região de Itaboraí há milhões de anos
@@ -681,52 +727,6 @@ publicado
 04/12/2026
 
 10h01
-
-Notícia
-
-[Balanço de gestão mostra avanços na regulação mineral de 2023 a 2026](https://www.gov.br/anm/pt-br/assuntos/noticias/balanco-de-gestao-mostra-avancos-na-regulacao-mineral-de-2023-a-2026)
-
-Em oito capítulos, publicação lançada em Brasília registra a recomposição das equipes, a revisão de normas e a ampliação do acesso a serviços e dados públicos
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Análise de Impacto Regulatório (AIR)](https://www.gov.br/anm/@@search?SearchableText=Análise%20de%20Impacto%20Regulatório%20(AIR%29)
-
-publicado
-
-03/12/2026
-
-16h21
-
-Notícia
-
-[Prêmio destaca parceria tecnológica na mineração](https://www.gov.br/anm/pt-br/assuntos/noticias/premio-destaca-parceria-tecnologica-na-mineracao)
-
-Plataforma desenvolvida pela Agência Nacional de Mineração e pelo Serpro permite pagar royalties via Pix e cruzar declarações com notas fiscais eletrônicas
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-03/12/2026
-
-15h13
 
 Notícia
 

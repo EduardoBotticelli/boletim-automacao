@@ -1,5 +1,73 @@
 id="content-core">
 
+OPERAÇÃO HAMELIN
+
+[CGU e PF apuram possíveis irregularidades na aplicação de recursos federais da saúde infantil em Boa Vista (RR)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-possiveis-irregularidades-na-aplicacao-de-recursos-federais-da-saude-infantil-em-boa-vista-rr)
+
+Investigação examina a aplicação de recursos federais do SUS destinados à realização de procedimentos médicos ao público infantil
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[PF](https://www.gov.br/cgu/@@search?SearchableText=PF)
+
+[SFC](https://www.gov.br/cgu/@@search?SearchableText=SFC)
+
+[Operação Hamelin](https://www.gov.br/cgu/@@search?SearchableText=Operação%20Hamelin)
+
+publicado
+
+21/12/2026
+
+09h15
+
+Notícia
+
+ACESSO À INFORMAÇÃO
+
+[Brasil adere à Carta Internacional de Dados Abertos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/brasil-adere-a-carta-internacional-de-dados-abertos)
+
+País se junta a uma comunidade de países e especialistas que trabalham para a melhoria da disponibilidade, do acesso, da qualidade e do reúso de dados, abrindo espaço para projetos de colaboração internacional com governos e sociedade civil
+
+tags:
+
+[Acesso à Informação e Transparência Pública](https://www.gov.br/cgu/@@search?SearchableText=Acesso%20à%20Informação%20e%20Transparência%20Pública)
+
+[Reúso de Dados](https://www.gov.br/cgu/@@search?SearchableText=Reúso%20de%20Dados)
+
+[Dados Abertos](https://www.gov.br/cgu/@@search?SearchableText=Dados%20Abertos)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+18/12/2026
+
+11h15
+
+Notícia
+
+INTEGRIDADE PRIVADA
+
+[Petrobras adere ao Pacto Brasil pela Integridade Empresarial como apoiadora institucional](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/petrobras-adere-ao-pacto-brasil-pela-integridade-empresarial-como-apoiadora-institucional)
+
+Companhia vai usar seus canais e sua cadeia de fornecedores para levar a integridade a mais empresas, sobretudo as pequenas e médias
+
+tags:
+
+[Pacto Brasil](https://www.gov.br/cgu/@@search?SearchableText=Pacto%20Brasil)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+18/12/2026
+
+11h08
+
+Notícia
+
 INTEGRIDADE PÚBLICA
 
 [Ministério da Igualdade Racial apresenta novo Plano de Integridade e promove diálogo sobre equidade no setor público](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ministerio-da-igualdade-racial-apresenta-novo-plano-de-integridade-e-promove-dialogo-sobre-equidade-no-setor-publico)
@@ -523,62 +591,6 @@ publicado
 10/12/2026
 
 17h13
-
-Notícia
-
-INTEGRIDADE PÚBLICA
-
-[CGU promove debate sobre transparência das agendas públicas na 5ª edição do Desconflitando](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-promove-debate-sobre-transparencia-das-agendas-publicas-na-5a-edicao-do-desconflitando)
-
-Evento será realizado no dia 15 de dezembro, com transmissão ao vivo pelo YouTube
-
-tags:
-
-[Desconflitando](https://www.gov.br/cgu/@@search?SearchableText=Desconflitando)
-
-publicado
-
-10/12/2026
-
-17h11
-
-Notícia
-
-APRIMORAMENTO INSTITUCIONAL
-
-[CGU lança Guia de Diretrizes para o Desenvolvimento de Ouvidorias Estratégicas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-guia-de-diretrizes-para-o-desenvolvimento-de-ouvidorias-estrategicas)
-
-Publicação reúne referenciais para fortalecer a atuação estratégica das ouvidorias públicas e integrar a escuta cidadã aos processos de governança e aprimoramento da gestão pública
-
-tags:
-
-[OGU](https://www.gov.br/cgu/@@search?SearchableText=OGU)
-
-publicado
-
-10/12/2026
-
-17h07
-
-Notícia
-
-EDUCAÇÃO CIDADÃ
-
-[Educação cidadã passa a ter semana nacional no calendário oficial](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/educacao-cidada-passa-a-ter-semana-nacional-no-calendario-oficial)
-
-Nova legislação institui celebração em agosto e reforça práticas de formação cidadã promovidas pela CGU há quase duas décadas
-
-tags:
-
-[Educação Cidadã](https://www.gov.br/cgu/@@search?SearchableText=Educação%20Cidadã)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-10/12/2026
-
-16h58
 
 Notícia
 

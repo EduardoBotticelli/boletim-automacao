@@ -2,6 +2,76 @@ id="content-core">
 
 CONSUMIDOR
 
+[Senacon notifica três empresas responsáveis por shows de Shakira no Brasil e cobra informações sobre ingressos, reembolsos e plano de contingência](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-notifica-tres-empresas-responsaveis-por-shows-de-shakira-no-brasil-e-cobra-informacoes-sobre-ingressos-reembolsos-e-plano-de-contingencia)
+
+As empresas deverão responder no prazo de até 24 horas, contadas do recebimento da notificação
+
+tags:
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[SHAKIRA](https://www.gov.br/mj/@@search?SearchableText=SHAKIRA)
+
+[SHOW](https://www.gov.br/mj/@@search?SearchableText=SHOW)
+
+publicado
+
+19/12/2026
+
+12h41
+
+Notícia
+
+CONSUMIDOR
+
+[Senacon formaliza adesão ao Protocolo Não é Não em parceria com os Ministérios das Mulheres e do Esporte e o Ministério Público do Trabalho](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-formaliza-adesao-ao-protocolo-nao-e-nao-em-parceria-com-os-ministerios-das-mulheres-e-do-esporte-e-o-ministerio-publico-do-trabalho)
+
+Iniciativa amplia a atuação da defesa do consumidor na prevenção e no enfrentamento à violência contra mulheres em ambientes de entretenimento e consumo
+
+tags:
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[PROTOCOLO NÃO É NÃO](https://www.gov.br/mj/@@search?SearchableText=PROTOCOLO%20NÃO%20É%20NÃO)
+
+[MULHERES SEGURAS](https://www.gov.br/mj/@@search?SearchableText=MULHERES%20SEGURAS)
+
+[COPA DO MUNDO FEMININA 2027](https://www.gov.br/mj/@@search?SearchableText=COPA%20DO%20MUNDO%20FEMININA%202027)
+
+publicado
+
+18/12/2026
+
+16h02
+
+Notícia
+
+CONSUMIDOR
+
+[Senacon realiza 41ª Reunião Ordinária com órgãos do Sistema Nacional de Defesa do Consumidor](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-realiza-41a-reuniao-ordinaria-com-orgaos-do-sistema-nacional-de-defesa-do-consumidor)
+
+Encontro reuniu representantes de órgãos de defesa do consumidor de todo o País para avaliar avanços de 2026 e definir ações para 2027
+
+tags:
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[SNDC](https://www.gov.br/mj/@@search?SearchableText=SNDC)
+
+[PROCONS](https://www.gov.br/mj/@@search?SearchableText=PROCONS)
+
+[ESCOLA NACIONAL DE DEFESA DO CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=ESCOLA%20NACIONAL%20DE%20DEFESA%20DO%20CONSUMIDOR)
+
+publicado
+
+18/12/2026
+
+15h52
+
+Notícia
+
+CONSUMIDOR
+
 [Senacon e Prefeitura de Montes Claros firmam parceria para fortalecer a educação e a defesa do consumidor](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-e-prefeitura-de-montes-claros-firmam-parceria-para-fortalecer-a-educacao-e-a-defesa-do-consumidor)
 
 ACT prevê capacitações, campanhas educativas e compartilhamento de conhecimentos para ampliar a proteção dos consumidores e fortalecer a atuação do Procon Municipal
@@ -639,80 +709,6 @@ publicado
 28/10/2026
 
 14h58
-
-Notícia
-
-CONSUMIDOR
-
-[Senacon orienta consumidores sobre direitos nos shows do BTS em São Paulo](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-orienta-consumidores-sobre-direitos-nos-shows-do-bts-em-sao-paulo)
-
-Secretaria recomenda atenção às informações sobre ingressos e estrutura do evento e reforça regras sobre acesso à água potável
-
-tags:
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)
-
-[BTS](https://www.gov.br/mj/@@search?SearchableText=BTS)
-
-[SHOW](https://www.gov.br/mj/@@search?SearchableText=SHOW)
-
-[INGRESSOS](https://www.gov.br/mj/@@search?SearchableText=INGRESSOS)
-
-publicado
-
-28/10/2026
-
-12h57
-
-Notícia
-
-CONSUMIDOR
-
-[Senacon e ANP fiscalizam e notificam postos de combustíveis em 21 estados](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-e-anp-fiscalizam-e-notificam-postos-de-combustiveis-em-21-estados)
-
-Ações monitoram aumento de preço e verificam se medidas adotadas pelo Governo Federal para reduzir os impactos da alta dos combustíveis estão chegando aos consumidores
-
-tags:
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)
-
-[COMBUSTÍVEIS](https://www.gov.br/mj/@@search?SearchableText=COMBUSTÍVEIS)
-
-[OPERAÇÃO CARGA PESADA](https://www.gov.br/mj/@@search?SearchableText=OPERAÇÃO%20CARGA%20PESADA)
-
-publicado
-
-24/10/2026
-
-12h38
-
-Notícia
-
-CONSUMIDOR
-
-[Senacon notifica empresas sobre estrutura de shows do BTS em São Paulo](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-notifica-empresas-sobre-estrutura-de-shows-do-bts-em-sao-paulo)
-
-Live Nation e Ticketmaster terão cinco dias para prestar informações sobre redução de telões e comunicação aos consumidores
-
-tags:
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[SHOWS](https://www.gov.br/mj/@@search?SearchableText=SHOWS)
-
-[BTS](https://www.gov.br/mj/@@search?SearchableText=BTS)
-
-[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)
-
-publicado
-
-23/10/2026
-
-17h46
 
 Notícia
 

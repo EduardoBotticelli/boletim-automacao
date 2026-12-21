@@ -51,6 +51,39 @@ Aplicar
 
 Energia, Minerais e Combustíveis
 
+[Reunião de Diretoria da ANP nº 1.197 será retomada na segunda-feira (21/12)](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/reuniao-de-diretoria-da-anp-no-1-197-sera-retomada-na-segunda-feira-21-12)
+
+18/12/2026
+
+Fiscalização
+
+[ANP apreende 17 mil litros de combustíveis líquidos no Rio de Janeiro](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-apreende-17-mil-litros-de-combustiveis-liquidos-no-rio-de-janeiro)
+
+18/12/2026
+
+-
+Ao longo da semana (14 a 18/12), foram ainda realizadas ações de fiscalização no mercado de combustíveis em 15 estados, no total.
+
+Energia, Minerais e Combustíveis
+
+[Credenciamento de instituições para projetos de PD&I é tema de audiência pública](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/credenciamento-de-instituicoes-para-projetos-de-pd-i-e-tema-de-audiencia-publica)
+
+18/12/2026
+
+-
+Proposta em debate busca reduzir a burocracia, a duplicidade de informações e o tempo dedicado ao processo de credenciamento
+
+Energia, Minerais e Combustíveis
+
+[Descomissionamento: aprovada atualização da periodicidade de envio de garantias financeiras](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/descomissionamento-aprovada-atualizacao-da-periodicidade-de-envio-de-garantias-financeiras)
+
+18/12/2026
+
+-
+Periodicidade passará de anual para bienal, para reduzir o esforço operacional, sem comprometer a efetividade dos instrumentos e do valor a ser garantido
+
+Energia, Minerais e Combustíveis
+
 [ANP contribui para construção de projeto de lei sobre atividade de formulação de gasolina e diesel](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-contribui-para-construcao-de-projeto-de-lei-sobre-atividade-de-formulacao-de-gasolina-e-diesel)
 
 17/12/2026
@@ -258,36 +291,6 @@ Energia, Minerais e Combustíveis
 
 -
 Ação aconteceu no município de Senador Canedo, em uma distribuidora de combustíveis que não tinha autorização para funcionamento.
-
-Oferta Permanente
-
-[ANP aprova estudos geológicos e econômicos do bloco Sudeste de Gato do Mato](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-estudos-geologicos-e-economicos-do-bloco-sudeste-de-gato-do-mato)
-
-27/11/2026
-
--
-Área está localizada na Bacia de Santos e será submetida à apreciação do Ministério de Minas e Energia.
-
-Energia, Minerais e Combustíveis
-
-[ANP aprova medidas sobre abastecimento de veículos com gás natural e biometano](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-medidas-sobre-abastecimento-de-veiculos-com-gas-natural-e-biometano)
-
-27/11/2026
-
-Energia, Minerais e Combustíveis
-
-[ANP realizará consulta e audiência públicas sobre revisão das regras para queima e perda de petróleo e gás natural](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-realizara-consulta-e-audiencia-publicas-sobre-revisao-das-regras-para-queima-e-perda-de-petroleo-e-gas-natural)
-
-27/11/2026
-
--
-Proposta busca ampliar o aproveitamento do gás natural e contribuir para a redução das emissões
-
-Energia, Minerais e Combustíveis
-
-[Conteúdo local: ANP faz consulta e audiência públicas sobre excedentes de conteúdo local](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/conteudo-local-anp-faz-consulta-e-audiencia-publicas-sobre-excedentes-de-conteudo-local)
-
-27/11/2026
 
 «
 Anterior

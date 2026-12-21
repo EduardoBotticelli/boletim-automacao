@@ -1,5 +1,19 @@
 id="content-core">
 
+[INPI prorroga prazos dos dias 24 e 31 de dezembro](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-prorroga-prazos-dos-dias-24-e-31-de-dezembro)
+
+tags:
+
+[prorrogação de prazos](https://www.gov.br/inpi/@@search?SearchableText=prorrogação%20de%20prazos)
+
+publicado
+
+18/12/2026
+
+10h19
+
+Notícia
+
 [INPI disponibiliza depósito de pedidos de patentes via API em 15/1](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-disponibiliza-deposito-de-pedidos-de-patentes-via-api-em-15-1)
 
 tags:
@@ -465,24 +479,6 @@ publicado
 27/11/2026
 
 12h36
-
-Notícia
-
-[INPI reorganiza Diretoria de Patentes e amplia o número de divisões de exame técnico](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-reorganiza-diretoria-de-patentes-e-amplia-o-numero-de-divisoes-de-exame-tecnico)
-
-Novo Regimento Interno, em vigor desde 17 de setembro de 2026, detalha a reorganização da Diretoria de Patentes iniciada em dezembro de 2025, com reforço em biotecnologia, biofármacos, telecomunicações e governança
-
-tags:
-
-[gestão](https://www.gov.br/inpi/@@search?SearchableText=gestão)
-
-[patentes](https://www.gov.br/inpi/@@search?SearchableText=patentes)
-
-publicado
-
-27/11/2026
-
-10h00
 
 Notícia
 

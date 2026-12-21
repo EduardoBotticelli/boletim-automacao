@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+RODOVIAS | LEILÕES E CONCESSÕES
+
+[Warehouse Infra Rodovias vence último leilão rodoviário de 2026 da ANTT com deságio de 19,45%](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/warehouse-infra-rodovias-vence-ultimo-leilao-rodoviario-de-2026-da-antt-com-desagio-de-19-45)
+
+18/12/2026
+
+-
+Rota 2 de Julho prevê R$ 14,33 bilhões em investimentos nas BR-116 e BR-324, na Bahia, ao longo de 30 anos de concessão, com mais de 306 quilômetros de duplicações e pedágio integralmente eletrônico
+
+CONCESSÕES E INVESTIMENTOS
+
+[ANTT aprova revisão da concessão da Ecovias do Araguaia com novos investimentos em Goiás e Tocantins](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-aprova-revisao-da-concessao-da-ecovias-do-araguaia-com-novos-investimentos-em-goias-e-tocantins)
+
+18/12/2026
+
+-
+Medidas contemplam melhorias em travessias urbanas, novos pontos de parada e descanso para caminhoneiros, modernização de unidades da PRF e estudos para a reestruturação do Trevo da Havan, em Anápolis
+
 FERROVIAS | CHAMAMENTO PÚBLICO
 
 [Consórcio Logístico Integrado Minas-Angra vence primeiro chamamento público ferroviário da ANTT](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/consorcio-logistico-integrado-minas-angra-vence-primeiro-chamamento-publico-ferroviario-da-antt)
@@ -300,24 +318,6 @@ SEGURANÇA VIÁRIA
 
 -
 Acompanhamento do Programa Vias Seguras destaca a atuação de 34 concessionárias em ações educativas de segurança viária entre julho e setembro de 2026
-
-REGULAÇÃO | RECONHECIMENTO INSTITUCIONAL
-
-[ANTT conquista dois Selos Ouro e um Prata por boas práticas regulatórias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-conquista-dois-selos-ouro-e-um-prata-por-boas-praticas-regulatorias)
-
-08/12/2026
-
--
-Resoluções sobre transporte rodoviário internacional de passageiros, tratamento de reclamações na Ouvidoria e pontos de parada e descanso foram reconhecidas pelo MDIC; premiação destacou a qualidade e o aprimoramento da atuação normativa da Agência
-
-CAPACITAÇÃO
-
-[Arteris capacita mais de 1,6 mil profissionais para acolher pessoas com autismo nas rodovias, sob fiscalização da ANTT](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/arteris-capacita-mais-de-1-6-mil-profissionais-para-acolher-pessoas-com-autismo-nas-rodovias-sob-fiscalizacao-da-antt)
-
-08/12/2026
-
--
-Projeto Trajeto Azul prepara equipes para oferecer atendimento mais inclusivo e humanizado a pessoas com TEA e suas famílias. Iniciativa alcança mais de 82% das equipes previstas na malha administrada pela concessionária
 
 «
 Anterior

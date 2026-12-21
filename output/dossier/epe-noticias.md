@@ -64,6 +64,31 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[Como escolher as perguntas que vão orientar o futuro da energia?](https://www.epe.gov.br/pt/imprensa/noticias/como-escolher-as-perguntas-que-vao-orientar-o-futuro-da-energia-)
+
+18/12/2026 -
+O Brasil precisa planejar como atender a novas demandas de energia, modernizar suas redes e lidar com os efeitos das mudanças climáticas. Mas, antes de buscar respostas, é preciso identificar quais perguntas merecem ser investigadas.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+
+[EPE prorroga prazo da Chamada de Projetos de Sistemas de Armazenamento Hidráulico (SAH)](https://www.epe.gov.br/pt/imprensa/noticias/epe-prorroga-prazo-da-chamada-de-projetos-de-sistemas-de-armazenamento-hidraulico-sah-)
+
+18/12/2026 -
+A chamada tem entre seus objetivos conhecer o grau de maturidade dos projetos em desenvolvimento no país e subsidiar o planejamento do setor elétrico. Nesse sentido, os documentos solicitados possuem caráter informativo, não havendo exigências ou requisitos específicos quanto ao seu conteúdo, sendo desejável o encaminhamento de informações tão atualizadas e completas quanto possível.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+[Leilões](https://www.epe.gov.br/pt/imprensa/noticias/area-2)
+
+[EPE avança na sustentabilidade financeira e institui remuneração por serviços técnicos nos leilões de energia](https://www.epe.gov.br/pt/imprensa/noticias/epe-avanca-na-sustentabilidade-financeira-e-institui-remuneracao-por-servicos-tecnicos-nos-leiloes-de-energia)
+
+18/12/2026 -
+Medida reconhece a importância dos serviços da Empresa na estruturação de projetos que, em 2026, representaram uma carteira potencial de R$ 3,26 trilhões em investimentos, dos quais R$ 84,9 bilhões estão associados aos empreendimentos vencedores dos certames.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Leilões](https://www.epe.gov.br/pt/imprensa/noticias/area-2)
+
 [Estudo da EPE aponta demanda de 165,2 bilhões de litros de combustíveis em 2026](https://www.epe.gov.br/pt/imprensa/noticias/estudo-da-epe-aponta-demanda-de-165-2-bilhoes-de-litros-de-combustiveis-em-2026)
 
 17/12/2026 -
@@ -123,35 +148,6 @@ A Empresa de Pesquisa Energética (EPE) recebeu, em 10 de dezembro, no Rio de Ja
 
 [Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
 [Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
-
-[EPE lança Painel de Data Centers na Rede de Distribuição](https://www.epe.gov.br/pt/imprensa/noticias/epe-lanca-painel-de-data-centers-na-rede-de-distribuicao)
-
-15/12/2026 -
-A EPE vem acompanhando sistematicamente o aumento das solicitações de conexão de grandes cargas associadas a data centers. Informações sobre a localização, a demanda elétrica e as perspectivas de expansão desses empreendimentos são fundamentais para subsidiar o planejamento e o adequado dimensionamento da infraestrutura necessária ao atendimento futuro da carga.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Estatísticas](https://www.epe.gov.br/pt/imprensa/noticias/area-7)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-
-[EPE destaca avanços na incorporação dos riscos climáticos ao planejamento do setor elétrico](https://www.epe.gov.br/pt/imprensa/noticias/epe-destaca-avancos-na-incorporacao-dos-riscos-climaticos-ao-planejamento-do-setor-eletrico)
-
-14/12/2026 -
-A Empresa de Pesquisa Energética (EPE) participou, no dia 11 de dezembro, do Workshop sobre Resiliência no Setor Elétrico, promovido pela PSR e pelo Conselho Empresarial Brasileiro para o Desenvolvimento Sustentável (CEBDS), na Praia do Flamengo, no Rio de Janeiro.
-
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-
-[EPE recebe delegação chinesa para intercâmbio técnico sobre transmissão em ultra-alta tensão e usinas hidrelétricas reversíveis](https://www.epe.gov.br/pt/imprensa/noticias/epe-recebe-delegacao-chinesa-para-intercambio-tecnico-sobre-transmissao-em-ultra-alta-tensao-e-usinas-hidreletricas-reversiveis)
-
-11/12/2026 -
-A EPE recebeu, na quinta-feira (10/12), em seu escritório no Rio de Janeiro, uma delegação de especialistas chineses para um intercâmbio técnico sobre tecnologias de transmissão de energia elétrica em ultra-alta tensão e usinas hidrelétricas reversíveis.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
 
 «
 
