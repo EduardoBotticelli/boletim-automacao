@@ -38,6 +38,7 @@ import gerar_boletim_final as gerador_final  # noqa: E402
 SCRIPT = BASE_DIR / "scripts" / "gerar_boletim_final.py"
 MODULO_TEMPLATES = BASE_DIR / "scripts" / "templates_radar.py"
 MODULO_AJUSTES = BASE_DIR / "scripts" / "ajustes_templates.py"
+MODULO_DOU = BASE_DIR / "scripts" / "coleta_dou.py"
 TEMPLATES_DIR = BASE_DIR / "templates"
 
 SLUGS = [
@@ -174,6 +175,7 @@ def executar(boletim, decisoes, ajustes=None, mapeamento=None):
         shutil.copy2(SCRIPT, raiz / "scripts" / SCRIPT.name)
         shutil.copy2(MODULO_TEMPLATES, raiz / "scripts" / MODULO_TEMPLATES.name)
         shutil.copy2(MODULO_AJUSTES, raiz / "scripts" / MODULO_AJUSTES.name)
+        shutil.copy2(MODULO_DOU, raiz / "scripts" / MODULO_DOU.name)
 
         # Os templates oficiais entram por link simbólico: são ~10 MB e o
         # script só os lê. Quando o teste troca uma configuração, a pasta

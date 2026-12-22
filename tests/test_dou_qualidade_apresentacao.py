@@ -521,6 +521,427 @@ class TesteDouQualidadeApresentacao(unittest.TestCase):
             item_nao_dou["resumo"],
         )
 
+    def test_10_oito_problemas_dou_via_coleta_inlabs_e_agrupamento(self):
+        # 1) CNE: 2 sumulas reais + 45 chunks 'Sumula CES 480-2026_Capes-format' -> 2 atos (nao 47!)
+        arquivos_cne = [
+            (
+                "515_409.xml",
+                _xml_artigo(
+                    identifica="SÚMULA DE PARECERES",
+                    ementa="",
+                    texto="REUNIÃO EXTRAORDINÁRIA DO DIA 22 DE JULHO DE 2026. Processo: 23000.000594/2019-72.",
+                    art_type="Súmula",
+                    orgao="Ministério da Educação/Conselho Nacional de Educação",
+                    pagina="78",
+                    url_title="sumula-pareceres-78",
+                ),
+            ),
+            (
+                "515_410.xml",
+                _xml_artigo(
+                    identifica="SÚMULA DO PARECER CNE/CES nº 480/2026",
+                    ementa="",
+                    texto="REUNIÃO ORDINÁRIA DOS DIAS 9, 10, 11 E 12 DE NOVEMBRO DE 2026.",
+                    art_type="Súmula",
+                    orgao="Ministério da Educação/Conselho Nacional de Educação",
+                    pagina="81",
+                    url_title="sumula-cne-ces-480",
+                ),
+            ),
+        ]
+        for idx in range(45):
+            pag = 83 + idx * 2 if idx < 43 else 168
+            arquivos_cne.append((
+                f"515_{411 + idx}.xml",
+                _xml_artigo(
+                    identifica="Sumula CES 480-2026_Capes-format",
+                    texto=f"Continuação página {pag}.",
+                    name=f"Sumula CES 480-2026_Capes-format_{idx + 1:03d}",
+                    art_type="Súmula",
+                    orgao="Ministério da Educação/Conselho Nacional de Educação",
+                    pagina=str(pag),
+                    url_title=f"sumula-480-cont-{idx + 1}",
+                ),
+            ))
+        # 2) ANPD 37 + 'Resolucao CD ANPD 37 2026 INCOM_' (p. 197)
+        arquivos_cne.extend([
+            (
+                "515_143.xml",
+                _xml_artigo(
+                    identifica="RESOLUÇÃO CD/ANPD Nº 37, DE 21 DE dezembro DE 2026",
+                    ementa="Aprova a Agenda Regulatória da ANPD para 2027-2028.",
+                    texto="Aprova a Agenda Regulatória da ANPD.",
+                    art_type="Resolução",
+                    orgao="Ministério da Justiça e Segurança Pública/Agência Nacional de Proteção de Dados",
+                    pagina="196",
+                    url_title="resolucao-cd-anpd-37",
+                ),
+            ),
+            (
+                "515_144.xml",
+                _xml_artigo(
+                    identifica="Resolucao CD ANPD 37 2026 INCOM_",
+                    texto="Anexo da Agenda Regulatória.",
+                    name="Resolucao CD ANPD 37 2026 INCOM_",
+                    art_type="Resolução",
+                    orgao="Ministério da Justiça e Segurança Pública/Agência Nacional de Proteção de Dados",
+                    pagina="197",
+                    url_title="resolucao-cd-anpd-37-incom",
+                ),
+            ),
+            # 5) INPI 108 placeholder no <Ementa>
+            (
+                "515_050.xml",
+                _xml_artigo(
+                    identifica="PORTARIA NORMATIVA INPI/PR Nº 108, DE 14 DE DEZEMBRO DE 2026",
+                    ementa="Estabelece o sistema de cotas. Digite aqui a síntese do tema fundamental da norma.",
+                    texto="Art. 1º Ficam estabelecidos os critérios. Digite aqui a síntese do tema fundamental da norma.",
+                    art_type="Portaria",
+                    orgao="Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional da Propriedade Industrial",
+                    pagina="40",
+                    url_title="portaria-inpi-108",
+                ),
+            ),
+            # 8) ANVISA RDC 1.052 com 13 blocos distribuidos em 4 paginas distintas (299, 300, 303, 304)
+            (
+                "515_299.xml",
+                _xml_artigo(
+                    identifica="RESOLUÇÃO DA DIRETORIA COLEGIADA ANVISA Nº 1.052, DE 18 DE DEZEMBRO DE 2026",
+                    ementa="Atualiza o Anexo I da Portaria SVS/MS nº 344.",
+                    texto="Art. 1º Atualiza o Anexo I.",
+                    art_type="Resolução",
+                    orgao="Ministério da Saúde/Agência Nacional de Vigilância Sanitária",
+                    pagina="299",
+                    url_title="anvisa-rdc-1052",
+                ),
+            ),
+            # Orfao tecnico sem pai -> fallback '{tipo} (p. {pagina})'
+            (
+                "515_600.xml",
+                _xml_artigo(
+                    identifica="",
+                    texto="Tabela orçamentária sem ato pai.",
+                    name="Portaria SOF_formatado_003__HY9G",
+                    art_type="Portaria",
+                    orgao="Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal",
+                    pagina="120",
+                    url_title="portaria-sof-orfa",
+                ),
+            ),
+        ])
+        for b_idx, pag_b in enumerate([299] + [300] * 2 + [303] * 6 + [304] * 4):
+            arquivos_cne.append((
+                f"515_{300 + b_idx}.xml",
+                _xml_artigo(
+                    identifica="",
+                    texto=f"Lista bloco {b_idx + 1}.",
+                    name=f"Resolucao 1052 2026_{b_idx + 2:03d}",
+                    art_type="Resolução",
+                    orgao="Ministério da Saúde/Agência Nacional de Vigilância Sanitária",
+                    pagina=str(pag_b),
+                    url_title=f"anvisa-rdc-1052-b{b_idx + 1}",
+                ),
+            ))
+
+        atos = cdou.ler_pacote_inlabs(_zip_inlabs(arquivos_cne), "dou1", datetime.date(2026, 12, 22))
+        self.assertEqual(len(atos), 6, [a["titulo"] for a in atos])
+
+        sumulas = [a for a in atos if "Conselho Nacional de Educação" in a["orgao"]]
+        self.assertEqual(len(sumulas), 2)
+        s480 = next(a for a in sumulas if "480/2026" in a["titulo"])
+        self.assertEqual(len(s480["_partes_continuacao"]), 45)
+        self.assertIn("(+44 páginas de continuação no DOU", s480["_resumo_xml"]) if len({p["pagina"] for p in s480["_partes_continuacao"]}) == 44 else self.assertIn("páginas de continuação no DOU", s480["_resumo_xml"])
+        for a in atos:
+            self.assertNotIn("Capes-format", a["titulo"])
+            self.assertNotIn("INCOM_", a["titulo"])
+            self.assertNotIn("SOF_formatado", a["titulo"])
+
+        # 6) Mes em minusculas normalizado na leitura INLABS
+        anpd = next(a for a in atos if "ANPD" in a["titulo"])
+        self.assertEqual(anpd["titulo"], "RESOLUÇÃO CD/ANPD Nº 37, DE 21 DE DEZEMBRO DE 2026")
+        self.assertIn("(+1 página de continuação no DOU, p. 197)", anpd["_resumo_xml"])
+
+        # 5) Placeholder removido da ementa e do texto
+        inpi = next(a for a in atos if "INPI" in a["titulo"])
+        self.assertNotIn("digite aqui", inpi["ementa_da_leitura"].lower())
+        self.assertNotIn("digite aqui", inpi["inicio_do_texto"].lower())
+
+        # 8) ANVISA RDC 1.052: 13 blocos em apenas 3 paginas distintas alem da pagina 299 -> '+3' (nao '+13'!)
+        anvisa = next(a for a in atos if "1.052" in a["titulo"])
+        self.assertEqual(len(anvisa["_partes_continuacao"]), 13)
+        self.assertEqual(cdou.paginas_continuacao_dou(anvisa["_partes_continuacao"], 299), 3)
+        self.assertIn("(+3 páginas de continuação no DOU, págs. 300–304)", anvisa["_resumo_xml"])
+
+        # Orfao tecnico usa fallback 'Portaria (p. 120)'
+        orfa = next(a for a in atos if "Secretaria de Orçamento Federal" in a["orgao"])
+        self.assertEqual(orfa["titulo"], "Portaria (p. 120)")
+
+        # 4) MEC despachos: identificador formal limpo
+        despachos_mec = [
+            {"titulo": "DESPACHO MEC DE 18 DE DEZEMBRO DE 2026", "inicio_do_texto": "Nos termos do art. 2º e conforme Parecer nº 01158/2026/CONJUR-MEC/CGU/AGU, de 15 de dezembro de 2026.", "ementa_da_leitura": ""},
+            {"titulo": "DESPACHO MEC DE 18 DE DEZEMBRO DE 2026", "inicio_do_texto": "Nos termos do art. 2º e conforme Parecer nº 01169/2026/CONJUR-MEC/CGU/AGU, de 15 de dezembro de 2026.", "ementa_da_leitura": ""},
+        ]
+        self.assertEqual(
+            cdou.distintivos(despachos_mec),
+            ["Parecer nº 01158/2026/CONJUR-MEC/CGU/AGU", "Parecer nº 01169/2026/CONJUR-MEC/CGU/AGU"],
+        )
+
+        # 7) Faixas nao contiguas
+        self.assertEqual(
+            cdou.formatar_faixa_numeros(["759"] + [str(n) for n in range(781, 794)]),
+            ", nº 759 e 781 a 793",
+        )
+        self.assertEqual(
+            cdou.formatar_faixa_numeros([str(n) for n in range(132, 144) if n not in (135, 140)]),
+            ", nº 132 a 134, 136 a 139 e 141 a 143",
+        )
+
+    def test_11_final_consolida_8_problemas_sem_perder_links_e_deduplica_destaques(self):
+        import ajustes_templates
+
+        mapeamento = json.loads((BASE / "templates" / "mapeamento_radares.json").read_text(encoding="utf-8"))
+        config_ajustes = ajustes_templates.carregar_config()
+        ancora_gen = ajustes_templates.ancora_generica(config_ajustes)
+
+        # CNE legado com 2 sumulas + 45 chunks 'Sumula CES 480-2026_Capes-format'
+        atos_cne = [
+            {"titulo": "SÚMULA DE PARECERES", "numero": "", "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=78", "pagina": 78, "distintivo": "REUNIÃO EXTRAORDINÁRIA DIA 22 JULHO 2026"},
+            {"titulo": "SÚMULA DO PARECER CNE/CES nº 480/2026", "numero": "", "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=81", "pagina": 81, "distintivo": "REUNIÃO ORDINÁRIA DOS DIAS 9 10 11 12 MÊS"},
+        ] + [
+            {"titulo": "Sumula CES 480-2026_Capes-format", "numero": "", "url": f"https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina={83 + i}", "pagina": 83 + i, "distintivo": ""}
+            for i in range(45)
+        ]
+        item_cne = {
+            "fonte": "Diário Oficial da União | Seção 1",
+            "secao_email": "MEC",
+            "categoria": "Diário Oficial da União",
+            "titulo": "Conselho Nacional de Educação: 47 súmulas na mesma edição",
+            "url": atos_cne[0]["url"],
+            "resumo": "47 atos do mesmo órgão e tipo nesta edição. Exemplo: Súmula de pareceres.",
+            "atos_do_grupo": atos_cne,
+            "boletins": ["regulatorio-oleo-gas"],
+            "dou": {"tipo": "Súmula", "orgao": "Ministério da Educação/Conselho Nacional de Educação", "grupo": True, "atos": 47, "pagina": 78},
+        }
+        item_anpd_pai = {
+            "fonte": "Diário Oficial da União | Seção 1",
+            "categoria": "Diário Oficial da União",
+            "titulo": "RESOLUÇÃO CD/ANPD Nº 37, DE 21 DE DEZEMBRO DE 2026 (Agência Nacional de Proteção de Dados)",
+            "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=196",
+            "resumo": "Aprova a Agenda Regulatória.",
+            "boletins": ["regulatorio-oleo-gas"],
+            "dou": {"tipo": "Resolução", "orgao": "MJSP/ANPD", "pagina": 196},
+        }
+        item_anpd_incom = {
+            "fonte": "Diário Oficial da União | Seção 1",
+            "categoria": "Diário Oficial da União",
+            "titulo": "Resolucao CD ANPD 37 2026 INCOM_ (Agência Nacional de Proteção de Dados)",
+            "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=197",
+            "resumo": "Continuação.",
+            "boletins": ["regulatorio-oleo-gas"],
+            "dou": {"tipo": "Resolução", "orgao": "MJSP/ANPD", "pagina": 197},
+        }
+        item_czpe_grupo = {
+            "fonte": "Diário Oficial da União | Seção 1",
+            "secao_email": "MDIC",
+            "categoria": "Diário Oficial da União",
+            "titulo": "Conselho Nacional das Zonas de Processamento de Exportação: 3 resoluções na mesma edição, nº 141 a 143",
+            "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=39",
+            "resumo": "3 atos do mesmo órgão e tipo nesta edição.",
+            "boletins": ["regulatorio-oleo-gas"],
+            "dou": {"tipo": "Resolução", "orgao": "MDIC/CZPE", "grupo": True, "atos": 3, "pagina": 39},
+            "atos_do_grupo": [
+                {"titulo": "RESOLUÇÃO CZPE/MDIC Nº 141, DE 18 DE DEZEMBRO DE 2026", "numero": "141", "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=39", "pagina": 39},
+                {"titulo": "RESOLUÇÃO CZPE/MDIC Nº 142, DE 18 DE DEZEMBRO DE 2026", "numero": "142", "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=39", "pagina": 39},
+                {"titulo": "RESOLUÇÃO CZPE/MDIC Nº 143, DE 18 DE DEZEMBRO DE 2026", "numero": "143", "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=39", "pagina": 39},
+            ],
+        }
+        item_czpe_destaque = {
+            "fonte": "Destaques do D.O.U.",
+            "categoria": "Destaques do D.O.U.",
+            "titulo": "RESOLUÇÃO CZPE/MDIC Nº 143, DE 18 DE dezembro DE 2026",
+            "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=39",
+            "resumo": "Aprova projeto.",
+            "boletins": ["regulatorio-oleo-gas", "direito-tributario"],
+        }
+        item_mec_desp = {
+            "fonte": "Diário Oficial da União | Seção 1",
+            "secao_email": "MEC",
+            "categoria": "Diário Oficial da União",
+            "titulo": "Ministério da Educação: 2 despachos na mesma edição",
+            "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=77",
+            "resumo": "2 atos do mesmo órgão e tipo nesta edição.",
+            "boletins": ["regulatorio-oleo-gas"],
+            "dou": {"tipo": "Despacho", "orgao": "Ministério da Educação", "grupo": True, "atos": 2, "pagina": 77},
+            "atos_do_grupo": [
+                {"titulo": "DESPACHO MEC DE 18 DE DEZEMBRO DE 2026", "numero": "", "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=77", "distintivo": "01158/2026/CONJUR-MEC/CGU/AGU 9 76/2026 que", "pagina": 77},
+                {"titulo": "DESPACHO MEC DE 18 DE DEZEMBRO DE 2026", "numero": "", "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=77", "distintivo": "01169/2026/CONJUR-MEC/CGU/AGU 15 12/2026", "pagina": 77},
+            ],
+        }
+        item_inpi = {
+            "fonte": "Diário Oficial da União | Seção 1",
+            "secao_email": "MDIC",
+            "categoria": "Diário Oficial da União",
+            "titulo": "PORTARIA GM/MDIC Nº 370, DE 21 DE dezembro DE 2026 (MDIC)",
+            "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=35",
+            "resumo": "Institui o Programa Recicla Indústria. Digite aqui a síntese do tema fundamental da norma.",
+            "trecho_do_ato": {"texto": "Art. 1º Fica instituído o programa. Digite aqui a síntese do tema fundamental da norma.", "secao": "1", "pagina": 35},
+            "boletins": ["regulatorio-oleo-gas"],
+            "dou": {"tipo": "Portaria", "orgao": "MDIC", "pagina": 35},
+        }
+        item_anvisa = {
+            "fonte": "Diário Oficial da União | Seção 1",
+            "categoria": "Diário Oficial da União",
+            "titulo": "RESOLUÇÃO DA DIRETORIA COLEGIADA ANVISA Nº 1.052, DE 18 DE DEZEMBRO DE 2026 (ANVISA)",
+            "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=298",
+            "resumo": "Atualiza listas. (+13 páginas de continuação no DOU, págs. 299–304)",
+            "boletins": ["regulatorio-oleo-gas"],
+            "dou": {
+                "tipo": "Resolução",
+                "orgao": "ANVISA",
+                "pagina": 298,
+                "partes_continuacao": [
+                    {"titulo": f"Bloco {i}", "url": f"https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina={p}", "pagina": p}
+                    for i, p in enumerate([299] + [300] * 2 + [303] * 6 + [304] * 4)
+                ],
+            },
+        }
+        item_orfao = {
+            "fonte": "Diário Oficial da União | Seção 1",
+            "categoria": "Diário Oficial da União",
+            "titulo": "Portaria SOF_formatado_003__HY9G (Secretaria de Orçamento Federal)",
+            "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=515&pagina=120",
+            "resumo": "Orçamento.",
+            "boletins": ["regulatorio-oleo-gas"],
+            "dou": {"tipo": "Portaria", "orgao": "MPO/SOF", "pagina": 120},
+        }
+        item_inmetro = {
+            "fonte": "Diário Oficial da União | Seção 1",
+            "secao_email": "MDIC",
+            "categoria": "Diário Oficial da União",
+            "titulo": "Inmetro: 4 portarias na mesma edição, nº 759 a 783",
+            "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=41",
+            "resumo": "4 atos do mesmo órgão e tipo nesta edição.",
+            "boletins": ["regulatorio-oleo-gas"],
+            "dou": {"tipo": "Portaria", "orgao": "MDIC/Inmetro", "grupo": True, "atos": 4, "pagina": 41},
+            "atos_do_grupo": [
+                {"titulo": f"PORTARIA Nº {n}", "numero": str(n), "url": f"https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina={41 + i}", "pagina": 41 + i}
+                for i, n in enumerate([759, 781, 782, 783])
+            ],
+        }
+
+        por_radar = gf.agrupar_por_radar([
+            item_cne, item_anpd_pai, item_anpd_incom, item_czpe_grupo,
+            item_czpe_destaque, item_mec_desp, item_inpi, item_anvisa,
+            item_orfao, item_inmetro,
+        ])
+        # CZPE 143 removido de Destaques apenas no Regulatorio (onde esta no grupo MDIC); mantido no Tributario.
+        self.assertFalse(any(i.get("fonte") == "Destaques do D.O.U." for i in por_radar["regulatorio-oleo-gas"]))
+        self.assertTrue(any(i.get("fonte") == "Destaques do D.O.U." for i in por_radar["direito-tributario"]))
+
+        tpl = tr.carregar_template(str(BASE / "templates" / mapeamento["templates"]["regulatorio-oleo-gas"]))
+        tpl.html, _ = ajustes_templates.aplicar(tpl.html, "regulatorio-oleo-gas", config_ajustes)
+        estrutura = tr.analisar(tpl.html)
+        por_ancora, sem_secao, _ = gf.agrupar_por_secao(
+            por_radar["regulatorio-oleo-gas"], "regulatorio-oleo-gas", estrutura.secoes, mapeamento["aliases_fonte"], "", ancora_gen
+        )
+        self.assertEqual(sem_secao, [])
+        noticias = [n for lst in por_ancora.values() for n in lst]
+        por_tit = {n["titulo"]: n for n in noticias}
+
+        cne_n = next(n for n in noticias if "Conselho Nacional de Educação" in n["titulo"])
+        self.assertTrue(cne_n["titulo"].startswith("Conselho Nacional de Educação: 2 súmulas"), cne_n["titulo"])
+        self.assertEqual(len(cne_n["atos_do_grupo"]), 2)
+        s480_n = next(a for a in cne_n["atos_do_grupo"] if "480/2026" in a["titulo"])
+        self.assertIn("+45 págs. de continuação, págs. 83–127", s480_n["distintivo"])
+        self.assertNotIn("9 10 11 12", s480_n["distintivo"])
+
+        self.assertFalse(any("INCOM_" in t for t in por_tit))
+        anpd_n = next(n for n in noticias if "CD/ANPD Nº 37" in n["titulo"])
+        self.assertIn("(+1 página de continuação no DOU, p. 197)", anpd_n["resumo"])
+
+        mec_n = next(n for n in noticias if "Ministério da Educação: 2 despachos" in n["titulo"])
+        self.assertEqual([a["distintivo"] for a in mec_n["atos_do_grupo"]], ["01158/2026/CONJUR-MEC/CGU/AGU", "01169/2026/CONJUR-MEC/CGU/AGU"])
+
+        inpi_n = next(n for n in noticias if "PORTARIA GM/MDIC Nº 370" in n["titulo"])
+        self.assertIn("DE 21 DE DEZEMBRO DE 2026", inpi_n["titulo"])
+        self.assertNotIn("digite aqui", inpi_n["resumo"].lower())
+        self.assertNotIn("digite aqui", (inpi_n.get("trecho") or {}).get("texto", "").lower())
+
+        anvisa_n = next(n for n in noticias if "1.052" in n["titulo"])
+        self.assertIn("(+4 páginas de continuação no DOU, págs. 299–304)", anvisa_n["resumo"])
+
+        inmetro_n = next(n for n in noticias if "Inmetro:" in n["titulo"])
+        self.assertTrue(inmetro_n["titulo"].endswith(", nº 759 e 781 a 783"), inmetro_n["titulo"])
+
+        self.assertIn("Portaria (p. 120) (Secretaria de Orçamento Federal)", por_tit)
+        rendered = tr.preencher(tpl.html, estrutura, "22.12.2026", por_ancora)
+        for proibido in ("Capes-format", "INCOM_", "SOF_formatado", "Digite aqui", "9 76/2026 que", "+13 páginas"):
+            self.assertNotIn(proibido, rendered)
+
+    def test_12_secao_email_fallback_para_dou_em_outros_radares(self):
+        import ajustes_templates
+
+        mapeamento = json.loads((BASE / "templates" / "mapeamento_radares.json").read_text(encoding="utf-8"))
+        config_ajustes = ajustes_templates.carregar_config()
+        ancora_gen = ajustes_templates.ancora_generica(config_ajustes)
+
+        casos = [
+            ("direito-tributario", "MDIC", "PORTARIA SECEX Nº 10"),
+            ("societario-ma", "CADE", "DESPACHO DECISÓRIO CADE Nº 5"),
+            ("propriedade-intelectual", "MDIC", "PORTARIA INPI Nº 107"),
+            ("contencioso-civel", "MEC", "PORTARIA MEC Nº 871"),
+        ]
+        for slug, sec_email, tit in casos:
+            tpl = tr.carregar_template(str(BASE / "templates" / mapeamento["templates"][slug]))
+            tpl.html, _ = ajustes_templates.aplicar(tpl.html, slug, config_ajustes)
+            estrutura = tr.analisar(tpl.html)
+            item = {
+                "fonte": "Diário Oficial da União | Seção 1",
+                "secao_email": sec_email,
+                "categoria": "Diário Oficial da União",
+                "titulo": tit,
+                "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=10",
+                "resumo": "Resumo teste.",
+                "boletins": [slug],
+            }
+            por_ancora, sem_secao, enc = gf.agrupar_por_secao(
+                [item], slug, estrutura.secoes, mapeamento["aliases_fonte"], "", ancora_gen
+            )
+            self.assertEqual(sem_secao, [], slug)
+            self.assertEqual(enc, [], (slug, sec_email))
+            ancora_item = next(a for a, lst in por_ancora.items() if lst)
+            self.assertNotEqual(ancora_item, ancora_gen, (slug, sec_email))
+
+        # Em regulatorio-oleo-gas continua indo para a secao especifica (CADE/MEC/MDIC).
+        tpl_reg = tr.carregar_template(str(BASE / "templates" / mapeamento["templates"]["regulatorio-oleo-gas"]))
+        tpl_reg.html, _ = ajustes_templates.aplicar(tpl_reg.html, "regulatorio-oleo-gas", config_ajustes)
+        est_reg = tr.analisar(tpl_reg.html)
+        for sec_email in ("CADE", "MEC", "MDIC"):
+            item_reg = {
+                "fonte": "Diário Oficial da União | Seção 1",
+                "secao_email": sec_email,
+                "titulo": f"Ato {sec_email}",
+                "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=10",
+                "resumo": "Resumo.",
+                "boletins": ["regulatorio-oleo-gas"],
+            }
+            por_anc, _, enc = gf.agrupar_por_secao(
+                [item_reg], "regulatorio-oleo-gas", est_reg.secoes, mapeamento["aliases_fonte"], "", ancora_gen
+            )
+            self.assertEqual(enc, [])
+            ancora_reg = next(a for a, lst in por_anc.items() if lst)
+            self.assertEqual(ancora_reg, sec_email)
+
+    def test_13_edicao_humana_vazia_nao_ativa_flag(self):
+        item = {
+            "fonte": "Diário Oficial da União | Seção 1",
+            "titulo": "PORTARIA GM/MDIC Nº 370, DE 21 DE dezembro DE 2026",
+            "resumo": "Resumo. Digite aqui a síntese.",
+        }
+        atualizado = gf.aplicar_edicoes(item, {"titulo_editado": "", "resumo_editado": "   "})
+        self.assertFalse(atualizado.get("_titulo_editado_humano"))
+        self.assertFalse(atualizado.get("_resumo_editado_humano"))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
