@@ -1,5 +1,59 @@
 id="content-core">
 
+INTEGRIDADE EMPRESARIAL
+
+[CGU lança novo guia para fortalecer a integridade e a governança nas empresas estatais](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-novo-guia-para-fortalecer-a-integridade-e-a-governanca-nas-empresas-estatais)
+
+Publicação incorpora avanços legislativos, novos desafios e boas práticas para a implementação de programas de integridade efetivos; e Pacto Brasil passa a ter módulo específico para estatais
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+21/12/2026
+
+16h59
+
+Notícia
+
+EDUCAÇÃO CIDADÃ
+
+[CGU de Portas Abertas” é lançado em evento com estudantes universitários](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-de-portas-abertas201d-e-lancado-em-evento-com-estudantes-universitarios)
+
+O novo programa promove visitas à Controladoria-Geral da União para aproximar o órgão da comunidade acadêmica e ampliar o conhecimento sobre o controle público
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+21/12/2026
+
+10h35
+
+Notícia
+
+DIÁLOGO INTERINSTITUCIONAL
+
+[INSS alcança nível 3 de maturidade em integridade pública com assessoramento da CGU](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/inss-alcanca-nivel-3-de-maturidade-em-integridade-publica-com-assessoramento-da-cgu)
+
+Reconhecimento destaca avanços da autarquia no fortalecimento da governança, na prevenção de riscos e no aprimoramento das práticas de integridade institucional
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+publicado
+
+21/12/2026
+
+10h18
+
+Notícia
+
 OPERAÇÃO HAMELIN
 
 [CGU e PF apuram possíveis irregularidades na aplicação de recursos federais da saúde infantil em Boa Vista (RR)](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-possiveis-irregularidades-na-aplicacao-de-recursos-federais-da-saude-infantil-em-boa-vista-rr)
@@ -537,60 +591,6 @@ publicado
 10/12/2026
 
 18h37
-
-Notícia
-
-ATENDIMENTO AO CIDADÃO
-
-[CGU inicia testes para registro de manifestações no Fala.BR pelo WhatsApp e anuncia novas funcionalidades da plataforma](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-inicia-testes-para-registro-de-manifestacoes-no-fala-br-pelo-whatsapp-e-anuncia-novas-funcionalidades-da-plataforma)
-
-Novidades incluem uso do aplicativo de mensagens para registro de reclamações, classificação automatizada das manifestações por inteligência artificial e novo painel gerencial para as ouvidorias
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-10/12/2026
-
-18h25
-
-Notícia
-
-DIA INTERNACIONAL CONTRA A CORRUPÇÃO
-
-[CGU celebra Dia Internacional contra a Corrupção e apresenta balanço do Plano de Integridade com mais da metade das ações concluídas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/dia-internacional-contra-a-corrupcao)
-
-Controladoria apresenta resultados do Plano de Integridade e destaca atuação conjunta dos órgãos federais contra a corrupção e o crime organizado
-
-tags:
-
-[DICC](https://www.gov.br/cgu/@@search?SearchableText=DICC)
-
-[LAI](https://www.gov.br/cgu/@@search?SearchableText=LAI)
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-10/12/2026
-
-17h20
-
-Notícia
-
-INVESTIGAÇÃO
-
-[CGU registra segundo maior número anual de operações especiais com a PF da história](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-registra-segundo-maior-numero-anual-de-operacoes-especiais-com-a-pf-da-historia)
-
-Foram 79 ações em 2026 até o momento; trabalho teve alcance ampliado com o desenvolvimento de ferramentas de análise de dados e novas áreas de atuação e continuidade da interlocução com a polícia
-
-publicado
-
-10/12/2026
-
-17h13
 
 Notícia
 

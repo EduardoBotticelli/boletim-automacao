@@ -8,17 +8,17 @@ Busca Avançada
 
 Notícias
 
-Comercialização (1)
+Comercialização (0)
 
-Consumo (1)
+Consumo (0)
 
-Distribuição (1)
+Distribuição (0)
 
-Geração (1)
+Geração (0)
 
-Mercado (1)
+Mercado (0)
 
-2 Documentos listados
+0 Documentos listados
 
 Ordenados por
 
@@ -34,27 +34,13 @@ Resultados por página
 
 100
 
-NOTICIAS
-
-[Confira a apresentação e o vídeo do Encontro do PLD realizado em 16/12](https://www.ccee.org.br/-/confira-a-apresentacao-e-o-video-do-encontro-do-pld-realizado-em-16-12)
-
-Evento apresentou análises de comportamento do preço e projeções
-
-Publicado em: 18/12/2026
-
-NOTICIAS
-
-[Mercado Livre de Energia: o que muda depois da migração?](https://www.ccee.org.br/-/mercado-livre-de-energia-o-que-muda-depois-da-migracao-)
-
-Último episódio da websérie da CCEE apresenta a experiência de uma empresa que aderiu ao modelo
-
-Publicado em: 18/12/2026
+Nenhum resultado foi encontrado, por favor verifique o termo digitado e refaça a busca
 
 1 de 1
 
 Loading...
 
-[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=18%2F12%2F2026&dtFim=21%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
+[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=21%2F12%2F2026&dtFim=22%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
 
 Menu de Navegação
 

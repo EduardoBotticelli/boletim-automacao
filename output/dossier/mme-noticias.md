@@ -51,6 +51,24 @@ Aplicar
 
 Energia, Minerais e Combustíveis
 
+[MME avança em iniciativas para exportação de energia](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-avanca-em-iniciativas-para-exportacao-de-energia)
+
+22/12/2026
+
+-
+Portarias publicadas nesta segunda-feira (21/12) fazem parte da política de integração elétrica regional e da transição energética, racionalizando o uso dos recursos do SIN e promover ganhos econômicos para o consumidor brasileiro
+
+Energia, Minerais e Combustíveis
+
+[MME encaminha decreto que regulamenta o marco legal das eólicas offshore e destrava primeiras rodadas de cessão no Brasil](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-encaminha-decreto-que-regulamenta-o-marco-legal-das-eolicas-offshore-e-destrava-primeiras-rodadas-de-cessao-no-brasil)
+
+21/12/2026
+
+-
+Proposta desburocratiza processos, institui declaração única de interferência e define regras para a oferta permanente e planejada de áreas marítimas
+
+Energia, Minerais e Combustíveis
+
 [Setor de distribuição de energia elétrica gera quase 10 mil empregos formais nos últimos 4 anos e prepara novo ciclo de contratações](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/setor-de-distribuicao-de-energia-eletrica-gera-quase-10-mil-empregos-formais-nos-ultimos-4-anos-e-prepara-novo-ciclo-de-contratacoes)
 
 17/12/2026
@@ -78,7 +96,7 @@ Grupo reuniu representantes de órgãos públicos, associações e empresas para
 
 CMSE
 
-[CMSE aprova metodologia e orientações sobre aversão ao risco dos modelos computacionais do setor elétrico](https://www.gov.br/mme/pt-br/assuntos/noticias/cmse-aprova-metodologia-e-orientacoes-sobre-aversao-ao-risco-dos-modelos-computacionais-do-setor-eletrico)
+[CMSE aprova metodologia e orientações sobre aversão ao risco dos modelos computacionais do setor elétrico](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/cmse-aprova-metodologia-e-orientacoes-sobre-aversao-ao-risco-dos-modelos-computacionais-do-setor-eletrico)
 
 16/12/2026
 
@@ -114,7 +132,7 @@ Entrada em operação da Plataforma CGOB marca avanço na implementação da Lei
 
 Energia, Minerais e Combustíveis
 
-[MME assume coordenação de instâncias estratégicas do CIMCE](https://www.gov.br/mme/pt-br/assuntos/noticias/mme-assume-coordenacao-de-instancias-estrategicas-do-cimce)
+[MME assume coordenação de instâncias estratégicas do CIMCE](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-assume-coordenacao-de-instancias-estrategicas-do-cimce)
 
 14/12/2026
 
@@ -132,7 +150,7 @@ Iniciativa reúne 30 medidas em cinco eixos estratégicos para viabilizar a ado�
 
 LUZ PARA TODOS
 
-[MME firma sete novos contratos e formaliza aditivos no Luz para Todos para atender cerca de 80 mil famílias em 15 estados](https://www.gov.br/mme/pt-br/assuntos/noticias/mme-firma-sete-novos-contratos-e-formaliza-aditivos-no-luz-para-todos-para-atender-cerca-de-80-mil-familias-em-15-estados)
+[MME firma sete novos contratos e formaliza aditivos no Luz para Todos para atender cerca de 80 mil famílias em 15 estados](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-firma-sete-novos-contratos-e-formaliza-aditivos-no-luz-para-todos-para-atender-cerca-de-80-mil-familias-em-15-estados)
 
 11/12/2026
 
@@ -300,24 +318,6 @@ Energia, Minerais e Combustíveis
 
 -
 Em workshop no Rio de Janeiro promovido pela IHA e pelo BNDES, ministério defende harmonização de critérios ambientais e regulatórios para impulsionar a tecnologia
-
-Energia, Minerais e Combustíveis
-
-[Brasil compartilha experiências em transição energética com países da América Latina e do Caribe](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/brasil-compartilha-experiencias-em-transicao-energetica-com-paises-da-america-latina-e-do-caribe)
-
-03/12/2026
-
--
-Em evento promovido em parceria com a Cepal e a EPE, MME apresentou políticas públicas que conciliam segurança energética, descarbonização, desenvolvimento econômico e inclusão social
-
-Energia, Minerais e Combustíveis
-
-[Primeiro leilão de baterias do Brasil impulsiona a indústria nacional com R$ 14,9 bilhões em investimentos](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/primeiro-leilao-de-baterias-do-brasil-impulsiona-a-industria-nacional-com-r-14-9-bilhoes-em-investimentos)
-
-03/12/2026
-
--
-Com exigência de montagem, testes e engenharia no país, certame contratou 69 projetos de 17 empresas em nove estados, com forte concorrência, deságio médio de 53,58% e economia de R$ 33,57 bilhões para os consumidores
 
 «
 Anterior

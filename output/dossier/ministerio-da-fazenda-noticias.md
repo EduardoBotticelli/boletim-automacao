@@ -49,6 +49,44 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+ARRECADAÇÃO
+
+[Arrecadação das receitas federais em novembro soma R$ 253,9 bilhões, mostra levantamento da RFB](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arrecadacao-das-receitas-federais-em-novembro-soma-r-253-9-bilhoes-mostra-levantamento-da-rfb)
+
+21/12/2026
+
+-
+Resultado representa alta nominal de 11,98% e real de 6,84% na comparação com o mesmo mês de 2025
+
+Tags:
+
+[RECEITAS FEDERAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITAS%20FEDERAIS)
+
+[ACUMULADO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ACUMULADO)
+
+[VARIAÇÃO PERCENTUAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=VARIA%C3%87%C3%83O%20PERCENTUAL)
+
+[ESTIMATIVA MENSAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ESTIMATIVA%20MENSAL)
+
+TRANSPARÊNCIA
+
+[Tesouro Nacional publica o calendário de divulgações para o ano que vem](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-publica-o-calendario-de-divulgacoes-para-o-ano-que-vem)
+
+21/12/2026
+
+-
+Confira as datas previstas para divulgação dos relatórios, boletins e decretos de responsabilidade do órgão em 2027
+
+Tags:
+
+[PREVISIBILIDADE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PREVISIBILIDADE)
+
+[BOLETINS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BOLETINS)
+
+[RELATÓRIOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RELAT%C3%93RIOS)
+
+[DECRETOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=DECRETOS)
+
 CONTAS PÚBLICAS
 
 [Tesouro Nacional estima necessidade de R$ 2,17 trilhões para financiar o Governo Federal em 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-estima-necessidade-de-r-2-17-trilhoes-para-financiar-o-governo-federal-em-2027)
@@ -560,44 +598,6 @@ Tags:
 [INSTRUMENTOS FINANCEIROS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INSTRUMENTOS%20FINANCEIROS)
 
 [ECONOMIA CIRCULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ECONOMIA%20CIRCULAR)
-
-COMBATE À SONEGAÇÃO
-
-[Operação Blefe apura indícios de crimes tributário e financeiro no setor de apostas online](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/operacao-blefe-apura-indicios-de-crimes-tributario-e-financeiro-no-setor-de-apostas-online)
-
-15/12/2026
-
--
-Receita Federal e Ministério Público Federal cumprem 16 mandados de busca e apreensão em três estados, além do bloqueio de 228 milhões de reais
-
-Tags:
-
-[COMBATE À SONEGAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=COMBATE%20%C3%80%20SONEGA%C3%87%C3%83O%20)
-
-[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL)
-
-[MINISTÉRIO PÚBLICO FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MINIST%C3%89RIO%20P%C3%9ABLICO%20FEDERAL)
-
-[OPERAÇÃO BLEFE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OPERA%C3%87%C3%83O%20BLEFE)
-
-[APOSTAS ONLINE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=APOSTAS%20ONLINE)
-
-ENTES SUBNACIONAIS
-
-[Tesouro honra em novembro R$ 972,27 milhões em dívidas garantidas pela União](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-honra-em-novembro-r-972-27-milhoes-em-dividas-garantidas-pela-uniao)
-
-15/12/2026
-
--
-Desde 2016, União realizou pagou R$ 91,32 bilhões para honrar garantias em operações de crédito de estados e municípios
-
-Tags:
-
-[ENTES SUBNACIONAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ENTES%20SUBNACIONAIS)
-
-[GARANTIAS HONRADAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GARANTIAS%20HONRADAS)
-
-[DÍVIDAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=D%C3%8DVIDAS)
 
 «
 Anterior

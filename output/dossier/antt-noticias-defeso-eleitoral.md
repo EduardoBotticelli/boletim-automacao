@@ -49,6 +49,60 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+REGULAÇÃO ECONÔMICA
+
+[ANTT divulga nova metodologia do WACC regulatório para concessões rodoviárias federais](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-divulga-nova-metodologia-do-wacc-regulatorio-para-concessoes-rodoviarias-federais)
+
+21/12/2026
+
+-
+Novo marco normativo entra em vigor em 1º de janeiro de 2027 e traz aperfeiçoamentos técnicos, simplificação de regras e mais transparência aos processos regulatórios
+
+CONCESSÕES RODOVIÁRIAS | BR-116/SP/PR
+
+[ANTT e EPR assinam termo aditivo para modernizar a Régis Bittencourt, com mais de R$ 7 bilhões em investimentos](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-e-epr-assinam-termo-aditivo-para-modernizar-a-regis-bittencourt-com-mais-de-r-7-bilhoes-em-investimentos)
+
+21/12/2026
+
+-
+Contrato prevê ampliação da capacidade da rodovia, construção de túneis e melhorias na segurança viária. Nova tarifa e isenção de pedágio para motocicletas estão em vigor desde 19 de dezembro
+
+FERROVIAS
+
+[ANTT conclui sessões presenciais sobre prorrogação da concessão da Ferrovia Transnordestina](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-conclui-sessoes-presenciais-sobre-prorrogacao-da-concessao-da-ferrovia-transnordestina)
+
+21/12/2026
+
+-
+Proposta prevê R$ 5,8 bilhões em investimentos e prorrogação do contrato por mais 30 anos. Sociedade pode enviar contribuições até 15/01/2027.
+
+RODOVIAS
+
+[ANTT autoriza cinco novos pórticos de pedágio eletrônico no Paraná, com passagem sem cancelas e isenção para motocicletas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-autoriza-cinco-novos-porticos-de-pedagio-eletronico-no-parana-com-passagem-sem-cancelas-e-isencao-para-motocicletas)
+
+21/12/2026
+
+-
+Sistema Free Flow será implantado nas rodovias BR-272, BR-376 e PR-323. Motoristas terão até 30 dias para realizar o pagamento e poderão contar com descontos progressivos para usuários frequentes
+
+RODOVIAS | INOVAÇÃO E SERVIÇOS AOS USUÁRIOS
+
+[Rodovias concedidas do Paraná passam a contar com nove novas estações de recarga para veículos elétricos](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/rodovias-concedidas-do-parana-passam-a-contar-com-nove-novas-estacoes-de-recarga-para-veiculos-eletricos-1)
+
+21/12/2026
+
+-
+Nove estações estão disponíveis nas bases de atendimento da Via Araucária; iniciativa adicional ao contrato oferece mais opções de recarga para motoristas que percorrem as rodovias do estado
+
+RODOVIAS | INFRAESTRUTURA E SEGURANÇA
+
+[ANTT acompanha liberação antecipada de 32 km de terceiras faixas na BR-277 para a temporada de verão](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-acompanha-liberacao-antecipada-de-32-km-de-terceiras-faixas-na-br-277-para-a-temporada-de-verao)
+
+21/12/2026
+
+-
+Ampliação entre Curitiba e São José dos Pinhais reforça a capacidade de tráfego nos dois sentidos da rodovia, um dos principais corredores de acesso ao litoral paranaense
+
 RODOVIAS | LEILÕES E CONCESSÕES
 
 [Warehouse Infra Rodovias vence último leilão rodoviário de 2026 da ANTT com deságio de 19,45%](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/warehouse-infra-rodovias-vence-ultimo-leilao-rodoviario-de-2026-da-antt-com-desagio-de-19-45)
@@ -265,60 +319,6 @@ SEGURANÇA VIÁRIA | EXPOSIÇÃO FOTOGRÁFICA
 -
 Mostra “Ninguém ficou pelo caminho” reúne registros da atuação integrada na Via Dutra e na Rota da Luz e destaca o cuidado com a vida dos peregrinos
 
-FERROVIAS
-
-[ANTT debate prorrogação da concessão da Ferrovia Transnordestina Logística com previsão de R$ 5,8 bilhões em investimentos](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-debate-prorrogacao-da-concessao-da-ferrovia-transnordestina-logistica-com-previsao-de-r-5-8-bilhoes-em-investimentos)
-
-09/12/2026
-
--
-Proposta prevê a extensão do contrato por mais 30 anos, com foco na modernização da infraestrutura ferroviária, na segurança operacional e no fortalecimento da logística nos estados do Maranhão, Piauí e Ceará
-
-TRANSPARÊNCIA
-
-[ANTT disponibiliza plataforma pública para acompanhamento de obras em rodovias concedidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-disponibiliza-plataforma-publica-para-acompanhamento-de-obras-em-rodovias-concedidas)
-
-09/12/2026
-
--
-Sigicor Público reúne informações sobre os investimentos nas concessões rodoviárias federais, permite consultar percentuais de execução, registros fotográficos e localização das obras e amplia a transparência dos investimentos em infraestrutura.
-
-RECONHECIMENTO INSTITUCIONAL
-
-[PRÊMIO ANTT DESTAQUES 2026](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/premio-antt-destaques-2026)
-
-09/12/2026
-
--
-Uma noite de celebração, encontros e reconhecimento
-
-PRÊMIO ANTT DESTAQUES 2026
-
-[ANTT celebra a excelência no transporte terrestre e premia os vencedores do Destaques 2026](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-celebra-a-excelencia-no-transporte-terrestre-e-premia-os-vencedores-do-destaques-2026)
-
-09/12/2026
-
--
-Em sua quarta edição, premiação reconhece iniciativas em 27 categorias e valoriza projetos que contribuem para a segurança, a inovação e a qualidade dos serviços prestados à sociedade
-
-TREM DE ALTA VELOCIDADE
-
-[ANTT reúne gigantes europeias interessadas no trem de alta velocidade entre Rio e São Paulo](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-reune-gigantes-europeias-interessadas-no-trem-de-alta-velocidade-entre-rio-e-sao-paulo)
-
-09/12/2026
-
--
-Encontro discutiu a estruturação do empreendimento, a segurança jurídica dos investimentos e o desenvolvimento de estudos de viabilidade para a ligação ferroviária de passageiros
-
-SEGURANÇA VIÁRIA
-
-[ANTT coordena quase 1,8 mil ações educativas e alcança mais de 3,3 milhões de pessoas nas rodovias](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-coordena-quase-1-8-mil-acoes-educativas-e-alcanca-mais-de-3-3-milhoes-de-pessoas-nas-rodovias-1)
-
-09/12/2026
-
--
-Acompanhamento do Programa Vias Seguras destaca a atuação de 34 concessionárias em ações educativas de segurança viária entre julho e setembro de 2026
-
 «
 Anterior
 
@@ -338,7 +338,7 @@ Anterior
 
 ...
 
-[14](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt?b_start:int=390)
+[15](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt?b_start:int=420)
 
 [Próximo »](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt?b_start:int=30)
 

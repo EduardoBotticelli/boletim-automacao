@@ -49,6 +49,45 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+NOTA CONJUNTA MAPA/MRE
+
+[Abertura de mercado agropecuário para o Brasil na Turquia](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-na-turquia)
+
+21/12/2026
+
+-
+Com este anúncio, o agronegócio brasileiro alcança 737 aberturas de mercado em 102 destinos desde o início de 2023
+
+Tags:
+
+[Aberturas de mercado](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Aberturas%20de%20mercado)
+
+PROMAQ
+
+[Mapa entrega 13 máquinas agrícolas a dez municípios do Rio de Janeiro](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-entrega-13-maquinas-agricolas-a-dez-municipios-do-rio-de-janeiro)
+
+21/12/2026
+
+-
+Equipamentos destinados por meio do Promaq vão reforçar a infraestrutura rural e apoiar a produção agropecuária fluminense
+
+Tags:
+
+[Rio de Janeiro](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Rio%20de%20Janeiro)
+
+PRONER
+
+[Mapa destina mais de R$ 7,5 milhões para pavimentação de estrada rural em Gaspar (SC)](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-mais-de-r-7-5-milhoes-para-pavimentacao-de-estrada-rural-em-gaspar-sc)
+
+21/12/2026
+
+-
+Investimento vai melhorar as condições de mobilidade e segurança e facilitar o escoamento da produção agropecuária no município
+
+Tags:
+
+[Santa Catarina](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Santa%20Catarina)
+
 BALANÇO 2023-2026
 
 [Ministro André de Paula destaca avanços no setor agropecuário e enfatiza crescimento exponencial do agro nos últimos quatro anos](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-destaca-avancos-no-setor-agropecuario-em-seu-mandato-e-enfatiza-crescimento-exponencial-do-agro-nos-ultimos-quatro-anos)
@@ -430,45 +469,6 @@ Tags:
 [SPA](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=SPA)
 
 [Mapa](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mapa)
-
-AVISO DE PAUTA
-
-[Ministro André de Paula lança Prêmio AgroMulher](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-lanca-premio-agromulher)
-
-11/12/2026
-
--
-Iniciativa busca reconhecer, valorizar e dar visibilidade à atuação de mulheres que contribuem para o desenvolvimento do agro brasileiro
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-DEFESA AGROPECUÁRIA
-
-[Seminário discute avanços e desafios da Lei do Autocontrole e o futuro da defesa agropecuária](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/seminario-discute-avancos-e-desafios-da-lei-do-autocontrole-e-o-futuro-da-defesa-agropecuaria)
-
-11/12/2026
-
--
-Encontro promovido pela Secretaria de Defesa Agropecuária reuniu gestores, superintendentes federais de Agricultura e representantes do setor privado para debater a implementação da legislação e a modernização dos serviços
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
-
-TECNOLOGIA
-
-[Mapa participa da assinatura do Protocolo de Intenções para ampliação do TerraClass Brasil](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-participa-da-assinatura-do-protocolo-de-intencoes-para-ampliacao-do-terraclass-brasil)
-
-11/12/2026
-
--
-Iniciativa prevê a integração de dados e a ampliação do monitoramento do uso e da cobertura da terra para os seis biomas brasileiros
-
-Tags:
-
-[Distrito Federal](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Distrito%20Federal)
 
 «
 Anterior

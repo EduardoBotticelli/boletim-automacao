@@ -64,6 +64,33 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[Estudo da EPE aponta oferta de etanol entre 46,0 e 58,6 bilhões de litros em 2036](https://www.epe.gov.br/pt/imprensa/noticias/estudo-da-epe-aponta-oferta-de-etanol-entre-46-0-e-58-6-bilhoes-de-litros-em-2036)
+
+21/12/2026 -
+A EPE publicou a décima primeira edição da Nota Técnica Cenários de Oferta de Etanol e Demanda do Ciclo Otto. Segundo o estudo, a oferta de etanol no Brasil poderá chegar a valores entre 46,0 bilhões e 58,6 bilhões de litros em 2036, nos cenários de crescimento baixo e alto, respectivamente. O etanol de milho deve representar entre 40% e 44% da oferta total ao final do período. Os investimentos estimados em novos projetos e ampliações de usinas variam de R$ 26,8 bilhões a R$ 52,4 bilhões, conforme o cenário.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[Boletim do Consumo de Eletricidade: comércio e residências lideram alta no 3º trimestre de 2026](https://www.epe.gov.br/pt/imprensa/noticias/boletim-do-consumo-de-eletricidade-comercio-e-residencias-lideram-alta-no-3-trimestre-de-2026)
+
+21/12/2026 -
+A EPE publicou a 27ª edição do Boletim Trimestral do Consumo de Eletricidade, com dados referentes ao terceiro trimestre de 2026. O consumo nacional de energia elétrica cresceu 4,1% em relação ao mesmo período de 2025, acelerando em relação à expansão de 2,6% registrada no trimestre anterior.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[EPE lança séries históricas com R$ 1,6 trilhão em investimentos no setor elétrico entre 2010 e 2025](https://www.epe.gov.br/pt/imprensa/noticias/epe-lanca-series-historicas-com-r-1-6-trilhao-em-investimentos-no-setor-eletrico-entre-2010-e-2025)
+
+21/12/2026 -
+A Empresa de Pesquisa Energética (EPE) lançou nesta segunda-feira (21/12), em evento virtual, a segunda edição das Séries Históricas de Investimento em Energia Elétrica. O estudo reconstrói, ano a ano, quanto o país investiu no setor entre 2010 e 2025: R$ 1,6 trilhão, cerca de R$ 99 bilhões em média por ano.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
 [Como escolher as perguntas que vão orientar o futuro da energia?](https://www.epe.gov.br/pt/imprensa/noticias/como-escolher-as-perguntas-que-vao-orientar-o-futuro-da-energia-)
 
 18/12/2026 -
@@ -124,30 +151,6 @@ A Empresa de Pesquisa Energética (EPE) lançou a Nota Técnica “Sistemas de A
 [Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
 [Meio Ambiente](https://www.epe.gov.br/pt/imprensa/noticias/area-8)
 [Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[Responsabilidade social da EPE é reconhecida com Selo Prata do programa Patrocinadores do Futuro](https://www.epe.gov.br/pt/imprensa/noticias/responsabilidade-social-da-epe-e-reconhecida-com-selo-prata-do-programa-patrocinadores-do-futuro)
-
-16/12/2026 -
-Em 2026, as boas práticas de responsabilidade social adotadas pela Empresa de Pesquisa Energética (EPE), no âmbito do Regime de Previdência Complementar, foram reconhecidas com o Selo Prata​ do programa Patrocinadores do Futuro, instituído pelo Ministério da Previdência Social (MPS).
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-
-[EPE publica novas projeções de preços internacionais de gás natural até 2036](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-novas-projecoes-de-precos-internacionais-de-gas-natural-ate-2036)
-
-16/12/2026 -
-A EPE publica a nova edição do Caderno de Estudos sobre Preços de Gás Natural – Projeções Internacionais, que apresenta análises atualizadas do mercado mundial de gás natural e projeções de preços para a Europa e a Ásia até 2036.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[EPE e delegação dos Países Baixos discutem oportunidades de cooperação na transição energética](https://www.epe.gov.br/pt/imprensa/noticias/epe-e-delegacao-dos-paises-baixos-discutem-oportunidades-de-cooperacao-na-transicao-energetica)
-
-15/12/2026 -
-A Empresa de Pesquisa Energética (EPE) recebeu, em 10 de dezembro, no Rio de Janeiro, uma delegação dos Países Baixos para discutir as perspectivas do setor energético brasileiro e explorar oportunidades de cooperação bilateral.
-
-[Planejamento Energético](https://www.epe.gov.br/pt/imprensa/noticias/area-6)
-[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
 
 «
 

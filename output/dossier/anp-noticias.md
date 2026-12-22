@@ -51,6 +51,48 @@ Aplicar
 
 Energia, Minerais e Combustíveis
 
+[Gás natural: ANP aprova, em caráter excepcional e transitório, oferta de produto firme trimestral](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/tarifas-de-gas-natural)
+
+21/12/2026
+
+-
+Decisão se refere às transportadoras TBG, TSB, GOM, NTS e TAG para o período de 1/1 a 31/3 de 2027.
+
+Energia, Minerais e Combustíveis
+
+[Gás natural: ANP fará consulta pública sobre minuta de acordo de cooperação para Entidade Administradora](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/gas-natural-anp-fara-consulta-publica-sobre-minuta-de-acordo-de-cooperacao-para-entidade-administradora)
+
+21/12/2026
+
+-
+Agente, previsto na Lei do Gás, será responsável por administrar um determinado mercado organizado de gás
+
+Energia, Minerais e Combustíveis
+
+[ANP fará consulta e audiência públicas sobre descontinuidade da atividade de formulação de gasolina e óleo diesel](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-fara-consulta-e-audiencia-publicas-sobre-descontinuidade-da-atividade-de-formulacao-de-gasolina-e-oleo-diesel)
+
+21/12/2026
+
+Etanol
+
+[ANP fará nova consulta e audiência públicas sobre especificação do etanol para uso aquaviário](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-fara-nova-consulta-e-audiencia-publicas-sobre-especificacao-do-etanol-para-uso-aquaviario)
+
+21/12/2026
+
+-
+Proposta prevê a utilização facultativa do etanol como combustível para embarcações e o estabelecimento de regras para sua qualidade e comercialização.
+
+Energia, Minerais e Combustíveis
+
+[ANP aprova consulta pública sobre regras para o uso voluntário de biodiesel](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-consulta-publica-sobre-regras-para-o-uso-voluntario-de-biodiesel)
+
+21/12/2026
+
+-
+Proposta adequa as normas à Lei do Combustível do Futuro
+
+Energia, Minerais e Combustíveis
+
 [Reunião de Diretoria da ANP nº 1.197 será retomada na segunda-feira (21/12)](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/reuniao-de-diretoria-da-anp-no-1-197-sera-retomada-na-segunda-feira-21-12)
 
 18/12/2026
@@ -255,42 +297,6 @@ Energia, Minerais e Combustíveis
 
 -
 Edição incorpora o decreto regulamentador e cria registro para produtores dispensados de autorização
-
-Energia, Minerais e Combustíveis
-
-[ANP prorroga até 11/12 a consulta prévia sobre a Agenda Regulatória 2027-2028](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-prorroga-ate-11-12-a-consulta-previa-sobre-a-agenda-regulatoria-2027-2028)
-
-02/12/2026
-
-Energia, Minerais e Combustíveis
-
-[ANP cria novo canal de comunicação para agentes regulados sobre não conformidades em produtos](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-cria-novo-canal-de-comunicacao-para-agentes-regulados-sobre-nao-conformidades-em-produtos)
-
-01/12/2026
-
-Energia, Minerais e Combustíveis
-
-[ANP divulga dados consolidados da produção de petróleo e gás em outubro de 2026](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-divulga-dados-consolidados-da-producao-de-petroleo-e-gas-em-outubro-de-2026)
-
-01/12/2026
-
-Tecnologia e Inovação
-
-[Vencedores do Prêmio ANP de Inovação Tecnológica 2026 serão conhecidos em 3/12](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/vencedores-do-premio-anp-de-inovacao-tecnologica-2026-serao-conhecidos-em-3-12)
-
-30/11/2026
-
--
-Cerimônia de premiação será transmitida ao vivo pelo canal da ANP no YouTube, a partir das 17h.
-
-Energia, Minerais e Combustíveis
-
-[ANP apreende 5 milhões de litros de combustíveis em Goiás](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-apreende-5-milhoes-de-litros-de-combustiveis-em-goias)
-
-27/11/2026
-
--
-Ação aconteceu no município de Senador Canedo, em uma distribuidora de combustíveis que não tinha autorização para funcionamento.
 
 «
 Anterior

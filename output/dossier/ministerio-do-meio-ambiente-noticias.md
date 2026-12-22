@@ -49,6 +49,141 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+ARBORIZAÇÃO URBANA
+
+[MMA firma convênios com dez municípios para ampliar arborização urbana e enfrentar o calor extremo](https://www.gov.br/mma/pt-br/noticias/mma-firma-convenios-com-dez-municipios-para-ampliar-arborizacao-urbana-e-enfrentar-o-calor-extremo)
+
+21/12/2026
+
+-
+Assinatura conclui edital do Fundo Nacional do Meio Ambiente e permite que cidades das cinco regiões do país iniciem projetos da Iniciativa ArborizaCidades
+
+AGROTÓXICOS
+
+[Pronara completa um ano de implementação com painel público de monitoramento](https://www.gov.br/mma/pt-br/noticias/pronara-completa-um-ano-de-implementacao-com-painel-publico-de-monitoramento)
+
+21/12/2026
+
+-
+Ferramenta aprovada pelo comitê gestor permite à sociedade acompanhar as ações do programa. Entregas do MMA em 2026 incluem painel sobre recursos hídricos e canal de apoio a denúncias
+
+POVOS E COMUNIDADES
+
+[MMA participa da construção de formulário que amplia identificação de povos e comunidades tradicionais no Cadastro Único](https://www.gov.br/mma/pt-br/noticias/mma-participa-da-construcao-de-formulario-que-amplia-identificacao-de-povos-e-comunidades-tradicionais-no-cadastro-unico)
+
+21/12/2026
+
+-
+Número de segmentos identificados passará de sete para 28 com novo formulário, lançado em reunião de conselho vinculado ao ministério
+
+MERCADO DE CARBONO
+
+[MMA e Fazenda lançam recomendações para geração de créditos de carbono em terras públicas federais](https://www.gov.br/mma/pt-br/noticias/mma-e-fazenda-lancam-recomendacoes-para-geracao-de-creditos-de-carbono-em-terras-publicas-federais)
+
+21/12/2026
+
+-
+Documento elaborado por grupo de trabalho coordenado pelos ministérios aborda segurança jurídica, integridade ambiental e salvaguardas socioambientais
+
+BIODIVERSIDADE
+
+[MMA avança na construção da estratégia de financiamento da biodiversidade brasileira](https://www.gov.br/mma/pt-br/noticias/mma-avanca-na-construcao-da-estrategia-de-financiamento-da-biodiversidade-brasileira)
+
+21/12/2026
+
+-
+Oficina revisou a estimativa de custos de 40 ações da estratégia nacional e vai subsidiar plano para ampliar os recursos do setor
+
+POVOS E COMUNIDADES
+
+[MMA apresenta avanços do Bolsa Verde e debate perspectivas para 2027–2030 em seminário nacional](https://www.gov.br/mma/pt-br/noticias/mma-apresenta-avancos-do-bolsa-verde-e-debate-perspectivas-para-202720132030-em-seminario-nacional)
+
+21/12/2026
+
+-
+Programa beneficiou 89 mil famílias em 2026 e conta com mais de 86 mil famílias ativas em 463 territórios, com 86% dos beneficiários vivendo em áreas com mais de 90% de cobertura de vegetação nativa
+
+QUALIDADE DO AR
+
+[MMA lança atualização do Guia Técnico para o Monitoramento e Avaliação da Qualidade do Ar](https://www.gov.br/mma/pt-br/noticias/mma-lanca-atualizacao-do-guia-tecnico-para-o-monitoramento-e-avaliacao-da-qualidade-do-ar)
+
+21/12/2026
+
+-
+Construído com estados e Distrito Federal, documento orienta a produção de dados comparáveis em todo o país para apoiar a proteção da saúde da população
+
+SUSTENTABILIDADE
+
+[MMA reforça lente climática em debate sobre Transformação Ecológica e sustentabilidade das contas públicas](https://www.gov.br/mma/pt-br/noticias/mma-reforca-lente-climatica-em-debate-sobre-transformacao-ecologica-e-sustentabilidade-das-contas-publicas)
+
+21/12/2026
+
+-
+Mesa técnica reuniu especialistas para discutir o uso mais eficiente dos recursos públicos, o aperfeiçoamento de instrumentos de financiamento e a mobilização de investimentos para a transição ecológica
+
+REDUÇÃO DE EMISSÕES
+
+[Projeto lançado na USP vai reduzir emissões de mercúrio e CO₂ na indústria do cimento](https://www.gov.br/mma/pt-br/noticias/projeto-lancado-na-usp-vai-reduzir-emissoes-de-mercurio-e-co2-na-industria-do-cimento)
+
+21/12/2026
+
+-
+Iniciativa liderada pelo governo federal, com apoio da UNIDO e financiamento do GEF, prevê investimentos de US$ 12 milhões, implantação de planta-piloto e desenvolvimento de tecnologias para o setor
+
+POLÍTICA PÚBLICA
+
+[Câmara aprova Política Nacional de Arborização Urbana](https://www.gov.br/mma/pt-br/noticias/camara-aprova-politica-nacional-de-arborizacao-urbana)
+
+21/12/2026
+
+-
+Proposta estabelece diretrizes para ampliar e proteger a cobertura arbórea nas cidades, fortalece o planejamento municipal e segue para análise do Senado
+
+OCEANO
+
+[Coordenado pelo MMA, novo Plano Nacional de Gerenciamento Costeiro é aprovado após 29 anos](https://www.gov.br/mma/pt-br/noticias/coordenado-pelo-mma-novo-plano-nacional-de-gerenciamento-costeiro-e-aprovado-apos-29-anos)
+
+21/12/2026
+
+-
+O novo Plano vai orientar o uso sustentável da zona costeira e a proteção de seus ecossistemas e comunidades entre 2027 e 2036
+
+VEGETAÇÃO NATIVA
+
+[Conaveg homologa 65 Territórios da Restauração e aprova resolução sobre recuperação da vegetação nativa integrada a sistemas produtivos](https://www.gov.br/mma/pt-br/noticias/conaveg-homologa-65-territorios-da-restauracao-e-aprova-resolucao-sobre-recuperacao-da-vegetacao-nativa-integrada-a-sistemas-produtivos)
+
+21/12/2026
+
+-
+Na 2ª Reunião Extraordinária de 2026, a Comissão aprovou também ajustes na metodologia de monitoramento e o primeiro relatório do Planaveg, que aponta 8,3 milhões de hectares em processo de recuperação
+
+SEGURANÇA HÍDRICA
+
+[MMA defende cooperação internacional na gestão das águas com respeito à soberania e às realidades locais](https://www.gov.br/mma/pt-br/noticias/mma-defende-cooperacao-internacional-na-gestao-das-aguas-com-respeito-a-soberania-e-as-realidades-locais)
+
+21/12/2026
+
+-
+Na 3ª Conferência da ONU sobre a Água, em Abu Dhabi, Brasil apresenta quatro pilares para a gestão dos recursos hídricos e destaca a integração entre conservação ambiental, infraestrutura e adaptação climática
+
+MATA ATLÂNTICA
+
+[Mapa da Lei da Mata Atlântica ganha nova edição com detalhamento 20 vezes maior](https://www.gov.br/mma/pt-br/noticias/mapa-da-lei-da-mata-atlantica-ganha-nova-edicao-com-detalhamento-20-vezes-maior)
+
+21/12/2026
+
+-
+Produzido pelo IBGE em parceria com o MMA, o mapa mostra com mais precisão onde se aplicam as regras de proteção do bioma e serve de referência oficial para licenciamento, fiscalização e políticas públicas
+
+MANCHAS DE ÓLEO
+
+[Governo Federal identifica redução das ocorrências de óleo no litoral do Nordeste e mantém monitoramento nos três estados](https://www.gov.br/mma/pt-br/noticias/governo-federal-identifica-reducao-das-ocorrencias-de-oleo-no-litoral-do-nordeste-e-mantem-monitoramento-nos-tres-estados)
+
+21/12/2026
+
+-
+Nos trechos atingidos vistoriados no domingo, os resíduos cobrem menos de 1% da faixa de areia, menor grau de presença de óleo na escala adotada pelo Ibama. Não foram identificadas manchas no mar
+
 MANCHAS DE ÓLEO
 
 [Governo Federal amplia monitoramento do litoral do Nordeste e não identifica agravamento da ocorrência de óleo](https://www.gov.br/mma/pt-br/noticias/governo-federal-amplia-monitoramento-do-litoral-do-nordeste-e-nao-identifica-agravamento-da-ocorrencia-de-oleo)
@@ -183,135 +318,6 @@ PROTEÇÃO AMBIENTAL
 
 -
 Projeto GEF Áreas Privadas apoiou a criação de 18 reservas particulares que somam cerca de 2,5 mil hectares nos dois biomas
-
-BIOECONOMIA
-
-[Fundo Amazônia destina R$ 96,6 milhões para fortalecer organizações comunitárias na Amazônia Legal](https://www.gov.br/mma/pt-br/noticias/fundo-amazonia-destina-r-96-6-milhoes-para-fortalecer-organizacoes-comunitarias-na-amazonia-legal)
-
-17/12/2026
-
--
-Recursos vão apoiar iniciativas elaboradas pelas próprias comunidades, ampliando a geração de renda, a capacidade produtiva e o acesso a mercados de mais de 4 mil pessoas nos nove estados da região
-
-AVISO DE PAUTA
-
-[Fundo Amazônia anuncia R$ 66 milhões para novos projetos em reunião com doadores internacionais no RJ](https://www.gov.br/mma/pt-br/noticias/fundo-amazonia-anuncia-r-66-milhoes-para-novos-projetos-em-reuniao-com-doadores-internacionais-no-rj)
-
-15/12/2026
-
--
-Recursos vão apoiar o combate aos incêndios florestais e ao desmatamento em sete países amazônicos e acelerar a análise do Cadastro Ambiental Rural no Brasil (CAR)
-
-EDUCAÇÃO AMBIENTAL
-
-[Prorrogadas inscrições para primeira etapa da seleção de novas Salas Verdes até 23 de dezembro](https://www.gov.br/mma/pt-br/noticias/prorrogadas-inscricoes-para-primeira-etapa-da-selecao-de-novas-salas-verdes-ate-23-de-dezembro)
-
-15/12/2026
-
--
-Instituições públicas e privadas interessadas em desenvolver ações de educação ambiental devem solicitar acesso ao sistema para participar da chamada pública
-
-AVISO DE PAUTA
-
-[Mercado de carbono: MMA e Fazenda apresentam propostas para projetos em terras da União](https://www.gov.br/mma/pt-br/noticias/mercado-de-carbono-mma-e-fazenda-apresentam-propostas-para-projetos-em-terras-da-uniao)
-
-15/12/2026
-
--
-Quais áreas poderão receber projetos de geração de créditos de carbono e em que condições? Jornalistas poderão questionar os gestores responsáveis pelo estudo nesta terça-feira (15), em Brasília
-
-AVISO DE PAUTA
-
-[MMA, BNDES, MDA e Conab anunciam investimentos em 40 projetos de produção sustentável na Amazônia Legal](https://www.gov.br/mma/pt-br/noticias/mma-bndes-mda-e-conab-anunciam-investimentos-em-40-projetos-de-producao-sustentavel-na-amazonia-legal)
-
-14/12/2026
-
-AVISO DE PAUTA
-
-[MMA apresenta no Jardim Botânico do Rio de Janeiro novos dados sobre espécies ameaçadas de extinção e lança catálogo da biodiversidade brasileira](https://www.gov.br/mma/pt-br/noticias/mma-apresenta-no-jardim-botanico-do-rio-de-janeiro-novos-dados-sobre-especies-ameacadas-de-extincao-e-lanca-catalogo-da-biodiversidade-brasileira)
-
-14/12/2026
-
--
-Ministro João Paulo Capobianco concede entrevista coletiva nesta quinta-feira (17/12), às 9h, sobre as novas iniciativas de conservação da biodiversidade
-
-NOTA DE PESAR
-
-[Nota de pesar pelo falecimento do cacique Raoni Metyktire](https://www.gov.br/mma/pt-br/noticias/nota-de-pesar-pelo-falecimento-do-cacique-raoni-metyktire)
-
-14/12/2026
-
-COOPERAÇÃO INTERNACIONAL
-
-[Brasil sedia diálogo internacional sobre redução de metano e óxido nitroso na agropecuária e nos resíduos](https://www.gov.br/mma/pt-br/noticias/brasil-sedia-dialogo-internacional-sobre-reducao-de-metano-e-oxido-nitroso-na-agropecuaria-e-nos-residuos)
-
-14/12/2026
-
--
-Encontro encerra o primeiro ciclo de três anos de cooperação entre MMA, Mapa e a Coalizão Clima e Ar Limpo do Programa das Nações Unidas para o Meio Ambiente e abre nova etapa de fortalecimento institucional
-
-RESILIÊNCIA CLIMÁTICA
-
-[MMA lança primeira avaliação sobre a implementação dos Indicadores de Adaptação de Belém](https://www.gov.br/mma/pt-br/noticias/mma-lanca-primeira-avaliacao-sobre-a-implementacao-dos-indicadores-de-adaptacao-de-belem)
-
-11/12/2026
-
--
-Estudo mostra que 250 ações do Plano Clima Adaptação têm relação direta com 47 dos 59 indicadores adotados na COP30 e que o Brasil já tem base de dados para acompanhar 18 deles
-
-VEGETAÇÃO NATIVA
-
-[Brasil tem 8,3 milhões de hectares em processo de recuperação da vegetação nativa](https://www.gov.br/mma/pt-br/noticias/brasil-tem-8-3-milhoes-de-hectares-em-processo-de-recuperacao-da-vegetacao-nativa)
-
-11/12/2026
-
--
-A área representa 69% da meta nacional até 2030 e contribui para o cumprimento dos compromissos climáticos do país. Novo sistema permite à sociedade acompanhar a recuperação da vegetação nos seis biomas brasileiros
-
-EDUCAÇÃO AMBIENTAL
-
-[MMA finaliza primeira etapa da seleção de novas Salas Verdes em 16 de dezembro](https://www.gov.br/mma/pt-br/noticias/mma-finaliza-primeira-etapa-da-selecao-de-novas-salas-verdes-em-16-de-dezembro)
-
-10/12/2026
-
--
-Instituições públicas e privadas interessadas em desenvolver ações de educação ambiental devem solicitar acesso ao sistema para participar da chamada pública
-
-BIODIVERSIDADE MARINHA
-
-[MMA apresenta sistema inédito de classificação e mapeamento dos habitats do fundo marinho brasileiro](https://www.gov.br/mma/pt-br/noticias/mma-apresenta-sistema-inedito-de-classificacao-e-mapeamento-dos-habitats-do-fundo-marinho-brasileiro)
-
-10/12/2026
-
--
-Programa prevê investimento de R$ 17 milhões em três anos e 100 dias de expedições oceanográficas no Maranhão e no Rio Grande do Sul
-
-UNIDADES DE CONSERVAÇÃO
-
-[Em Pirenópolis, MMA reconhece onze RPPNs e o Mosaico dos Veadeiros-Paranã](https://www.gov.br/mma/pt-br/noticias/em-pirenopolis-mma-reconhece-onze-rppns-e-o-mosaico-dos-veadeiros-parana)
-
-09/12/2026
-
--
-As unidades de conservação contribuem para a manutenção da biodiversidade brasileira e ampliam esforços conjuntos entre Estado e sociedade; o Brasil possui mais de 800 RPPNs federais que representam 546 mil hectares preservados
-
-AVISO DE PAUTA
-
-[MMA apresenta balanço nacional da recuperação da vegetação nativa e lança sistema de monitoramento](https://www.gov.br/mma/pt-br/noticias/mma-participa-de-lancamento-do-sinaveg-e-de-assinatura-de-protocolo-do-terraclass-brasil)
-
-09/12/2026
-
--
-O Ministério do Meio Ambiente e Mudança do Clima (MMA) divulga nesta sexta-feira (11/12), em Brasília, quanto o Brasil já avançou rumo à meta de recuperar 12 milhões de hectares de vegetação nativa até 2030. No mesmo evento, ministérios e instituições assinam um protocolo que torna permanente o mapeamento anual do uso e da cobertura da terra no país
-
-POVOS E COMUNIDADES TRADICIONAIS
-
-[Conselho Nacional dos Povos e Comunidades Tradicionais empossa novos conselheiros para o biênio 2026–2028](https://www.gov.br/mma/pt-br/noticias/conselho-nacional-dos-povos-e-comunidades-tradicionais-empossa-novos-conselheiros-para-o-bienio-202620132028)
-
-09/12/2026
-
--
-Pela primeira vez, colegiado preenche todas as cadeiras da sociedade civil, com representação dos 29 segmentos de povos e comunidades tradicionais
 
 «
 Anterior
