@@ -41,6 +41,7 @@ from urllib.parse import urlparse
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import ajustes_templates
+import coleta_dou
 import templates_radar
 
 
@@ -623,6 +624,7 @@ def primeiro_valor(registro, campos):
 
 def aplicar_edicoes(item, decisao):
     atualizado = dict(item)
+    titulo_original = texto_limpo(item.get("titulo"))
     resumo_original = texto_limpo(item.get("resumo"))
 
     mapeamentos = {
@@ -638,8 +640,12 @@ def aplicar_edicoes(item, decisao):
         ],
     }
 
+    titulo_explicitamente_editado = any(
+        bool(texto_limpo(decisao.get(campo)))
+        for campo in ("titulo_editado", "titulo_final", "novo_titulo")
+    )
     resumo_explicitamente_editado = any(
-        decisao.get(campo) is not None
+        bool(texto_limpo(decisao.get(campo)))
         for campo in ("resumo_editado", "resumo_final", "novo_resumo")
     )
     for destino, campos in mapeamentos.items():
@@ -655,6 +661,13 @@ def aplicar_edicoes(item, decisao):
             valor = texto_limpo(valor)
 
         atualizado[destino] = valor
+
+    if titulo_explicitamente_editado or (
+        atualizado.get("titulo")
+        and atualizado.get("titulo") != titulo_original
+        and primeiro_valor(decisao, mapeamentos["titulo"]) is not None
+    ):
+        atualizado["_titulo_editado_humano"] = True
 
     if resumo_explicitamente_editado or (
         atualizado.get("resumo")
@@ -731,6 +744,7 @@ def item_de_decisao(decisao):
         "url": url_segura(base.get("url") or decisao.get("url")),
         "boletins": lista_slugs(base.get("boletins")),
         "origem": "manual",
+        "_titulo_editado_humano": True,
         "_resumo_editado_humano": True,
     }
 
@@ -937,6 +951,382 @@ def remover_duplicados(itens):
     return resultado
 
 
+def _chave_pagina_dou(url):
+    url_limpa = url_segura(url)
+    if not url_limpa:
+        return ""
+    if "pesquisa.in.gov.br" in url_limpa.lower() and "visualiza" in url_limpa.lower():
+        m_dt = re.search(r"[?&]data=([^&]+)", url_limpa, re.I)
+        m_jr = re.search(r"[?&]jornal=(\d+)", url_limpa, re.I)
+        m_pg = re.search(r"[?&]pagina=(\d+)", url_limpa, re.I)
+        if m_dt and m_jr and m_pg:
+            return f"dou:{m_dt.group(1)}|{m_jr.group(1)}|{int(m_pg.group(1))}"
+    return re.sub(r"^https?://", "", url_limpa.rstrip("/").lower())
+
+
+def _separar_titulo_orgao(titulo):
+    t = texto_limpo(titulo)
+    m = re.match(r"^(.*?)\s*\(([^()]+)\)\s*$", t)
+    if m and m.group(1).strip():
+        return m.group(1).strip(), m.group(2).strip()
+    return t, ""
+
+
+def _nucleo_titulo_dou(titulo):
+    nucleo, _ = _separar_titulo_orgao(titulo)
+    nucleo = coleta_dou._normalizar_data_titulo_dou(nucleo)
+    norm = normalizar_texto(nucleo)
+    norm = re.sub(r"\bn\s+(o|os|a|as)\b", lambda m: "n" + m.group(1), norm)
+    return re.sub(r"[^a-z0-9]+", " ", norm).strip()
+
+
+def _pagina_ato_dou(registro):
+    if isinstance(registro, dict):
+        pag = registro.get("pagina")
+        if isinstance(pag, int) and pag > 0:
+            return pag
+        if isinstance(pag, str) and pag.strip().isdigit():
+            return int(pag.strip())
+        dou = registro.get("dou")
+        if isinstance(dou, dict) and isinstance(dou.get("pagina"), int) and dou["pagina"] > 0:
+            return dou["pagina"]
+        url = str(registro.get("url") or "")
+        m = re.search(r"[?&]pagina=(\d+)", url, re.I)
+        if m:
+            return int(m.group(1))
+    return 0
+
+
+def _tipo_e_numero_dou(titulo, tipo_padrao=""):
+    nucleo, _ = _separar_titulo_orgao(titulo)
+    base_tipo = normalizar_texto(tipo_padrao or (nucleo.split()[0] if nucleo.split() else ""))
+    if base_tipo:
+        base_tipo = base_tipo.split()[0]
+    m = re.search(r"n[ºo°]\s*([\d.]+(?:/\d{4})?)", nucleo, re.I)
+    if not m:
+        return None
+    bruto = m.group(1)
+    if "/" in bruto:
+        n_p, a_p = bruto.split("/", 1)
+        dig_p = re.sub(r"\D", "", n_p)
+        num_norm = f"{int(dig_p or 0)}/{a_p.strip()}"
+    else:
+        num_norm = str(int(re.sub(r"\D", "", bruto) or 0))
+    return (base_tipo, num_norm) if base_tipo and num_norm else None
+
+
+def _subtipo_dou_final(item):
+    dou = item.get("dou") if isinstance(item.get("dou"), dict) else {}
+    titulo_norm = normalizar_texto(item.get("titulo"))
+    tipo_norm = normalizar_texto(dou.get("tipo"))
+    if titulo_norm.startswith("retificacao") or "retificacao" in tipo_norm:
+        return "retificacao"
+    return tipo_norm
+
+
+def _numero_inteiro_ato(titulo, numero_explicito=""):
+    num = texto_limpo(numero_explicito)
+    if not num:
+        m = re.search(r"n[ºo°]\s*([\d.]+(?:/\d{4})?)", str(titulo or ""), re.I)
+        num = m.group(1) if m else ""
+    if not num:
+        return ""
+    return re.sub(r"\D", "", num.split("/")[0])
+
+
+def _nota_continuacao_inline(partes, pagina_principal=0):
+    if not partes:
+        return ""
+    pag_pai = int(pagina_principal or 0)
+    pags = sorted({
+        int(p["pagina"])
+        for p in partes
+        if isinstance(p, dict) and p.get("pagina") and int(p["pagina"]) != pag_pai
+    })
+    if len(pags) == 1:
+        return f"+1 pág. de continuação, p. {pags[0]}"
+    if len(pags) >= 2:
+        return f"+{len(pags)} págs. de continuação, págs. {pags[0]}–{pags[-1]}"
+    qtd = len(partes)
+    return f"+{qtd} {'parte' if qtd == 1 else 'partes'} de continuação"
+
+
+def _atualizar_nota_resumo_dou(resumo, partes, pagina_principal=0):
+    base = re.sub(
+        r"\s*\(\+\d+\s+(?:p[aá]ginas?|partes?)\s+de\s+continua[cç][aã]o\s+no\s+DOU[^)]*\)",
+        "",
+        texto_limpo(resumo),
+        flags=re.I,
+    ).rstrip()
+    nota = coleta_dou.nota_continuacao_dou(partes, pagina_principal=pagina_principal)
+    return (base + nota).strip() if nota else base
+
+
+def deduplicar_destaques_dou(itens):
+    """Remove de Destaques do D.O.U. atos ja presentes em DOU Secao 1/3 no mesmo Radar (inclusive em grupos)."""
+    por_pagina_nucleo = set()
+    por_pagina_tipo_num = set()
+
+    for item in itens:
+        fonte = normalizar_texto(item.get("fonte"))
+        if not fonte.startswith("diario oficial da uniao"):
+            continue
+        dou = item.get("dou") if isinstance(item.get("dou"), dict) else {}
+        tipo_padrao = str(dou.get("tipo") or "")
+        pag = _chave_pagina_dou(item.get("url"))
+        if pag:
+            nuc = _nucleo_titulo_dou(item.get("titulo"))
+            if nuc:
+                por_pagina_nucleo.add((pag, nuc))
+            tn = _tipo_e_numero_dou(item.get("titulo"), tipo_padrao)
+            if tn:
+                por_pagina_tipo_num.add((pag, tn))
+        for sub in item.get("atos_do_grupo") or []:
+            if not isinstance(sub, dict):
+                continue
+            pag_sub = _chave_pagina_dou(sub.get("url"))
+            if not pag_sub:
+                continue
+            nuc_sub = _nucleo_titulo_dou(sub.get("titulo"))
+            if nuc_sub:
+                por_pagina_nucleo.add((pag_sub, nuc_sub))
+            tn_sub = _tipo_e_numero_dou(sub.get("titulo"), tipo_padrao)
+            if tn_sub:
+                por_pagina_tipo_num.add((pag_sub, tn_sub))
+
+    saida = []
+    for item in itens:
+        fonte = normalizar_texto(item.get("fonte"))
+        if fonte == "destaques do d.o.u.":
+            pag = _chave_pagina_dou(item.get("url"))
+            nuc = _nucleo_titulo_dou(item.get("titulo"))
+            tn = _tipo_e_numero_dou(item.get("titulo"))
+            if pag and ((nuc and (pag, nuc) in por_pagina_nucleo) or (tn and (pag, tn) in por_pagina_tipo_num)):
+                continue
+        saida.append(item)
+    return saida
+
+
+def _copiar_item_dou(item):
+    copia = dict(item)
+    if isinstance(item.get("dou"), dict):
+        dou_c = dict(item["dou"])
+        if isinstance(dou_c.get("partes_continuacao"), list):
+            dou_c["partes_continuacao"] = [dict(p) for p in dou_c["partes_continuacao"]]
+        copia["dou"] = dou_c
+    if isinstance(item.get("atos_do_grupo"), list):
+        copia["atos_do_grupo"] = [dict(a) if isinstance(a, dict) else a for a in item["atos_do_grupo"]]
+    return copia
+
+
+def _substituir_contagem_grupo_titulo(titulo, nova_qtd, numeros):
+    faixa = coleta_dou.formatar_faixa_numeros(numeros)
+    t = re.sub(r":\s*\d+\s+", f": {nova_qtd} ", texto_limpo(titulo), count=1)
+    t = re.sub(r",\s*n[ºo°]\s*.*$", "", t, flags=re.I).rstrip()
+    return t + faixa
+
+
+def consolidar_itens_dou_radar(itens):
+    """Consolida continuacoes/anexos tecnicos no ato principal dentro do mesmo Radar (avulsos e grupos)."""
+    normais = []
+    tecnicos = []
+
+    for item in itens:
+        eh_grupo = isinstance(item.get("atos_do_grupo"), list) and bool(item.get("atos_do_grupo"))
+        nucleo, _ = _separar_titulo_orgao(item.get("titulo"))
+        if (
+            _eh_secao_dou(item)
+            and not eh_grupo
+            and not item.get("_titulo_editado_humano")
+            and item.get("origem") != "manual"
+            and _subtipo_dou_final(item) != "retificacao"
+            and coleta_dou._eh_nome_arquivo_tecnico(nucleo)
+        ):
+            tecnicos.append(_copiar_item_dou(item))
+        else:
+            normais.append(_copiar_item_dou(item))
+
+    # Parte A: consolidar itens avulsos tecnicos no ato pai (mesmo orgao/subtipo e numero ou pagina proxima).
+    for ch in tecnicos:
+        nucleo_ch, orgao_tit_ch = _separar_titulo_orgao(ch.get("titulo"))
+        dou_ch = ch.get("dou") if isinstance(ch.get("dou"), dict) else {}
+        fonte_ch = normalizar_texto(ch.get("fonte"))
+        orgao_ch = normalizar_texto(dou_ch.get("orgao"))
+        orgao_curto_ch = normalizar_texto(orgao_tit_ch)
+        sub_ch = _subtipo_dou_final(ch)
+        pag_ch = _pagina_ato_dou(ch)
+        num_arq = coleta_dou._numero_de_arquivo_tecnico(nucleo_ch)
+
+        pai = None
+        if num_arq:
+            for cand in normais:
+                if not _eh_secao_dou(cand) or normalizar_texto(cand.get("fonte")) != fonte_ch:
+                    continue
+                if _subtipo_dou_final(cand) != sub_ch:
+                    continue
+                dou_cand = cand.get("dou") if isinstance(cand.get("dou"), dict) else {}
+                _, orgao_tit_cand = _separar_titulo_orgao(cand.get("titulo"))
+                mesmo_org = (
+                    (orgao_ch and normalizar_texto(dou_cand.get("orgao")) == orgao_ch)
+                    or (orgao_curto_ch and normalizar_texto(orgao_tit_cand) == orgao_curto_ch)
+                )
+                if not mesmo_org:
+                    continue
+                if _numero_inteiro_ato(cand.get("titulo")) == num_arq:
+                    pai = cand
+                    break
+        else:
+            melhor_dist = 31
+            for cand in normais:
+                if not _eh_secao_dou(cand) or normalizar_texto(cand.get("fonte")) != fonte_ch:
+                    continue
+                if _subtipo_dou_final(cand) != sub_ch:
+                    continue
+                dou_cand = cand.get("dou") if isinstance(cand.get("dou"), dict) else {}
+                _, orgao_tit_cand = _separar_titulo_orgao(cand.get("titulo"))
+                mesmo_org = (
+                    (orgao_ch and normalizar_texto(dou_cand.get("orgao")) == orgao_ch)
+                    or (orgao_curto_ch and normalizar_texto(orgao_tit_cand) == orgao_curto_ch)
+                )
+                if not mesmo_org:
+                    continue
+                pag_cand = _pagina_ato_dou(cand)
+                dist = pag_ch - pag_cand
+                if pag_cand > 0 and pag_ch > 0 and 0 <= dist < melhor_dist:
+                    melhor_dist = dist
+                    pai = cand
+
+        if pai is not None:
+            dou_pai = pai.setdefault("dou", {})
+            partes = dou_pai.setdefault("partes_continuacao", [])
+            url_ch = url_segura(ch.get("url"))
+            urls_existentes = {url_segura(p.get("url")) for p in partes if isinstance(p, dict)}
+            if not url_ch or url_ch not in urls_existentes:
+                partes.append({
+                    "titulo": coleta_dou.rotulo_ato_grupo(nucleo_ch, tipo=dou_ch.get("tipo", ""), pagina=pag_ch),
+                    "url": url_ch,
+                    "pagina": pag_ch,
+                })
+            pag_pai = _pagina_ato_dou(pai)
+            dou_pai["paginas_continuacao"] = coleta_dou.paginas_continuacao_dou(partes, pag_pai)
+            dou_pai["blocos_continuacao"] = len(partes)
+            if not (pai.get("_resumo_editado_humano") or pai.get("origem") == "manual"):
+                pai["resumo"] = _atualizar_nota_resumo_dou(pai.get("resumo"), partes, pag_pai)
+        else:
+            rot_fb = coleta_dou._fallback_rotulo_dou(dou_ch.get("tipo", ""), pag_ch)
+            ch["titulo"] = f"{rot_fb} ({orgao_tit_ch})" if orgao_tit_ch else rot_fb
+            normais.append(ch)
+
+    # Parte B: consolidar continuacoes tecnicas dentro de atos_do_grupo.
+    resultado = []
+    for item in normais:
+        atos = item.get("atos_do_grupo")
+        if not (_eh_secao_dou(item) and isinstance(atos, list) and atos):
+            resultado.append(item)
+            continue
+        dou_meta = item.get("dou") if isinstance(item.get("dou"), dict) else {}
+        tipo_padrao = str(dou_meta.get("tipo") or "")
+        reais = []
+        chunks = []
+        for sub in atos:
+            if not isinstance(sub, dict):
+                continue
+            tit_sub = texto_limpo(sub.get("titulo"))
+            if coleta_dou._eh_nome_arquivo_tecnico(tit_sub):
+                chunks.append(dict(sub))
+            else:
+                reais.append(dict(sub))
+
+        if not chunks or not reais:
+            resultado.append(item)
+            continue
+
+        cont_por_real = defaultdict(list)
+        orfaos = []
+        for ch in chunks:
+            tit_ch = texto_limpo(ch.get("titulo"))
+            pag_ch = _pagina_ato_dou(ch)
+            num_arq = coleta_dou._numero_de_arquivo_tecnico(tit_ch)
+            pai_idx = None
+            if num_arq:
+                for idx_r, r in enumerate(reais):
+                    if _numero_inteiro_ato(r.get("titulo"), r.get("numero", "")) == num_arq:
+                        pai_idx = idx_r
+                        break
+            else:
+                melhor_dist = 31
+                for idx_r, r in enumerate(reais):
+                    pag_r = _pagina_ato_dou(r)
+                    dist = pag_ch - pag_r
+                    if pag_r > 0 and pag_ch > 0 and 0 <= dist < melhor_dist:
+                        melhor_dist = dist
+                        pai_idx = idx_r
+            if pai_idx is not None:
+                cont_por_real[pai_idx].append({
+                    "titulo": coleta_dou.rotulo_ato_grupo(tit_ch, tipo=tipo_padrao, pagina=pag_ch),
+                    "url": url_segura(ch.get("url")),
+                    "pagina": pag_ch,
+                })
+            else:
+                ch["titulo"] = coleta_dou.rotulo_ato_grupo(tit_ch, tipo=tipo_padrao, pagina=pag_ch)
+                ch["pagina"] = pag_ch
+                orfaos.append(ch)
+
+        if orfaos:
+            reais.extend(orfaos)
+
+        if len(reais) == 1:
+            unico = reais[0]
+            partes = cont_por_real.get(0, [])
+            pag_u = _pagina_ato_dou(unico) or _pagina_ato_dou(item)
+            orgao_curto = texto_limpo(item.get("titulo")).split(":", 1)[0].strip()
+            tit_unico = coleta_dou._normalizar_data_titulo_dou(texto_limpo(unico.get("titulo")))
+            if not (item.get("_titulo_editado_humano") or item.get("origem") == "manual"):
+                item["titulo"] = f"{tit_unico} ({orgao_curto})" if orgao_curto and orgao_curto not in tit_unico else tit_unico
+            if url_segura(unico.get("url")):
+                item["url"] = url_segura(unico["url"])
+            item.pop("atos_do_grupo", None)
+            dou_novo = dict(dou_meta)
+            dou_novo.pop("grupo", None)
+            dou_novo["atos"] = 1
+            dou_novo["pagina"] = pag_u
+            if partes:
+                dou_novo["partes_continuacao"] = partes
+                dou_novo["paginas_continuacao"] = coleta_dou.paginas_continuacao_dou(partes, pag_u)
+                dou_novo["blocos_continuacao"] = len(partes)
+            item["dou"] = dou_novo
+            if not (item.get("_resumo_editado_humano") or item.get("origem") == "manual"):
+                res_limpo = re.sub(
+                    r"^\d+\s+atos\s+[^.]+\.\s*Exemplo(?:\s*\([^)]+\))?:\s*",
+                    "",
+                    texto_limpo(item.get("resumo")),
+                    flags=re.I,
+                )
+                item["resumo"] = _atualizar_nota_resumo_dou(res_limpo, partes, pag_u)
+            resultado.append(item)
+            continue
+
+        # >= 2 atos reais no grupo: manter apenas os atos reais e anotar continuacoes inline.
+        for idx_r, r in enumerate(reais):
+            partes_r = cont_por_real.get(idx_r, [])
+            if partes_r:
+                pag_r = _pagina_ato_dou(r)
+                r["_partes_continuacao"] = partes_r
+                r["_nota_continuacao_inline"] = _nota_continuacao_inline(partes_r, pag_r)
+        item["atos_do_grupo"] = reais
+        dou_novo = dict(dou_meta)
+        dou_novo["atos"] = len(reais)
+        item["dou"] = dou_novo
+        if not (item.get("_titulo_editado_humano") or item.get("origem") == "manual"):
+            nums_reais = [texto_limpo(r.get("numero")) for r in reais]
+            item["titulo"] = _substituir_contagem_grupo_titulo(item.get("titulo"), len(reais), nums_reais)
+        if not (item.get("_resumo_editado_humano") or item.get("origem") == "manual"):
+            item["resumo"] = re.sub(r"^\d+\s+atos\b", f"{len(reais)} atos", texto_limpo(item.get("resumo")), count=1)
+        resultado.append(item)
+
+    return resultado
+
+
 def agrupar_por_radar(itens):
     agrupados = {slug: [] for slug in SLUGS}
 
@@ -946,6 +1336,8 @@ def agrupar_por_radar(itens):
 
     for slug in SLUGS:
         agrupados[slug] = remover_duplicados(agrupados[slug])
+        agrupados[slug] = deduplicar_destaques_dou(agrupados[slug])
+        agrupados[slug] = consolidar_itens_dou_radar(agrupados[slug])
         agrupados[slug].sort(
             key=lambda item: (
                 str(item.get("data_publicacao", "")),
@@ -1204,7 +1596,7 @@ def _trecho_duplicado_dou(resumo, candidato):
 
 
 def _extrair_trecho_substantivo_dou(texto, resumo="", tamanho=900):
-    limpo = _limpar_texto_dou(texto).lstrip(".,;: -–—")
+    limpo = coleta_dou._remover_placeholders_modelo(_limpar_texto_dou(texto).lstrip(".,;: -–—"))
     if not limpo:
         return ""
     candidato = _remover_preambulo_inicio_dou(limpo, exigir_operativo=True)
@@ -1223,28 +1615,8 @@ def _extrair_trecho_substantivo_dou(texto, resumo="", tamanho=900):
     return _cortar_texto_dou(candidato, tamanho)
 
 
-def _rotulo_ato_grupo_dou(titulo_raw):
-    t = _limpar_texto_dou(titulo_raw)
-    if not t or not re.search(r"_\d{2,4}$", t):
-        return t
-    m_res = re.match(r"^([A-Za-zÀ-ÿ]+)_(\d+)(?:_\d+)*?(?:_(\d{4}))?_(\d{2,4})$", t)
-    if m_res:
-        tipo, num, ano, parte = m_res.groups()
-        tipo_leg = "Resolução" if normalizar_texto(tipo) == "resolucao" else tipo.capitalize()
-        suf_ano = f"/{ano}" if ano else ""
-        return f"{tipo_leg} {num}{suf_ano} (parte {int(parte)})"
-    m_parte = re.match(r"^(Resolucao|Portaria|Ato)[ _]+parte\s*(\d+)(?:\s+final)?_(\d{2,4})$", t, re.I)
-    if m_parte:
-        tipo, grp_p, bloco = m_parte.groups()
-        tipo_leg = "Resolução" if normalizar_texto(tipo) == "resolucao" else tipo.capitalize()
-        return f"{tipo_leg} — Parte {int(grp_p)} (bloco {int(bloco)})"
-    m_gen = re.match(r"^(.*?)[_](\d{2,4})$", t)
-    if m_gen:
-        cab, parte = m_gen.groups()
-        cab_limpa = re.sub(r"_+", " ", cab).strip()
-        cab_limpa = re.sub(r"\bresolucao\b", "Resolução", cab_limpa, flags=re.I)
-        return f"{cab_limpa} (parte {int(parte)})"
-    return t
+def _rotulo_ato_grupo_dou(titulo_raw, tipo="", pagina=0):
+    return coleta_dou.rotulo_ato_grupo(_limpar_texto_dou(titulo_raw), tipo=tipo, pagina=pagina)
 
 
 def _eh_item_dou(item):
@@ -1257,7 +1629,9 @@ def _eh_item_dou(item):
 
 
 def _limpar_resumo_dou(resumo, tem_grupo=False):
-    t = re.sub(r"\bn\s+(o|os|a|as)\b", lambda m: "n" + m.group(1), texto_limpo(resumo))
+    t = coleta_dou._remover_placeholders_modelo(
+        re.sub(r"\bn\s+(o|os|a|as)\b", lambda m: "n" + m.group(1), texto_limpo(resumo))
+    )
     if not t:
         return ""
     if tem_grupo:
@@ -1275,7 +1649,7 @@ def _limpar_resumo_dou(resumo, tem_grupo=False):
         t,
         flags=re.I,
     )
-    return texto_limpo(t)
+    return texto_limpo(coleta_dou._remover_placeholders_modelo(t))
 
 
 def _cortar_palavras(texto, limite=45):
@@ -1288,13 +1662,63 @@ def _cortar_palavras(texto, limite=45):
     return limpo[:corte].rstrip(" ,;:-(")
 
 
-def _extrair_identificador_despacho(distintivo):
-    txt = texto_limpo(distintivo)
+_IDENT_FORMAL_DISTINTIVO_RE = (
+    re.compile(r"\bParecer\s+(?:[A-Z0-9/-]+\s+)?n[ºo°]\s*[0-9A-Za-z./-]+(?:/[A-Z0-9-]+)*", re.I),
+    re.compile(r"\b\d{3,6}/\d{4}/[A-Z0-9-]+(?:/[A-Z0-9-]+)*"),
+    re.compile(r"\b\d{5,7}\.\d{6}/\d{4}-\d{2}\b"),
+    re.compile(r"\be-MEC\s*(?:n[ºo°])?\s*\d{5,}\b", re.I),
+)
+_RUIDO_DISTINTIVO_RE = re.compile(
+    r"^(?:\d{1,2}\s+(?:\d{1,2}|[a-z]{1,3}|de|da|do)\b"
+    r"|COORDENADOR-GERAL\b"
+    r"|CREDENCIAMENTOS\b"
+    r"|AUTORIZA[ÇC][ÕO]ES\b"
+    r"|DIRETOR\s+DIRETORIA\b"
+    r"|uso\s+(?:de\s+)?suas\s+atribui"
+    r"|combinado\b"
+    r"|das\s+monografias\b"
+    r"|regulamenta\s+disposto\s+na\s+\d+)",
+    re.I,
+)
+
+
+def _limpar_distintivo_bruto(distintivo, limite=45):
+    txt = coleta_dou._remover_placeholders_modelo(texto_limpo(distintivo))
     if not txt:
         return ""
+    for padrao in _IDENT_FORMAL_DISTINTIVO_RE:
+        m = padrao.search(txt)
+        if m:
+            return _cortar_palavras(m.group(0), max(limite, 38))
+    if _RUIDO_DISTINTIVO_RE.match(txt) or re.search(r"\b\d{1,2}\s+\d{1,2}\s+\d{1,2}\b", txt):
+        return ""
+    txt = re.sub(r"\s+m[êe]s$", "", txt, flags=re.I)
     txt = re.sub(r"\s+\bàs\s+\d{1,2}h.*$", "", txt, flags=re.I)
     txt = re.sub(r"\s+\d{2}\.\d{3}(?:\.\d{3}(?:/\d{4}(?:-\d{1,2})?)?)?$", "", txt)
-    return _cortar_palavras(txt, 38)
+    cortado = _cortar_palavras(txt, limite)
+    tokens = cortado.split()
+    while tokens and normalizar_texto(tokens[-1].strip(".,;:()-")) in coleta_dou._STOPWORDS_DISTINTIVO:
+        tokens.pop()
+    return " ".join(tokens).strip(" .:;,-–—(")
+
+
+def _extrair_identificador_despacho(distintivo):
+    return _limpar_distintivo_bruto(distintivo, limite=38)
+
+
+def _formatar_distintivo_dou(dist_bruto, numero="", pagina=0, nota_cont=""):
+    dist = _limpar_distintivo_bruto(dist_bruto, limite=45)
+    pag = int(pagina or 0) if str(pagina or "").isdigit() or isinstance(pagina, int) else 0
+    nota = texto_limpo(nota_cont)
+    if dist and nota:
+        return f"{dist}; {nota}"
+    if dist:
+        return dist
+    if nota:
+        return f"p. {pag}; {nota}" if pag > 0 and not texto_limpo(numero) else nota
+    if pag > 0 and not texto_limpo(numero):
+        return f"p. {pag}"
+    return ""
 
 
 def _chave_ordem_ato_grupo(ato, indice):
@@ -1358,9 +1782,9 @@ def agrupar_por_secao(
         return next((alvo for alvo in secoes if alvo.ancora == ancora), None)
 
     for item in itens:
-        secao = resolver_secao(
-            item.get("secao_email") or item.get("fonte"), slug, secoes, aliases
-        )
+        secao = resolver_secao(item.get("secao_email"), slug, secoes, aliases) if item.get("secao_email") else None
+        if secao is None:
+            secao = resolver_secao(item.get("fonte"), slug, secoes, aliases)
         generica = False
 
         if (
@@ -1395,7 +1819,22 @@ def agrupar_por_secao(
             )
             continue
 
+        atos_do_grupo = item.get("atos_do_grupo")
+        tem_grupo = isinstance(atos_do_grupo, list) and bool(atos_do_grupo)
+        membros_dict = [ato for ato in atos_do_grupo if isinstance(ato, dict)] if tem_grupo else []
+        editado_titulo = bool(item.get("_titulo_editado_humano") or item.get("origem") == "manual")
+        editado_resumo = bool(item.get("_resumo_editado_humano") or item.get("origem") == "manual")
+        eh_dou_ou_destaque = _eh_item_dou(item) or normalizar_texto(item.get("fonte")).startswith("destaques do d")
+
         titulo = texto_limpo(item.get("titulo")) or "Sem título"
+        if eh_dou_ou_destaque and not editado_titulo:
+            titulo = coleta_dou._normalizar_data_titulo_dou(
+                coleta_dou._remover_placeholders_modelo(titulo)
+            ) or titulo
+            if tem_grupo:
+                faixa = coleta_dou.formatar_faixa_numeros([a.get("numero", "") for a in membros_dict])
+                titulo_sem_faixa = re.sub(r",\s*n[ºo°]\s*[\d./,\sae-]+$", "", titulo, flags=re.I).rstrip()
+                titulo = titulo_sem_faixa + faixa
 
         if generica:
             # A faixa genérica não diz de onde veio a notícia, então o nome da
@@ -1416,10 +1855,11 @@ def agrupar_por_secao(
             )
 
         resumo = texto_limpo(item.get("resumo"))
-        atos_do_grupo = item.get("atos_do_grupo")
-        tem_grupo = isinstance(atos_do_grupo, list) and bool(atos_do_grupo)
-        if _eh_item_dou(item) and not (item.get("_resumo_editado_humano") or item.get("origem") == "manual"):
+        if eh_dou_ou_destaque and not editado_resumo:
             resumo = _limpar_resumo_dou(resumo, tem_grupo=tem_grupo)
+            dou_meta = item.get("dou")
+            if isinstance(dou_meta, dict) and dou_meta.get("partes_continuacao"):
+                resumo = _atualizar_nota_resumo_dou(resumo, dou_meta["partes_continuacao"], _pagina_ato_dou(item))
         noticia = {
             "titulo": titulo,
             "url": url_segura(item.get("url")),
@@ -1441,7 +1881,6 @@ def agrupar_por_secao(
         if tem_grupo:
             # Grupo do DOU (lote ou serie): preserva todos os links individuais
             # em ordem natural com rotulos legiveis, mantendo compactacao em lotes grandes.
-            membros_dict = [ato for ato in atos_do_grupo if isinstance(ato, dict)]
             membros_ordenados = [
                 ato for _, ato in sorted(enumerate(membros_dict), key=lambda par: _chave_ordem_ato_grupo(par[1], par[0]))
             ]
@@ -1451,21 +1890,29 @@ def agrupar_por_secao(
                 and normalizar_texto(texto_limpo(a.get("titulo"))) in ("despacho", "ato", "edital", "aviso")
                 for a in membros_ordenados
             )
+            tipo_grupo = str((item.get("dou") or {}).get("tipo") or "") if isinstance(item.get("dou"), dict) else ""
             saida_grupo = []
             for ato in membros_ordenados:
                 num_limpo = texto_limpo(ato.get("numero"))
                 tit_bruto = texto_limpo(ato.get("titulo"))
-                tit_legivel = _rotulo_ato_grupo_dou(tit_bruto)
+                pagina_ato = _pagina_ato_dou(ato)
+                tit_legivel = _rotulo_ato_grupo_dou(tit_bruto, tipo=tipo_grupo, pagina=pagina_ato)
                 dist_bruto = texto_limpo(ato.get("distintivo"))
+                nota_cont = texto_limpo(ato.get("_nota_continuacao_inline"))
                 if sem_numeros_e_genericos:
                     ident = _extrair_identificador_despacho(dist_bruto)
                     if ident:
                         tit_legivel = f"{tit_legivel.capitalize() if tit_legivel.isupper() else tit_legivel} — {ident}"
-                    dist_final = ""
+                        dist_final = nota_cont
+                    else:
+                        dist_final = (
+                            f"p. {pagina_ato}; {nota_cont}" if pagina_ato > 0 and nota_cont
+                            else (nota_cont or (f"p. {pagina_ato}" if pagina_ato > 0 and "(p." not in tit_legivel else ""))
+                        )
                 elif muitos:
-                    dist_final = ""
+                    dist_final = nota_cont
                 else:
-                    dist_final = _cortar_palavras(dist_bruto, 45)
+                    dist_final = _formatar_distintivo_dou(dist_bruto, numero=num_limpo, pagina=pagina_ato, nota_cont=nota_cont)
                 saida_grupo.append(
                     {
                         "numero": num_limpo,

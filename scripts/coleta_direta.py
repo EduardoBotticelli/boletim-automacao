@@ -2085,13 +2085,28 @@ def _publicacao_dou_senado(doc):
     return primeiro or (None, "")
 
 
-def coleta_planalto(cliente, fonte, inicio, fim, margem_assinatura=4, max_detalhes=30):
+def _chave_url_planalto(url):
+    return str(url or "").strip().lower().rstrip("/")
+
+
+def _chave_titulo_planalto(titulo):
+    return " ".join(sem_acento(titulo).lower().split())[:80]
+
+
+def coleta_planalto(cliente, fonte, inicio, fim, margem_assinatura=7, max_detalhes=50, contexto_planalto=None):
     """
     Coleta atos da Resenha Diaria pela API publica Dados Abertos do Senado Federal.
 
     Quando portaldalegislacao.presidencia.gov.br impoe desafio anti-bot/CAPTCHA,
     a API publica do Senado entrega os mesmos atos federais (EMC, LCP, LEI, MPV,
     DEC, MSV), suas ementas oficiais, datas de publicacao no DOU e URLs permanentes.
+
+    Como a API do Senado pode indexar atos com 1 a 3 dias de atraso, quando
+    'contexto_planalto' fornece o historico nao vazio 'vistos' (URLs/titulos
+    ja enviados em edicoes anteriores), atos com data de publicacao anterior a
+    'inicio' (ate 'margem_assinatura' dias antes de 'fim') que ainda nao foram
+    vistos sao marcados com 'elegivel_atrasada=True' e
+    'motivo_elegibilidade="indexacao_tardia_senado"'.
     """
     baixar = getattr(cliente, "baixar_api_publica", cliente.baixar)
     margem_inicio = inicio - datetime.timedelta(days=margem_assinatura)
@@ -2101,6 +2116,29 @@ def coleta_planalto(cliente, fonte, inicio, fim, margem_assinatura=4, max_detalh
     listadas = 0
     sucessos_lista = 0
     erros_lista = []
+
+    vistos_brutos = contexto_planalto.get("vistos") if isinstance(contexto_planalto, dict) else None
+    vistos_urls = set()
+    vistos_titulos = set()
+    if isinstance(vistos_brutos, dict):
+        for chave in vistos_brutos.get("urls") or ():
+            ch = _chave_url_planalto(chave)
+            if ch:
+                vistos_urls.add(ch)
+        for chave in vistos_brutos.get("titulos") or ():
+            ch = _chave_titulo_planalto(chave)
+            if ch:
+                vistos_titulos.add(ch)
+    elif isinstance(vistos_brutos, (list, set, tuple)):
+        for chave in vistos_brutos:
+            s = str(chave or "").strip()
+            if not s:
+                continue
+            if s.lower().startswith(("http://", "https://")):
+                vistos_urls.add(_chave_url_planalto(s))
+            else:
+                vistos_titulos.add(_chave_titulo_planalto(s))
+    tem_historico_vistos = bool(vistos_urls or vistos_titulos)
 
     for ano in anos:
         for tipo in TIPOS_PLANALTO:
@@ -2170,17 +2208,30 @@ def coleta_planalto(cliente, fonte, inicio, fim, margem_assinatura=4, max_detalh
             continue
         urls_vistas.add(chave_url)
 
-        publicacoes.append({
+        pub = {
             "titulo": titulo,
             "url": url,
             "data": dt_pub.isoformat(),
             "hora": "",
             "descricao": descricao,
-        })
+        }
+        if (
+            tem_historico_vistos
+            and dt_pub < inicio
+            and 0 <= (fim - dt_pub).days <= margem_assinatura
+            and _chave_url_planalto(url) not in vistos_urls
+            and _chave_titulo_planalto(titulo) not in vistos_titulos
+        ):
+            pub["elegivel_atrasada"] = True
+            pub["motivo_elegibilidade"] = "indexacao_tardia_senado"
+        publicacoes.append(pub)
 
     publicacoes.sort(key=lambda pub: (pub["data"], pub["titulo"]), reverse=True)
-    na_janela = [pub for pub in publicacoes if inicio.isoformat() <= pub["data"] <= fim.isoformat()]
-    para_texto = na_janela or publicacoes
+    selecionadas = [
+        pub for pub in publicacoes
+        if (inicio.isoformat() <= pub["data"] <= fim.isoformat()) or pub.get("elegivel_atrasada")
+    ]
+    para_texto = selecionadas or publicacoes
     texto = "\n".join(f"{pub['data']} | {pub['titulo']} | {pub['url']} | {pub['descricao']}" for pub in para_texto)
 
     avisos = []
@@ -2215,7 +2266,7 @@ METODOS = {
 }
 
 
-def coletar(cliente, fonte, inicio, fim, contexto_email=None):
+def coletar(cliente, fonte, inicio, fim, contexto_email=None, contexto_planalto=None):
     """
     Coleta uma fonte pelo metodo gratuito dela.
 
@@ -2230,6 +2281,8 @@ def coletar(cliente, fonte, inicio, fim, contexto_email=None):
     try:
         if metodo == "email":
             resultado = METODOS[metodo](cliente, fonte, inicio, fim, contexto_email=contexto_email)
+        elif metodo == "planalto":
+            resultado = METODOS[metodo](cliente, fonte, inicio, fim, contexto_planalto=contexto_planalto)
         else:
             resultado = METODOS[metodo](cliente, fonte, inicio, fim)
     except FalhaColeta:
