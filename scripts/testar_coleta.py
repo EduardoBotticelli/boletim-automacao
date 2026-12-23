@@ -1338,7 +1338,7 @@ def teste_coleta_do_fontes_json_e_valida():
         "Tributário.com": ["direito-tributario"],
         "Portal da Reforma Tributária": ["direito-tributario"],
     }
-    assert gb.EMAIL["regulatorio-oleo-gas"] == ["Agência Eixos"]
+    assert gb.EMAIL["regulatorio-oleo-gas"] == []
     com_busca = sorted(f["fonte"] for f in fontes if f.get("busca"))
     assert com_busca == ["CVM | Notícias", "Ministério da Agricultura | Notícias"], com_busca
     coaf = next(f for f in fontes if f["fonte"].startswith("COAF"))
@@ -3271,7 +3271,7 @@ def teste_fontes_json_43_fontes_configuracao_pos_auditoria_e_filtro1_intacto():
     import datetime
 
     brutas = json.loads((BASE / "fontes.json").read_text(encoding="utf-8"))
-    assert len(brutas) == 40, len(brutas)
+    assert len(brutas) == 43, len(brutas)
     por_nome = {f["fonte"]: f for f in brutas}
 
     assert por_nome["CVM | Notícias"]["coleta"] == "volto" and por_nome["CVM | Notícias"].get("busca") is True
@@ -3292,8 +3292,8 @@ def teste_fontes_json_43_fontes_configuracao_pos_auditoria_e_filtro1_intacto():
     execucao = gb.fontes_execucao(agora - datetime.timedelta(days=1), agora, hoje)
     ativas = [f for f in execucao if gb.estado(f, hoje) == "ativa"]
     suspensas = [f for f in execucao if gb.estado(f, hoje) == "suspensa"]
-    assert len(execucao) == 43, len(execucao)
-    assert len(ativas) == 43 and len(suspensas) == 0, ([f["fonte"] for f in suspensas], len(ativas))
+    assert len(execucao) == 46, len(execucao)
+    assert len(ativas) == 46 and len(suspensas) == 0, ([f["fonte"] for f in suspensas], len(ativas))
 
     # Invariancia estrita do Filtro 1 (SLUGS e MAPA).
     assert gb.SLUGS == [
@@ -3307,7 +3307,7 @@ def teste_fontes_json_43_fontes_configuracao_pos_auditoria_e_filtro1_intacto():
         "propriedade-intelectual",
         "contencioso-civel",
     ]
-    assert len(gb.MAPA) == 43
+    assert len(gb.MAPA) == 46
     assert gb.MAPA["Secretaria de Premios e Apostas | Noticias"] == []
 
 
@@ -3832,7 +3832,7 @@ def teste_coleta_planalto_api_senado_datas_dou_urls_dedup_e_falha():
     # Pipeline completo sem consumir Firecrawl e invariancia do Filtro 1 em fontes_execucao():
     agora = datetime.datetime(2026, 12, 9, 9, 0, tzinfo=cd.FUSO)
     fontes = gb.fontes_execucao(datetime.datetime.combine(ini, datetime.time(), tzinfo=cd.FUSO), agora, fim)
-    assert len(fontes) == 43
+    assert len(fontes) == 46
     pl_cfg = next(f for f in fontes if f["fonte"] == "Planalto | Resenha Diaria")
     assert pl_cfg["coleta"] == "planalto"
     assert pl_cfg["url"] == "https://portaldalegislacao.presidencia.gov.br/pages/resenha/2026-12-dezembro.html"

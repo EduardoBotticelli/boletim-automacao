@@ -60,7 +60,7 @@ CLUSTERS = {
 }
 EMAIL = {
     "trabalhista-empresarial": [], "direito-tributario": [], "societario-ma": [],
-    "mercado-capitais-fundos": [], "regulatorio-oleo-gas": ["Agência Eixos"],
+    "mercado-capitais-fundos": [], "regulatorio-oleo-gas": [],
     "imobiliario-infraestrutura": [], "ambiental-esg": [],
     "propriedade-intelectual": [], "contencioso-civel": [],
 }
@@ -92,6 +92,9 @@ MAPA = {
     "Kollemata | E-mails": ["imobiliario-infraestrutura"],
     "Tributário.com": ["direito-tributario"],
     "Portal da Reforma Tributária": ["direito-tributario"],
+    "Câmara dos Deputados | Notícias": ["regulatorio-oleo-gas"],
+    "Senado Federal | Notícias": ["regulatorio-oleo-gas"],
+    "Agência Eixos": ["regulatorio-oleo-gas"],
 }
 # As secoes do DOU entram no Filtro 1 com os Radares que o filtro do dou.json
 # atende (palavras-chave e orgaos), para a matriz e o filtro nunca divergirem.
@@ -772,7 +775,7 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                 if pular_firecrawl:
                     registro.update(status=tipo_erro or "erro_conteudo_origem", erro=motivo, aviso_coleta=motivo, metodo_usado=metodo)
                     print(f"::warning title=Coleta de {nome}::{motivo}")
-                elif metodo in ("email", "mme_consultas"):
+                elif metodo in ("email", "mme_consultas", "rss", "wordpress_rss"):
                     registro.update(status="erro", erro=motivo, aviso_coleta=motivo, metodo_usado=metodo)
                     print(f"::warning title=Coleta de {nome}::{motivo}")
                 else:
@@ -868,7 +871,7 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                             creditos_medidos=medido_comp, classificacao=classif_comp,
                         )
 
-        if not registro["estruturado"] and not pular_firecrawl and metodo not in ("email", "mme_consultas"):
+        if not registro["estruturado"] and not pular_firecrawl and metodo not in ("email", "mme_consultas", "rss", "wordpress_rss"):
             url_coleta = url_fallback or fonte["url"]
             eh_fallback = bool(registro["queda_firecrawl"])
             host_coleta = urlparse(url_coleta).netloc.lower()
@@ -3068,7 +3071,7 @@ def main():
         })
     stats = {s: {"nome": NOMES[s], "clusters": CLUSTERS[s], "total": sum(s in i.get("boletins", []) for i in itens)} for s in SLUGS}
     boletim.update({"data_execucao": hoje.isoformat(), "janela_aplicada": {"inicio": inicio_iso, "fim": fim_iso}, "modelo_gemini_utilizado": modelo, "itens": itens, "fontes_sem_resultado": sem_resultado, "fontes_sem_publicacao_hoje": sem_publicacao, "fontes_com_erro_tecnico": erros, "fontes_com_falha_classificacao": falhas_classificacao, "validacao_fontes": validacao, "cobertura_fontes": cobertura_fontes, "estatisticas_por_boletim": stats})
-    boletim["boletins_config"] = {"descricao": "Informativo com atualizações legislativas, regulamentações, consultas públicas e publicações de órgãos reguladores.", "boletins_disponiveis": SLUGS, "nomes_radares": NOMES, "clusters_por_boletim": CLUSTERS, "fontes_email_pendentes": EMAIL, "fontes_pendentes_integracao": {"regulatorio-oleo-gas": ["Câmara dos Deputados", "Senado Federal", "Agência Eixos"]}, "mapeamento_fonte_boletim": MAPA, "fontes_em_defeso": log["fontes_suspensas"]}
+    boletim["boletins_config"] = {"descricao": "Informativo com atualizações legislativas, regulamentações, consultas públicas e publicações de órgãos reguladores.", "boletins_disponiveis": SLUGS, "nomes_radares": NOMES, "clusters_por_boletim": CLUSTERS, "fontes_email_pendentes": EMAIL, "fontes_pendentes_integracao": {"regulatorio-oleo-gas": []}, "mapeamento_fonte_boletim": MAPA, "fontes_em_defeso": log["fontes_suspensas"]}
     boletim["auditoria"] = {"total_itens": len(itens), "itens_com_alguma_rejeicao": sum(bool(i.get("boletins_rejeitados")) for i in itens), "itens_com_bloqueio_f1": len(
         {
             titulo

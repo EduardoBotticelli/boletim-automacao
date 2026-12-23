@@ -5,7 +5,10 @@ Nao consome Gemini nem Firecrawl e nao realiza chamadas de rede.
 
 import datetime
 import json
+import shutil
+import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -485,7 +488,7 @@ class TestFrente5ReceitaIndexacaoTardia(unittest.TestCase):
 class TestIntegridadeFiltro1EPipeline(unittest.TestCase):
     def test_invariantes_filtro1_fontes_json_e_viabilidade_intactos(self):
         fontes_json = json.loads((BASE / "fontes.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(fontes_json), 40)
+        self.assertEqual(len(fontes_json), 43)
         por_nome = {f["fonte"]: f for f in fontes_json}
         self.assertEqual(por_nome["CNPE | Comunicações"]["coleta"], "cnpe")
         self.assertEqual(
@@ -495,9 +498,9 @@ class TestIntegridadeFiltro1EPipeline(unittest.TestCase):
                 "Coana", "Corat", "Codac", "Cofis", "Cocad", "Cocaj", "Cetad",
             ],
         )
-        self.assertEqual(len(gb.MAPA), 43)
+        self.assertEqual(len(gb.MAPA), 46)
         self.assertEqual(len(gb.SLUGS), 9)
-        self.assertEqual(len(cf.VIABILIDADE_FONTES), 43)
+        self.assertEqual(len(cf.VIABILIDADE_FONTES), 46)
         # Fontes CNPE passam ponta a ponta por coletar -> montar_dossier -> Filtro 1.
         base = "https://www.gov.br/mme/pt-br/assuntos/conselhos-e-comites/cnpe"
         cli = ClienteFalso({
@@ -514,6 +517,342 @@ class TestIntegridadeFiltro1EPipeline(unittest.TestCase):
         self.assertEqual(proc[0]["status"], "ok")
         self.assertTrue(any("Portaria nº 1/CNPE" in str(d) for d in dossier))
         self.assertEqual(gb.MAPA["CNPE | Comunicacoes"], ["regulatorio-oleo-gas"])
+
+
+MAPA_ORIGINAL_43 = {
+    "Planalto | Resenha Diaria": list(gb.SLUGS),
+    "Destaques do D.O.U.": ["trabalhista-empresarial", "direito-tributario", "regulatorio-oleo-gas", "contencioso-civel"],
+    "Ministerio da Fazenda | Noticias": list(gb.SLUGS),
+    "CGU | Noticias": ["trabalhista-empresarial", "regulatorio-oleo-gas"],
+    "Receita Federal | Normas": ["direito-tributario"],
+    "Banco Central | Normas": ["direito-tributario", "societario-ma", "mercado-capitais-fundos"],
+    "COAF | Noticias": ["direito-tributario", "mercado-capitais-fundos"],
+    "CVM | Noticias": ["mercado-capitais-fundos", "regulatorio-oleo-gas", "imobiliario-infraestrutura"],
+    "B3 | Oficios e Comunicados": ["mercado-capitais-fundos"],
+    "ANP | Noticias": ["regulatorio-oleo-gas", "imobiliario-infraestrutura", "ambiental-esg"],
+    "ANP | Consultas e Audiencias Publicas": ["regulatorio-oleo-gas", "imobiliario-infraestrutura", "ambiental-esg"],
+    "ANP | Consultas Previas": ["regulatorio-oleo-gas"],
+    "ANP | Pautas e Atas da Diretoria Colegiada": ["regulatorio-oleo-gas"],
+    "ANEEL | Ultimas Noticias": ["societario-ma", "regulatorio-oleo-gas", "imobiliario-infraestrutura", "ambiental-esg"],
+    "ANM | Noticias": ["regulatorio-oleo-gas", "imobiliario-infraestrutura", "ambiental-esg"],
+    "ANVISA | Noticias": ["regulatorio-oleo-gas"],
+    "SENACON | Noticias": ["regulatorio-oleo-gas", "propriedade-intelectual", "contencioso-civel"],
+    "Secretaria de Premios e Apostas | Noticias": [],
+    "ONS | Noticias": ["imobiliario-infraestrutura", "ambiental-esg"],
+    "CCEE | Noticias": ["imobiliario-infraestrutura", "ambiental-esg"],
+    "EPE | Noticias": ["regulatorio-oleo-gas", "imobiliario-infraestrutura", "ambiental-esg"],
+    "MME | Noticias": ["regulatorio-oleo-gas", "imobiliario-infraestrutura", "ambiental-esg"],
+    "MME | Consultas Publicas": ["regulatorio-oleo-gas", "imobiliario-infraestrutura", "ambiental-esg"],
+    "Ministerio do Meio Ambiente | Noticias": ["ambiental-esg"],
+    "Ministerio da Agricultura | Noticias": ["imobiliario-infraestrutura", "ambiental-esg"],
+    "INPI | Noticias": ["propriedade-intelectual"],
+    "ANPD | Noticias": ["propriedade-intelectual"],
+    "ANTAQ | Noticias": ["regulatorio-oleo-gas", "imobiliario-infraestrutura"],
+    "CNPE | Comunicacoes": ["regulatorio-oleo-gas"],
+    "Kollemata | Decretos": ["imobiliario-infraestrutura"],
+    "ANATEL | Noticias": ["regulatorio-oleo-gas", "imobiliario-infraestrutura"],
+    "SUSEP | Noticias": ["mercado-capitais-fundos", "regulatorio-oleo-gas", "imobiliario-infraestrutura", "ambiental-esg"],
+    "ANTT | Noticias - Defeso Eleitoral": ["regulatorio-oleo-gas", "imobiliario-infraestrutura", "ambiental-esg"],
+    "RC Ambiental": ["ambiental-esg"],
+    "Latin Lawyer": ["societario-ma", "mercado-capitais-fundos", "imobiliario-infraestrutura"],
+    "Agência iNFRA": ["regulatorio-oleo-gas", "imobiliario-infraestrutura"],
+    "iNFRA Energia": ["regulatorio-oleo-gas", "imobiliario-infraestrutura"],
+    "IRIB": ["imobiliario-infraestrutura"],
+    "Kollemata | E-mails": ["imobiliario-infraestrutura"],
+    "Tributário.com": ["direito-tributario"],
+    "Portal da Reforma Tributária": ["direito-tributario"],
+    "Diário Oficial da União | Seção 1": list(gb.SLUGS),
+    "Diário Oficial da União | Seção 3": ["regulatorio-oleo-gas"],
+}
+
+TRES_FONTES_ATIVADAS = (
+    "Câmara dos Deputados | Notícias",
+    "Senado Federal | Notícias",
+    "Agência Eixos",
+)
+
+
+class TestAtivacaoCamaraSenadoEixos(unittest.TestCase):
+    def _carregar_tres_fontes(self):
+        brutas = json.loads((BASE / "fontes.json").read_text(encoding="utf-8"))
+        por_nome = {f["fonte"]: f for f in brutas}
+        return [por_nome[nome] for nome in TRES_FONTES_ATIVADAS], por_nome
+
+    def test_tres_fontes_ativas_mapa_preserva_43_antigas_e_nao_ativa_grupo_c(self):
+        tres, por_nome = self._carregar_tres_fontes()
+        self.assertEqual(len(por_nome), 43)
+        self.assertEqual(por_nome["Câmara dos Deputados | Notícias"]["coleta"], "rss")
+        self.assertEqual(por_nome["Câmara dos Deputados | Notícias"]["url"], "https://www.camara.leg.br/noticias/rss/ultimas-noticias")
+        self.assertEqual(por_nome["Senado Federal | Notícias"]["coleta"], "rss")
+        self.assertEqual(por_nome["Senado Federal | Notícias"]["url"], "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS")
+        self.assertEqual(por_nome["Agência Eixos"]["coleta"], "wordpress_rss")
+        self.assertEqual(por_nome["Agência Eixos"]["url"], "https://eixos.com.br/")
+        self.assertEqual(por_nome["Agência Eixos"]["wp_api_url"], "https://eixos.com.br/wp-json/wp/v2/posts")
+        self.assertEqual(por_nome["Agência Eixos"]["rss_url"], "https://eixos.com.br/feed/")
+        self.assertTrue(all(f["ativo"] is True for f in tres))
+
+        # Sem rota duplicada de e-mail para Agência Eixos e pendencia removida.
+        self.assertEqual(sum(1 for f in por_nome.values() if f["fonte"] == "Agência Eixos"), 1)
+        self.assertEqual(gb.EMAIL["regulatorio-oleo-gas"], [])
+
+        # CADE, MEC e MDIC portais gov.br permanecem inativos/fora do MAPA.
+        for bloqueada in ("CADE | Notícias", "MEC | Notícias", "MDIC | Notícias"):
+            self.assertNotIn(bloqueada, por_nome)
+            self.assertNotIn(bloqueada, gb.MAPA)
+            self.assertNotIn(bloqueada, cf.VIABILIDADE_FONTES)
+
+        # Controle Firecrawl: sem fallback pago em falha temporaria.
+        self.assertIn("rss", cf.METODOS_NAO_WEB)
+        self.assertIn("wordpress_rss", cf.METODOS_NAO_WEB)
+        for nome in TRES_FONTES_ATIVADAS:
+            self.assertEqual(cf.VIABILIDADE_FONTES[nome], "inviavel")
+            self.assertEqual(cf.PRIORIDADE_FONTES[nome], "P2")
+            self.assertEqual(gb.MAPA[gb.chave_fonte(nome)], ["regulatorio-oleo-gas"])
+
+        # Todas as 43 chaves originais permanecem com destinos identicos.
+        for chave, esperado in MAPA_ORIGINAL_43.items():
+            self.assertIn(chave, gb.MAPA)
+            self.assertEqual(gb.MAPA[chave], esperado, f"Destino alterado em MAPA[{chave!r}]")
+        novas_chaves = set(gb.MAPA) - set(MAPA_ORIGINAL_43)
+        self.assertEqual(novas_chaves, set(TRES_FONTES_ATIVADAS))
+
+        # fontes_execucao() expoe 46 fontes ativas.
+        hoje = datetime.date(2026, 12, 23)
+        agora = datetime.datetime(2026, 12, 23, 12, 0, tzinfo=cd.FUSO)
+        execucao = gb.fontes_execucao(agora - datetime.timedelta(days=1), agora, hoje)
+        self.assertEqual(len(execucao), 46)
+        self.assertEqual(len([f for f in execucao if gb.estado(f, hoje) == "ativa"]), 46)
+
+    def test_falhas_temporarias_nao_consomem_firecrawl_nem_travam_outras_fontes(self):
+        tres, por_nome = self._carregar_tres_fontes()
+        cnpe = por_nome["CNPE | Comunicações"]
+        base_cnpe = "https://www.gov.br/mme/pt-br/assuntos/conselhos-e-comites/cnpe"
+        eixos_rss = """<?xml version="1.0" encoding="UTF-8"?>
+        <rss version="2.0"><channel><title>eixos</title>
+          <item>
+            <title>Eixos via fallback gratuito após 503</title>
+            <link>https://eixos.com.br/energia/fallback-gratis/</link>
+            <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+            <description>Recuperado sem Firecrawl.</description>
+          </item>
+        </channel></rss>"""
+        u_wp = cd._url_wp_posts("https://eixos.com.br/wp-json/wp/v2/posts", per_page=50, pagina=1, after_iso="2026-12-22T00:00:00")
+        cli = ClienteFalso({
+            "https://www.camara.leg.br/noticias/rss/ultimas-noticias": (503, "erro temporario"),
+            "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS": TimeoutError("timed out"),
+            u_wp: (503, "wp indisponivel"),
+            "https://eixos.com.br/feed/": (200, eixos_rss),
+            f"{base_cnpe}/comunicacoes": (200, "<div id='content-core'></div>"),
+            f"{base_cnpe}/resolucoes-do-cnpe": (200, f"<div id='content-core'><a href='{base_cnpe}/resolucoes-do-cnpe/2026'>2026</a></div>"),
+            f"{base_cnpe}/resolucoes-do-cnpe/2026": (200, "<table></table>"),
+            base_cnpe: (200, f"<table><tr><td>Portaria nº 2/CNPE, de 23/12/2026, Ato de teste</td><td><a href='{base_cnpe}/PORTCNPE2.pdf'>IR PARA URL</a></td></tr></table>"),
+        })
+        fc = FirecrawlZero()
+        ctrl = cf.ControladorFirecrawl(hoje=datetime.date(2026, 12, 23), saldo_inicial=1000)
+        material, _ = gb.coletar(
+            fc,
+            tres + [cnpe],
+            datetime.date(2026, 12, 22),
+            datetime.date(2026, 12, 23),
+            pausa=0,
+            cliente=cli,
+            historico={f["fonte"]: 5 for f in tres + [cnpe]},
+            coletor=cd.coletar,
+            controlador=ctrl,
+        )
+        self.assertEqual(fc.chamadas, 0)
+        por_mat = {m["fonte"]: m for m in material}
+        self.assertEqual(por_mat["Câmara dos Deputados | Notícias"]["status"], "erro")
+        self.assertIn("503", por_mat["Câmara dos Deputados | Notícias"]["erro"])
+        self.assertFalse(por_mat["Câmara dos Deputados | Notícias"]["queda_firecrawl"])
+        self.assertEqual(por_mat["Senado Federal | Notícias"]["status"], "erro")
+        self.assertIn("timed out", por_mat["Senado Federal | Notícias"]["erro"])
+        self.assertFalse(por_mat["Senado Federal | Notícias"]["queda_firecrawl"])
+        self.assertEqual(por_mat["Agência Eixos"]["status"], "ok")
+        self.assertEqual(len(por_mat["Agência Eixos"]["publicacoes"]), 1)
+        self.assertIn("Fallback gratuito RSS", por_mat["Agência Eixos"]["aviso_coleta"])
+        self.assertEqual(por_mat["CNPE | Comunicações"]["status"], "ok")
+        self.assertEqual(len(por_mat["CNPE | Comunicações"]["publicacoes"]), 1)
+
+        # Sem controlador e com ambos WP-JSON e RSS da Eixos falhando: erro registrado, zero Firecrawl.
+        cli_off = ClienteFalso({
+            u_wp: (500, "erro wp"),
+            "https://eixos.com.br/feed/": (503, "erro rss"),
+        })
+        mat_off, _ = gb.coletar(
+            fc,
+            [por_nome["Agência Eixos"]],
+            datetime.date(2026, 12, 22),
+            datetime.date(2026, 12, 23),
+            pausa=0,
+            cliente=cli_off,
+            historico={"Agência Eixos": 5},
+            coletor=cd.coletar,
+        )
+        self.assertEqual(fc.chamadas, 0)
+        self.assertEqual(mat_off[0]["status"], "erro")
+        self.assertFalse(mat_off[0]["queda_firecrawl"])
+        self.assertIn("WordPress API falhou", mat_off[0]["erro"])
+
+    def test_ponta_a_ponta_filtro1_e_emls_exclusivo_regulatorio(self):
+        tres, _ = self._carregar_tres_fontes()
+        ini = datetime.date(2026, 12, 19)  # segunda-feira (sab 19/12 a seg 21/12)
+        fim = datetime.date(2026, 12, 21)
+
+        xml_camara = """<?xml version="1.0" encoding="UTF-8"?>
+        <rss version="2.0"><channel><title>Câmara</title>
+          <item>
+            <title>Câmara debate marco legal de combustíveis sustentáveis</title>
+            <link>https://www.camara.leg.br/noticias/9001-marco-combustiveis?utm_source=rss</link>
+            <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+            <description>Resumo da matéria da Câmara.</description>
+          </item>
+          <item>
+            <title>Matéria antiga da Câmara fora da janela</title>
+            <link>https://www.camara.leg.br/noticias/8000-antiga</link>
+            <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+            <description>Não deve entrar.</description>
+          </item>
+        </channel></rss>"""
+        xml_senado = """<?xml version="1.0" encoding="UTF-8"?>
+        <rss version="2.0"><channel><title>Senado</title>
+          <item>
+            <title>Senado aprova regra regulatória para energia elétrica</title>
+            <link>https://www12.senado.leg.br/noticias/materias/2026/12/20/regra-energia</link>
+            <pubDate>2026-12-20T14:30:00Z</pubDate>
+            <description>Resumo da Agência Senado.</description>
+          </item>
+        </channel></rss>"""
+        u_wp = cd._url_wp_posts("https://eixos.com.br/wp-json/wp/v2/posts", per_page=50, pagina=1, after_iso="2026-12-19T00:00:00")
+        wp_eixos = [
+            {
+                "id": 701,
+                "date": "2026-12-21T08:10:00",
+                "modified": "2026-12-21T08:15:00",
+                "link": "https://eixos.com.br/gas-natural/eixos-701/?utm_medium=feed",
+                "title": {"rendered": "Eixos: novas tarifas de transporte de gás natural"},
+                "excerpt": {"rendered": "<p>Resumo da Agência Eixos.</p>"},
+            },
+            {
+                "id": 500,
+                "date": "2026-12-01T10:00:00",
+                "modified": "2026-12-21T09:00:00",
+                "link": "https://eixos.com.br/petroleo/eixos-antigo-atualizado/",
+                "title": {"rendered": "Post antigo atualizado não reaparece"},
+                "excerpt": {"rendered": "<p>Não deve entrar.</p>"},
+            },
+        ]
+        cli = ClienteFalso({
+            "https://www.camara.leg.br/noticias/rss/ultimas-noticias": (200, xml_camara),
+            "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS": (200, xml_senado),
+            u_wp: (200, wp_eixos),
+        })
+        fc = FirecrawlZero()
+        material, _ = gb.coletar(fc, tres, ini, fim, pausa=0, cliente=cli, historico={f["fonte"]: 5 for f in tres}, coletor=cd.coletar)
+        self.assertEqual(fc.chamadas, 0)
+        dossier, proc = gb.montar_dossier(material)
+        self.assertEqual(len(dossier), 3)
+        self.assertTrue(all(p["status"] == "ok" for p in proc))
+
+        # Simula classificacao tentando enviar as 3 noticias para TODOS os 9 Radares; Filtro 1 deve restringir a regulatorio-oleo-gas.
+        itens_brutos = []
+        for m in material:
+            for pub in m["publicacoes"]:
+                if pub["enviar"]:
+                    itens_brutos.append({
+                        "fonte": m["fonte"],
+                        "categoria": m["categoria"],
+                        "titulo": pub["titulo"],
+                        "url": pub["url"],
+                        "data_publicacao": pub["data"],
+                        "resumo": pub["descricao"],
+                        "boletins_confirmados": list(gb.SLUGS),
+                        "boletins_rejeitados": [],
+                        "palavras_chave_detectadas": [],
+                        "motivo_filtragem": "Simulação offline.",
+                    })
+        itens_filtrados = gb.filtrar_itens_janela_e_newsletters(itens_brutos, material, ini, fim)
+        self.assertEqual(len(itens_filtrados), 3)
+        for item in itens_filtrados:
+            permitidos = set(gb.MAPA.get(gb.chave_fonte(item["fonte"]), []))
+            self.assertEqual(permitidos, {"regulatorio-oleo-gas"})
+            finais = [s for s in gb.SLUGS if s in permitidos & set(item["boletins_confirmados"])]
+            self.assertEqual(finais, ["regulatorio-oleo-gas"])
+            item["boletins"] = finais
+            item["boletins_confirmados"] = finais
+
+        boletim = {
+            "data_execucao": fim.isoformat(),
+            "itens": itens_filtrados,
+            "boletins_config": {
+                "boletins_disponiveis": gb.SLUGS,
+                "fontes_email_pendentes": gb.EMAIL,
+                "fontes_pendentes_integracao": {"regulatorio-oleo-gas": []},
+                "mapeamento_fonte_boletim": gb.MAPA,
+            },
+        }
+        decisoes = {
+            "versao_formato": 2,
+            "revisao_concluida": True,
+            "origem": "portal-curadoria",
+            "confirmado_em": "2026-12-21T18:00:00.000Z",
+            "data_execucao": fim.isoformat(),
+            "total_itens": len(itens_filtrados),
+            "decisoes": [
+                {
+                    "id": f"it-ativ-{idx}",
+                    "status": "aprovado",
+                    "status_portal": "aprovado",
+                    "origem": "scraper",
+                    "url": it["url"],
+                    "fonte": it["fonte"],
+                    "titulo": it["titulo"],
+                    "radares_finais": ["regulatorio-oleo-gas"],
+                    "boletins": ["regulatorio-oleo-gas"],
+                }
+                for idx, it in enumerate(itens_filtrados, 1)
+            ],
+        }
+
+        with tempfile.TemporaryDirectory() as raiz:
+            raiz = Path(raiz)
+            (raiz / "scripts").mkdir()
+            saida_dir = raiz / "output"
+            saida_dir.mkdir()
+            for nome_script in ("gerar_boletim_final.py", "templates_radar.py", "ajustes_templates.py", "coleta_dou.py"):
+                shutil.copy2(BASE / "scripts" / nome_script, raiz / "scripts" / nome_script)
+            (raiz / "templates").symlink_to(BASE / "templates", target_is_directory=True)
+            (saida_dir / "boletim.json").write_text(json.dumps(boletim, ensure_ascii=False), encoding="utf-8")
+            (saida_dir / "decisoes_alice.json").write_text(json.dumps(decisoes, ensure_ascii=False), encoding="utf-8")
+
+            proc_final = subprocess.run(
+                [sys.executable, str(raiz / "scripts" / "gerar_boletim_final.py")],
+                cwd=raiz,
+                capture_output=True,
+                text=True,
+                timeout=120,
+            )
+            self.assertEqual(proc_final.returncode, 0, proc_final.stdout + proc_final.stderr)
+            resumo = json.loads((saida_dir / "resumo_geracao_final.json").read_text(encoding="utf-8"))
+            arq_reg = next(a for a in resumo["arquivos_gerados"] if a["slug"] == "regulatorio-oleo-gas")
+            self.assertEqual(
+                set(arq_reg["secoes_publicadas"]),
+                {"CamaraDeputados", "SenadoFederal", "AgenciaEixos"},
+            )
+            html_reg = (saida_dir / "email_regulatorio-oleo-gas.html").read_text(encoding="utf-8")
+            for it in itens_filtrados:
+                self.assertIn(it["titulo"], html_reg)
+                self.assertIn(it["url"], html_reg)
+            # Zero vazamento nos outros 8 Radares.
+            for slug in gb.SLUGS:
+                if slug == "regulatorio-oleo-gas":
+                    continue
+                arq_outro = next(a for a in resumo["arquivos_gerados"] if a["slug"] == slug)
+                self.assertEqual(arq_outro["total_itens"], 0, f"Vazamento em {slug}")
+                html_outro = (saida_dir / f"email_{slug}.html").read_text(encoding="utf-8")
+                for it in itens_filtrados:
+                    self.assertNotIn(it["titulo"], html_outro, f"Título vazou em {slug}")
+                    self.assertNotIn(it["url"], html_outro, f"URL vazou em {slug}")
 
 
 if __name__ == "__main__":
