@@ -654,7 +654,7 @@ def repartir_busca(achados, fontes):
     return partes
 
 
-def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, historico=None, coletor=None, edicao_dou=None, controlador=None, contexto_email=None, contexto_planalto=None):
+def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, historico=None, coletor=None, edicao_dou=None, controlador=None, contexto_email=None, contexto_planalto=None, contexto_receita=None):
     """
     Coleta as fontes, cada uma pelo metodo que o fontes.json declara.
 
@@ -729,6 +729,8 @@ def coletar(fc, ativas, inicio, hoje, pausa=PAUSA_FIRECRAWL, cliente=None, histo
                     resultado = coletor(cliente, fonte, inicio, hoje, contexto_email=contexto_email)
                 elif metodo == "planalto" and contexto_planalto is not None and coletor is coleta_direta.coletar:
                     resultado = coletor(cliente, fonte, inicio, hoje, contexto_planalto=contexto_planalto)
+                elif metodo == "receita" and contexto_receita is not None and coletor is coleta_direta.coletar:
+                    resultado = coletor(cliente, fonte, inicio, hoje, contexto_receita=contexto_receita)
                 else:
                     resultado = coletor(cliente, fonte, inicio, hoje)
                 registro["requisicoes_diretas"] = resultado.get("requisicoes", 0)
@@ -2227,6 +2229,12 @@ def publicacoes_nao_devolvidas(material, itens, modelo):
                     or publicacao.get("motivo_elegibilidade") == "indexacao_tardia_senado"
                 ):
                     item_nao_dev["indexacao_tardia_senado"] = True
+                elif (
+                    fonte.get("metodo") == "receita"
+                    or fonte.get("metodo_usado") == "receita"
+                    or publicacao.get("motivo_elegibilidade") == "indexacao_tardia_receita"
+                ):
+                    item_nao_dev["indexacao_tardia_receita"] = True
                 else:
                     item_nao_dev["newsletter_atrasada"] = True
             novos.append(item_nao_dev)
@@ -2319,11 +2327,96 @@ def registrar_vistos_planalto(historico, material, itens, data_edicao):
     return {"urls": urls, "titulos": titulos}
 
 
+def atualizar_historico_receita(
+    historico_anterior,
+    *,
+    indice_anterior=None,
+    boletim_anterior=None,
+    hoje=None,
+    retencao_dias=30,
+):
+    """Mantem URLs (com hash-route) e titulos da Receita Federal ja vistos para recuperar indexacao tardia."""
+    ref = hoje if isinstance(hoje, datetime.date) else datetime.date.today()
+    corte = (ref - datetime.timedelta(days=retencao_dias)).isoformat()
+
+    def _podar(mapa):
+        limpo = {}
+        if isinstance(mapa, dict):
+            for chave, dt_str in mapa.items():
+                ds = str(dt_str or "")[:10]
+                if chave and ds >= corte:
+                    limpo[str(chave)] = ds
+        return limpo
+
+    urls = _podar(historico_anterior.get("urls") if isinstance(historico_anterior, dict) else None)
+    titulos = _podar(historico_anterior.get("titulos") if isinstance(historico_anterior, dict) else None)
+
+    def _adicionar(url, titulo, data_reg):
+        ds = str(data_reg or ref.isoformat())[:10]
+        if ds < corte:
+            return
+        cu = coleta_direta._chave_url_receita(url)
+        ct = coleta_direta._chave_titulo_receita(titulo)
+        if cu and (cu not in urls or ds > urls[cu]):
+            urls[cu] = ds
+        if ct and (ct not in titulos or ds > titulos[ct]):
+            titulos[ct] = ds
+
+    if isinstance(boletim_anterior, dict):
+        dt_bol = str(boletim_anterior.get("data_execucao") or ref.isoformat())[:10]
+        for item in boletim_anterior.get("itens") or []:
+            if isinstance(item, dict) and item.get("fonte") == "Receita Federal | Normas":
+                _adicionar(item.get("url"), item.get("titulo"), dt_bol)
+
+    if isinstance(indice_anterior, dict):
+        dt_idx = str(indice_anterior.get("data_execucao") or ref.isoformat())[:10]
+        for fonte in indice_anterior.get("fontes") or []:
+            if not isinstance(fonte, dict) or fonte.get("fonte") != "Receita Federal | Normas":
+                continue
+            for pub in fonte.get("publicacoes") or []:
+                if not isinstance(pub, dict):
+                    continue
+                if pub.get("na_janela") or pub.get("enviar") or pub.get("elegivel_atrasada"):
+                    _adicionar(pub.get("url"), pub.get("titulo"), dt_idx)
+
+    return {"urls": urls, "titulos": titulos}
+
+
+def registrar_vistos_receita(historico, material, itens, data_edicao):
+    """Registra atos da Receita Federal ja vistos/incluidos nesta edicao."""
+    urls = dict((historico or {}).get("urls") or {})
+    titulos = dict((historico or {}).get("titulos") or {})
+    ds = str(data_edicao or "")[:10]
+
+    def _marcar(url, titulo):
+        cu = coleta_direta._chave_url_receita(url)
+        ct = coleta_direta._chave_titulo_receita(titulo)
+        if cu:
+            urls[cu] = ds
+        if ct:
+            titulos[ct] = ds
+
+    for fonte in material or []:
+        if not isinstance(fonte, dict):
+            continue
+        if fonte.get("fonte") != "Receita Federal | Normas" and fonte.get("metodo_usado") != "receita" and fonte.get("metodo") != "receita":
+            continue
+        for pub in fonte.get("publicacoes") or []:
+            if isinstance(pub, dict) and (pub.get("enviar") or pub.get("na_janela") or pub.get("elegivel_atrasada")):
+                _marcar(pub.get("url"), pub.get("titulo"))
+
+    for item in itens or []:
+        if isinstance(item, dict) and item.get("fonte") == "Receita Federal | Normas":
+            _marcar(item.get("url"), item.get("titulo"))
+
+    return {"urls": urls, "titulos": titulos}
+
+
 def filtrar_itens_janela_e_newsletters(itens_brutos, material, inicio, hoje):
     """
     Filtra itens fora da janela temporal, preservando noticias de newsletter
-    disponibilizadas tardiamente e atos do Planalto indexados tardiamente, e
-    suprimindo itens de e-mail ja publicados.
+    disponibilizadas tardiamente e atos do Planalto/Receita indexados tardiamente,
+    e suprimindo itens de e-mail ja publicados.
     """
     atrasadas_exatas = {}
     atrasadas_por_url = {}
@@ -2332,7 +2425,7 @@ def filtrar_itens_janela_e_newsletters(itens_brutos, material, inicio, hoje):
     suprimidas_por_url = set()
 
     for reg in material or []:
-        if reg.get("metodo_usado") not in ("email", "planalto") and reg.get("metodo") not in ("email", "planalto"):
+        if reg.get("metodo_usado") not in ("email", "planalto", "receita") and reg.get("metodo") not in ("email", "planalto", "receita"):
             continue
         fonte_nome = str(reg.get("fonte") or "")
         pubs = reg.get("publicacoes") or []
@@ -2386,6 +2479,8 @@ def filtrar_itens_janela_e_newsletters(itens_brutos, material, inicio, hoje):
                 continue
             if meta_atrasada.get("motivo_elegibilidade") == "indexacao_tardia_senado":
                 item["indexacao_tardia_senado"] = True
+            elif meta_atrasada.get("motivo_elegibilidade") == "indexacao_tardia_receita":
+                item["indexacao_tardia_receita"] = True
             else:
                 item["newsletter_atrasada"] = True
             if meta_atrasada.get("disponibilizado_em"):
@@ -2683,6 +2778,12 @@ def main():
         boletim_anterior=boletim_anterior,
         hoje=hoje,
     )
+    historico_receita = atualizar_historico_receita(
+        log_anterior.get("historico_receita"),
+        indice_anterior=indice_anterior,
+        boletim_anterior=boletim_anterior,
+        hoje=hoje,
+    )
     ultima_coleta_em = (
         log_anterior.get("executado_em")
         or boletim_anterior.get("gerado_em")
@@ -2697,6 +2798,12 @@ def main():
         "vistos": {
             "urls": list(historico_planalto["urls"].keys()),
             "titulos": list(historico_planalto["titulos"].keys()),
+        }
+    }
+    contexto_receita = {
+        "vistos": {
+            "urls": list(historico_receita["urls"].keys()),
+            "titulos": list(historico_receita["titulos"].keys()),
         }
     }
     controlador = None
@@ -2726,6 +2833,7 @@ def main():
                 controlador=controlador,
                 contexto_email=contexto_email,
                 contexto_planalto=contexto_planalto,
+                contexto_receita=contexto_receita,
             )
             creditos = creditos_estimados(material, buscas)
             saldo = coleta_dou.saldo_firecrawl(fc)
@@ -3016,6 +3124,12 @@ def main():
     )
     log["historico_planalto"] = registrar_vistos_planalto(
         historico_planalto,
+        material,
+        itens,
+        hoje.isoformat(),
+    )
+    log["historico_receita"] = registrar_vistos_receita(
+        historico_receita,
         material,
         itens,
         hoje.isoformat(),

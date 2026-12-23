@@ -245,7 +245,7 @@
     "ativo": true,
     "pagina_inteira": true,
     "tipo_coleta": "indice_documentos",
-    "coleta": "html"
+    "coleta": "cnpe"
   },
   {
     "fonte": "Kollemata | Decretos",

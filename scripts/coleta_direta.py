@@ -16,6 +16,9 @@ Cada fonte declara no fontes.json como e coletada ("coleta"):
   anp_ano    pagina do ano corrente das consultas e pautas da ANP
   wordpress  listagem mais a API do WordPress (Sinoreg-ES / Kollemata)
   planalto   API pública de Legislação Federal do Senado (Resenha Diária / normas)
+  rss        feed RSS 2.0 ou Atom oficial (ex.: Câmara, Senado, fallback Eixos)
+  wordpress_rss API REST do WordPress com fallback gratuito para RSS (/feed/)
+  cnpe       comunicações, resoluções anuais e documentos do CNPE
   email      itens no arquivo entrada/emails/itens.json
   firecrawl  a coleta de antes, para quem nao tem alternativa gratuita
 
@@ -47,7 +50,7 @@ import zlib
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import parse_qs, quote, urlencode, urljoin, urlparse
+from urllib.parse import parse_qs, parse_qsl, quote, urlencode, urljoin, urlparse, urlunparse
 from zoneinfo import ZoneInfo
 
 FUSO = ZoneInfo("America/Sao_Paulo")
@@ -761,6 +764,7 @@ DESAFIOS = (
     "just a moment", "attention required", "cf-browser-verification", "cf-chl",
     "are you a robot", "robot check", "incapsula", "request unsuccessful",
     "perfdrive", "access denied", "acesso negado", "captcha",
+    "/tspd/", "bobcmn", "conexão temporariamente restrita", "conexao temporariamente restrita",
 )
 
 
@@ -964,9 +968,11 @@ def _decodificar(corpo, charset):
 def _bloqueio(status, texto):
     if status in (401, 403, 429):
         return f"HTTP {status}"
-    visivel = re.sub(r"<[^>]+>", " ", texto[:60_000])
+    trecho = texto[:60_000]
+    sem_scripts = re.sub(r"<(script|style)\b[^>]*>.*?</\1>", " ", trecho, flags=re.I | re.S)
+    visivel = re.sub(r"<[^>]+>", " ", sem_scripts)
     if len(" ".join(visivel.split())) < 3000:
-        amostra = texto[:60_000].lower()
+        amostra = trecho.lower()
         for marca in DESAFIOS:
             if marca in amostra:
                 return marca
@@ -1016,6 +1022,8 @@ MARCAS_ERRO_ORIGEM = (
     "bad gateway",
     "service unavailable",
     "the requested url was rejected",
+    "conexão temporariamente restrita",
+    "conexao temporariamente restrita",
 )
 
 
@@ -1477,7 +1485,16 @@ def _converter_ato_api_receita(ato):
     }
 
 
-def api_receita(cliente, fonte, inicio, fim, paginas=6, por_pagina=100):
+def _chave_url_receita(url):
+    """Normaliza URL da Receita preservando hash-route '#/consulta/externa/{id}'."""
+    return str(url or "").strip().lower().rstrip("/")
+
+
+def _chave_titulo_receita(titulo):
+    return " ".join(sem_acento(titulo).lower().split())[:80]
+
+
+def api_receita(cliente, fonte, inicio, fim, paginas=6, por_pagina=100, margem_dias=4, contexto_receita=None):
     """Consulta a API pública oficial do portal Normas da Receita Federal."""
     p = urlparse(fonte.get("url") or RECEITA_API_URL)
     origem = f"{p.scheme or 'https'}://{p.netloc}" if p.netloc else "https://normas.receita.fazenda.gov.br"
@@ -1486,11 +1503,35 @@ def api_receita(cliente, fonte, inicio, fim, paginas=6, por_pagina=100):
     url_api = f"{origem}/api/indexacao/ato/pesquisar"
     cabecalhos = {"Origin": origem, "Referer": f"{origem}/pesquisa"}
 
+    vistos_brutos = contexto_receita.get("vistos") if isinstance(contexto_receita, dict) else None
+    hist_urls = set()
+    hist_titulos = set()
+    if isinstance(vistos_brutos, dict):
+        for chave in vistos_brutos.get("urls") or ():
+            ch = _chave_url_receita(chave)
+            if ch:
+                hist_urls.add(ch)
+        for chave in vistos_brutos.get("titulos") or ():
+            ch = _chave_titulo_receita(chave)
+            if ch:
+                hist_titulos.add(ch)
+    elif isinstance(vistos_brutos, (list, set, tuple)):
+        for chave in vistos_brutos:
+            s = str(chave or "").strip()
+            if not s:
+                continue
+            if s.lower().startswith(("http://", "https://")):
+                hist_urls.add(_chave_url_receita(s))
+            else:
+                hist_titulos.add(_chave_titulo_receita(s))
+    tem_historico_vistos = bool(hist_urls or hist_titulos)
+    consulta_inicio = inicio - datetime.timedelta(days=margem_dias) if tem_historico_vistos else inicio
+
     publicacoes, textos, vistos = [], [], set()
     aviso = ""
     paginacao_incompleta = False
     for pagina in range(1, paginas + 1):
-        corpo = _payload_receita(inicio, fim, pagina=pagina, quantidade=por_pagina)
+        corpo = _payload_receita(consulta_inicio, fim, pagina=pagina, quantidade=por_pagina)
         registro = _exigir(cliente.post_json(url_api, corpo, extras=cabecalhos), "API da Receita")
         dados = _json(registro, "API da Receita")
         if not isinstance(dados, dict) or not isinstance(dados.get("atos"), list):
@@ -1501,10 +1542,24 @@ def api_receita(cliente, fonte, inicio, fim, paginas=6, por_pagina=100):
             convertido = _converter_ato_api_receita(bruto)
             if not convertido:
                 continue
-            chave = convertido["url"] or f"{convertido['titulo']}|{convertido['data']}"
+            chave = _chave_url_receita(convertido["url"]) or f"{convertido['titulo']}|{convertido['data']}"
             if chave in vistos:
                 continue
             vistos.add(chave)
+            if tem_historico_vistos and convertido.get("data"):
+                try:
+                    dt_ato = datetime.date.fromisoformat(convertido["data"][:10])
+                except ValueError:
+                    dt_ato = None
+                if (
+                    dt_ato is not None
+                    and dt_ato < inicio
+                    and 0 <= (fim - dt_ato).days <= margem_dias
+                    and _chave_url_receita(convertido["url"]) not in hist_urls
+                    and _chave_titulo_receita(convertido["titulo"]) not in hist_titulos
+                ):
+                    convertido["elegivel_atrasada"] = True
+                    convertido["motivo_elegibilidade"] = "indexacao_tardia_receita"
             publicacoes.append(convertido)
             textos.append(f"{convertido['data']} | {convertido['titulo']} | {convertido['url']} | {convertido['descricao']}")
             novos += 1
@@ -1515,7 +1570,7 @@ def api_receita(cliente, fonte, inicio, fim, paginas=6, por_pagina=100):
             or novos == 0
             or len(lote) < por_pagina
             or (isinstance(qtd_paginas, int) and pagina >= qtd_paginas)
-            or (datas and min(datas) < inicio.isoformat())
+            or (datas and min(datas) < consulta_inicio.isoformat())
         ):
             break
     else:
@@ -1542,7 +1597,7 @@ def api_receita(cliente, fonte, inicio, fim, paginas=6, por_pagina=100):
     }
 
 
-def tabela_receita(cliente, fonte, inicio, fim, paginas=6):
+def tabela_receita(cliente, fonte, inicio, fim, paginas=6, contexto_receita=None):
     """
     Coleta normas da Receita Federal:
     - usa a API JSON oficial do portal Angular ('/api/indexacao/ato/pesquisar')
@@ -1554,7 +1609,7 @@ def tabela_receita(cliente, fonte, inicio, fim, paginas=6):
     url_cfg = fonte.get("url") or ""
     suporta_post = hasattr(cliente, "post_json")
     if suporta_post and "consulta.action" not in url_cfg:
-        return api_receita(cliente, fonte, inicio, fim, paginas=paginas)
+        return api_receita(cliente, fonte, inicio, fim, paginas=paginas, contexto_receita=contexto_receita)
 
     publicacoes, textos, aviso = [], [], ""
     filtro = f"&dt_inicio={inicio.strftime('%d/%m/%Y')}&dt_fim={fim.strftime('%d/%m/%Y')}".replace("/", "%2F")
@@ -1564,7 +1619,7 @@ def tabela_receita(cliente, fonte, inicio, fim, paginas=6):
         registro = _exigir(cliente.baixar(url), "tabela da Receita")
         linhas = ler_linhas_receita(registro["texto"], url_padrao=url)
         if pagina == 1 and not linhas and suporta_post and "<table" not in (registro["texto"] or "").lower():
-            return api_receita(cliente, fonte, inicio, fim, paginas=paginas)
+            return api_receita(cliente, fonte, inicio, fim, paginas=paginas, contexto_receita=contexto_receita)
         if pagina == 2 and not linhas and len(publicacoes) >= 100:
             aviso = f"A página 1 trouxe {len(publicacoes)} atos e a página 2 veio vazia: pode haver atos da janela fora da coleta."
         publicacoes.extend(linhas)
@@ -2251,10 +2306,722 @@ def coleta_planalto(cliente, fonte, inicio, fim, margem_assinatura=7, max_detalh
     }
 
 
+# ---------------------------------------------------------------------------
+# Frente 1: RSS 2.0 / Atom e WordPress REST API com fallback gratuito RSS
+# ---------------------------------------------------------------------------
+
+_PARAMS_RASTREAMENTO = ("fbclid", "gclid", "mc_cid", "mc_eid", "ref_src")
+
+
+def _canonicalizar_url_feed(url, url_base=""):
+    """Normaliza URL de feed/API preservando query legitima e hash-routes (#/)."""
+    bruto = html.unescape(str(url or "").strip())
+    if not bruto:
+        return ""
+    if url_base and not bruto.lower().startswith(("http://", "https://")):
+        bruto = urljoin(url_base, bruto)
+    p = urlparse(bruto)
+    if p.scheme.lower() not in ("http", "https") or not p.netloc:
+        return ""
+    query_limpa = [
+        (k, v)
+        for k, v in parse_qsl(p.query, keep_blank_values=False)
+        if not k.lower().startswith("utm_") and k.lower() not in _PARAMS_RASTREAMENTO
+    ]
+    fragmento = p.fragment if p.fragment.startswith("/") else ""
+    return urlunparse((p.scheme.lower(), p.netloc.lower(), p.path, p.params, urlencode(query_limpa), fragmento))
+
+
+def _parse_data_feed(valor):
+    """
+    Converte data RFC 2822 ou ISO 8601 em (datetime.date, 'HH:MM') no fuso de Brasilia.
+    Retorna (None, '') para valores ausentes/invalidos.
+    """
+    texto = str(valor or "").strip()
+    if not texto or texto.startswith(("1969", "1000", "2499", "None")):
+        return None, ""
+    instante = None
+    try:
+        instante = email.utils.parsedate_to_datetime(texto)
+    except (TypeError, ValueError, IndexError):
+        instante = None
+    if instante is None:
+        try:
+            instante = datetime.datetime.fromisoformat(texto.replace("Z", "+00:00"))
+        except ValueError:
+            instante = None
+    if instante is not None:
+        if instante.tzinfo is not None:
+            instante = instante.astimezone(FUSO)
+        hora = "" if (instante.hour == 0 and instante.minute == 0 and instante.second == 0) else instante.strftime("%H:%M")
+        return instante.date(), hora
+    datas = datas_em(texto)
+    return (datas[0], "") if datas else (None, "")
+
+
+def _tag_local(tag):
+    texto = str(tag or "")
+    return texto.split("}", 1)[1].lower() if "}" in texto else texto.lower()
+
+
+def _limpar_texto_feed(valor, limite=400):
+    texto = html.unescape(str(valor or ""))
+    texto = re.sub(r"<(script|style)\b[^>]*>.*?</\1>", " ", texto, flags=re.I | re.S)
+    texto = re.sub(r"<[^>]+>", " ", texto)
+    texto = " ".join(texto.split())
+    return _cortar_ementa(texto, limite) if limite else texto
+
+
+def ler_feed_rss(xml_texto, url_base=""):
+    """
+    Le feed RSS 2.0 ou Atom preservando titulo original, URL canonica e data
+    real de publicacao (nunca priorizando updated/modified sobre pubDate/published).
+    """
+    bruto = str(xml_texto or "").lstrip("\ufeff \t\r\n")
+    if not bruto:
+        raise FalhaColeta("RSS inválido: resposta vazia")
+    try:
+        raiz = ET.fromstring(bruto)
+    except ET.ParseError as erro:
+        raise FalhaColeta(f"RSS inválido: {erro}") from None
+
+    nome_raiz = _tag_local(raiz.tag)
+    entradas = []
+    if nome_raiz in ("rss", "rdf"):
+        canal = next((el for el in raiz if _tag_local(el.tag) == "channel"), None)
+        if canal is not None:
+            entradas = [el for el in canal if _tag_local(el.tag) == "item"]
+        else:
+            entradas = [el for el in raiz.iter() if _tag_local(el.tag) == "item"]
+        eh_atom = False
+    elif nome_raiz == "channel":
+        entradas = [el for el in raiz if _tag_local(el.tag) == "item"]
+        eh_atom = False
+    elif nome_raiz == "feed":
+        entradas = [el for el in raiz if _tag_local(el.tag) == "entry"]
+        eh_atom = True
+    else:
+        raise FalhaColeta(f"RSS inválido: elemento raiz inesperado <{nome_raiz}>")
+
+    publicacoes = []
+    vistos = set()
+    for entrada in entradas:
+        titulo = ""
+        url = ""
+        url_guid = ""
+        data_pub_txt = ""
+        data_updated_txt = ""
+        descricao = ""
+        link_atom_fallback = ""
+
+        for filho in entrada:
+            tag = _tag_local(filho.tag)
+            txt = "".join(filho.itertext()).strip()
+            if tag == "title" and not titulo:
+                titulo = _limpar_texto_feed(txt, limite=0)[:200]
+            elif tag == "link":
+                if eh_atom or (not txt and filho.attrib.get("href")):
+                    href = str(filho.attrib.get("href") or "").strip()
+                    rel = str(filho.attrib.get("rel") or "alternate").strip().lower()
+                    if href and rel == "alternate" and not url:
+                        url = href
+                    elif href and not link_atom_fallback:
+                        link_atom_fallback = href
+                elif txt and not url:
+                    url = txt
+            elif tag == "guid" and txt and not url_guid:
+                is_perm = str(filho.attrib.get("isPermaLink") or "").strip().lower()
+                if is_perm == "true" or (is_perm != "false" and txt.lower().startswith(("http://", "https://"))):
+                    url_guid = txt
+            elif tag in ("pubdate", "published", "date") and txt and not data_pub_txt:
+                data_pub_txt = txt
+            elif tag == "updated" and txt and not data_updated_txt:
+                data_updated_txt = txt
+            elif tag in ("description", "summary") and txt and not descricao:
+                descricao = _limpar_texto_feed(txt, limite=400)
+            elif tag == "encoded" and txt and not descricao:
+                descricao = _limpar_texto_feed(txt, limite=400)
+
+        url_final = _canonicalizar_url_feed(url or link_atom_fallback or url_guid, url_base=url_base)
+        campo_data = data_pub_txt or (data_updated_txt if eh_atom else "")
+        dt, hora = _parse_data_feed(campo_data)
+        data_iso = dt.isoformat() if dt else ""
+        if not titulo:
+            continue
+        chave = url_final.lower().rstrip("/") or f"{sem_acento(titulo).lower()}|{data_iso}"
+        if chave in vistos:
+            continue
+        vistos.add(chave)
+        publicacoes.append({
+            "titulo": titulo,
+            "url": url_final,
+            "data": data_iso,
+            "hora": hora,
+            "descricao": descricao,
+        })
+
+    return publicacoes
+
+
+def _formatar_texto_publicacoes(publicacoes, inicio, fim):
+    na_janela = [p for p in publicacoes if p.get("data") and inicio.isoformat() <= p["data"][:10] <= fim.isoformat()]
+    alvo = na_janela or publicacoes
+    return "\n".join(f"{p['data']} | {p['titulo']} | {p['url']} | {p['descricao']}" for p in alvo)
+
+
+def coleta_rss(cliente, fonte, inicio, fim):
+    """Coleta noticias/publicacoes de feed RSS 2.0 ou Atom oficial sem Firecrawl."""
+    url = fonte.get("rss_url") or fonte.get("url") or ""
+    if not url:
+        raise FalhaColeta("RSS sem URL configurada")
+    aceitar = "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8"
+    registro = _exigir(cliente.baixar(url, aceitar=aceitar), f"RSS de {fonte.get('fonte', 'fonte')}")
+    publicacoes = ler_feed_rss(registro["texto"], url_base=registro.get("url_final") or url)
+    publicacoes.sort(key=lambda p: (p.get("data", ""), p.get("hora", ""), p.get("titulo", "")), reverse=True)
+    return {
+        "publicacoes": publicacoes,
+        "listadas": len(publicacoes),
+        "texto": _formatar_texto_publicacoes(publicacoes, inicio, fim),
+        "aviso": "",
+        "vazio_legitimo": len(publicacoes) == 0,
+    }
+
+
+def _url_wp_posts(base_url, per_page, pagina, after_iso=""):
+    p = urlparse(base_url)
+    origem = f"{p.scheme}://{p.netloc}" if p.netloc else ""
+    if not origem:
+        raise FalhaColeta("WordPress API sem URL válida")
+    if "/wp-json/" in p.path:
+        endpoint = urlunparse((p.scheme, p.netloc, p.path, "", "", ""))
+        params = dict(parse_qsl(p.query, keep_blank_values=False))
+    else:
+        endpoint = f"{origem}/wp-json/wp/v2/posts"
+        params = {}
+    params["per_page"] = str(per_page)
+    params["_fields"] = "id,date,link,title,excerpt"
+    if after_iso:
+        params["after"] = after_iso
+    else:
+        params.pop("after", None)
+    if pagina > 1:
+        params["page"] = str(pagina)
+    else:
+        params.pop("page", None)
+    return f"{endpoint}?{urlencode(params)}"
+
+
+def coleta_wordpress_rss(cliente, fonte, inicio, fim, per_page=50, max_paginas=5):
+    """
+    Coleta publicacoes via WordPress REST API (estritamente pelo campo 'date',
+    nunca 'modified') com fallback automatico e gratuito para RSS (/feed/).
+    """
+    url_base = fonte.get("wp_api_url") or fonte.get("url") or ""
+    p = urlparse(fonte.get("url") or url_base)
+    origem = f"{p.scheme}://{p.netloc}" if p.netloc else ""
+    rss_url = fonte.get("rss_url") or (f"{origem}/feed/" if origem else "")
+
+    try:
+        publicacoes = []
+        vistos = set()
+        paginacao_incompleta = False
+        datas_coletadas = []
+        after_iso = f"{inicio.isoformat()}T00:00:00"
+        for pagina in range(1, max_paginas + 1):
+            api = _url_wp_posts(url_base, per_page=per_page, pagina=pagina, after_iso=after_iso)
+            reg = cliente.baixar(api, aceitar="application/json")
+            if pagina > 1 and reg["status"] in (400, 404):
+                break
+            dados = _json(_exigir(reg, f"API WordPress de {fonte.get('fonte', 'fonte')}"), f"API WordPress de {fonte.get('fonte', 'fonte')}")
+            if not isinstance(dados, list):
+                raise FalhaColeta("API WordPress: resposta inesperada (esperava lista JSON)")
+            lote_datas = []
+            for post in dados:
+                if not isinstance(post, dict):
+                    continue
+                titulo_raw = post.get("title")
+                if isinstance(titulo_raw, dict):
+                    titulo_raw = titulo_raw.get("rendered", "")
+                excerpt_raw = post.get("excerpt")
+                if isinstance(excerpt_raw, dict):
+                    excerpt_raw = excerpt_raw.get("rendered", "")
+                titulo = _limpar_texto_feed(titulo_raw, limite=0)[:200]
+                link = _canonicalizar_url_feed(post.get("link") or "", url_base=origem)
+                # Usa exclusivamente 'date' (publicacao original), nunca 'modified'.
+                dt, hora = _parse_data_feed(post.get("date"))
+                data_iso = dt.isoformat() if dt else ""
+                if data_iso:
+                    lote_datas.append(data_iso)
+                post_id = post.get("id")
+                if not titulo:
+                    continue
+                chave = link.lower().rstrip("/") or (f"id:{post_id}" if post_id else f"{sem_acento(titulo).lower()}|{data_iso}")
+                if chave in vistos or (post_id is not None and f"id:{post_id}" in vistos):
+                    continue
+                vistos.add(chave)
+                if post_id is not None:
+                    vistos.add(f"id:{post_id}")
+                publicacoes.append({
+                    "titulo": titulo,
+                    "url": link,
+                    "data": data_iso,
+                    "hora": hora,
+                    "descricao": _limpar_texto_feed(excerpt_raw, limite=400),
+                })
+            datas_coletadas.extend(lote_datas)
+            if len(dados) < per_page or not lote_datas or min(lote_datas) < inicio.isoformat():
+                break
+        else:
+            if datas_coletadas and min(datas_coletadas) >= inicio.isoformat():
+                paginacao_incompleta = True
+
+        listadas = len(publicacoes)
+        vazio_legitimo = False
+        if not publicacoes:
+            sonda_url = _url_wp_posts(url_base, per_page=1, pagina=1, after_iso="")
+            reg_sonda = _exigir(cliente.baixar(sonda_url, aceitar="application/json"), "sonda da API WordPress")
+            dados_sonda = _json(reg_sonda, "sonda da API WordPress")
+            if not isinstance(dados_sonda, list):
+                raise FalhaColeta("sonda da API WordPress: resposta inesperada")
+            listadas = len(dados_sonda)
+            vazio_legitimo = True
+
+        publicacoes.sort(key=lambda item: (item.get("data", ""), item.get("hora", ""), item.get("titulo", "")), reverse=True)
+        return {
+            "publicacoes": publicacoes,
+            "listadas": listadas,
+            "texto": _formatar_texto_publicacoes(publicacoes, inicio, fim),
+            "aviso": "",
+            "paginacao_incompleta": paginacao_incompleta,
+            "vazio_legitimo": vazio_legitimo,
+        }
+    except FalhaColeta as erro_wp:
+        if not rss_url:
+            raise
+        fonte_rss = {**fonte, "url": rss_url, "rss_url": rss_url}
+        try:
+            res_rss = coleta_rss(cliente, fonte_rss, inicio, fim)
+        except FalhaColeta as erro_rss:
+            raise FalhaColeta(f"WordPress API falhou ({erro_wp}) e fallback RSS falhou ({erro_rss})") from None
+        aviso_extra = f"Fallback gratuito RSS acionado ({rss_url}) após falha na API WordPress: {erro_wp}."
+        res_rss["aviso"] = f"{res_rss['aviso']} {aviso_extra}".strip() if res_rss.get("aviso") else aviso_extra
+        return res_rss
+
+
+# ---------------------------------------------------------------------------
+# Frente 2: CNPE (comunicacoes, resolucoes anuais dinamicas e documentos raiz)
+# ---------------------------------------------------------------------------
+
+class _ParserTabelasCNPE(HTMLParser):
+    """Extrai linhas de tabelas ignorando data-mce-href='resolveuid/...'."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.tabelas = []
+        self._tabela = None
+        self._linha = None
+        self._celula_txt = None
+        self._celula_hrefs = None
+
+    def handle_starttag(self, tag, attrs):
+        t = tag.lower()
+        if t == "table":
+            self._tabela = []
+        elif t == "tr" and self._tabela is not None:
+            self._linha = []
+        elif t in ("td", "th") and self._linha is not None:
+            self._celula_txt = []
+            self._celula_hrefs = []
+        elif t == "a" and self._celula_hrefs is not None:
+            href = ""
+            for k, v in attrs:
+                if k.lower() == "href" and v:
+                    href = v.strip()
+                    break
+            if href and "resolveuid/" not in href.lower():
+                self._celula_hrefs.append(href)
+        elif t == "br" and self._celula_txt is not None:
+            self._celula_txt.append(" ")
+
+    def handle_data(self, data):
+        if self._celula_txt is not None:
+            self._celula_txt.append(data)
+
+    def handle_endtag(self, tag):
+        t = tag.lower()
+        if t in ("td", "th") and self._celula_txt is not None:
+            texto = " ".join("".join(self._celula_txt).split())
+            self._linha.append((texto, list(self._celula_hrefs)))
+            self._celula_txt = None
+            self._celula_hrefs = None
+        elif t == "tr" and self._linha is not None:
+            if self._linha:
+                self._tabela.append(self._linha)
+            self._linha = None
+        elif t == "table" and self._tabela is not None:
+            if self._tabela:
+                self.tabelas.append(self._tabela)
+            self._tabela = None
+
+
+def _resolver_url_cnpe(href, url_pagina):
+    if not href or "resolveuid/" in href.lower():
+        return ""
+    alvo = urljoin(url_pagina, href.strip())
+    p = urlparse(alvo)
+    if p.scheme.lower() not in ("http", "https") or not p.netloc:
+        return ""
+    return alvo
+
+
+def _normalizar_titulo_resolucao_cnpe(texto):
+    limpo = " ".join(str(texto or "").split())
+    limpo = re.sub(r"\bd\s+e\b", "de", limpo, flags=re.I)
+    if re.match(r"^resolu[cç][aã]o\s+n[º°o.]?\s*\d+", limpo, re.I) and "cnpe" not in limpo.lower():
+        limpo = re.sub(r"^(resolu[cç][aã]o)\s+", r"\1 CNPE ", limpo, count=1, flags=re.I)
+    return limpo[:200]
+
+
+def ler_atos_cnpe(html_texto, url_pagina):
+    """
+    Le resolucoes anuais (3+ celulas) e documentos datados da pagina raiz do CNPE
+    (2 celulas). Le links somente da ultima celula e ignora CANCELADA/Aguardando.
+    """
+    parser = _ParserTabelasCNPE()
+    parser.feed(str(html_texto or ""))
+    parser.close()
+
+    atos = []
+    vistos = set()
+    for tabela in parser.tabelas:
+        for linha in tabela:
+            if len(linha) < 2:
+                continue
+            col0 = linha[0][0]
+            col0_norm = re.sub(r"\bd\s+e\b", "de", " ".join(col0.split()), flags=re.I)
+            col0_low = sem_acento(col0_norm).lower()
+            if not col0_norm or col0_low in ("resolucao", "documento", "atos", "norma", "agenda"):
+                continue
+
+            links_ultima = [
+                _resolver_url_cnpe(h, url_pagina)
+                for h in linha[-1][1]
+            ]
+            links_ultima = [u for u in links_ultima if u]
+            if not links_ultima:
+                continue
+            url_ato = links_ultima[0]
+
+            if len(linha) >= 3:
+                ementa = " ".join(linha[1][0].split())
+                ementa_low = sem_acento(ementa).lower()
+                if (
+                    "cancelada" in ementa_low
+                    or "aguardando publicacao" in ementa_low
+                    or "em aprovacao" in ementa_low
+                ):
+                    continue
+                datas = datas_em(col0_norm)
+                if not datas:
+                    continue
+                data_iso = datas[0].isoformat()
+                titulo = _normalizar_titulo_resolucao_cnpe(col0_norm)
+                descricao = _cortar_ementa(ementa, 400)
+            else:
+                # Tabela de Documentos na pagina raiz (/cnpe): exige data completa.
+                datas = datas_em(col0_norm)
+                if not datas:
+                    continue
+                data_iso = datas[0].isoformat()
+                m_sep = re.search(r"(\d{1,2}/\d{1,2}/\d{4})\s*[,;:\-–—]\s*(.+)$", col0_norm)
+                if m_sep:
+                    titulo = col0_norm[: m_sep.end(1)].strip(" ,;:-–—")[:200]
+                    descricao = _cortar_ementa(m_sep.group(2).strip(), 400)
+                else:
+                    titulo = col0_norm[:200]
+                    descricao = ""
+
+            chave = url_ato.lower().rstrip("/")
+            if chave in vistos:
+                continue
+            vistos.add(chave)
+            atos.append({
+                "titulo": titulo,
+                "url": url_ato,
+                "data": data_iso,
+                "hora": "",
+                "descricao": descricao,
+            })
+    return atos
+
+
+def _descobrir_urls_resolucoes_cnpe(html_idx, url_idx, anos):
+    """
+    Descobre URLs anuais exclusivamente sob o prefixo '/resolucoes-do-cnpe/',
+    evitando links de menu de outras areas do MME.
+    """
+    p_idx = urlparse(url_idx)
+    prefixo = p_idx.path.rstrip("/") + "/"
+    mapa_anos = {}
+
+    class _LeitorLinks(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self._href = None
+            self._txt = []
+
+        def handle_starttag(self, tag, attrs):
+            if tag.lower() == "a":
+                for k, v in attrs:
+                    if k.lower() == "href" and v and "resolveuid/" not in v.lower():
+                        self._href = v.strip()
+                        self._txt = []
+                        break
+
+        def handle_data(self, data):
+            if self._href is not None:
+                self._txt.append(data)
+
+        def handle_endtag(self, tag):
+            if tag.lower() == "a" and self._href is not None:
+                alvo = urljoin(url_idx, self._href)
+                pa = urlparse(alvo)
+                if pa.netloc.lower() == p_idx.netloc.lower() and pa.path.startswith(prefixo):
+                    segmento = pa.path.rstrip("/").rsplit("/", 1)[-1]
+                    texto = " ".join("".join(self._txt).split())
+                    m = re.search(r"\b(20\d{2})\b", segmento) or re.search(r"\b(20\d{2})\b", texto)
+                    if m:
+                        mapa_anos.setdefault(int(m.group(1)), alvo)
+                self._href = None
+                self._txt = []
+
+    leitor = _LeitorLinks()
+    leitor.feed(str(html_idx or ""))
+    leitor.close()
+    return [mapa_anos.get(ano, f"{url_idx.rstrip('/')}/{ano}") for ano in anos]
+
+
+def coleta_cnpe(cliente, fonte, inicio, fim):
+    """
+    Coleta complementar do CNPE preservando comunicacoes e incluindo resolucoes
+    anuais dinamicas (funciona em 2026, 2027+) e documentos datados da pagina raiz.
+    """
+    url_comunicacoes = (fonte.get("url") or "").strip()
+    url_cnpe_base = re.sub(r"/comunicacoes/?$", "", url_comunicacoes.rstrip("/"))
+    url_resolucoes_idx = f"{url_cnpe_base}/resolucoes-do-cnpe"
+    anos = sorted({inicio.year, fim.year})
+
+    publicacoes = []
+    textos = []
+    avisos = []
+    sucessos = 0
+    erros = []
+
+    # 1. Preserva comunicacoes existentes (/cnpe/comunicacoes).
+    try:
+        res_com = listagem_html(cliente, fonte, inicio, fim)
+        publicacoes.extend(res_com.get("publicacoes") or [])
+        if res_com.get("texto"):
+            textos.append(res_com["texto"])
+        sucessos += 1
+    except FalhaColeta as erro:
+        erros.append(f"comunicações: {erro}")
+
+    # 2. Indice de resolucoes + paginas anuais dinamicas (ignora 404 em ano novo sem pagina).
+    urls_anuais = [f"{url_resolucoes_idx.rstrip('/')}/{ano}" for ano in anos]
+    try:
+        reg_idx = _exigir(cliente.baixar(url_resolucoes_idx), "índice de resoluções do CNPE")
+        urls_anuais = _descobrir_urls_resolucoes_cnpe(reg_idx["texto"], reg_idx.get("url_final") or url_resolucoes_idx, anos)
+        sucessos += 1
+    except FalhaColeta as erro:
+        avisos.append(f"Índice de resoluções CNPE indisponível ({erro}); usando URLs diretas por ano.")
+
+    for url_ano in urls_anuais:
+        reg_ano = cliente.baixar(url_ano)
+        if reg_ano["status"] == 404:
+            continue
+        try:
+            reg_ok = _exigir(reg_ano, f"resoluções CNPE ({url_ano.rsplit('/', 1)[-1]})")
+            atos_ano = ler_atos_cnpe(reg_ok["texto"], reg_ok.get("url_final") or url_ano)
+            publicacoes.extend(atos_ano)
+            sucessos += 1
+        except FalhaColeta as erro:
+            erros.append(f"resoluções ({url_ano.rsplit('/', 1)[-1]}): {erro}")
+
+    # 3. Pagina raiz (/cnpe) — tabela Documentos (ex.: Portaria nº 1/CNPE, de 15/12/2026).
+    try:
+        reg_root = _exigir(cliente.baixar(url_cnpe_base), "página principal do CNPE")
+        atos_root = ler_atos_cnpe(reg_root["texto"], reg_root.get("url_final") or url_cnpe_base)
+        publicacoes.extend(atos_root)
+        sucessos += 1
+    except FalhaColeta as erro:
+        erros.append(f"documentos CNPE: {erro}")
+
+    if sucessos == 0:
+        raise FalhaColeta(f"CNPE indisponível: {'; '.join(erros[:3])}")
+    if erros:
+        avisos.append(f"Subfontes CNPE com falha ({len(erros)}): {'; '.join(erros[:3])}.")
+
+    dedup = []
+    vistos_url = set()
+    vistos_chave = set()
+    for pub in publicacoes:
+        chave_url = str(pub.get("url") or "").strip().lower().rstrip("/")
+        chave_tit_dt = (sem_acento(pub.get("titulo") or "").lower().strip()[:100], str(pub.get("data") or "")[:10])
+        if (chave_url and chave_url in vistos_url) or (chave_tit_dt[0] and chave_tit_dt in vistos_chave):
+            continue
+        if chave_url:
+            vistos_url.add(chave_url)
+        if chave_tit_dt[0]:
+            vistos_chave.add(chave_tit_dt)
+        dedup.append(pub)
+
+    dedup.sort(key=lambda p: (p.get("data", ""), p.get("titulo", "")), reverse=True)
+    texto_atos = _formatar_texto_publicacoes(dedup, inicio, fim)
+    if texto_atos:
+        textos.append(texto_atos)
+    return {
+        "publicacoes": dedup,
+        "listadas": len(dedup),
+        "texto": "\n\n".join(textos),
+        "aviso": " ".join(avisos),
+        "vazio_legitimo": len(dedup) == 0 and sucessos > 0,
+    }
+
+
+# ---------------------------------------------------------------------------
+# Frente 3: deduplicacao auxiliar Portal Institucional x DOU
+# ---------------------------------------------------------------------------
+
+_RE_ATO_NORMATIVO = re.compile(
+    r"\b("
+    r"instru[cç][aã]o\s+normativa|resolu[cç][aã]o|portaria|decreto|despacho(?:\s+decis[oó]rio)?|"
+    r"edital|s[uú]mula|nota\s+t[eé]cnica|ato\s+(?:declarat[oó]rio|conjunto)|decis[aã]o"
+    r")\b(?:\s+[a-z0-9./-]{1,25}){0,3}?\s*n[º°o.]?\s*([\d.]+)(?:\s*/\s*(\d{2,4}))?",
+    re.I,
+)
+_STOPWORDS_PORTAL_DOU = {
+    "a", "as", "o", "os", "de", "da", "do", "das", "dos", "e", "em", "na", "no", "nas", "nos",
+    "para", "por", "com", "sem", "sobre", "que", "se", "ao", "aos", "um", "uma", "novo", "nova",
+    "publica", "aprova", "altera", "dispoe", "institui", "sobre", "diario", "oficial", "uniao",
+}
+
+
+def _assinaturas_ato(texto):
+    assinaturas = set()
+    alvo = sem_acento(str(texto or "")).lower()
+    for m in _RE_ATO_NORMATIVO.finditer(alvo):
+        tipo = " ".join(m.group(1).split())
+        num = m.group(2).replace(".", "")
+        ano = m.group(3) or ""
+        if len(ano) == 2:
+            ano = f"20{ano}"
+        if num.isdigit():
+            assinaturas.add((tipo, str(int(num)), ano))
+    return assinaturas
+
+
+def _tokens_titulo_portal_dou(texto):
+    bruto = sem_acento(str(texto or "")).lower()
+    return {t for t in re.findall(r"[a-z0-9]{3,}", bruto) if t not in _STOPWORDS_PORTAL_DOU}
+
+
+def identificar_duplicatas_portal_dou(itens_portal, itens_dou, tolerancia_dias=2):
+    """
+    Identifica noticias de portais institucionais (ex.: CADE, MEC, MDIC) que
+    cobrem o mesmo ato oficial presente no DOU, sem remover atos do DOU nem
+    noticias distintas do portal.
+    """
+    indice_dou = []
+    for item in itens_dou or []:
+        if not isinstance(item, dict):
+            continue
+        dt = data_de_campo(item.get("data_publicacao") or item.get("data"))
+        url_c = _canonicalizar_url_feed(item.get("url") or "").lower().rstrip("/")
+        texto_dou = f"{item.get('titulo', '')} {item.get('resumo') or item.get('descricao') or ''}"
+        indice_dou.append({
+            "item": item,
+            "data": dt,
+            "url": url_c,
+            "atos": _assinaturas_ato(texto_dou),
+            "tokens": _tokens_titulo_portal_dou(item.get("titulo", "")),
+        })
+
+    anotados = []
+    duplicatas = []
+    for item_p in itens_portal or []:
+        if not isinstance(item_p, dict):
+            continue
+        copia = dict(item_p)
+        dt_p = data_de_campo(item_p.get("data_publicacao") or item_p.get("data"))
+        url_p = _canonicalizar_url_feed(item_p.get("url") or "").lower().rstrip("/")
+        texto_p = f"{item_p.get('titulo', '')} {item_p.get('resumo') or item_p.get('descricao') or ''}"
+        atos_p = _assinaturas_ato(texto_p)
+        tokens_p = _tokens_titulo_portal_dou(item_p.get("titulo", ""))
+
+        correspondencia = None
+        motivo = ""
+        for entry in indice_dou:
+            dentro_janela = (
+                dt_p is None
+                or entry["data"] is None
+                or abs((dt_p - entry["data"]).days) <= tolerancia_dias
+            )
+            if url_p and entry["url"] and url_p == entry["url"]:
+                correspondencia = entry["item"]
+                motivo = "url_identica"
+                break
+            if not dentro_janela:
+                continue
+            if atos_p and entry["atos"]:
+                comum = False
+                for t_p, n_p, a_p in atos_p:
+                    for t_d, n_d, a_d in entry["atos"]:
+                        if t_p == t_d and n_p == n_d and (not a_p or not a_d or a_p == a_d):
+                            comum = True
+                            break
+                    if comum:
+                        break
+                if comum:
+                    correspondencia = entry["item"]
+                    motivo = "ato_normativo"
+                    break
+            if len(tokens_p) >= 4 and len(entry["tokens"]) >= 4:
+                inter = len(tokens_p & entry["tokens"])
+                uniao = len(tokens_p | entry["tokens"])
+                if uniao and (inter / uniao) >= 0.65:
+                    correspondencia = entry["item"]
+                    motivo = "titulo_similar"
+                    break
+
+        if correspondencia is not None:
+            ref = {
+                "titulo": correspondencia.get("titulo", ""),
+                "url": correspondencia.get("url", ""),
+                "data": correspondencia.get("data_publicacao") or correspondencia.get("data") or "",
+                "motivo": motivo,
+            }
+            copia["duplicata_dou"] = True
+            copia["referencia_dou"] = ref
+            duplicatas.append({"portal": copia, "dou": ref})
+        else:
+            copia["duplicata_dou"] = False
+        anotados.append(copia)
+
+    return {
+        "itens_portal": anotados,
+        "duplicatas": duplicatas,
+        "itens_dou_preservados": len(indice_dou),
+    }
+
+
 METODOS = {
     "mme_consultas": coleta_mme_consultas,
     "ons": api_ons,
     "planalto": coleta_planalto,
+    "rss": coleta_rss,
+    "wordpress_rss": coleta_wordpress_rss,
+    "cnpe": coleta_cnpe,
     "email": coleta_email,
     "html": listagem_html,
     "volto": api_volto,
@@ -2266,7 +3033,7 @@ METODOS = {
 }
 
 
-def coletar(cliente, fonte, inicio, fim, contexto_email=None, contexto_planalto=None):
+def coletar(cliente, fonte, inicio, fim, contexto_email=None, contexto_planalto=None, contexto_receita=None):
     """
     Coleta uma fonte pelo metodo gratuito dela.
 
@@ -2283,6 +3050,8 @@ def coletar(cliente, fonte, inicio, fim, contexto_email=None, contexto_planalto=
             resultado = METODOS[metodo](cliente, fonte, inicio, fim, contexto_email=contexto_email)
         elif metodo == "planalto":
             resultado = METODOS[metodo](cliente, fonte, inicio, fim, contexto_planalto=contexto_planalto)
+        elif metodo == "receita":
+            resultado = METODOS[metodo](cliente, fonte, inicio, fim, contexto_receita=contexto_receita)
         else:
             resultado = METODOS[metodo](cliente, fonte, inicio, fim)
     except FalhaColeta:
