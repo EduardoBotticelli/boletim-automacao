@@ -64,6 +64,39 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[EPE publica Sistemática e cronograma da 1ª Chamada Pública da PNAST](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-sistematica-e-cronograma-da-1-chamada-publica-da-pnast)
+
+22/12/2026 -
+A EPE publica a Sistemática e o cronograma da 1ª Chamada Pública da Política Nacional de Acesso ao Sistema de Transmissão (PNAST), instituída pelo Decreto nº 12.772, de 5 de dezembro de 2025. A Sistemática reúne as regras e os procedimentos de participação. O cadastramento começa em 28 de dezembro de 2026 e vai até 16 de fevereiro de 2027.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+
+[Estudo da EPE aponta que expansão do etanol pode gerar impacto de até R$ 133 bilhões na economia em 2036](https://www.epe.gov.br/pt/imprensa/noticias/estudo-da-epe-aponta-que-expansao-do-etanol-pode-gerar-impacto-de-ate-r-133-bilhoes-na-economia-em-2036)
+
+22/12/2026 -
+​A EPE publicou o caderno Impactos Socioeconômicos dos Cenários de Demanda de Etanol via Matriz Insumo Produto: 2027 – 2036. Segundo o estudo, o aumento da demanda por etanol combustível pode gerar entre 512 mil e 1,4 milhão de empregos diretos e indiretos em 2036, nos cenários baixo e alto, respectivamente. No mesmo ano, o acréscimo na atividade econômica pode variar de R$ 45 bilhões a R$ 133 bilhões, considerando a cadeia produtiva dos biocombustíveis e os setores ligados a ela, direta ou indiretamente.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[Estudo da EPE aponta oferta potencial de 4,5 bilhões de litros de SAF no Brasil em 2037](https://www.epe.gov.br/pt/imprensa/noticias/estudo-da-epe-aponta-oferta-potencial-de-4-5-bilhoes-de-litros-de-saf-no-brasil-em-2037)
+
+22/12/2026 -
+A Empresa de Pesquisa Energética (EPE) publicou a edição de 2026 do caderno Combustíveis Sustentáveis de Aviação e Diesel Verde no Brasil. O estudo analisa o panorama da produção de combustível sustentável de aviação (SAF) e de diesel verde, as políticas públicas nacionais e os acordos internacionais vigentes, e estima a oferta e a demanda desses biocombustíveis no País até 2037. O​s projetos de SAF anunciados no Brasil somam cerca de 4,5 bilhões de litros em 2037, em diferentes estágios de desenvolvimento.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[EPE alcança nível de excelência em governança no 8º ciclo do IG-Sest](https://www.epe.gov.br/pt/imprensa/noticias/epe-alcanca-nivel-de-excelencia-em-governanca-no-8-ciclo-do-ig-sest)
+
+22/12/2026 -
+A Empresa de Pesquisa Energética (EPE) alcançou 86,16 pontos no 8º ciclo do Indicador de Governança das Estatais (IG-Sest), avaliação conduzida pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI), por meio da Secretaria de Coordenação e Governança das Empresas Estatais (Sest). Com esse resultado, a EPE foi classificada na faixa de Excelência, o mais alto nível de maturidade da avaliação.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+
 [Estudo da EPE aponta oferta de etanol entre 46,0 e 58,6 bilhões de litros em 2036](https://www.epe.gov.br/pt/imprensa/noticias/estudo-da-epe-aponta-oferta-de-etanol-entre-46-0-e-58-6-bilhoes-de-litros-em-2036)
 
 21/12/2026 -
@@ -115,42 +148,6 @@ Medida reconhece a importância dos serviços da Empresa na estruturação de pr
 
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Leilões](https://www.epe.gov.br/pt/imprensa/noticias/area-2)
-
-[Estudo da EPE aponta demanda de 165,2 bilhões de litros de combustíveis em 2026](https://www.epe.gov.br/pt/imprensa/noticias/estudo-da-epe-aponta-demanda-de-165-2-bilhoes-de-litros-de-combustiveis-em-2026)
-
-17/12/2026 -
-A Empresa de Pesquisa Energética (EPE) publicou a edição de dezembro de 2026 das Perspectivas para o Mercado Brasileiro de Combustíveis no Curto Prazo. Segundo a publicação, a demanda do mercado total – óleo diesel, gasolina C, etanol hidratado, querosene de aviação (QAV) e gás liquefeito de petróleo (GLP) – deve alcançar 165,2 bilhões de litros em 2026, alta de 1,2% em relação a 2025, e 168,2 bilhões de litros em 2027, crescimento de 1,8%.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[EPE publica Atlas de Eficiência Energética Brasil 2026](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-atlas-de-eficiencia-energetica-brasil-2026)
-
-16/12/2026 -
-O Atlas de Eficiência Energética Brasil 2026 tem por objetivo principal o monitoramento do progresso da eficiência energética no Brasil por meio de uma análise de indicadores, com dados até o ano de 2025. Nesta versão, o documento analisa a evolução do indicador de eficiência energética ODEX, além de trazer o acompanhamento das iniciativas e dos investimentos na área.​​
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[Novos contratos e aditivos do Luz para Todos atenderão cerca de 80 mil famílias](https://www.epe.gov.br/pt/imprensa/noticias/novos-contratos-e-aditivos-do-luz-para-todos-atenderao-cerca-de-80-mil-familias)
-
-16/12/2026 -
-No dia 11 de novembro, a Empresa de Pesquisa Energética (EPE) prestigiou a cerimônia de assinatura de sete novos contratos do Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica (Luz Para Todos), realizada pelo Ministério de Minas e Energia e pela Empresa Brasileira de Participações em Energia Nuclear e Binacional S.A. (ENBPar) em Brasília. A EPE foi representada no evento pelo Assessor da Presidência Márcio Costa.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-
-[EPE lança Nota Técnica no Workshop sobre Licenciamento Ambiental de BESS](https://www.epe.gov.br/pt/imprensa/noticias/epe-lanca-nota-tecnica-no-workshop-sobre-licenciamento-ambiental-de-bess)
-
-16/12/2026 -
-A Empresa de Pesquisa Energética (EPE) lançou a Nota Técnica “Sistemas de Armazenamento de Energia em Baterias: Questões Socioambientais e Tendências no Licenciamento Ambiental" no Workshop Licenciamento Ambiental de BESS, promovido pelo Ministério de Minas e Energia (MME), EPE e Associação Brasileira de Soluções de Armazenamento de Energia (Absae) no dia 14 de dezembro.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Meio Ambiente](https://www.epe.gov.br/pt/imprensa/noticias/area-8)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
 
 «
 
@@ -613,5 +610,7 @@ A Empresa de Pesquisa Energética (EPE) lançou a Nota Técnica “Sistemas de A
 229
 
 230
+
+231
 
 »

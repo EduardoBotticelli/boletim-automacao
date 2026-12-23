@@ -49,6 +49,42 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+PROSPERA MEI
+
+[Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa)
+
+22/12/2026
+
+-
+Microempreendedor Individual deve aguardar até o dia 10 de janeiro para conferir o extrato no Portal Regularize
+
+Tags:
+
+[DÍVIDA ATIVA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=D%C3%8DVIDA%20ATIVA)
+
+[PORTAL REGULARIZE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PORTAL%20REGULARIZE)
+
+[SERVIÇOS DA RECEITA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SERVI%C3%87OS%20DA%20RECEITA%20)
+
+PRAZOS
+
+[PGFN suspende prazos de manifestação administrativa relacionados à dívida ativa da União e do FGTS](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts)
+
+22/12/2026
+
+-
+Suspensão ocorre entre 20 de dezembro e 20 de janeiro e não interrompe o atendimento nem os serviços da Procuradoria
+
+Tags:
+
+[MANIFESTAÇÃO ADMINISTRATIVA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MANIFESTA%C3%87%C3%83O%20ADMINISTRATIVA)
+
+[FGTS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FGTS)
+
+[DÍVIDA ATIVA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=D%C3%8DVIDA%20ATIVA)
+
+[PORTAL REGULARIZE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PORTAL%20REGULARIZE)
+
 ARRECADAÇÃO
 
 [Arrecadação das receitas federais em novembro soma R$ 253,9 bilhões, mostra levantamento da RFB](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arrecadacao-das-receitas-federais-em-novembro-soma-r-253-9-bilhoes-mostra-levantamento-da-rfb)
@@ -558,46 +594,6 @@ Tags:
 [CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
 
 [REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-MERCADO DE CARBONO
-
-[Ministério da Fazenda realiza workshop de engajamento de Organismos de Verificação e Validação preparatório para 2ª fase da implementação do SBCE](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-realiza-workshop-de-engajamento-de-organismos-de-verificacao-e-validacao-preparatorio-para-2a-fase-da-implementacao-do-sbce)
-
-15/12/2026
-
--
-Evento integra a preparação para a apresentação dos planos de monitoramento a partir de 2027
-
-Tags:
-
-[MERCADO DE CARBONO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MERCADO%20DE%20CARBONO)
-
-[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
-
-[OVVs](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=OVVs)
-
-[MRV](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=MRV)
-
-[WORKSHOP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=WORKSHOP)
-
-ECONOMIA CIRCULAR
-
-[Série de publicações orienta sobre financiamento da economia circular no Brasil](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/serie-de-publicacoes-orienta-sobre-financiamento-da-economia-circular-no-brasil)
-
-15/12/2026
-
--
-A série é uma iniciativa do projeto Promoção de uma Economia Circular para uma Transformação Econômica Socioecológica no Brasil (PromEC)
-
-Tags:
-
-[PROMEC](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROMEC)
-
-[TRANSFORMAÇÃO ECOLÓGICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSFORMA%C3%87%C3%83O%20ECOL%C3%93GICA)
-
-[INSTRUMENTOS FINANCEIROS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=INSTRUMENTOS%20FINANCEIROS)
-
-[ECONOMIA CIRCULAR](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ECONOMIA%20CIRCULAR)
 
 «
 Anterior

@@ -1,5 +1,27 @@
 id="content-core">
 
+RECONHECIMENTO INTERNACIONAL
+
+[OCDE destaca iniciativas do Brasil para fortalecer a ética e prevenir a corrupção](https://www.gov.br/cgu/pt-br/assuntos/noticias/ocde-destaca-iniciativas-do-brasil-para-fortalecer-a-etica-e-prevenir-a-corrupcao)
+
+Relatório internacional reconhece ações da CGU de promoção da integridade; entre as citadas estão iniciativas educativas, de correição, de apoio a estados e municípios e à iniciativa privada e o uso de inteligência artificial para controle interno
+
+tags:
+
+[Brasil](https://www.gov.br/cgu/@@search?SearchableText=Brasil)
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[OCDE](https://www.gov.br/cgu/@@search?SearchableText=OCDE)
+
+publicado
+
+22/12/2026
+
+15h31
+
+Notícia
+
 INTEGRIDADE EMPRESARIAL
 
 [CGU lança novo guia para fortalecer a integridade e a governança nas empresas estatais](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-novo-guia-para-fortalecer-a-integridade-e-a-governanca-nas-empresas-estatais)
@@ -573,24 +595,6 @@ publicado
 10/12/2026
 
 18h42
-
-Notícia
-
-APRIMORAMENTO INSTITUCIONAL
-
-[CGU lança Guia sobre Avaliação de Serviços Públicos](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-guia-sobre-avaliacao-de-servicos-publicos)
-
-Publicação apresenta orientações às unidades de ouvidoria para transformar as avaliações dos usuários em subsídios para o aprimoramento dos serviços públicos
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-10/12/2026
-
-18h37
 
 Notícia
 

@@ -12,6 +12,12 @@ Consulta prévia sobre o Relatório de Análise de Impacto Regulatório que visa
 
 de 25/05/2026 06h00 até 24/07/2026 18h00
 
+[Consulta Prévia nº 03](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-previa/2026/consulta-previa-no-03)
+
+A Consulta Prévia tem por finalidade colher subsídios da sociedade sobre o Relatório de Análise de Impacto Regulatório (AIR), de modo a contribuir para o aprimoramento das alternativas regulatórias em avaliação e para a elaboração da minuta de Resolução sobre a redução das emissões de metano na cadeia do petróleo e do gás natural.
+
+de 22/12/2026 23h00 até 22/01/2027 00h00
+
 Compartilhe:
 
 [Compartilhe por Facebook](http://www.facebook.com/sharer.php?u=https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-previa/2026)

@@ -49,6 +49,15 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+GÁS DO POVO
+
+[Gás do Povo: Governo Federal atualiza preços de referência para 2027](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/gas-do-povo-governo-federal-atualiza-precos-de-referencia-para-2027)
+
+22/12/2026
+
+-
+Novos valores serão aplicados em janeiro, fevereiro e março, conforme as variações do mercado de GLP e a atualização dos tributos incidentes sobre o produto
+
 Energia, Minerais e Combustíveis
 
 [MME avança em iniciativas para exportação de energia](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-avanca-em-iniciativas-para-exportacao-de-energia)
@@ -309,15 +318,6 @@ PDE 2036
 
 -
 Caderno de Geração de Energia Elétrica apresenta as perspectivas de expansão da matriz elétrica brasileira e os desafios para assegurar energia, potência, flexibilidade e resiliência climática nos próximos dez anos
-
-Energia, Minerais e Combustíveis
-
-[MME debate licenciamento ambiental para viabilizar sistemas de armazenamento hidráulico no país](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-debate-licenciamento-ambiental-para-viabilizar-sistemas-de-armazenamento-hidraulico-no-pais)
-
-03/12/2026
-
--
-Em workshop no Rio de Janeiro promovido pela IHA e pelo BNDES, ministério defende harmonização de critérios ambientais e regulatórios para impulsionar a tecnologia
 
 «
 Anterior

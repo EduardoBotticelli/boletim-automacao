@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+RODOVIAS | NOVAS OPERAÇÕES
+
+[Seis concessionárias iniciam operação em 3,3 mil quilômetros de rodovias de seis estados em 2026](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/seis-concessionarias-iniciam-operacao-em-3-3-mil-quilometros-de-rodovias-de-seis-estados-em-2026)
+
+22/12/2026
+
+-
+Resultado de leilões realizados em 2025 e 2026, os contratos garantem aos usuários pavimento em boas condições, sinalização adequada, atendimento em emergências e apoio na rodovia, sob fiscalização da ANTT
+
+FISCALIZAÇÃO E SEGURANÇA VIÁRIA
+
+[Obras devolvem aos motoristas mais de 8 km de pista dupla na BR-381/MG](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/obras-devolvem-aos-motoristas-mais-de-8-km-de-pista-dupla-na-br-381-mg)
+
+22/12/2026
+
+-
+Com a liberação de mais um trecho em Antônio Dias, rodovia recupera capacidade de tráfego e oferece melhores condições de segurança. Diretor-geral da ANTT percorreu os 303,4 km da concessão para fiscalizar obras e serviços
+
 REGULAÇÃO ECONÔMICA
 
 [ANTT divulga nova metodologia do WACC regulatório para concessões rodoviárias federais](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-divulga-nova-metodologia-do-wacc-regulatorio-para-concessoes-rodoviarias-federais)
@@ -300,24 +318,6 @@ INFRAESTRUTURA RODOVIÁRIA
 
 -
 Dispositivos de segurança permitem que caminhões e outros veículos pesados parem de forma segura em caso de falha nos freios e reforçam os benefícios das concessões rodoviárias para os usuários
-
-AVISO DE PAUTA
-
-[ANTT realiza leilão da Rota do Pequi nesta sexta-feira (11) na B3](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-realiza-leilao-da-rota-do-pequi-nesta-sexta-feira-11-na-b3)
-
-10/12/2026
-
--
-Otimização do contrato de concessão prevê R$ 7,85 bilhões em investimentos e custos operacionais nas rodovias BR-060 e BR-153, entre o Distrito Federal e Goiás
-
-SEGURANÇA VIÁRIA | EXPOSIÇÃO FOTOGRÁFICA
-
-[ANTT e RioSP inauguram exposição fotográfica sobre a Operação Romaria Segura 2026](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-e-riosp-inauguram-exposicao-fotografica-sobre-a-operacao-romaria-segura-2026)
-
-09/12/2026
-
--
-Mostra “Ninguém ficou pelo caminho” reúne registros da atuação integrada na Via Dutra e na Rota da Luz e destaca o cuidado com a vida dos peregrinos
 
 «
 Anterior

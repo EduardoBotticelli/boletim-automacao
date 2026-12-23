@@ -49,6 +49,51 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+EDUCAÇÃO AMBIENTAL
+
+[MMA firma acordo para reforçar educação ambiental nos estados](https://www.gov.br/mma/pt-br/noticias/mma-firma-acordo-para-reforcar-educacao-ambiental-nos-estados)
+
+22/12/2026
+
+-
+Parceria prevê diretrizes para que os tribunais de contas acompanhem a implementação da Política Nacional de Educação Ambiental
+
+CONTROLE AMBIENTAL
+
+[Brasil atualiza regras de lançamento de efluentes e lança plataforma nacional de monitoramento](https://www.gov.br/mma/pt-br/noticias/brasil-atualiza-regras-de-lancamento-de-efluentes-e-lanca-plataforma-nacional-de-monitoramento)
+
+22/12/2026
+
+-
+Resolução do Conama torna mais rigorosos os limites para o esgoto sanitário e inclui a drenagem urbana; Sistema Nacional de Efluentes vai reunir dados de todo o país e permite consulta pública
+
+RESULTADO
+
+[MMA divulga organizações da sociedade civil eleitas para a Comissão Nacional de Biodiversidade](https://www.gov.br/mma/pt-br/noticias/mma-divulga-organizacoes-da-sociedade-civil-eleitas-para-a-comissao-nacional-de-biodiversidade)
+
+22/12/2026
+
+-
+Sete entidades vão representar os biomas brasileiros e a zona costeira e marinha no colegiado durante o biênio 2027-2028
+
+FORMAÇÃO AMBIENTAL
+
+[Projeto do Ibama criado após desastre de 2019 prepara municípios para enfrentar manchas de óleo no Nordeste](https://www.gov.br/mma/pt-br/noticias/projeto-do-ibama-criado-apos-desastre-de-2019-prepara-municipios-para-enfrentar-manchas-de-oleo-no-nordeste)
+
+22/12/2026
+
+-
+Praia Sem Óleo já capacitou mais de 600 pessoas em dez estados. Em Pitimbu (PB), município mais atingido por derramamento de óleo neste mês, equipes colocaram em prática conhecimentos adquiridos durante treinamento do Governo Federal
+
+MANCHAS DE ÓLEO
+
+[Governo Federal não identifica novas manchas de óleo no mar e mantém monitoramento no litoral do Nordeste](https://www.gov.br/mma/pt-br/noticias/governo-federal-nao-identifica-novas-manchas-de-oleo-no-mar-e-mantem-monitoramento-no-litoral-do-nordeste)
+
+22/12/2026
+
+-
+Nos trechos atingidos vistoriados na segunda-feira (21/12), resíduos cobriam menos de 1% da faixa de areia. Órgãos ambientais dos três estados vão compartilhar dados das vistorias para orientar ações de limpeza
+
 ARBORIZAÇÃO URBANA
 
 [MMA firma convênios com dez municípios para ampliar arborização urbana e enfrentar o calor extremo](https://www.gov.br/mma/pt-br/noticias/mma-firma-convenios-com-dez-municipios-para-ampliar-arborizacao-urbana-e-enfrentar-o-calor-extremo)
@@ -274,51 +319,6 @@ BIODIVERSIDADE
 -
 Comissão também aprovou estratégia para conservar e restaurar ecossistemas abertos nativos de todos os biomas brasileiros, com ações previstas até 2038
 
-DESENVOLVIMENTO SUSTENTÁVEL
-
-[MMA e BNDES firmam acordo para estruturar projetos de uso sustentável das florestas públicas no entorno da BR-319](https://www.gov.br/mma/pt-br/noticias/mma-e-bndes-firmam-acordo-para-estruturar-projetos-de-uso-sustentavel-das-florestas-publicas-no-entorno-da-br-319)
-
-17/12/2026
-
--
-Parceria prevê até R$ 15 milhões em estudos e até cinco projetos-piloto para conter o desmatamento ao longo da rodovia que liga Manaus a Porto Velho
-
-COMBATE AO DESMATAMENTO
-
-[Fundo Amazônia aprova R$ 66 milhões para monitoramento florestal em sete países amazônicos e para agilizar o CAR no Brasil](https://www.gov.br/mma/pt-br/noticias/fundo-amazonia-aprova-r-66-milhoes-para-monitoramento-florestal-em-sete-paises-amazonicos-e-para-agilizar-o-car-no-brasil)
-
-17/12/2026
-
--
-Projetos foram anunciados em reunião com doadores internacionais, na qual o ministro João Paulo Capobianco apresentou os resultados do fundo desde a retomada, em 2023
-
-AÇÕES AFIRMATIVAS
-
-[MMA lança Plano de Ação com 37 iniciativas para promover equidade e diversidade nas políticas ambientais](https://www.gov.br/mma/pt-br/noticias/mma-lanca-plano-de-acao-com-37-iniciativas-para-promover-equidade-e-diversidade-nas-politicas-ambientais)
-
-17/12/2026
-
--
-Medidas buscam ampliar a presença de mulheres no setor florestal e a representação de grupos historicamente discriminados em conselhos e comitês
-
-BIODIVERSIDADE
-
-[MMA avança em políticas de biodiversidade, florestas e direitos animais](https://www.gov.br/mma/pt-br/noticias/mma-avanca-em-politicas-de-biodiversidade-florestas-e-direitos-animais)
-
-17/12/2026
-
--
-Eventos de balanço de gestão sobre as temáticas iniciou em Brasília com o lançamento de três publicações e segue no Rio de Janeiro com o Livro Vermelho da Flora do Brasil, o Catálogo da Vida do Brasil e o Mapa da Mata Atlântica
-
-PROTEÇÃO AMBIENTAL
-
-[MMA fortalece gestão de mais de 1 milhão de hectares de áreas protegidas no Cerrado e na Mata Atlântica](https://www.gov.br/mma/pt-br/noticias/mma-fortalece-gestao-de-mais-de-1-milhao-de-hectares-de-areas-protegidas-no-cerrado-e-na-mata-atlantica)
-
-17/12/2026
-
--
-Projeto GEF Áreas Privadas apoiou a criação de 18 reservas particulares que somam cerca de 2,5 mil hectares nos dois biomas
-
 «
 Anterior
 
@@ -338,7 +338,7 @@ Anterior
 
 ...
 
-[62](https://www.gov.br/mma/pt-br/noticias?b_start:int=1830)
+[63](https://www.gov.br/mma/pt-br/noticias?b_start:int=1860)
 
 [Próximo »](https://www.gov.br/mma/pt-br/noticias?b_start:int=30)
 

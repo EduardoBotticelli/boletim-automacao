@@ -2,6 +2,58 @@ id="content-core">
 
 CONSUMIDOR
 
+[Senacon determina retirada de 2,4 mil anúncios de produtos com indícios de irregularidades em sete plataformas](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-determina-retirada-de-2-4-mil-anuncios-de-produtos-com-indicios-de-irregularidades-em-sete-plataformas)
+
+Ofertas incluem equipamentos de telecomunicações não homologados e produtos sem regularização sanitária. As empresas têm 48 horas para cumprir a determinação, sob pena de R$ 100 mil por dia
+
+tags:
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[CNCP](https://www.gov.br/mj/@@search?SearchableText=CNCP)
+
+[COMÉRCIO ELETRÔNICO](https://www.gov.br/mj/@@search?SearchableText=COMÉRCIO%20ELETRÔNICO)
+
+[PIRATARIA](https://www.gov.br/mj/@@search?SearchableText=PIRATARIA)
+
+publicado
+
+22/12/2026
+
+16h59
+
+Notícia
+
+POLÍTICA SOBRE DROGAS
+
+[Senad apresenta resultados de políticas de prevenção às violências e proteção de direitos](https://www.gov.br/mj/pt-br/assuntos/noticias/senad-apresenta-resultados-de-politicas-de-prevencao-as-violencias-e-protecao-de-direitos-1)
+
+Encontro reúne iniciativas desenvolvidas com universidades e órgãos federais, incluindo edital de R$ 27,2 milhões, medidas de proteção digital e novos estudos científicos
+
+tags:
+
+[SE](https://www.gov.br/mj/@@search?SearchableText=SE)
+
+[SENAD](https://www.gov.br/mj/@@search?SearchableText=SENAD)
+
+[SEDIGI](https://www.gov.br/mj/@@search?SearchableText=SEDIGI)
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[OBID](https://www.gov.br/mj/@@search?SearchableText=OBID)
+
+[CRIA](https://www.gov.br/mj/@@search?SearchableText=CRIA)
+
+publicado
+
+22/12/2026
+
+10h41
+
+Notícia
+
+CONSUMIDOR
+
 [Senacon notifica três empresas responsáveis por shows de Shakira no Brasil e cobra informações sobre ingressos, reembolsos e plano de contingência](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-notifica-tres-empresas-responsaveis-por-shows-de-shakira-no-brasil-e-cobra-informacoes-sobre-ingressos-reembolsos-e-plano-de-contingencia)
 
 As empresas deverão responder no prazo de até 24 horas, contadas do recebimento da notificação
@@ -659,56 +711,6 @@ publicado
 29/10/2026
 
 21h11
-
-Notícia
-
-CONSUMIDOR
-
-[Senacon notifica Live Nation e Ticketmaster após relatos de problemas no primeiro show do BTS](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-notifica-live-nation-e-ticketmaster-apos-relatos-de-problemas-no-primeiro-show-do-bts)
-
-Empresas terão 24 horas para apresentar informações sobre lotação, ingressos e segurança; apresentações ocorrem novamente nesta sexta-feira (30) e sábado (31)
-
-tags:
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)
-
-[BTS](https://www.gov.br/mj/@@search?SearchableText=BTS)
-
-[INGRESSOS](https://www.gov.br/mj/@@search?SearchableText=INGRESSOS)
-
-[SHOWS](https://www.gov.br/mj/@@search?SearchableText=SHOWS)
-
-publicado
-
-29/10/2026
-
-15h10
-
-Notícia
-
-CONSUMIDOR
-
-[Senacon determina prazo de 72 horas para cinco plataformas suspenderem novas revendas de ingressos](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-determina-prazo-de-72-horas-para-cinco-plataformas-suspenderem-novas-revendas-de-ingressos)
-
-Medida foi adotada após identificação de possíveis falhas nos deveres de informação e transparência na revenda de ingressos
-
-tags:
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)
-
-[INGRESSOS](https://www.gov.br/mj/@@search?SearchableText=INGRESSOS)
-
-[DECRETO DOS FÃS](https://www.gov.br/mj/@@search?SearchableText=DECRETO%20DOS%20FÃS)
-
-publicado
-
-28/10/2026
-
-14h58
 
 Notícia
 

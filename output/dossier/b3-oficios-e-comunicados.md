@@ -34,65 +34,65 @@ Pesquisar por vínculo com normativo:
 
 Pesquisar
 
-[21/12/26 063-2026-VNC-Ofício Circular Tratamento para posições e preço de referência para juros sobre capital próprio e subscrição em PGMN3](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel0a)
+[22/12/26 070-2026-VNC-Comunicado Externo Disponibilização dos preços das Legs no Execution Report das Operações Estruturadas de Futuro de Dólar e Dólar a Vista (Casado de Dólar)](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel0a)
+
+A partir de 25/01/2027, estes contratos passarão a contar com a disponibilização dos preços dos instrumentos que compõem as legs, via Execution Report.
+
+[Download do Documento](https://www.b3.com.br/data/files/AD/47/D8/A2/9BF92A1056DED92AAC094EA8/CE%20070-2026-VNC%20DISPONIBILIZACAO%20PRECOS%20DAS%20LEGS%20NO%20EXECUTION%20REPORT_PT.pdf)
+
+[22/12/26 069-2026-VNC-Comunicado Externo Revisão dos Parâmetros para os Túneis de Negociação](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel1a)
+
+As regras de leilão de primeiro negócio para seis contratos de operações estruturadas de derivativos serão desativadas a partir de 11/01/2027.
+
+[Download do Documento](https://www.b3.com.br/data/files/78/30/B6/C9/88E92A1056DED92AAC094EA8/CE%20069-2026-VNC%20REVISAO%20DOS%20PARAMETROS%20PARA%20OS%20TUNEIS%20DE%20NEGOCIACAO_PT.pdf)
+
+[22/12/26 065-2026-VNC-Ofício Circular Novos horários de negociação](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel2a)
+
+A partir do dia 04/01/2027, os horários de negociação do Contrato Futuro de S&P 500 (ISP) e Microcontrato Futuro de S&P 500 (WSP) e suas respectivas rolagens (RSP e WS1) serão alterados.
+
+[Download do Documento](https://www.b3.com.br/data/files/ED/C6/64/0D/AAF92A1056DED92AAC094EA8/OC%20065-2026-VNC%20NOVOS%20HORARIOS%20DE%20NEGOCIACAO%20DOS%20CONTRATOS%20FUTUROS%20E%20ROLAGENS%20SOBRE%20FUTUROS%20DE%20SP%20ISPWSP_PT.pdf)
+
+[22/12/26 064-2026-VNC-Ofício Circular Alterações no Manual de Acesso da B3: Adequações à Resolução Conjunta CMN/BCB nº 14 e à Resolução BCB nº 517 - Capital mínimo regulatório](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel3a)
+
+Em 04/01/2027, os valores mínimos de patrimônio líquido serão atualizados para adequação às novas regras de capital mínimo regulatório exigidas pelo Banco Central.
+
+[Download do Documento](https://www.b3.com.br/data/files/25/C6/E4/2D/8AF92A1056DED92AAC094EA8/OC%20064-2026-VNC%20ALTERACOES%20NO%20MANUAL%20DE%20ACESSO%20DA%20B3%20-%20ADEQUACOES%20A%20RESOLUCAO%20CONJUNTA%20CMNBCB%20Nº%2014%20E%20A%20RESOLUCAO%20BCB%20Nº%20517_PT.pdf)
+
+[22/12/26 059-2026-PRE-Ofício Circular Taxas relacionadas à certificação de commodities e aos depositários do agronegócio](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel4a)
+
+A partir de 04/01/2027, as taxas referentes aos serviços de classificação, arbitragem e verificação de café serão atualizadas pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA).
+
+[Download do Documento](https://www.b3.com.br/data/files/5C/C3/9F/EC/1CD92A108844552AAC094EA8/OC%20059-2026%20PRE_TAXAS%20RELACIONADAS%20A%20CERTIFICACAO%20DE%20COMMODITIES%20E%20AOS%20DEPOSITARIOS%20DO%20AGRONEGOCIO_PT.pdf)
+
+[21/12/26 063-2026-VNC-Ofício Circular Tratamento para posições e preço de referência para juros sobre capital próprio e subscrição em PGMN3](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel5a)
 
 Esclarecimento sobre o tratamento que será realizado para posições e preço de referência devido ao evento de PGMN3, que fica ex em 23/12/2026.
 
 [Download do Documento](https://www.b3.com.br/data/files/F0/A4/50/13/3DA92A108844552AAC094EA8/OC%20063-2026-VNC%20TRATAMENTO%20PARA%20POSICOES%20E%20PRECO%20DE%20REFERENCIA%20PARA%20JUROS%20SOBRE%20CAPITAL%20PROPRIO%20E%20SUBSCRICAO%20EM%20PGMN3_PT.pdf)
 
-[17/12/26 083-2026-VPC-Ofício Circular Lançamento do Índice B3 LFT-B](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel1a)
+[17/12/26 083-2026-VPC-Ofício Circular Lançamento do Índice B3 LFT-B](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel6a)
 
 O Índice B3 LFT-B tem por objetivo refletir o desempenho médio das LFTs e NTN-Bs emitidas pela STN.
 
 [Download do Documento](https://www.b3.com.br/data/files/F2/D5/88/A3/4B482A108844552AAC094EA8/OC%20083-2026-VPC%20LANCAMENTO%20DO%20ÍNDICE%20B3%20LFTB_PT.pdf)
 
-[17/12/26 082-2026-VPC-Ofício Circular Mudança no Índice Carbono Eficiente (ICO2 B3)](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel2a)
+[17/12/26 082-2026-VPC-Ofício Circular Mudança no Índice Carbono Eficiente (ICO2 B3)](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel7a)
 
 Será alterado para 10% (dez por cento) o limite máximo de participação por ativo na carteira do Índice Carbono Eficiente (ICO2 B3).
 
 [Download do Documento](https://www.b3.com.br/data/files/9E/62/55/D1/89482A108844552AAC094EA8/OC%20082-2026-VPC_MUDANCA%20NO%20ÍNDICE%20CARBONO%20EFICIENTE%20ICO2%20B3_PT.pdf)
 
-[17/12/26 068-2026-VNC-Comunicado Externo 219º Leilão Especial do Fundo de Investimentos da Amazônia (Finam)](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel3a)
+[17/12/26 068-2026-VNC-Comunicado Externo 219º Leilão Especial do Fundo de Investimentos da Amazônia (Finam)](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel8a)
 
 O leilão de valores mobiliários integrantes da carteira de ações do Finam será realizado no dia 22/12/2026, das 10h às 15h, por meio do sistema eletrônico de negociação.
 
 [Download do Documento](https://www.b3.com.br/data/files/92/60/1E/61/83582A108844552AAC094EA8/CE%20068-2026-VNC%20219º%20LEILAO%20ESPECIAL%20DO%20FUNDO%20DE%20INVESTIMENTOS%20DA%20AMAZONIA%20FINAM_PT.pdf)
 
-[17/12/26 058-2026-PRE-Ofício Circular Política de Preços para Emissores e Ofertas Públicas](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel4a)
+[17/12/26 058-2026-PRE-Ofício Circular Política de Preços para Emissores e Ofertas Públicas](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel9a)
 
 Política de preços para emissores e ofertas públicas com vigência em 2027.
 
 [Download do Documento](https://www.b3.com.br/data/files/CF/96/80/20/10682A108844552AAC094EA8/OC%20058-2026%20PRE%20POLITICA%20DE%20PRECOS%20PARA%20EMISSORES%20E%20OFERTAS%20PUBLICAS%20(PT%29.pdf)
-
-[17/12/26 057-2026-PRE-Ofício Circular Política de Tarifação do Câmbio Pronto](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel5a)
-
-Informamos que, em 04/01/2027, inclusive, entrará em vigor a nova política de tarifação para negociação no mercado de dólar pronto e registro de operações de dólar na Clearing de Câmbio da B3.
-
-[Download do Documento](https://www.b3.com.br/data/files/87/95/CA/BE/2E582A108844552AAC094EA8/OC%20057-2026%20PRE%20POLITICA%20DE%20TARIFACAO%20DO%20CAMBIO%20PRONTO%20(PT%29.pdf)
-
-[15/12/26 067-2026-VNC-Comunicado Externo Alteração do tamanho mínimo para registro de ofertas diretas](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel6a)
-
-Iremos adequar o tamanho mínimo de ofertas diretas nos produtos: BAUH4, RAPT3, ATED3, RAIZ55, LEVE3, PASS3, HBSA3, BMGB4, LOGG3 e BDR de ETF.
-
-[Download do Documento](https://www.b3.com.br/data/files/04/17/6B/4A/A5B72A108844552AAC094EA8/CE%20067-2026-VNC%20ALTERACAO%20DO%20TAMANHO%20MINIMO%20PARA%20REGISTRO%20DE%20OFERTAS%20DIRETAS_PT.pdf)
-
-[15/12/26 056-2026-PRE-Ofício Circular Isenção das Tarifas das Operações Estruturadas de DI1, DAP e FRC](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel7a)
-
-A isenção será concedida aos participantes de negociação plenos (PNPs) ou participantes de negociação (PNs), abrangendo todas as tarifas incidentes, por um ano.
-
-[Download do Documento](https://www.b3.com.br/data/files/C3/F0/ED/21/22A72A108844552AAC094EA8/OC%20056-2026%20PRE%20ISENCAO%20DAS%20TARIFAS%20DAS%20OPERACOES%20ESTRUTURADAS%20DE%20DI1%20DAP%20E%20FRC_PT.pdf)
-
-[15/12/26 055-2026-PRE-Ofício Circular Market Data B3: atualização da Política Comercial de 2027](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel8a)
-
-A versão atualizada será válida a partir de 01/01/2027.
-
-[Download do Documento](https://www.b3.com.br/data/files/9B/D7/B7/88/BC972A108844552AAC094EA8/OC%20055-2026%20PRE%20Market%20Data%20B3%20-%20Atualização%20Politica%20Comercial%202027_PT.pdf)
-
-[15/12/26 054-2026-PRE-Ofício Circular Serviços de E-PUMA: atualização da Política Comercial de 2027](https://www.b3.com.br/pt_br/regulacao/oficios-e-comunicados/#panel9a)
-
-A versão atualizada será válida a partir de 01/01/2027.
-
-[Download do Documento](https://www.b3.com.br/data/files/D5/47/4B/08/9A972A108844552AAC094EA8/OC%20054-2026%20PRE%20SERVICOS%20DE%20EPUMA%20ATUALIZACAO%20DA%20POLITICA%20COMERCIAL%20DE%202027.pdf)
 
 «
 
@@ -114,11 +114,11 @@ Ofícios revogados
 
 Todos os Ofícios Circulares revogados pela B3 recebem a indicação de revogação tanto em sua descrição do site B3 quanto em seu texto original.
 
-Para obter cópias dos Ofícios Circulares publicados antes de 2003 que não estejam publicados no site B3, envie um e-mail para [(email protected)](https://www.b3.com.br/cdn-cgi/l/email-protection#b2dbdcd4ddf2d0819cd1dddf9cd0c0) indicando o número do ofício desejado.
+Para obter cópias dos Ofícios Circulares publicados antes de 2003 que não estejam publicados no site B3, envie um e-mail para [(email protected)](https://www.b3.com.br/cdn-cgi/l/email-protection#0960676f66496b3a276a6664276b7b) indicando o número do ofício desejado.
 
 Cadastre-se
 
-Envie um e-mail para [(email protected)](https://www.b3.com.br/cdn-cgi/l/email-protection#7718111e141e18041214181a02191e14161318043715445914181a591505) e receba as comunicações de Ofícios Circulares e Comunicados Externos.
+Envie um e-mail para [(email protected)](https://www.b3.com.br/cdn-cgi/l/email-protection#29464f404a40465a4c4a46445c47404a484d465a694b1a074a4644074b5b) e receba as comunicações de Ofícios Circulares e Comunicados Externos.
 
 Documentos históricos
 

@@ -51,6 +51,21 @@ Aplicar
 
 Energia, Minerais e Combustíveis
 
+[ANP define metas para 2027 no Plano de Gestão Anual](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-define-metas-para-2027-no-plano-de-gestao-anual)
+
+22/12/2026
+
+-
+Metas têm foco na qualidade dos combustíveis, na transição energética e na competitividade do setor.
+
+Energia, Minerais e Combustíveis
+
+[Proposta para apuração de excedentes de conteúdo local é debatida em audiência pública](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/proposta-para-apuracao-de-excedentes-de-conteudo-local-e-debatida-em-audiencia-publica)
+
+22/12/2026
+
+Energia, Minerais e Combustíveis
+
 [Gás natural: ANP aprova, em caráter excepcional e transitório, oferta de produto firme trimestral](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/tarifas-de-gas-natural)
 
 21/12/2026
@@ -279,24 +294,6 @@ Energia, Minerais e Combustíveis
 
 -
 Encontro reuniu agentes regulados para troca de experiências e estudos de caso
-
-Prêmio ANP
-
-[Conheça os vencedores do Prêmio ANP de Inovação Tecnológica 2026](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/conheca-os-vencedores-do-premio-anp-de-inovacao-tecnologica-2026)
-
-03/12/2026
-
--
-Cerimônia de premiação aconteceu no Rio de Janeiro e gravação pode ser vista no YouTube.
-
-Energia, Minerais e Combustíveis
-
-[ANP publica versão 2.0 do Manual para Solicitação de Autorizações de hidrogênio de baixa emissão de carbono](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-publica-versao-2-0-do-manual-para-solicitacao-de-autorizacoes-de-hidrogenio-de-baixa-emissao-de-carbono)
-
-03/12/2026
-
--
-Edição incorpora o decreto regulamentador e cria registro para produtores dispensados de autorização
 
 «
 Anterior

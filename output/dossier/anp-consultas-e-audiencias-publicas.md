@@ -59,8 +59,8 @@ Consulta Pública: 19/11/2026 a 02/12/2026
 
 Objetivo: Revisão da Resolução ANP nº 918/2023, que regulamenta o cumprimento da obrigação de investimentos decorrente da cláusula de PD&) dos contratos para exploração e produção de petróleo e gás natural.
 
-Consulta Pública: 11/11/2026 a 28/12/2026
-Audiência Pública: 26/01/2027
+Consulta Pública: 11/11/2026 a 26/01/2027
+Audiência Pública: 02/02/2027
 
 [Consulta e Audiência Públicas nº 23/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-23-2026)
 

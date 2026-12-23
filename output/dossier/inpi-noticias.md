@@ -1,5 +1,19 @@
 id="content-core">
 
+[INPI divulga calendário de feriados e pontos facultativos regionais de 2027](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-calendario-de-feriados-e-pontos-facultativos-regionais-de-2027)
+
+tags:
+
+[feriados 2027](https://www.gov.br/inpi/@@search?SearchableText=feriados%202027)
+
+publicado
+
+22/12/2026
+
+09h42
+
+Notícia
+
 [INPI prorroga prazos dos dias 24 e 31 de dezembro](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-prorroga-prazos-dos-dias-24-e-31-de-dezembro)
 
 tags:
@@ -463,22 +477,6 @@ publicado
 27/11/2026
 
 15h03
-
-Notícia
-
-[INPI prorroga projeto de gestão de pessoas por 12 meses](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-prorroga-projeto-de-gestao-de-pessoas-por-12-meses)
-
-tags:
-
-[bolsa de pesquisa](https://www.gov.br/inpi/@@search?SearchableText=bolsa%20de%20pesquisa)
-
-[gestão de pessoas](https://www.gov.br/inpi/@@search?SearchableText=gestão%20de%20pessoas)
-
-publicado
-
-27/11/2026
-
-12h36
 
 Notícia
 
