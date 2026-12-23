@@ -331,5 +331,28 @@
     "url": "",
     "ativo": true,
     "coleta": "email"
+  },
+  {
+    "fonte": "Câmara dos Deputados | Notícias",
+    "categoria": "Legislativo",
+    "url": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
+    "ativo": true,
+    "coleta": "rss"
+  },
+  {
+    "fonte": "Senado Federal | Notícias",
+    "categoria": "Legislativo",
+    "url": "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS",
+    "ativo": true,
+    "coleta": "rss"
+  },
+  {
+    "fonte": "Agência Eixos",
+    "categoria": "Energia e Recursos",
+    "url": "https://eixos.com.br/",
+    "wp_api_url": "https://eixos.com.br/wp-json/wp/v2/posts",
+    "rss_url": "https://eixos.com.br/feed/",
+    "ativo": true,
+    "coleta": "wordpress_rss"
   }
 ]

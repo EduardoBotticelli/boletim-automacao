@@ -433,10 +433,10 @@ class TesteFirecrawlFallbackECota(unittest.TestCase):
         hoje = datetime.date(2026, 12, 7)
         agora = datetime.datetime(2026, 12, 7, 11, 0)
         fontes = gb.fontes_execucao(agora - datetime.timedelta(days=3), agora, hoje)
-        self.assertEqual(len(fontes), 43)
+        self.assertEqual(len(fontes), 46)
         self.assertEqual(sum(1 for f in fontes if cf.VIABILIDADE_FONTES[f["fonte"]] == "viavel"), 12)
         self.assertEqual(sum(1 for f in fontes if cf.VIABILIDADE_FONTES[f["fonte"]] == "condicional"), 21)
-        self.assertEqual(sum(1 for f in fontes if cf.VIABILIDADE_FONTES[f["fonte"]] == "inviavel"), 10)
+        self.assertEqual(sum(1 for f in fontes if cf.VIABILIDADE_FONTES[f["fonte"]] == "inviavel"), 13)
 
         # Simulacao de 22 dias uteis nos 3 cenarios abaixo da cota de 1.000 creditos.
         conservador = 22 * 1

@@ -23,7 +23,7 @@ RESERVA_SEGURANCA_MENSAL = 150
 LIMITE_QUEDAS_MESMO_HOST = 4
 DIAS_COOLDOWN_RECENTE = 2
 
-METODOS_NAO_WEB = {"email", "mme_consultas", "receita"}
+METODOS_NAO_WEB = {"email", "mme_consultas", "receita", "rss", "wordpress_rss"}
 
 VIABILIDADE_FONTES = {
     # Dinamicas (instanciadas em gerar_boletim.py:fontes_execucao)
@@ -64,6 +64,10 @@ VIABILIDADE_FONTES = {
     "ANATEL | Notícias": "condicional",
     "SUSEP | Notícias": "condicional",
     "ANTT | Notícias - Defeso Eleitoral": "viavel",
+    # RSS / WordPress REST API gratuitos (sem fallback para Firecrawl)
+    "Câmara dos Deputados | Notícias": "inviavel",
+    "Senado Federal | Notícias": "inviavel",
+    "Agência Eixos": "inviavel",
     # Newsletters (entrada/emails/itens.json — fora do escopo do Firecrawl)
     "RC Ambiental": "inviavel",
     "Latin Lawyer": "inviavel",
@@ -107,6 +111,9 @@ PRIORIDADE_FONTES = {
     "ANATEL | Notícias": "P2",
     "SUSEP | Notícias": "P2",
     "ANTT | Notícias - Defeso Eleitoral": "P2",
+    "Câmara dos Deputados | Notícias": "P2",
+    "Senado Federal | Notícias": "P2",
+    "Agência Eixos": "P2",
     # P3: menor prioridade (indices longos, defeso/Filtro 1 vazio, fontes nao prioritarias)
     "CGU | Notícias": "P3",
     "ANP | Pautas e Atas da Diretoria Colegiada": "P3",
