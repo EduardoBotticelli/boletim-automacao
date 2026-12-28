@@ -1,5 +1,33 @@
 id="content-core">
 
+[Formulário da Tomada Pública de Subsídios sobre registro de jogos eletrônicos está temporariamente indisponível](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/formulario-da-tomada-publica-de-subsidios-sobre-registro-de-jogos-eletronicos-esta-temporariamente-indisponivel)
+
+tags:
+
+[registro de jogos eletrônicos](https://www.gov.br/inpi/@@search?SearchableText=registro%20de%20jogos%20eletrônicos)
+
+publicado
+
+23/12/2026
+
+10h31
+
+Notícia
+
+[Boas festas!](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/boas-festas)
+
+tags:
+
+[Boas Festas](https://www.gov.br/inpi/@@search?SearchableText=Boas%20Festas)
+
+publicado
+
+23/12/2026
+
+08h29
+
+Notícia
+
 [INPI divulga calendário de feriados e pontos facultativos regionais de 2027](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-calendario-de-feriados-e-pontos-facultativos-regionais-de-2027)
 
 tags:
@@ -445,38 +473,6 @@ publicado
 01/12/2026
 
 10h30
-
-Notícia
-
-[INPI comunica restabelecimento do sistema e-Parecer](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-comunica-restabelecimento-do-sistema-e-parecer)
-
-tags:
-
-[Sistemas](https://www.gov.br/inpi/@@search?SearchableText=Sistemas)
-
-[E-Parecer](https://www.gov.br/inpi/@@search?SearchableText=E-Parecer)
-
-publicado
-
-30/11/2026
-
-13h28
-
-Notícia
-
-[INPI publica novas versões dos Manuais de Desenhos Industriais e de Indicações Geográficas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-publica-atualizacoes-nos-manuais-de-desenhos-industriais-e-indicacoes-geograficas)
-
-tags:
-
-[Desenhos Industriais](https://www.gov.br/inpi/@@search?SearchableText=Desenhos%20Industriais)
-
-[Indicações Geográficas](https://www.gov.br/inpi/@@search?SearchableText=Indicações%20Geográficas)
-
-publicado
-
-27/11/2026
-
-15h03
 
 Notícia
 

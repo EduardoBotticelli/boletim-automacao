@@ -1,0 +1,1 @@
+2026-12-28 | E&P no Brasil em 2026: recordes na produção e enfraquecimento exploratório | https://eixos.com.br/petroleo-e-gas/ep-no-brasil-em-2026-recordes-na-producao-e-enfraquecimento-exploratorio/ | O ano de 2026 deve registrar o menor número de poços do presente século, escreve Francismar Ferreira

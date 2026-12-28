@@ -49,6 +49,23 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+INSTITUCIONAL
+
+[Futuro ministro Luiz Carlos Trabuco anuncia nomes para a equipe do Ministério da Fazenda em 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/futuro-ministro-luiz-carlos-trabuco-anuncia-nomes-para-a-equipe-do-ministerio-da-fazenda-em-2027)
+
+23/12/2026
+
+-
+Composição reúne novos secretários para áreas estratégicas e mantém nomes da atual estrutura, incluindo titulares da Receita Federal e da Procuradoria-Geral da Fazenda Nacional
+
+Tags:
+
+[ÁREAS ESTRATÉGICAS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=%C3%81REAS%20ESTRAT%C3%89GICAS)
+
+[NOVOS SECRETÁRIOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=NOVOS%20SECRET%C3%81RIOS)
+
+[GOVERNO LULA 4](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GOVERNO%20LULA%204)
+
 PROSPERA MEI
 
 [Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa)
@@ -575,25 +592,6 @@ Tags:
 [PORTAL REGULARIZE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PORTAL%20REGULARIZE)
 
 [RECUPERAÇÃO DE ATIVOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECUPERA%C3%87%C3%83O%20DE%20ATIVOS)
-
-REFORMA TRIBUTÁRIA
-
-[Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico-1)
-
-15/12/2026
-
--
-Espaço oferece guia interativo para ajudar o cidadão a identificar se está sujeito à obrigatoriedade e uma seção de perguntas e respostas
-
-Tags:
-
-[CNPJ TÉCNICO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CNPJ%20T%C3%89CNICO)
-
-[IBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS%20)
-
-[CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
 
 «
 Anterior

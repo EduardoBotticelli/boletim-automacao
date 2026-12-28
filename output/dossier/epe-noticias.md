@@ -64,6 +64,41 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[EPE participa do Ciclo Mineração e Petróleo: Estratégicos e Críticos](https://www.epe.gov.br/pt/imprensa/noticias/epe-participa-do-ciclo-mineracao-e-petroleo-estrategicos-e-criticos)
+
+23/12/2026 -
+A EPE participou do evento “Ciclo Mineração e Petróleo: Estratégicos e Críticos", realizado pelo Instituto de Engenharia em São Paulo nos dias 9 e 10 de dezembro. O ciclo teve como objetivo promover uma visão integrada de cadeias produtivas, analisando seus desafios estruturais, institucionais, oportunidades, gargalos regulatórios, tecnológicos e logísticos, bem como identificar possíveis soluções e caminhos para fortalecer a autonomia e a competitividade nacional.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
+
+[Atualização da inova-e, da EPE, aponta recordes de investimentos e traz nova classificação](https://www.epe.gov.br/pt/imprensa/noticias/atualizacao-da-inova-e-da-epe-aponta-recordes-de-investimentos-e-traz-nova-classificacao)
+
+23/12/2026 -
+Está disponível no site da Empresa de Pesquisa Energética (EPE) a atualização de 2026 da inova-e, plataforma que apresenta o panorama dos investimentos de inovação em energia no Brasil com dados de 2013 até 2025. O mapeamento inclui projetos de Pesquisa, Desenvolvimento e Demonstração (PD&D).
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[Resenha Mensal: em novembro, consumo nacional de eletricidade cresce pelo oitavo mês consecutivo](https://www.epe.gov.br/pt/imprensa/noticias/resenha-mensal-em-novembro-consumo-nacional-de-eletricidade-cresce-pelo-oitavo-mes-consecutivo)
+
+23/12/2026 -
+A mais recente edição da Resenha Mensal do Mercado de Energia Elétrica mostra que o consumo nacional de energia elétrica totalizou 49.079 gigawatts-hora (GWh) em novembro de 2026, alta de 2,8% na comparação com o mesmo mês de 2025. Esse foi o oitavo avanço consecutivo do consumo nacional na comparação mensal interanual.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[EPE divulga Boletim Técnico com resultados do workshop sobre a Agenda Estratégica de CCS no Brasil](https://www.epe.gov.br/pt/imprensa/noticias/epe-divulga-boletim-tecnico-com-resultados-do-workshop-sobre-a-agenda-estrategica-de-ccs-no-brasil)
+
+23/12/2026 -
+A Empresa de Pesquisa Energética (EPE) disponibiliza o Boletim Técnico do workshop “Agenda Estratégica de CCS no Brasil: do Diagnóstico à Implementação”, realizado nos dias 17 e 18 de setembro de 2026. A publicação consolida as contribuições de seis grupos temáticos, os resultados de uma consulta eletrônica aos participantes e as análises integradas desenvolvidas pela equipe da EPE.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
 [EPE publica Sistemática e cronograma da 1ª Chamada Pública da PNAST](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-sistematica-e-cronograma-da-1-chamada-publica-da-pnast)
 
 22/12/2026 -
@@ -114,40 +149,6 @@ A EPE publicou a 27ª edição do Boletim Trimestral do Consumo de Eletricidade,
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
 [Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[EPE lança séries históricas com R$ 1,6 trilhão em investimentos no setor elétrico entre 2010 e 2025](https://www.epe.gov.br/pt/imprensa/noticias/epe-lanca-series-historicas-com-r-1-6-trilhao-em-investimentos-no-setor-eletrico-entre-2010-e-2025)
-
-21/12/2026 -
-A Empresa de Pesquisa Energética (EPE) lançou nesta segunda-feira (21/12), em evento virtual, a segunda edição das Séries Históricas de Investimento em Energia Elétrica. O estudo reconstrói, ano a ano, quanto o país investiu no setor entre 2010 e 2025: R$ 1,6 trilhão, cerca de R$ 99 bilhões em média por ano.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[Como escolher as perguntas que vão orientar o futuro da energia?](https://www.epe.gov.br/pt/imprensa/noticias/como-escolher-as-perguntas-que-vao-orientar-o-futuro-da-energia-)
-
-18/12/2026 -
-O Brasil precisa planejar como atender a novas demandas de energia, modernizar suas redes e lidar com os efeitos das mudanças climáticas. Mas, antes de buscar respostas, é preciso identificar quais perguntas merecem ser investigadas.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-
-[EPE prorroga prazo da Chamada de Projetos de Sistemas de Armazenamento Hidráulico (SAH)](https://www.epe.gov.br/pt/imprensa/noticias/epe-prorroga-prazo-da-chamada-de-projetos-de-sistemas-de-armazenamento-hidraulico-sah-)
-
-18/12/2026 -
-A chamada tem entre seus objetivos conhecer o grau de maturidade dos projetos em desenvolvimento no país e subsidiar o planejamento do setor elétrico. Nesse sentido, os documentos solicitados possuem caráter informativo, não havendo exigências ou requisitos específicos quanto ao seu conteúdo, sendo desejável o encaminhamento de informações tão atualizadas e completas quanto possível.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
-[Leilões](https://www.epe.gov.br/pt/imprensa/noticias/area-2)
-
-[EPE avança na sustentabilidade financeira e institui remuneração por serviços técnicos nos leilões de energia](https://www.epe.gov.br/pt/imprensa/noticias/epe-avanca-na-sustentabilidade-financeira-e-institui-remuneracao-por-servicos-tecnicos-nos-leiloes-de-energia)
-
-18/12/2026 -
-Medida reconhece a importância dos serviços da Empresa na estruturação de projetos que, em 2026, representaram uma carteira potencial de R$ 3,26 trilhões em investimentos, dos quais R$ 84,9 bilhões estão associados aos empreendimentos vencedores dos certames.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Leilões](https://www.epe.gov.br/pt/imprensa/noticias/area-2)
 
 «
 

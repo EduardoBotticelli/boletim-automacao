@@ -1,5 +1,55 @@
 id="content-core">
 
+[Prazo para envio de contribuições é suspenso por indisponibilidade do Brasil Participativo](https://www.gov.br/anm/pt-br/assuntos/noticias/prazo-para-envio-de-contribuicoes-e-suspenso-por-indisponibilidade-do-brasil-participativo)
+
+Novas datas serão informadas tão logo acesso à plataforma usada em Processos de Participação e Controle Social (PPCSs) do Governo Federal seja restabelecido
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[PPCS](https://www.gov.br/anm/@@search?SearchableText=PPCS)
+
+[Participação Social](https://www.gov.br/anm/@@search?SearchableText=Participação%20Social)
+
+publicado
+
+23/12/2026
+
+14h54
+
+Notícia
+
+[Mineradoras devem comunicar imediatamente acidentes com riscos aos trabalhadores ou ao meio ambiente](https://www.gov.br/anm/pt-br/assuntos/noticias/mineradoras-devem-comunicar-imediatamente-acidentes-com-riscos-aos-trabalhadores-ou-ao-meio-ambiente)
+
+Descumprimento da obrigação pode resultar em multa administrativa. Empresas também devem apresentar as causas dos acidentes e as medidas adotadas para reduzir seus impactos.
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[Protocolo Digital](https://www.gov.br/anm/@@search?SearchableText=Protocolo%20Digital)
+
+publicado
+
+23/12/2026
+
+10h57
+
+Notícia
+
 [Alerta aos empreendedores de barragens de mineração sobre chuvas intensas em diferentes regiões](https://www.gov.br/anm/pt-br/assuntos/noticias/alerta-aos-empreendedores-de-barragens-de-mineracao-sobre-chuvas-intensas-em-diferentes-regioes)
 
 Previsões meteorológicas indicam chuvas intensas em diferentes regiões do país, especialmente no Sul e Sudeste. Agência reforça a importância da manutenção, do monitoramento e da preparação para emergências
@@ -679,54 +729,6 @@ publicado
 04/12/2026
 
 16h38
-
-Notícia
-
-[Nível de preservação e diversidade de fósseis faz do Araripe tesouro nacional](https://www.gov.br/anm/pt-br/assuntos/noticias/nivel-de-preservacao-e-diversidade-de-fosseis-faz-do-araripe-tesouro-nacional)
-
-Considerada um dos principais sítios paleontológicos do planeta, bacia reúne dinossauros, aves, peixes, insetos e vegetais de mais de 120 milhões de anos
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Ceará](https://www.gov.br/anm/@@search?SearchableText=Ceará)
-
-publicado
-
-04/12/2026
-
-14h26
-
-Notícia
-
-[Sistema Integrado de Gestão de Barragens de Mineração (SIGBM) volta a operar](https://www.gov.br/anm/pt-br/assuntos/noticias/sistema-integrado-de-gestao-de-barragens-de-mineracao-sigbm-volta-a-operar)
-
-Empreendedores não serão penalizados por atrasos ocorridos no período de indisponibilidade e já podem cumprir obrigações pela plataforma.
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-[Noticias_Sistemas](https://www.gov.br/anm/@@search?SearchableText=Noticias_Sistemas)
-
-publicado
-
-04/12/2026
-
-10h01
 
 Notícia
 

@@ -1,14 +1,12 @@
 id="content-core">
 
-RECONHECIMENTO INTERNACIONAL
+OCDE
 
-[OCDE destaca iniciativas do Brasil para fortalecer a ética e prevenir a corrupção](https://www.gov.br/cgu/pt-br/assuntos/noticias/ocde-destaca-iniciativas-do-brasil-para-fortalecer-a-etica-e-prevenir-a-corrupcao)
+[OCDE destaca iniciativas do Brasil para fortalecer a ética e prevenir a corrupção.](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ocde-destaca-iniciativas-do-brasil-para-fortalecer-a-etica-e-prevenir-a-corrupcao)
 
 Relatório internacional reconhece ações da CGU de promoção da integridade; entre as citadas estão iniciativas educativas, de correição, de apoio a estados e municípios e à iniciativa privada e o uso de inteligência artificial para controle interno
 
 tags:
-
-[Brasil](https://www.gov.br/cgu/@@search?SearchableText=Brasil)
 
 [CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
 
@@ -16,9 +14,33 @@ tags:
 
 publicado
 
-22/12/2026
+24/12/2026
 
-15h31
+11h51
+
+Notícia
+
+CONTROLE INTERNO
+
+[CGU lança Referencial Técnico para consolidar atuação das Assessorias Especiais de Controle Interno nos ministérios](https://www.gov.br/cgu/pt-br/assuntos/noticias/cgu-lanca-referencial-tecnico-para-consolidar-atuacao-das-assessorias-especiais-de-controle-interno-nos-ministerios)
+
+Documento reúne e organiza as atribuições dessas unidades, estabelece orientações comuns para o trabalho nos órgãos federais e contribui para o aprimoramento da gestão pública, da prevenção de riscos e da integridade
+
+tags:
+
+[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
+
+[SIP](https://www.gov.br/cgu/@@search?SearchableText=SIP)
+
+[SFC](https://www.gov.br/cgu/@@search?SearchableText=SFC)
+
+[SNAI](https://www.gov.br/cgu/@@search?SearchableText=SNAI)
+
+publicado
+
+23/12/2026
+
+11h14
 
 Notícia
 
@@ -577,24 +599,6 @@ publicado
 10/12/2026
 
 18h48
-
-Notícia
-
-PUBLICAÇÕES
-
-[CGU apresenta terceiro e quarto volumes da Coleção Ouvidoria na Prática em live](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-apresenta-terceiro-e-quarto-volumes-da-colecao-ouvidoria-na-pratica-em-live)
-
-Publicações tratam da complementação de informações e do arquivamento de manifestações e apoiam o trabalho das unidades de ouvidoria
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-10/12/2026
-
-18h42
 
 Notícia
 

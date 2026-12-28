@@ -49,6 +49,33 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+NOTA OFICIAL
+
+[Mapa conclui ações de controle e erradicação da doença de Newcastle em Santa Catarina](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-conclui-acoes-de-controle-e-erradicacao-da-doenca-de-newcastle-em-santa-catarina)
+
+23/12/2026
+
+-
+Medidas sanitárias e investigações epidemiológicas e laboratoriais confirmaram que a infecção permaneceu restrita a cinco estabelecimentos comerciais de perus de corte, sem evidências de disseminação para outras populações avícolas
+
+BIOINSUMOS
+
+[Mapa registra primeiro bioherbicida do Brasil](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-registra-primeiro-bioherbicida-do-brasil)
+
+23/12/2026
+
+-
+Produto amplia as alternativas biológicas para o controle de plantas daninhas. Comercialização de bioinsumos cresceu 87,4% em 2025, segundo dados informados pelo Brasil à FAO
+
+PROMOÇÃO COMERCIAL
+
+[Com apoio do Mapa, empresas brasileiras fecham US$ 2,7 milhões em negócios na Turquia](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/com-apoio-do-mapa-empresas-brasileiras-fecham-us-2-7-milhoes-em-negocios-na-turquia)
+
+23/12/2026
+
+-
+Participação de 20 empresas brasileiras na WorldFood Istanbul 2026 gerou expectativa de outros US$ 16,16 milhões em vendas nos próximos 12 meses
+
 NOTA CONJUNTA MAPA/MRE
 
 [Abertura de mercado agropecuário para o Brasil na Turquia](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-na-turquia)
@@ -432,41 +459,6 @@ Tags:
 [Balanço](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Balan%C3%A7o)
 
 [SDR](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=SDR)
-
-[Mapa](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mapa)
-
-CAPACITAÇÃO
-
-[Mapa e MDA lançam trilha formativa sobre sistemas agroflorestais](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-mda-lancam-trilha-formativa-sobre-sistemas-agroflorestais)
-
-14/12/2026
-
--
-Lançamento será realizado nesta segunda-feira (14), com transmissão ao vivo pelo YouTube. Inscrições gratuitas para o primeiro curso estão abertas na plataforma Enagro Virtual
-
-HABILITAÇÕES
-
-[China habilita mais sete estabelecimentos brasileiros para exportação de carnes](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes)
-
-11/12/2026
-
--
-Com as novas autorizações, chega a 11 o número de unidades aprovadas pelo país asiático desde a última auditoria sanitária
-
-BALANÇO 2023-2026
-
-[SPA encerra quadriênio com recordes no crédito rural e avanços nas políticas agrícolas](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/spa-encerra-quadrienio-com-recordes-no-credito-rural-e-avancos-nas-politicas-agricolas)
-
-11/12/2026
-
--
-Entre 2023 e 2026, ações de planejamento, seguro rural, comercialização e gestão de riscos fortaleceram os instrumentos de apoio ao produtor brasileiro
-
-Tags:
-
-[Balanço](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Balan%C3%A7o)
-
-[SPA](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=SPA)
 
 [Mapa](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mapa)
 

@@ -49,6 +49,42 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+VEGETAÇÃO NATIVA
+
+[MMA e BNDES divulgam cinco instituições classificadas para recuperar 12,5 mil hectares na Bacia do Rio Doce](https://www.gov.br/mma/pt-br/noticias/mma-e-bndes-divulgam-cinco-instituicoes-classificadas-para-recuperar-12-5-mil-hectares-na-bacia-do-rio-doce)
+
+24/12/2026
+
+-
+Restaura Rio Doce prevê até R$ 618,75 milhões para restaurar a vegetação nativa, conservar o solo e a água e gerar renda em Minas Gerais e no Espírito Santo
+
+MANCHAS DE ÓLEO
+
+[Governo Federal atua há dez dias contra óleo no Nordeste; resíduos cobrem menos de 1% da areia nos trechos atingidos](https://www.gov.br/mma/pt-br/noticias/governo-federal-atua-ha-dez-dias-contra-oleo-no-nordeste-residuos-cobrem-menos-de-1-da-areia-nos-trechos-atingidos)
+
+23/12/2026
+
+-
+Equipes seguem em campo na Paraíba, em Pernambuco e no Rio Grande do Norte. Fragmentos ainda aparecem em alguns pontos, e a origem do óleo está sob investigação
+
+MANEJO DO FOGO
+
+[COMIF avalia avanços da Política Nacional de Manejo Integrado do Fogo e aprova recomendação com 37 metas para aprimorar planos locais](https://www.gov.br/mma/pt-br/noticias/comif-avalia-avancos-da-politica-nacional-de-manejo-integrado-do-fogo-e-aprova-recomendacao-com-37-metas-para-aprimorar-planos-locais)
+
+23/12/2026
+
+-
+Comitê apresentou balanço dos dois primeiros anos da política nacional e das operações de combate aos incêndios florestais em 2026. Orçamento federal para controle do desmatamento e combate aos incêndios alcançou R$ 1,02 bilhão neste ano
+
+URBANIZAÇÃO
+
+[MMA finaliza plano nacional para enfrentar o calor extremo e amplia planejamento ambiental com arborização urbana](https://www.gov.br/mma/pt-br/noticias/mma-finaliza-plano-nacional-para-enfrentar-o-calor-extremo-e-amplia-planejamento-ambiental-com-arborizacao-urbana)
+
+23/12/2026
+
+-
+Com o plano, Brasil cumpre compromisso internacional assumido por 76 países; Guia de zoneamento ambiental e manual de plantio de árvores apoiarão municípios na redução da exposição ao calor
+
 EDUCAÇÃO AMBIENTAL
 
 [MMA firma acordo para reforçar educação ambiental nos estados](https://www.gov.br/mma/pt-br/noticias/mma-firma-acordo-para-reforcar-educacao-ambiental-nos-estados)
@@ -282,42 +318,6 @@ AVISO DE PAUTA
 
 -
 Coletiva será realizada às 16h, após reunião com representantes do Ibama, da Marinha do Brasil e da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP)
-
-NOTA À IMPRENSA
-
-[Governo Federal mobiliza equipes para monitorar impactos de vazamento de produto químico em Minas Gerais](https://www.gov.br/mma/pt-br/noticias/governo-federal-mobiliza-equipes-para-monitorar-impactos-de-vazamento-de-produto-quimico-em-minas-gerais)
-
-17/12/2026
-
--
-Ibama alerta para risco de contaminação da Bacia do Rio Doce após derramamento de até 5 mil litros de substância altamente tóxica em Lajinha (MG)
-
-BIODIVERSIDADE
-
-[MMA e Jardim Botânico lançam catálogo com 190 mil espécies da biodiversidade brasileira e novo Livro Vermelho da flora](https://www.gov.br/mma/pt-br/noticias/mma-e-jardim-botanico-lancam-catalogo-com-190-mil-especies-da-biodiversidade-brasileira-e-novo-livro-vermelho-da-flora)
-
-17/12/2026
-
--
-Também foram lançadas plataforma para consultar espécies ameaçadas de extinção por município e pesquisa que identifica potenciais refúgios climáticos nos seis biomas brasileiros. Ministro João Paulo Capobianco recebeu balanço das políticas de biodiversidade, florestas e direitos animais
-
-EDUCAÇÃO AMBIENTAL
-
-[MMA recebe inscrições de vídeos para a 16ª Mostra Nacional do Circuito Tela Verde até 31 de dezembro](https://www.gov.br/mma/pt-br/noticias/mma-recebe-inscricoes-de-videos-para-a-16a-mostra-nacional-do-circuito-tela-verde-ate-31-de-dezembro)
-
-17/12/2026
-
--
-Produções audiovisuais independentes sobre temas socioambientais serão selecionadas para exibição gratuita em espaços educativos de todo o país
-
-BIODIVERSIDADE
-
-[Conabio recomenda por unanimidade a atualização da lista nacional da fauna ameaçada de extinção](https://www.gov.br/mma/pt-br/noticias/conabio-recomenda-por-unanimidade-a-atualizacao-da-lista-nacional-da-fauna-ameacada-de-extincao)
-
-17/12/2026
-
--
-Comissão também aprovou estratégia para conservar e restaurar ecossistemas abertos nativos de todos os biomas brasileiros, com ações previstas até 2038
 
 «
 Anterior

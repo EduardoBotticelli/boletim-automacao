@@ -1,5 +1,25 @@
 id="content-core">
 
+[Consulta Pública nº 35/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-publica-no-35-2026)
+
+Objetivo: obter subsídios sobre a minuta de Acordo de Cooperação Técnica destinada à habilitação provisória de interessados em atuar como entidade administradora do mercado organizado de gás natural, na forma do art. 32 da Lei nº 14.134, de 8 de abril de 2021.
+
+Consulta Pública: De 24/12/2026 a 07/01/2027
+
+[Consulta e Audiência Públicas nº 34/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-34-2026)
+
+Objetivo: Obter subsídios e informações adicionais sobre a minuta de resolução que altera a minuta revisora da Resolução ANP nº 903, de 2022, e as Resoluções ANP nº 907, de 2022, nº 828, de 2020, nº 944, de 2023, e nº 950, de 2023, sem prejuízo da análise das contribuições da Consulta e Audiência Públicas nº 15/2026.
+
+Consulta Pública: 24/12/2026 a 22/01/2027
+Audiência Pública: Dia 03 /02/ 2027
+
+[Consulta e Audiência Públicas nº 33/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-33-2026)
+
+Objetivo: Obter subsídios e informações adicionais sobre a minuta de resolução que revisa as normas relativas ao uso voluntário de biodiesel (B100) e óleo diesel BX para adequação à Lei nº 14.993/2024.
+
+Consulta Pública: 24/12/2026 a 08/02/ 2027 (45 dias)
+Audiência Pública: 17/02/2027
+
 [Consulta e Audiência Públicas nº 32/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-32-2026)
 
 Objetivo: Obter contribuições sobre minuta de Resolução que altera a Resolução da ANP nº 790/2019, normativo que regulamenta o novo modelo do Programa de Monitoramento da Qualidade de Combustíveis (PMQC).

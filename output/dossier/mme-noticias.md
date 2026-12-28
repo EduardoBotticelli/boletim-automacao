@@ -49,6 +49,42 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+Energia, Minerais e Combustíveis
+
+[MME prorroga consulta pública sobre flexibilidade operativa do Sistema Interligado Nacional](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-prorroga-consulta-publica-sobre-flexibilidade-operativa-do-sistema-interligado-nacional)
+
+24/12/2026
+
+-
+Aberta até o dia 1º de fevereiro, consulta tem como objetivo aperfeiçoar os instrumentos de planejamento da expansão do setor elétrico brasileiro, conforme as necessidades da operação
+
+Energia, Minerais e Combustíveis
+
+[MME prorroga consulta pública sobre fatores de emissão de CO2 do setor elétrico](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-prorroga-consulta-publica-sobre-fatores-de-emissao-de-co2-do-setor-eletrico)
+
+24/12/2026
+
+-
+Prazo foi ampliado em 25 dias para permitir maior participação dos interessados na análise da proposta de Portaria Interministerial
+
+CMSE
+
+[CMSE aprova medidas para ampliar a contribuição das UHEs Itaipu Binacional e Belo Monte à segurança energética do país](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/cmse-aprova-medidas-para-ampliar-a-contribuicao-das-uhes-itaipu-binacional-e-belo-monte-a-seguranca-energetica-do-pais)
+
+23/12/2026
+
+-
+Grupo de trabalho estudará alternativas para ampliar a oferta de potência e a flexibilidade operacional de Itaipu Binacional. Para Belo Monte, colegiado recomenda diretrizes que conciliem sustentabilidade e segurança energética
+
+Energia, Minerais e Combustíveis
+
+[MME abre consulta pública sobre regulamentação da eficiência energética de edificações](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-abre-consulta-publica-sobre-regulamentacao-da-eficiencia-energetica-de-edificacoes)
+
+23/12/2026
+
+-
+Propostas atualizam regras para classificação energética de edifícios residenciais, comerciais, de serviços e públicos
+
 GÁS DO POVO
 
 [Gás do Povo: Governo Federal atualiza preços de referência para 2027](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/gas-do-povo-governo-federal-atualiza-precos-de-referencia-para-2027)
@@ -282,42 +318,6 @@ Energia, Minerais e Combustíveis
 
 -
 Com recursos do Fundo Rio Doce, iniciativa integra o novo acordo firmado em 2024 e vai contemplar pelo menos 3 mil salas de aula de escolas públicas municipais de Minas Gerais e Espírito Santo
-
-LUZ PARA TODOS
-
-[MME mantém diálogo com povos indígenas do Tapajós-Arapiuns para ampliar acesso à energia elétrica](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-mantem-dialogo-com-povos-indigenas-do-tapajos-arapiuns-para-ampliar-acesso-a-energia-eletrica)
-
-04/12/2026
-
--
-Levantamento das demandas do território subsidiará o planejamento de novas ligações. Pará tem previsão de R$ 875,6 milhões em investimentos do Luz para Todos em 2027
-
-LRCAP 2026 – ARMAZENAMENTO
-
-[Com alta competitividade, Leilão de Baterias contrata 3 GW e garante R$ 20 bilhões em investimentos](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-alta-competitividade-leilao-de-baterias-contrata-3-gw-e-garante-r-20-bilhoes-em-investimentos)
-
-04/12/2026
-
--
-Realizado pela ANEEL e pela CCEE, com base em diretrizes do MME e no planejamento da EPE, certame negociou 93 empreendimentos
-
-MINERAIS CRÍTICOS E ESTRATÉGICOS
-
-[Em Lisboa, Alexandre Silveira defende parcerias com a União Europeia para industrializar terras raras no Brasil](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/em-lisboa-alexandre-silveira-defende-parcerias-com-a-uniao-europeia-para-industrializar-terras-raras-no-brasil)
-
-04/12/2026
-
--
-No Fórum de Integração Brasil-Europa, ministro de Minas e Energia destacou as oportunidades de cooperação em tecnologia e processamento mineral e defendeu a continuidade da política industrial iniciada no terceiro mandato do presidente Lula
-
-PDE 2036
-
-[PDE 2036 projeta expansão superior a 100 GW e reforça o papel da flexibilidade na segurança energética brasileira](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira)
-
-04/12/2026
-
--
-Caderno de Geração de Energia Elétrica apresenta as perspectivas de expansão da matriz elétrica brasileira e os desafios para assegurar energia, potência, flexibilidade e resiliência climática nos próximos dez anos
 
 «
 Anterior

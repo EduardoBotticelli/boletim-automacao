@@ -49,6 +49,78 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+NOTA À IMPRENSA
+
+[ANTT orienta empresas de fretamento de passageiros e transportadores de cargas em caso de indisponibilidade dos sistemas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-orienta-transportadores-sobre-procedimentos-de-contingencia-durante-indisponibilidade-dos-sistemas-digitais)
+
+26/12/2026
+
+-
+Medidas excepcionais permitem a continuidade das operações de fretamento de passageiros e de transporte de cargas, sem prejuízo das exigências regulamentares. Serviço regular interestadual de passageiros não é afetado.
+
+NOTA À IMPRENSA
+
+[ANTT atua para restabelecer o acesso a sistemas digitais](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-atua-para-restabelecer-o-acesso-a-sistemas-digitais)
+
+26/12/2026
+
+-
+Equipes técnicas acompanham a situação e adotam as providências necessárias
+
+SERVIÇOS AO USUÁRIO
+
+[Vai pegar a estrada? Conte com apoio durante todo o caminho!](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/vai-pegar-a-estrada-conte-com-apoio-durante-todo-o-caminho)
+
+24/12/2026
+
+-
+Concessionárias reguladas pela ANTT oferecem socorro mecânico, atendimento médico e bases de apoio 24 horas por dia aos usuários das rodovias concedidas
+
+RESILIÊNCIA CLIMÁTICA | RODOVIAS CONCEDIDAS
+
+[ANTT intensifica fiscalização e ações preventivas para fortalecer a resiliência das rodovias federais](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-intensifica-fiscalizacao-e-acoes-preventivas-para-fortalecer-a-resiliencia-das-rodovias-federais)
+
+24/12/2026
+
+-
+Agência acompanha áreas vulneráveis, orienta planos de emergência, monitora ocorrências e fiscaliza medidas de prevenção e adaptação da infraestrutura a eventos climáticos extremos
+
+CONCESSÕES RODOVIÁRIAS | TRANSPARÊNCIA E INFORMAÇÃO
+
+[ANTT facilita planejamento de viagens com mapa interativo de rodovias concedidas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-facilita-planejamento-de-viagens-com-mapa-interativo-de-rodovias-concedidas)
+
+23/12/2026
+
+-
+Ferramenta reúne informações sobre pedágios, obras, pontos de parada e serviços de atendimento. Agência também disponibiliza consultas sobre a infraestrutura e painéis para acompanhar dados das concessões federais
+
+FERROVIAS | RESILIÊNCIA CLIMÁTICA
+
+[ANTT reforça acompanhamento dos riscos climáticos na infraestrutura ferroviária](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-reforca-acompanhamento-dos-riscos-climaticos-na-infraestrutura-ferroviaria)
+
+23/12/2026
+
+-
+Agência combina parâmetros de adaptação, inspeções e monitoramento de ocorrências para verificar a integridade das ferrovias e contribuir para a continuidade do transporte
+
+INFRAESTRUTURA
+
+[ANTT amplia prazo para verificar cumprimento das exigências do leilão da Rota do Pequi](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-amplia-prazo-para-verificar-cumprimento-das-exigencias-do-leilao-da-rota-do-pequi)
+
+23/12/2026
+
+-
+Empresa apresentou documentação dentro do prazo. Agência terá mais 30 dias para concluir a análise dos requisitos de qualificação antes de decidir sobre a habilitação.
+
+LEILÕES 2026
+
+[ANTT encerra 2026 com seis projetos rodoviários e primeiro chamamento público ferroviário do país](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-encerra-2026-com-seis-projetos-rodoviarios-e-primeiro-chamamento-publico-ferroviario-do-pais)
+
+23/12/2026
+
+-
+Certames e processos competitivos contemplam cerca de 3,5 mil quilômetros de rodovias, além de trecho ferroviário de 625 quilômetros, com compromissos de investimentos, modernização da infraestrutura e melhoria dos serviços de transporte
+
 RODOVIAS | NOVAS OPERAÇÕES
 
 [Seis concessionárias iniciam operação em 3,3 mil quilômetros de rodovias de seis estados em 2026](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/seis-concessionarias-iniciam-operacao-em-3-3-mil-quilometros-de-rodovias-de-seis-estados-em-2026)
@@ -246,78 +318,6 @@ RODOVIAS | BR-116/MG
 
 -
 Estrutura inaugurada nesta terça-feira (15/12) reforça a segurança viária e a mobilidade urbana e integra um pacote de R$ 309 milhões em melhorias na BR-116, sob fiscalização da ANTT
-
-CONCESSÕES FERROVIÁRIAS
-
-[ANTT apresenta projeto de nova concessão da Malha Oeste em painel do TCU](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-apresenta-projeto-de-nova-concessao-da-malha-oeste-em-painel-do-tcu)
-
-14/12/2026
-
--
-Proposta em discussão prevê contrato de 57 anos, modernização da infraestrutura ferroviária e ampliação da capacidade de transporte de cargas entre Mato Grosso do Sul e São Paulo
-
-SEGURANÇA VIÁRIA
-
-[Ação retira 420 toneladas de rochas e reforça a segurança na BR-277](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/acao-retira-420-toneladas-de-rochas-e-reforca-a-seguranca-na-br-277)
-
-14/12/2026
-
--
-Serviço realizado na Serra do Mar, sob fiscalização da ANTT, removeu fragmentos rochosos instáveis e vegetação da encosta para reduzir os riscos de deslizamentos e quedas de materiais sobre a rodovia
-
-CONCESSÕES RODOVIÁRIAS
-
-[Minas Gerais terá mais de R$ 120 bilhões em investimentos rodoviários nos próximos dez anos](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/minas-gerais-tera-mais-de-r-120-bilhoes-em-investimentos-rodoviarios-nos-proximos-dez-anos)
-
-14/12/2026
-
--
-Diretor-geral da ANTT destaca, durante a 2ª edição do Eloos Cidades e Infraestrutura, a transformação da malha rodoviária mineira, com duplicações, novos corredores de transporte e projetos de integração urbana
-
-AVISO DE PAUTA
-
-[Com fiscalização da ANTT, nova ponte na BR-116 amplia segurança e capacidade de tráfego em Governador Valadares (MG)](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/com-fiscalizacao-da-antt-nova-ponte-na-br-116-amplia-seguranca-e-capacidade-de-trafego-em-governador-valadares-mg)
-
-11/12/2026
-
--
-Com investimento de R$ 309 milhões, conjunto de obras inclui duplicação de 9,1 quilômetros da rodovia e novas estruturas para melhorar a mobilidade e a segurança viária na região
-
-FERROVIAS
-
-[ANTT divulga locais das últimas sessões da Audiência Pública sobre a Ferrovia Transnordestina](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-divulga-locais-das-ultimas-sessoes-da-audiencia-publica-sobre-a-ferrovia-transnordestina)
-
-11/12/2026
-
--
-Encontros serão realizados em São Luís (MA) e Fortaleza (CE), nos dias 14 e 16 de dezembro; contribuições da sociedade podem ser enviadas até 15 de janeiro de 2027
-
-LEILÃO
-
-[Lucena Infraestrutura vence leilão da Rota do Pequi com deságio de 12,60%](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/lucena-infraestrutura-vence-leilao-da-rota-do-pequi-com-desagio-de-12-60)
-
-11/12/2026
-
--
-Certame realizado pela ANTT prevê R$ 7,23 bilhões em investimentos e custos operacionais e melhorias em 211,6 quilômetros das rodovias BR-060 e BR-153, entre o Distrito Federal e Goiás
-
-NOTA À IMPRENSA
-
-[ANTT comunica suspensão temporária do leilão da Rota Agro Central](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-comunica-suspensao-temporaria-do-leilao-da-rota-agro-central)
-
-10/12/2026
-
--
-Medida atende à solicitação do Ministério dos Transportes e tem caráter preventivo para avaliação dos riscos socioambientais do empreendimento
-
-INFRAESTRUTURA RODOVIÁRIA
-
-[Áreas de escape já salvaram mais de 1,7 mil vidas em rodovias concedidas sob regulação da ANTT](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/areas-de-escape-ja-salvaram-mais-de-1-7-mil-vidas-em-rodovias-concedidas-sob-regulacao-da-antt)
-
-10/12/2026
-
--
-Dispositivos de segurança permitem que caminhões e outros veículos pesados parem de forma segura em caso de falha nos freios e reforçam os benefícios das concessões rodoviárias para os usuários
 
 «
 Anterior

@@ -49,6 +49,69 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+Royalties
+
+[Royalties: valores referentes à produção de outubro foram distribuídos hoje (24/12) a estados e municípios](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/royalties-valores-referentes-a-producao-de-outubro-foram-distribuidos-hoje-24-12-a-estados-e-municipios)
+
+24/12/2026
+
+Preços de Combustíveis
+
+[Levantamento de Preços de Combustíveis (20 a 26/12) será publicado na terça-feira (29/11)](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/levantamento-de-precos-de-combustiveis-20-a-26-12-sera-publicado-na-terca-feira-29-11)
+
+24/12/2026
+
+Energia, Minerais e Combustíveis
+
+[Biometano: ANP conclui certificações solicitadas de produtores de para emissão de CGOBs](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/biometano-anp-conclui-certificacoes-solicitadas-de-produtores-de-para-emissao-de-cgobs)
+
+23/12/2026
+
+-
+Agência também registra a emissão dos primeiros certificados de garantia de origem de biometano após a entrada em operação da Plataforma CGOB
+
+Energia, Minerais e Combustíveis
+
+[RenovaBio: prazo para aposentadoria de CBIOs por distribuidores na B3 termina em 30/12](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/renovabio-prazo-para-aposentadoria-de-cbios-por-distribuidores-na-b3-termina-em-30-12)
+
+23/12/2026
+
+-
+A aposentadoria dos créditos é necessária para comprovar o cumprimento das metas individuais de descarbonização referentes a 2026
+
+Energia, Minerais e Combustíveis
+
+[PD&I: ANP prorroga consulta pública sobre revisão das regras de investimentos até 22/01](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/pd-i-anp-prorroga-consulta-publica-sobre-revisao-das-regras-de-investimentos-ate-22-01)
+
+23/12/2026
+
+-
+Data da audiência pública também foi alterada, para 2/2/2027.
+
+Energia, Minerais e Combustíveis
+
+[ANP concede mais 30 dias de autorização especial da unidade de tratamento de gás natural de Caraguatatuba (UTGCA)](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-concede-mais-30-dias-de-autorizacao-especial-da-unidade-de-tratamento-de-gas-natural-de-caraguatatuba-utgca)
+
+23/12/2026
+
+-
+Nova autorização estabelece condições para a adequação da unidade às especificações de qualidade do gás
+
+Energia, Minerais e Combustíveis
+
+[ANP realizará consulta prévia sobre estudo referente à regulamentação das emissões de metano](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-realizara-consulta-publica-sobre-estudo-referente-a-regulamentacao-das-emissoes-de-metano)
+
+23/12/2026
+
+Energia, Minerais e Combustíveis
+
+[ANP delimita Áreas de Interesse Exploratório da União (AIEU) para incentivar novos investimentos em levantamentos sísmicos](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-delimita-areas-de-interesse-exploratorio-da-uniao-aieu-para-incentivar-novos-investimentos-em-levantamentos-sismicos)
+
+23/12/2026
+
+-
+Medida prevê prazo de confidencialidade de 30 anos para dados sísmicos adquiridos em porções de nove bacias sedimentares brasileiras
+
 Energia, Minerais e Combustíveis
 
 [ANP define metas para 2027 no Plano de Gestão Anual](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-define-metas-para-2027-no-plano-de-gestao-anual)
@@ -225,75 +288,6 @@ Energia, Minerais e Combustíveis
 [Hidrogênio: registro obrigatório das plantas dispensadas de autorização da ANP deve ser feito por meio de formulário](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/hidrogenio-registro-obrigatorio-das-plantas-dispensadas-de-autorizacao-da-anp-deve-ser-feito-por-meio-de-formulario)
 
 11/12/2026
-
-Energia, Minerais e Combustíveis
-
-[ANP e Banco Mundial apresentam resultados da Campanha de Medição de Emissões de Metano no Brasil](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-e-banco-mundial-apresentam-resultados-da-campanha-de-medicao-de-emissoes-de-metano-no-brasil)
-
-11/12/2026
-
--
-Iniciativa fornecerá subsídios técnicos para o desenvolvimento da regulamentação da Agência sobre o tema
-
-Energia, Minerais e Combustíveis
-
-[ANP recebe três Selos Ouro de Boas Práticas Regulatórias](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-recebe-tres-selos-ouro-de-boas-praticas-regulatorias)
-
-08/12/2026
-
--
-Premiação, concedida pelo MDIC, reconhece atos normativos infralegais de excelência
-
-Energia, Minerais e Combustíveis
-
-[NAVE-ANP: webinar apresentará edital da 2ª edição](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/nave-anp-webinar-apresentara-edital-da-2a-edicao)
-
-08/12/2026
-
--
-Programa de empreendedorismo da Agência é destinado a startups
-
-ABASTECIMENTO
-
-[ANP inicia consulta pública sobre acesso a documentos fiscais eletrônicos de agentes do abastecimento](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-inicia-consulta-publica-sobre-acesso-a-documentos-fiscais-eletronicos-de-agentes-do-abastecimento)
-
-04/12/2026
-
--
-Ação integra a implantação da Plataforma Integrada de Supervisão e Transparência do Abastecimento de Combustíveis (PISTA).
-
-Energia, Minerais e Combustíveis
-
-[ANP fiscaliza mercado de abastecimento em 14 estados brasileiros](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-fiscaliza-mercado-de-abastecimento-em-14-estados-brasileiros)
-
-04/12/2026
-
--
-Foram verificados o fornecimento correto e a qualidade dos combustíveis, dentre outras normas da Agência.
-
-Energia, Minerais e Combustíveis
-
-[NAVE: ANP aprova edital da 2ª edição de seu programa de empreendedorismo](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/nave-anp-aprova-edital-da-2a-edicao-de-seu-programa-de-empreendedorismo)
-
-04/12/2026
-
--
-Nova versão visa aumentar a efetividade, a governança e o alcance dos investimentos
-
-Energia, Minerais e Combustíveis
-
-[ANP propõe aperfeiçoamentos nas regras do Novo Programa de Monitoramento da Qualidade dos Combustíveis](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-propoe-aperfeicoamentos-nas-regras-do-novo-programa-de-monitoramento-da-qualidade-dos-combustiveis)
-
-04/12/2026
-
-Energia, Minerais e Combustíveis
-
-[Combate ao desvio de metanol é tema de workshop da ANP](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/combate-ao-desvio-de-metanol-e-tema-de-workshop-da-anp)
-
-04/12/2026
-
--
-Encontro reuniu agentes regulados para troca de experiências e estudos de caso
 
 «
 Anterior
