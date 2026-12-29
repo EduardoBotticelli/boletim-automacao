@@ -64,6 +64,14 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[EPE anuncia início do cadastramento da 1ª Chamada Pública da PNAST](https://www.epe.gov.br/pt/imprensa/noticias/epe-anuncia-inicio-do-cadastramento-da-1-chamada-publica-da-pnast)
+
+28/12/2026 -
+Começa hoje, 28 de dezembro, o cadastramento da 1ª Chamada Pública da Política Nacional de Acesso ao Sistema de Transmissão (PNAST). O formulário de cadastro já está disponível no site da EPE, e os interessados têm até 16 de fevereiro de 2027 para participar.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Energia Elétrica](https://www.epe.gov.br/pt/imprensa/noticias/area-3)
+
 [EPE participa do Ciclo Mineração e Petróleo: Estratégicos e Críticos](https://www.epe.gov.br/pt/imprensa/noticias/epe-participa-do-ciclo-mineracao-e-petroleo-estrategicos-e-criticos)
 
 23/12/2026 -
@@ -139,15 +147,6 @@ A EPE publicou a décima primeira edição da Nota Técnica Cenários de Oferta 
 
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[Boletim do Consumo de Eletricidade: comércio e residências lideram alta no 3º trimestre de 2026](https://www.epe.gov.br/pt/imprensa/noticias/boletim-do-consumo-de-eletricidade-comercio-e-residencias-lideram-alta-no-3-trimestre-de-2026)
-
-21/12/2026 -
-A EPE publicou a 27ª edição do Boletim Trimestral do Consumo de Eletricidade, com dados referentes ao terceiro trimestre de 2026. O consumo nacional de energia elétrica cresceu 4,1% em relação ao mesmo período de 2025, acelerando em relação à expansão de 2,6% registrada no trimestre anterior.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
 [Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
 
 «

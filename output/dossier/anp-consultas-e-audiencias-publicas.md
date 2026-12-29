@@ -1,5 +1,12 @@
 id="content-core">
 
+[Consulta e Audiência Públicas nº 36/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-36-2026)
+
+Objetivo: obter subsídios para a revisão regulatória para alteração da Resolução ANP no 852/2021, que regulamenta o exercício da atividade de produção de derivados de petróleo e gás natural, seu armazenamento, sua comercialização e a prestação de serviço e dá outras providências, tal como consta na Agenda Regulatória da ANP 2025-2026, no item 3.4 das ações regulatórias.
+
+Consulta Pública: 28/12/2026 a 11/02/2027
+Audiência Publica: 24/02/2027
+
 [Consulta Pública nº 35/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-publica-no-35-2026)
 
 Objetivo: obter subsídios sobre a minuta de Acordo de Cooperação Técnica destinada à habilitação provisória de interessados em atuar como entidade administradora do mercado organizado de gás natural, na forma do art. 32 da Lei nº 14.134, de 8 de abril de 2021.

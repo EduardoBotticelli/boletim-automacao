@@ -49,6 +49,33 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+COMBATE AOS INCÊNDIOS FLORESTAIS
+
+[Congresso aprova regulamentação da profissão de brigadista florestal; texto vai à sanção](https://www.gov.br/mma/pt-br/noticias/congresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao)
+
+29/12/2026
+
+-
+Proposta reconhece a atividade profissional, estabelece direitos e garantias aos trabalhadores e fortalece as ações de prevenção e combate aos incêndios florestais no país
+
+NOTA À IMPRENSA
+
+[Governo Federal reforça combate a fogo em áreas úmidas que leva fumaça a Santarém](https://www.gov.br/mma/pt-br/noticias/governo-federal-reforca-combate-a-fogo-em-areas-umidas-que-leva-fumaca-a-santarem)
+
+28/12/2026
+
+-
+Seis aviões atuarão na Resex Verde para Sempre a partir desta terça-feira (29); área queimada no Pará cai desde outubro, mas incêndios se concentram agora em Porto de Moz, Prainha e Almeirim
+
+MANCHAS DE ÓLEO
+
+[Governo Federal monitora praias afetadas por óleo no litoral de estados no Nordeste](https://www.gov.br/mma/pt-br/noticias/governo-federal-monitora-praias-afetadas-por-oleo-no-nordestes-do-rio-grande-do-norte)
+
+28/12/2026
+
+-
+Óleo cobre menos de 1% da areia na maior parte dos trechos avaliados no estado e de 1% a 10% em pontos de Natal e Baía Formosa. Na Paraíba, restam vestígios, e Pernambuco não teve novos registros
+
 VEGETAÇÃO NATIVA
 
 [MMA e BNDES divulgam cinco instituições classificadas para recuperar 12,5 mil hectares na Bacia do Rio Doce](https://www.gov.br/mma/pt-br/noticias/mma-e-bndes-divulgam-cinco-instituicoes-classificadas-para-recuperar-12-5-mil-hectares-na-bacia-do-rio-doce)
@@ -291,33 +318,6 @@ TERRITÓRIOS DA FLORESTA
 
 -
 Publicações fortalecem o reconhecimento dos territórios tradicionais e avançam na destinação de florestas públicas federais às comunidades
-
-MANCHAS DE ÓLEO
-
-[Governo Federal intensifica monitoramento de manchas de óleo no Nordeste e terá reuniões diárias para avaliar resposta](https://www.gov.br/mma/pt-br/noticias/governo-federal-intensifica-monitoramento-de-manchas-de-oleo-no-nordeste-e-tera-reunioes-diarias-para-avaliar-resposta)
-
-18/12/2026
-
--
-Cerca de cinco toneladas de resíduos oleosos foram recolhidas em Pitimbu (PB), município mais atingido. Ibama, Marinha e ANP investigam a origem do material e farão avaliações diárias da ocorrência até segunda-feira (21/12)
-
-NOTA À IMPRENSA
-
-[Ministro Capobianco determina convocação imediata de grupo para avaliar manchas de óleo no litoral do Nordeste](https://www.gov.br/mma/pt-br/noticias/ministro-capobianco-determina-convocacao-imediata-de-grupo-para-avaliar-manchas-de-oleo-no-litoral-do-nordeste)
-
-18/12/2026
-
--
-Marinha, Ibama e ANP deverão avaliar a extensão da ocorrência e a necessidade de implementação do Plano Nacional de Contingência. Equipes já atuam em Pernambuco, na Paraíba e no Rio Grande do Norte
-
-AVISO DE PAUTA
-
-[Ministro concede entrevista coletiva em SP sobre manchas de óleo no litoral do Nordeste](https://www.gov.br/mma/pt-br/noticias/ministro-concede-entrevista-coletiva-em-sp-sobre-manchas-de-oleo-no-litoral-do-nordeste)
-
-18/12/2026
-
--
-Coletiva será realizada às 16h, após reunião com representantes do Ibama, da Marinha do Brasil e da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP)
 
 «
 Anterior

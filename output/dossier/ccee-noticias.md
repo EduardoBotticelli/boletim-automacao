@@ -40,7 +40,7 @@ Nenhum resultado foi encontrado, por favor verifique o termo digitado e refaça 
 
 Loading...
 
-[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=25%2F12%2F2026&dtFim=28%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
+[Mapa do site](https://www.ccee.org.br/busca-ccee?q=&dtIni=28%2F12%2F2026&dtFim=29%2F12%2F2026&structure=ccee-noticias&ordenacao=Mais%20recentes)
 
 Menu de Navegação
 

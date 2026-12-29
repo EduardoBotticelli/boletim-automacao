@@ -1,8 +1,22 @@
 id="content-core">
 
+INVESTIGAÇÃO
+
+[CGU e PF apuram suspeitas de irregularidades em licitação de município sergipano](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-irregularidades-em-licitacao-de-municipio-sergipano-1)
+
+Operação Alicerce investiga indícios de fraudes e desvios de recursos públicos das áreas da educação e saúde
+
+publicado
+
+29/12/2026
+
+07h56
+
+Notícia
+
 OCDE
 
-[OCDE destaca iniciativas do Brasil para fortalecer a ética e prevenir a corrupção.](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ocde-destaca-iniciativas-do-brasil-para-fortalecer-a-etica-e-prevenir-a-corrupcao)
+[OCDE destaca iniciativas do Brasil para fortalecer a ética e prevenir a corrupção](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ocde-destaca-iniciativas-do-brasil-para-fortalecer-a-etica-e-prevenir-a-corrupcao)
 
 Relatório internacional reconhece ações da CGU de promoção da integridade; entre as citadas estão iniciativas educativas, de correição, de apoio a estados e municípios e à iniciativa privada e o uso de inteligência artificial para controle interno
 
@@ -581,24 +595,6 @@ publicado
 10/12/2026
 
 18h54
-
-Notícia
-
-INTEGRIDADE EMPRESARIAL
-
-[Integridade cabe no seu negócio: CGU e Sebrae lançam guia prático para micro e pequenas empresas](https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/integridade-cabe-no-seu-negocio-cgu-e-sebrae-lancam-guia-pratico-para-micro-e-pequenas-empresas)
-
-Publicação reúne dez medidas para incorporar práticas de integridade à rotina empresarial, prevenir irregularidades e incentivar a competitividade dos pequenos negócios
-
-tags:
-
-[CGU](https://www.gov.br/cgu/@@search?SearchableText=CGU)
-
-publicado
-
-10/12/2026
-
-18h48
 
 Notícia
 

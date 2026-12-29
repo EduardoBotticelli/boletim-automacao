@@ -49,6 +49,15 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+Energia, Minerais e Combustíveis
+
+[ANP aprova planos de fiscalização do setor regulado para 2027](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-planos-de-fiscalizacao-do-setor-regulado-para-2027)
+
+28/12/2026
+
+-
+Documentos contemplam ações desde o segmento de exploração e produção de petróleo e gás natural (E&P) até o abastecimento nacional de combustíveis
+
 Royalties
 
 [Royalties: valores referentes à produção de outubro foram distribuídos hoje (24/12) a estados e municípios](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/royalties-valores-referentes-a-producao-de-outubro-foram-distribuidos-hoje-24-12-a-estados-e-municipios)
@@ -282,12 +291,6 @@ Energia, Minerais e Combustíveis
 
 -
 Sistema permite que os Certificados de Garantia de Origem de Biometano comecem a ser emitidos
-
-Energia, Minerais e Combustíveis
-
-[Hidrogênio: registro obrigatório das plantas dispensadas de autorização da ANP deve ser feito por meio de formulário](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/hidrogenio-registro-obrigatorio-das-plantas-dispensadas-de-autorizacao-da-anp-deve-ser-feito-por-meio-de-formulario)
-
-11/12/2026
 
 «
 Anterior

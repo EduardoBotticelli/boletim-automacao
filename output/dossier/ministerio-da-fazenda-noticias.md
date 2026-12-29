@@ -49,6 +49,59 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+VENCIMENTO
+
+[PGFN alerta para prazo de pagamento de boletos de arrecadação na última semana do ano](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-alerta-para-prazo-de-pagamento-de-boletos-de-arrecadacao-na-ultima-semana-do-ano)
+
+28/12/2026
+
+-
+Vencimento dos documentos de arrecadação será na quarta-feira (30/12), último dia de atendimento ao público nas agências e realização das operações bancárias
+
+Tags:
+
+[PGFN](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGFN)
+
+[PAGAMENTOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PAGAMENTOS)
+
+[BOLETOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BOLETOS)
+
+[ARRECADAÇÃO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ARRECADA%C3%87%C3%83O)
+
+Contas públicas
+
+[Tesouro Nacional divulga 9ª edição do Relatório de Projeções Fiscais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-divulga-9a-edicao-do-relatorio-de-projecoes-fiscais)
+
+28/12/2026
+
+-
+Publicação apresenta cenários fiscais para o período de 2026 a 2036, incorpora os efeitos da Reforma Tributária e comenta os impactos das recentes medidas de consolidação fiscal sobre as perspectivas das contas públicas
+
+Tags:
+
+[TESOURO NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TESOURO%20NACIONAL)
+
+[RELATÓRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RELAT%C3%93RIO)
+
+[PROJEÇÕES FISCAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PROJE%C3%87%C3%95ES%20FISCAIS)
+
+REGULAMENTAÇÃO
+
+[Relatório coordenado pela SPE subsidia processo de governança de gastos tributários](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/relatorio-coordenado-pela-spe-subsidia-processo-de-governanca-de-gastos-tributarios)
+
+28/12/2026
+
+-
+Governo deverá publicar decreto para regulamentar dispositivo da Lei Complementar nº 224/2025, que criou critérios para concessão, monitoramento e avaliação de benefícios tributários federais
+
+Tags:
+
+[RELATÓRIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RELAT%C3%93RIO)
+
+[GRUPO DE TRABALHO INTERMINISTERIAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=GRUPO%20DE%20TRABALHO%20INTERMINISTERIAL)
+
+[BENEFÍCIOS TRIBUTÁRIOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=BENEF%C3%8DCIOS%20TRIBUT%C3%81RIOS)
+
 INSTITUCIONAL
 
 [Futuro ministro Luiz Carlos Trabuco anuncia nomes para a equipe do Ministério da Fazenda em 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/futuro-ministro-luiz-carlos-trabuco-anuncia-nomes-para-a-equipe-do-ministerio-da-fazenda-em-2027)
@@ -539,59 +592,6 @@ Tags:
 [CRSNSP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CRSNSP%20)
 
 [IASP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IASP)
-
-SIMPLES NACIONAL
-
-[Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina no domingo (20/12)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro)
-
-15/12/2026
-
--
-Microempresas e empresas de pequeno porte têm até domingo (20/12) para rever suas escolhas quanto ao regime de tributação aplicável a partir de janeiro de 2027
-
-Tags:
-
-[SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL)
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA%20)
-
-[PRAZOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PRAZOS)
-
-REFORMA TRIBUTÁRIA
-
-[Receita Federal divulga documentação da nova API do Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS-D)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-programa-gerador-do-documento-de-arrecadacao-do-simples-nacional-pgdas-d)
-
-15/12/2026
-
--
-Serviço estará disponível em 1º de fevereiro de 2027 para a entrega das declarações referentes a janeiro de 2027. Iniciativa contribui para a adaptação dos sistemas às mudanças introduzidas pela Reforma Tributária sobre o Consumo
-
-Tags:
-
-[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
-
-[PGDAS-D](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PGDAS-D)
-
-[SIMPLES NACIONAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SIMPLES%20NACIONAL)
-
-COMBATE À SONEGAÇÃO
-
-[Investigação da PGFN e órgãos estaduais leva à falência de empresa por fraude fiscal de R$ 150 milhões](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/investigacao-da-pgfn-e-orgaos-estaduais-leva-a-falencia-de-empresa-por-fraude-fiscal-de-r-150-milhoes)
-
-15/12/2026
-
--
-Atuação integrada comprovou esvaziamento patrimonial durante recuperação judicial
-
-Tags:
-
-[FRAUDE FISCAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FRAUDE%20FISCAL)
-
-[ATUAÇÃO CONJUNTA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=ATUA%C3%87%C3%83O%20CONJUNTA)
-
-[PORTAL REGULARIZE](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PORTAL%20REGULARIZE)
-
-[RECUPERAÇÃO DE ATIVOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECUPERA%C3%87%C3%83O%20DE%20ATIVOS)
 
 «
 Anterior

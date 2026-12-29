@@ -49,6 +49,15 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+BALANÇO DE NATAL
+
+[Balanço da ANTT aponta queda de 41,4% nas mortes em rodovias concedidas durante o Natal](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/balanco-da-antt-aponta-queda-de-41-4-nas-mortes-em-rodovias-concedidas-durante-o-natal)
+
+28/12/2026
+
+-
+Mesmo com o aumento do tráfego, número de acidentes também caiu no comparativo com 2025; concessionárias realizaram mais de 16,6 mil atendimentos aos usuários em todo o país
+
 NOTA À IMPRENSA
 
 [ANTT orienta empresas de fretamento de passageiros e transportadores de cargas em caso de indisponibilidade dos sistemas](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-orienta-transportadores-sobre-procedimentos-de-contingencia-durante-indisponibilidade-dos-sistemas-digitais)
@@ -309,15 +318,6 @@ CARGAS
 
 -
 Propostas prevêem multas de até R$1.500 por seguro e buscam fortalecer a fiscalização e a segurança jurídica no setor de transporte rodoviário de cargas
-
-RODOVIAS | BR-116/MG
-
-[Recursos do pedágio da Ecovias Rio Minas viabilizam nova ponte sobre o Rio Doce em Governador Valadares](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/recursos-do-pedagio-da-ecovias-rio-minas-viabilizam-nova-ponte-sobre-o-rio-doce-em-governador-valadares)
-
-15/12/2026
-
--
-Estrutura inaugurada nesta terça-feira (15/12) reforça a segurança viária e a mobilidade urbana e integra um pacote de R$ 309 milhões em melhorias na BR-116, sob fiscalização da ANTT
 
 «
 Anterior

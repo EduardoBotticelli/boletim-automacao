@@ -1,5 +1,21 @@
 id="content-core">
 
+[INPI orienta usuários sobre pagamento da GRU nos sistemas ia-Marcas e e-Marcas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-orienta-usuarios-sobre-pagamento-da-gru-nos-sistemas-ia-marcas-e-e-marcas)
+
+tags:
+
+[Sistemas](https://www.gov.br/inpi/@@search?SearchableText=Sistemas)
+
+[Marcas](https://www.gov.br/inpi/@@search?SearchableText=Marcas)
+
+publicado
+
+28/12/2026
+
+16h09
+
+Notícia
+
 [Formulário da Tomada Pública de Subsídios sobre registro de jogos eletrônicos está temporariamente indisponível](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/formulario-da-tomada-publica-de-subsidios-sobre-registro-de-jogos-eletronicos-esta-temporariamente-indisponivel)
 
 tags:
@@ -459,20 +475,6 @@ publicado
 01/12/2026
 
 11h42
-
-Notícia
-
-[INPI atualiza arquivo da seção de Comunicados da RPI nº 2917](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-atualiza-arquivo-da-secao-de-comunicados-da-rpi-no-2917)
-
-tags:
-
-[RPI](https://www.gov.br/inpi/@@search?SearchableText=RPI)
-
-publicado
-
-01/12/2026
-
-10h30
 
 Notícia
 

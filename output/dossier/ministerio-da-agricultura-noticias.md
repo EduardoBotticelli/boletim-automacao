@@ -49,6 +49,15 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+PGPM
+
+[Mapa publica preços mínimos da uva industrial e do suco de uva integral tinto a granel para a safra 2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-publica-precos-minimos-da-uva-industrial-e-do-suco-de-uva-integral-tinto-a-granel-para-a-safra-2027)
+
+28/12/2026
+
+-
+Medida foi publicada no Diário Oficial da União desta segunda-feira (28/12)
+
 NOTA OFICIAL
 
 [Mapa conclui ações de controle e erradicação da doença de Newcastle em Santa Catarina](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-conclui-acoes-de-controle-e-erradicacao-da-doenca-de-newcastle-em-santa-catarina)
@@ -444,23 +453,6 @@ Com estes anúncios, o agronegócio brasileiro alcança 736 aberturas de mercado
 Tags:
 
 [Abertura de mercados](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Abertura%20de%20mercados)
-
-BALANÇO 2023-2026
-
-[Mapa amplia políticas de desenvolvimento rural e fortalece a agropecuária sustentável](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-amplia-politicas-de-desenvolvimento-rural-e-fortalece-a-agropecuaria-sustentavel)
-
-14/12/2026
-
--
-Balanço da Secretaria de Desenvolvimento Rural destaca ações de sustentabilidade, inovação, conectividade, infraestrutura e valorização das cadeias produtivas
-
-Tags:
-
-[Balanço](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Balan%C3%A7o)
-
-[SDR](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=SDR)
-
-[Mapa](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Mapa)
 
 «
 Anterior
