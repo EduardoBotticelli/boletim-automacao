@@ -139,9 +139,16 @@ class TestApresentacaoNoticiasRadares(unittest.TestCase):
             itens, "regulatorio-oleo-gas", est.secoes, mapeamento["aliases_fonte"], "", at.ancora_generica(cfg)
         )
         por_url = {n["url"]: n for lst in por_anc.values() for n in lst}
+        # Item 1: fontes fora do DOU/Destaques NÃO têm o título alterado e são registradas para resumo_geracao_final.json
         self.assertEqual(por_url["https://www.in.gov.br/web/dou/-/manual"]["titulo"], "TÍTULO MANUAL EM CAIXA ALTA")
         self.assertEqual(por_url["https://www.in.gov.br/web/dou/-/manual"]["resumo"], "Resumo manual com [...] mantido.")
-        self.assertEqual(por_url["https://exemplo.invalid/cnpj-tecnico"]["titulo"], "Portal da Reforma Tributária — CNPJ técnico")
+        self.assertEqual(por_url["https://exemplo.invalid/cnpj-tecnico"]["titulo"], "Portal da Reforma Tributária — CNPJ TÉCNICO")
+
+        nao_dou_caps = gf.detectar_titulos_caixa_alta_nao_dou({"regulatorio-oleo-gas": itens})
+        self.assertEqual(
+            nao_dou_caps,
+            [{"fonte": "Portal da Reforma Tributária", "radar": "regulatorio-oleo-gas", "titulo": "CNPJ TÉCNICO"}],
+        )
 
     def test_03_ausencia_de_trecho_notas_tecnicas_e_reticencias_colchetes_no_email(self):
         mapeamento = gf.carregar_mapeamento()
@@ -186,9 +193,33 @@ class TestApresentacaoNoticiasRadares(unittest.TestCase):
         html_saida = tr.preencher(tpl.html, est, "29.12.2026", por_anc, [at.ancora_generica(cfg)])
         for proibido in ("Trecho do ato", "font-size:8.0pt", "#404040", "de continuação no DOU", "(p. 120)", "[...]"):
             self.assertNotIn(proibido, html_saida)
+        # Frase terminada em ano de 4 dígitos ("de 2026.") mantém o ponto final sem reticências
+        self.assertIn("É o que determina a Lei 15.596, de 2026.", html_saida)
         # Entrada original preservada intacta (para o portal)
         self.assertIn("trecho_do_ato", itens[0])
         self.assertIn("(+9 páginas de continuação no DOU", itens[0]["resumo"])
+
+        # Item 2: os três comportamentos obrigatórios de remoção de "[...]"
+        self.assertEqual(
+            gf._limpar_reticencias_colchetes("Vigência imediata em 2026! [...]"),
+            "Vigência imediata em 2026!",
+        )
+        self.assertEqual(
+            gf._limpar_reticencias_colchetes("Houve aprovação integral? [...]"),
+            "Houve aprovação integral?",
+        )
+        self.assertEqual(
+            gf._limpar_reticencias_colchetes(
+                "Primeira frase completa sobre a medida em 2026. Segunda parte cortada no meio da [...]"
+            ),
+            "Primeira frase completa sobre a medida em 2026.",
+        )
+        self.assertEqual(
+            gf._limpar_reticencias_colchetes(
+                "Dispõe com fundamento na Lei nº 12.846, de 1º de [...]"
+            ),
+            "Dispõe com fundamento na Lei nº 12.846, de 1º de…",
+        )
 
     def test_04_grupo_sem_repeticao_e_omissao_distintivos_iguais_ou_truncados(self):
         mapeamento = gf.carregar_mapeamento()
@@ -236,6 +267,18 @@ class TestApresentacaoNoticiasRadares(unittest.TestCase):
                 ],
                 "boletins": ["regulatorio-oleo-gas"],
             },
+            {
+                "fonte": "Diário Oficial da União | Seção 1",
+                "titulo": "Ministério das Cidades: 2 portarias na mesma edição, nº 1.830, 1.831",
+                "url": "https://www.in.gov.br/web/dou/-/mcid-1830",
+                "resumo": "2 atos do mesmo órgão e tipo nesta edição. Exemplo (nº 1.830): Aprova o enquadramento no REIDI.",
+                "dou": {"orgao": "MCID", "tipo": "Portaria", "grupo": "lote", "atos": 2},
+                "atos_do_grupo": [
+                    {"titulo": "PORTARIA Nº 1.830", "numero": "1.830", "url": "https://www.in.gov.br/web/dou/-/mcid-1830", "distintivo": "métito declaro"},
+                    {"titulo": "PORTARIA Nº 1.831", "numero": "1.831", "url": "https://www.in.gov.br/web/dou/-/mcid-1831", "distintivo": "edo"},
+                ],
+                "boletins": ["regulatorio-oleo-gas"],
+            },
         ]
         por_anc, _, _ = gf.agrupar_por_secao(
             itens, "regulatorio-oleo-gas", est.secoes, mapeamento["aliases_fonte"], "", at.ancora_generica(cfg)
@@ -249,19 +292,35 @@ class TestApresentacaoNoticiasRadares(unittest.TestCase):
         self.assertNotIn("Exemplo (nº 1.036)", stm["resumo"])
         self.assertEqual([a["distintivo"] for a in stm["atos_do_grupo"]], ["", ""])
 
+        # Item 4: lote heterogêneo usa título genérico (não infere assunto do Exemplo) e descarta distintivos corrompidos
+        mcid = next(n for n in por_anc["DiarioOficialUniao"] if "Ministério das Cidades" in n["titulo"])
+        self.assertEqual(mcid["titulo"], "Ministério das Cidades: 2 portarias (nº 1.830 e nº 1.831)")
+        self.assertEqual([a["distintivo"] for a in mcid["atos_do_grupo"]], ["", ""])
+
         aneel = next(n for n in por_anc["DiarioOficialUniao"] if "Energia Elétrica" in n["titulo"])
+        self.assertEqual(aneel["resumo"], "2 atos publicados nesta edição do DOU.")
         self.assertEqual(
             [a["distintivo"] for a in aneel["atos_do_grupo"]],
             ["48500.028316/2026-07", "48500.037489/2026-16"],
         )
 
+        # Valida diretamente também que distintivos ruidosos/cabeçalhos são rejeitados
+        for ruim in ("métito declaro", "edo", "Fase", "ANEXO IV - NATUREZA", "4. GRUPO", "V Cronograma", "Valor anual por aluno"):
+            self.assertEqual(gf._distintivo_util_email(ruim), "", ruim)
+
         html_saida = tr.preencher(tpl.html, est, "29.12.2026", por_anc, [at.ancora_generica(cfg)])
         self.assertNotIn("Atos do grupo", html_saida)
+        self.assertNotIn("métito declaro", html_saida)
+        self.assertNotIn("edo", html_saida.split("Ministério das Cidades", 1)[1].split("</p>", 1)[0])
         self.assertIn("Atos: <a ", html_saida)
         self.assertIn(" · ", html_saida)
-        # Grupo sem resumo não recebe <br> antes de "Atos:" (F4)
-        self.assertNotIn("<br>Atos: <a href=\"https://www.in.gov.br/web/dou/-/aneel-4957\"", html_saida)
-        self.assertIn("Atos: <a href=\"https://www.in.gov.br/web/dou/-/aneel-4957\"", html_saida)
+        # F4: grupo explicitamente sem resumo não recebe <br> antes de "Atos:"
+        unidade_sem_res = tr._preencher_unidade(
+            "<p class=MsoListParagraph style='margin-bottom:10.0pt'><b><span>Título | </span></b><span>Acesse a matéria<b><br></b></span><span>Descrição</span></p>",
+            {"titulo": "Teste", "url": "https://exemplo.invalid/g1", "resumo": "", "atos_do_grupo": [{"numero": "1", "url": "https://exemplo.invalid/g1", "distintivo": ""}]},
+        )
+        self.assertNotIn("<br>Atos:", unidade_sem_res)
+        self.assertIn('Atos: <a href="https://exemplo.invalid/g1"', unidade_sem_res)
 
     def test_05_estilo_inline_real_dos_links_e_paragrafos(self):
         mapeamento = gf.carregar_mapeamento()
@@ -404,12 +463,94 @@ class TestApresentacaoNoticiasRadares(unittest.TestCase):
                 self.assertEqual(links_antes, links_depois, (data, slug))
                 total_links_depois += sum(links_depois.values())
 
-                for proibido in ("Trecho do ato", "font-size:8.0pt", "de continuação no DOU", "[...]", "22.7pt", "78.45pt"):
+                for proibido in (
+                    "Trecho do ato",
+                    "font-size:8.0pt",
+                    "de continuação no DOU",
+                    "[...]",
+                    "22.7pt",
+                    "78.45pt",
+                    "métito declaro",
+                    "Despacho — Fase",
+                    "ANEXO IV - NATUREZA",
+                    "4. GRUPO",
+                ):
                     self.assertNotIn(proibido, html_depois, (data, slug, proibido))
                 if slug == "trabalhista-empresarial":
                     self.assertNotIn("diário oficial da união <br>", html_depois)
 
+                # Item 3: nenhum item do DOU/Destaques sai sem descrição
+                for it_raw in agrupados[slug]:
+                    eh_dou = gf._eh_item_dou(it_raw) or gf.normalizar_texto(it_raw.get("fonte")).startswith("destaques do d")
+                    if not eh_dou:
+                        continue
+                    url_raw = gf.url_segura(it_raw.get("url"))
+                    correspondentes = [n for lst in por_anc.values() for n in lst if n["url"] == url_raw]
+                    self.assertTrue(correspondentes, (data, slug, it_raw.get("titulo")))
+                    for n in correspondentes:
+                        self.assertTrue(n["resumo"].strip(), (data, slug, n["titulo"]))
+
             self.assertEqual(total_links_depois, total_esperado, data)
+
+    def test_08_fallback_sem_ementa_trecho_e_nunca_vazio_no_dou(self):
+        mapeamento = gf.carregar_mapeamento()
+        cfg = at.carregar_config()
+        tpl = tr.carregar_template(str(BASE / "templates" / mapeamento["templates"]["regulatorio-oleo-gas"]))
+        tpl.html, _ = at.aplicar(tpl.html, "regulatorio-oleo-gas", cfg)
+        est = tr.analisar(tpl.html)
+        itens = [
+            {
+                "fonte": "Diário Oficial da União | Seção 1",
+                "titulo": "PORTARIA ANP Nº 900, DE 28 DE DEZEMBRO DE 2026 (Agência Nacional do Petróleo)",
+                "url": "https://www.in.gov.br/web/dou/-/anp-900",
+                "resumo": "",
+                "trecho_do_ato": {
+                    "texto": (
+                        "O DIRETOR-GERAL DA ANP, no uso de suas atribuições, resolve: "
+                        "Art. 1º Ficam atualizados os critérios de fiscalização para o exercício de 2027. "
+                        "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+                    ),
+                    "secao": "1",
+                    "pagina": 55,
+                },
+                "boletins": ["regulatorio-oleo-gas"],
+            },
+            {
+                "fonte": "Diário Oficial da União | Seção 1",
+                "titulo": "CIRCULAR Nº 133, DE 28 DE DEZEMBRO DE 2026 (Secretaria de Comércio Exterior)",
+                "url": "https://www.in.gov.br/web/dou/-/secex-133",
+                "resumo": (
+                    "O SECRETÁRIO DE COMÉRCIO EXTERIOR SUBSTITUTO, DO MINISTÉRIO DO DESENVOLVIMENTO, "
+                    "nos termos do Acordo Geral sobre Tarifas e Comércio, aprovado pelo Decreto nº [...]"
+                ),
+                "boletins": ["regulatorio-oleo-gas"],
+            },
+            {
+                "fonte": "Diário Oficial da União | Seção 1",
+                "titulo": "ATO Nº 999, DE 28 DE DEZEMBRO DE 2026 (Ministério da Fazenda)",
+                "url": "https://www.in.gov.br/web/dou/-/mf-999",
+                "resumo": "",
+                "boletins": ["regulatorio-oleo-gas"],
+            },
+        ]
+        por_anc, _, _ = gf.agrupar_por_secao(
+            itens, "regulatorio-oleo-gas", est.secoes, mapeamento["aliases_fonte"], "", at.ancora_generica(cfg)
+        )
+        por_url = {n["url"]: n for lst in por_anc.values() for n in lst}
+        self.assertEqual(
+            por_url["https://www.in.gov.br/web/dou/-/anp-900"]["resumo"],
+            "Art. 1º Ficam atualizados os critérios de fiscalização para o exercício de 2027.",
+        )
+        self.assertTrue(por_url["https://www.in.gov.br/web/dou/-/secex-133"]["resumo"].endswith("…"))
+        self.assertNotIn("[...]", por_url["https://www.in.gov.br/web/dou/-/secex-133"]["resumo"])
+        self.assertEqual(
+            por_url["https://www.in.gov.br/web/dou/-/mf-999"]["resumo"],
+            "Publicação no Diário Oficial da União.",
+        )
+        html_saida = tr.preencher(tpl.html, est, "29.12.2026", por_anc, [at.ancora_generica(cfg)])
+        self.assertNotIn("Trecho do ato", html_saida)
+        self.assertIn("Art. 1º Ficam atualizados os critérios de fiscalização para o exercício de 2027.", html_saida)
+        self.assertIn('font-size:11.0pt;font-family:"Arial",sans-serif;color:#7F7F7F', html_saida)
 
 
 if __name__ == "__main__":

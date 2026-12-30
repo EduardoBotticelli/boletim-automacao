@@ -2198,6 +2198,31 @@ def _eh_titulo_caixa_alta(titulo):
     return False
 
 
+def detectar_titulos_caixa_alta_nao_dou(agrupados):
+    """Lista títulos em caixa alta de fontes fora do DOU/Destaques sem alterá-los."""
+    encontrados = []
+    vistos = set()
+    ordem = [slug for slug in SLUGS if slug in agrupados]
+    for slug in agrupados:
+        if slug not in ordem:
+            ordem.append(slug)
+    for slug in ordem:
+        for item in agrupados.get(slug) or []:
+            eh_dou_ou_destaque = _eh_item_dou(item) or normalizar_texto(item.get("fonte")).startswith("destaques do d")
+            if eh_dou_ou_destaque:
+                continue
+            titulo = texto_limpo(item.get("titulo"))
+            if not _eh_titulo_caixa_alta(titulo):
+                continue
+            fonte = texto_limpo(item.get("fonte"))
+            chave = (fonte, slug, titulo)
+            if chave in vistos:
+                continue
+            vistos.add(chave)
+            encontrados.append({"fonte": fonte, "radar": slug, "titulo": titulo})
+    return encontrados
+
+
 def normalizar_titulo_caixa_alta(titulo):
     """Converte título em caixa alta para caixa normal preservando siglas, acrônimos, romanos e nomes próprios."""
     t = texto_limpo(titulo)
@@ -2398,83 +2423,146 @@ def _remover_notas_continuacao(texto):
     return texto_limpo(_NOTA_CONTINUACAO_EMAIL_RE.sub("", str(texto)))
 
 
+def _eh_fim_frase_completa(trecho):
+    """Confirma se o trecho termina em frase completa (. ! ?) e não em abreviação ou marcador numérico."""
+    s = str(trecho or "").strip()
+    if not s:
+        return False
+    if s.endswith(("!", "?")):
+        return True
+    if not s.endswith(".") or s.endswith(".."):
+        return False
+    if _ABREVIACOES_FIM_DOU.search(s):
+        return False
+    if re.search(r"\bn[ºo°]\.$", s, re.I):
+        return False
+    if re.search(r"(?:^|\s)[A-ZÁÉÍÓÚÂÊÔÃÕÇ]\.$", s):
+        return False
+    if re.search(r"(?:^|\s)\d{1,2}\.$", s):
+        return False
+    return True
+
+
+_CABECALHO_TECNICO_FIM_RE = re.compile(
+    r"\b(?:Processo|Interessad[oa]s?|Objeto|Assunto|NUP|CNPJ)\s*n?[ºo°:]?[^.!?]*[.!?]$",
+    re.I,
+)
+
+
 def _limpar_reticencias_colchetes(texto):
-    """Remove '[...]' preservando frase completa ou encerrando de forma limpa."""
+    """
+    Remove '[...]' apenas quando o texto anterior termina em frase completa (. ! ?).
+    Caso contrário, corta na última frase completa; se não houver, mantém o texto com '…'.
+    """
     t = texto_limpo(texto)
     if "[...]" not in t:
         return t
     if not t.endswith("[...]"):
-        return texto_limpo(t.replace("[...]", " "))
+        return texto_limpo(t.replace("[...]", "…"))
     sem = re.sub(r"\s*\[\.\.\.\]\s*$", "", t).strip()
+    if "[...]" in sem:
+        sem = texto_limpo(sem.replace("[...]", "…"))
     if not sem:
         return ""
-    # Caso A: já termina em frase completa (não abreviação).
-    if sem.endswith((".", "!", "?")) and not _eh_ponto_abreviacao_dou(sem):
+    if _eh_fim_frase_completa(sem):
         return sem
-    # Caso B: existe frase anterior completa com >= 45 caracteres.
-    pos = len(sem)
-    while True:
-        pos = sem.rfind(". ", 0, pos)
-        if pos < 45:
+    matches = list(re.finditer(r"[.!?](?=\s)", sem))
+    for m in reversed(matches):
+        ate = sem[: m.end()].strip()
+        if len(ate) < 40:
             break
-        ate = sem[: pos + 1]
-        if not _eh_ponto_abreviacao_dou(ate) and not re.search(
-            r"\b(?:Processo|Interessad[oa]s?|Objeto|Assunto)\s*n?[ºo°:]?[^.]*\.$", ate
-        ):
+        if _eh_fim_frase_completa(ate) and not _CABECALHO_TECNICO_FIM_RE.search(ate):
             return ate
-    # Caso C: frase única truncada; poda caudas remissivas e preposições soltas no final.
-    m_cauda = _CAUDA_REMISSIVA_RE.search(sem)
-    if m_cauda and m_cauda.start() >= 70:
-        sem = sem[: m_cauda.start()].rstrip(" ,;:-–—(")
-    sem = re.sub(r"(?:,\s*|\s+)OF\.?$", "", sem, flags=re.I).rstrip(" ,;:-–—(")
-    tokens = sem.split()
-    while tokens and (
-        normalizar_texto(tokens[-1].strip(".,;:()-–—")) in _PREPOSICOES_MINUSCULAS
-        or re.fullmatch(r"n[ºo°]\.?|ns?\.?|art\.?|arts\.?|inc\.?", tokens[-1].strip(".,;:()-–—"), re.I)
-        or re.fullmatch(r"n[ºo°]\.?", tokens[-1], re.I)
-    ):
-        tokens.pop()
-    sem = " ".join(tokens).rstrip(" ,;:-–—(")
-    if not sem:
+    return sem.rstrip(" ,;:-–—(") + "…"
+
+
+def _primeira_frase_completa_trecho(texto_trecho):
+    """Extrai a primeira frase completa utilizável do trecho_do_ato do DOU (sem preâmbulo)."""
+    limpo = coleta_dou._remover_placeholders_modelo(_limpar_texto_dou(texto_trecho).lstrip(".,;: -–—"))
+    if not limpo:
         return ""
-    if re.search(r"\bPartes?:\s", sem) and "," in sem:
-        return sem + "…"
-    return sem if sem.endswith((".", "!", "?")) else sem + "."
+    limpo = re.sub(r"\.{5,}", "(...)", limpo)
+    limpo = re.sub(r"\s*\[\.\.\.\]\s*$", "", limpo).strip()
+    cand = _remover_preambulo_inicio_dou(limpo, exigir_operativo=False)
+    cand = re.sub(r"\s*\[\.\.\.\]\s*$", "", cand).strip()
+    if not cand:
+        return ""
+    for m in re.finditer(r"[.!?](?=\s|$)", cand):
+        ate = cand[: m.end()].strip()
+        if len(ate) >= 25 and _eh_fim_frase_completa(ate):
+            return ate
+    if len(cand) <= 280:
+        return cand if cand.endswith((".", "!", "?")) else cand.rstrip(" ,;:-–—(") + "…"
+    corte = cand.rfind(" ", 0, 280)
+    if corte <= 120:
+        corte = 280
+    return cand[:corte].rstrip(" ,;:-–—(") + "…"
 
 
-def _limpar_resumo_email(resumo, titulo="", tem_grupo=False, eh_dou=False, trecho_fallback=""):
-    t = _remover_notas_continuacao(texto_limpo(resumo))
+def _limpar_resumo_email(
+    resumo,
+    titulo="",
+    tem_grupo=False,
+    eh_dou=False,
+    trecho_fallback="",
+    retornar_meta=False,
+    qtd_atos=0,
+):
+    meta = {"fallback_trecho": False, "fallback_minimo": False}
+    t_bruto = _remover_notas_continuacao(texto_limpo(resumo))
+
     if eh_dou:
+        sem_prefixo = t_bruto
         if tem_grupo:
-            t = _PREFIXO_EXEMPLO_GRUPO_RE.sub("", t).strip()
-            t = _limpar_resumo_dou(t, tem_grupo=True)
-            t = _PREFIXO_EXEMPLO_GRUPO_RE.sub("", t).strip()
-            if _PREAMBULO_TRUNCADO_GRUPO_RE.match(t) or _PREAMBULO_INICIO_DOU.match(t):
-                t = _remover_preambulo_inicio_dou(t, exigir_operativo=True)
+            sem_prefixo = _PREFIXO_EXEMPLO_GRUPO_RE.sub("", sem_prefixo).strip()
+            sem_prefixo = _limpar_resumo_dou(sem_prefixo, tem_grupo=True)
+            sem_prefixo = _PREFIXO_EXEMPLO_GRUPO_RE.sub("", sem_prefixo).strip()
         else:
-            t = _limpar_resumo_dou(t, tem_grupo=False)
-            if (_PREAMBULO_TRUNCADO_GRUPO_RE.match(t) or _PREAMBULO_INICIO_DOU.match(t)):
-                subst = _remover_preambulo_inicio_dou(t, exigir_operativo=True)
-                if not subst:
-                    t = (
-                        _extrair_trecho_substantivo_dou(trecho_fallback, resumo="", tamanho=360)
-                        if trecho_fallback
-                        else ""
-                    )
-                elif subst != t:
-                    t = subst
-    t = _limpar_reticencias_colchetes(t)
-    # Se após poda de cauda remissiva sobrou apenas título de autoridade ("O SECRETÁRIO..., DO MINISTÉRIO..."), omite.
-    if eh_dou and _PREAMBULO_INICIO_DOU.match(t) and len(t) < 160 and not re.search(
-        r"\b(?:disp[õo]e|aprova|altera|institui|autoriza|resolve|decide|determina|revoga|declara|torna|estabelece|submete|homologa|defere|indefere|abre|prorroga|extingue|expede|habilita|atualiza)\b",
-        t,
-        re.I,
-    ):
-        t = ""
-    t = _remover_notas_continuacao(t)
-    if titulo and normalizar_texto(t) == normalizar_texto(titulo):
-        return ""
-    return texto_limpo(t)
+            sem_prefixo = _limpar_resumo_dou(sem_prefixo, tem_grupo=False)
+
+        utilizavel = sem_prefixo
+        if utilizavel and titulo and normalizar_texto(utilizavel) == normalizar_texto(titulo):
+            utilizavel = ""
+        if utilizavel and (
+            _PREAMBULO_TRUNCADO_GRUPO_RE.match(utilizavel)
+            or _PREAMBULO_INICIO_DOU.match(utilizavel)
+            or re.match(r"^Considerando\b", utilizavel, re.I)
+        ):
+            utilizavel = _remover_preambulo_inicio_dou(utilizavel, exigir_operativo=True)
+
+        if utilizavel:
+            t = _limpar_reticencias_colchetes(utilizavel)
+            t = _remover_notas_continuacao(t)
+        else:
+            t = ""
+
+        if not t and trecho_fallback:
+            fb = _primeira_frase_completa_trecho(trecho_fallback)
+            if fb:
+                t = fb
+                meta["fallback_trecho"] = True
+
+        if not t:
+            if sem_prefixo and (not titulo or normalizar_texto(sem_prefixo) != normalizar_texto(titulo)):
+                t = _limpar_reticencias_colchetes(sem_prefixo)
+                t = _remover_notas_continuacao(t)
+            if not t:
+                t = (
+                    f"{qtd_atos} atos publicados nesta edição do DOU."
+                    if tem_grupo and qtd_atos >= 2
+                    else "Publicação no Diário Oficial da União."
+                )
+                meta["fallback_minimo"] = True
+    else:
+        t = _limpar_reticencias_colchetes(t_bruto)
+        t = _remover_notas_continuacao(t)
+        if titulo and normalizar_texto(t) == normalizar_texto(titulo):
+            t = ""
+
+    resultado = texto_limpo(t)
+    if retornar_meta:
+        return resultado, meta
+    return resultado
 
 
 def formatar_parenteses_numeros_grupo(numeros):
@@ -2530,8 +2618,17 @@ def formatar_parenteses_numeros_grupo(numeros):
     return f" ({texto})"
 
 
-def extrair_assunto_grupo(resumo_limpo):
-    """Extrai sintagma curto e inequívoco de assunto a partir do resumo limpo do grupo."""
+def extrair_assunto_grupo(resumo_limpo, dou=None, titulo_raw=""):
+    """
+    Extrai sintagma curto de assunto apenas quando há alta confiança:
+    grupos de mesmo teor ('serie') com padrão inequívoco. Em lotes heterogêneos
+    ('lote'), devolve '' para usar o título genérico sem inferência arriscada.
+    """
+    eh_serie = (
+        isinstance(dou, dict) and str(dou.get("grupo") or "").strip().lower() == "serie"
+    ) or ("de mesmo teor" in normalizar_texto(titulo_raw))
+    if not eh_serie:
+        return ""
     t = texto_limpo(resumo_limpo)
     if not t:
         return ""
@@ -2548,12 +2645,12 @@ def extrair_assunto_grupo(resumo_limpo):
     return ""
 
 
-def _formatar_titulo_grupo_dou(titulo_raw, membros_dict, resumo_limpo=""):
+def _formatar_titulo_grupo_dou(titulo_raw, membros_dict, resumo_limpo="", dou=None):
     """Monta '<Órgão>: N <tipo_plural> [de <assunto>] [(nº X e nº Y)]' sem 'de mesmo teor'/'na mesma edição'."""
     t = texto_limpo(titulo_raw)
     t = re.sub(r",\s*n[ºo°]\s*[\d./,\sae-]+$", "", t, flags=re.I).rstrip()
     t = re.sub(r"\s+(?:de\s+mesmo\s+teor|na\s+mesma\s+edi[çc][ãa]o)\s*$", "", t, flags=re.I).rstrip()
-    assunto = extrair_assunto_grupo(resumo_limpo)
+    assunto = extrair_assunto_grupo(resumo_limpo, dou=dou, titulo_raw=titulo_raw)
     parenteses = formatar_parenteses_numeros_grupo([a.get("numero", "") for a in membros_dict])
     if assunto and assunto.lower() not in t.lower():
         t = f"{t} {assunto}"
@@ -2587,21 +2684,35 @@ def _rotulo_membro_grupo_email(tit_bruto, tipo_grupo="", dist_bruto="", indice=1
     return t or f"{tipo_grupo or 'Ato'} {indice}"
 
 
+_DISTINTIVO_RUIDO_CABECALHO_RE = re.compile(
+    r"^(?:valor\s+anual\s+por\s+aluno|cronograma|como\s+priorit[áa]rio|as\s+informa[çc][õo]es|"
+    r"anexo\s+[ivxlc\d]+|m[ée]tito\s+declaro|edo|fase|recurso|acordo)\b",
+    re.I,
+)
+
+
 def _distintivo_util_email(dist_limpo):
-    """Aceita apenas identificador formal completo ou nome curto completo, rejeitando truncamentos e verbos de ementa."""
+    """Aceita apenas identificador formal completo ou nome próprio curto e íntegro."""
     d = texto_limpo(dist_limpo)
     if not d:
         return ""
     for padrao in _IDENT_FORMAL_DISTINTIVO_RE:
         if padrao.search(d):
             return d
-    if re.match(r"^Rela[çc][ãa]o\s+n[ºo°]\s*\d+/\d{4}$", d, re.I):
+    if re.fullmatch(r"(?:Rela[çc][ãa]o\s+)?n[ºo°]\s*\d+/\d{4}", d, re.I):
         return d
     if len(d) < 4 or len(d) > 36:
         return ""
     if not (d[0].isupper() or d[0].isdigit()):
         return ""
-    if _VERBO_DISTINTIVO_RE.match(d) or _CARGO_ISOLADO_RE.match(d):
+    if (
+        _VERBO_DISTINTIVO_RE.match(d)
+        or _CARGO_ISOLADO_RE.match(d)
+        or _DISTINTIVO_RUIDO_CABECALHO_RE.match(d)
+        or re.match(r"^\d+\.\s+[A-Z]", d)
+        or re.match(r"^[IVX]+\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ]", d)
+        or _eh_titulo_caixa_alta(d)
+    ):
         return ""
     return d
 
@@ -2696,31 +2807,32 @@ def agrupar_por_secao(
         eh_dou_ou_destaque = _eh_item_dou(item) or normalizar_texto(item.get("fonte")).startswith("destaques do d")
 
         resumo = texto_limpo(item.get("resumo"))
+        dou_meta = item.get("dou") if isinstance(item.get("dou"), dict) else {}
         trecho_item = item.get("trecho_do_ato")
         trecho_texto_fallback = (
             texto_limpo(trecho_item.get("texto"))
-            if isinstance(trecho_item, dict) and not tem_grupo
-            else ""
+            if isinstance(trecho_item, dict) and trecho_item.get("texto")
+            else texto_limpo(dou_meta.get("trecho"))
         )
+        titulo_bruto = texto_limpo(item.get("titulo")) or "Sem título"
         if not editado_resumo:
             resumo = _limpar_resumo_email(
                 resumo,
+                titulo=titulo_bruto,
                 tem_grupo=tem_grupo,
                 eh_dou=eh_dou_ou_destaque,
                 trecho_fallback=trecho_texto_fallback,
+                qtd_atos=len(membros_dict),
             )
 
-        titulo = texto_limpo(item.get("titulo")) or "Sem título"
-        if not editado_titulo:
-            if eh_dou_ou_destaque:
-                if tem_grupo:
-                    titulo = _formatar_titulo_grupo_dou(titulo, membros_dict, resumo_limpo=resumo)
-                else:
-                    titulo = formatar_titulo_ato_dou(titulo, item=item) or titulo
-            elif _eh_titulo_caixa_alta(titulo):
-                titulo = normalizar_titulo_caixa_alta(titulo)
+        titulo = titulo_bruto
+        if not editado_titulo and eh_dou_ou_destaque:
+            if tem_grupo:
+                titulo = _formatar_titulo_grupo_dou(titulo, membros_dict, resumo_limpo=resumo, dou=dou_meta)
+            else:
+                titulo = formatar_titulo_ato_dou(titulo, item=item) or titulo
 
-        if not editado_resumo and resumo and normalizar_texto(resumo) == normalizar_texto(titulo):
+        if not editado_resumo and not eh_dou_ou_destaque and resumo and normalizar_texto(resumo) == normalizar_texto(titulo):
             resumo = ""
 
         if generica:
@@ -2759,7 +2871,7 @@ def agrupar_por_secao(
                 and normalizar_texto(texto_limpo(a.get("titulo"))) in ("despacho", "ato", "edital", "aviso", "extrato de ajuste")
                 for a in membros_ordenados
             )
-            tipo_grupo = str((item.get("dou") or {}).get("tipo") or "") if isinstance(item.get("dou"), dict) else ""
+            tipo_grupo = str(dou_meta.get("tipo") or "")
             saida_grupo = []
             for idx_ato, ato in enumerate(membros_ordenados, 1):
                 num_limpo = texto_limpo(ato.get("numero"))
@@ -2767,15 +2879,16 @@ def agrupar_por_secao(
                 pagina_ato = _pagina_ato_dou(ato)
                 tit_legivel = _rotulo_ato_grupo_dou(tit_bruto, tipo=tipo_grupo, pagina=pagina_ato)
                 dist_bruto = texto_limpo(ato.get("distintivo"))
+                m_rel_id = re.search(r"\bRela[çc][ãa]o\s+n[ºo°]?\s*(\d+/\d{4})\b", dist_bruto, re.I)
+                m_num_id = re.match(r"^n[ºo°]\s*(\d+/\d{4})\b", dist_bruto, re.I)
+                eh_tit_generico = normalizar_texto(tit_legivel) in ("despacho", "ato", "edital", "aviso", "extrato de ajuste")
                 if sem_numeros_e_genericos:
-                    m_rel_id = re.search(r"\bRela[çc][ãa]o\s+n[ºo°]?\s*(\d+/\d{4})\b", dist_bruto, re.I)
-                    m_num_id = re.match(r"^n[ºo°]\s*(\d+/\d{4})\b", dist_bruto, re.I)
                     if m_rel_id:
                         ident = f"Relação nº {m_rel_id.group(1)}"
                     elif m_num_id:
                         ident = f"nº {m_num_id.group(1)}"
                     else:
-                        ident = _extrair_identificador_despacho(dist_bruto)
+                        ident = _distintivo_util_email(_extrair_identificador_despacho(dist_bruto))
                     if ident:
                         tit_base = tit_legivel.capitalize() if tit_legivel.isupper() else normalizar_titulo_caixa_alta(tit_legivel) if _eh_titulo_caixa_alta(tit_legivel) else tit_legivel
                         tit_legivel = f"{tit_base} — {ident}"
@@ -2783,8 +2896,14 @@ def agrupar_por_secao(
                         tit_legivel = _rotulo_membro_grupo_email(tit_legivel, tipo_grupo=tipo_grupo, dist_bruto=dist_bruto, indice=idx_ato)
                     dist_final = ""
                 elif not num_limpo:
-                    tit_legivel = _rotulo_membro_grupo_email(tit_legivel, tipo_grupo=tipo_grupo, dist_bruto=dist_bruto, indice=idx_ato)
-                    dist_final = "" if muitos else _distintivo_util_email(_limpar_distintivo_bruto(dist_bruto, limite=45))
+                    if eh_tit_generico and (m_rel_id or m_num_id):
+                        ident = f"Relação nº {m_rel_id.group(1)}" if m_rel_id else f"nº {m_num_id.group(1)}"
+                        tit_base = tit_legivel.capitalize() if tit_legivel.isupper() else normalizar_titulo_caixa_alta(tit_legivel) if _eh_titulo_caixa_alta(tit_legivel) else tit_legivel
+                        tit_legivel = f"{tit_base} — {ident}"
+                        dist_final = ""
+                    else:
+                        tit_legivel = _rotulo_membro_grupo_email(tit_legivel, tipo_grupo=tipo_grupo, dist_bruto=dist_bruto, indice=idx_ato)
+                        dist_final = "" if muitos else _distintivo_util_email(_limpar_distintivo_bruto(dist_bruto, limite=45))
                 elif muitos:
                     dist_final = ""
                 else:
@@ -3050,6 +3169,7 @@ def main():
             elif slug not in existente_eml["radares"]:
                 existente_eml["radares"].append(slug)
 
+    titulos_caixa_alta_nao_dou = detectar_titulos_caixa_alta_nao_dou(agrupados)
     resumo = {
         "status": "sucesso",
         "data_execucao": datetime.datetime.now().astimezone().isoformat(),
@@ -3064,6 +3184,7 @@ def main():
         "decisoes_sem_item_correspondente": decisoes_orfas,
         "ajustes_nos_templates": ajustes_aplicados,
         "noticias_em_outras_publicacoes": encaminhadas,
+        "titulos_caixa_alta_nao_dou": titulos_caixa_alta_nao_dou,
         "radares_sem_conteudo": {
             "gerados_vazios": radares_vazios,
             "confirmados_no_portal": vazios_confirmados,
