@@ -2334,10 +2334,12 @@ def teste_formatacao_enxuta_dou_grupos_e_trecho_sem_repeticao():
     html_reg = r.emails["regulatorio-oleo-gas"]
     assert "Texto bruto muito longo" not in html_reg
     assert "Distintivo muito longo" not in html_reg
+    assert "Trecho do ato" not in html_reg
+    assert "[...]" not in html_reg
+    assert "Portaria nº 642/2026 – SERES/MEC" in html_reg
+    assert "Atos: " in html_reg and " · " in html_reg
     for i in range(1, 9):
         assert f"https://www.in.gov.br/web/dou/-/dec-{i}" in html_reg
-    assert "Trecho do ato (DOU, Seção 1, p. 130):</i> 14 e 16 da Lei" in html_reg
-    assert "[...]" in html_reg
 
 
 def teste_preserva_atos_distintos_dou_mesma_url_e_titulo_no_mesmo_radar():

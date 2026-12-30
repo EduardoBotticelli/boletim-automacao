@@ -537,18 +537,24 @@ def teste_trecho_sai_abaixo_do_resumo_na_secao_do_dou():
     por_ancora, sem_secao, encaminhadas = gf.agrupar_por_secao(regulatorio, slug, estrutura.secoes, mapeamento["aliases_fonte"])
     assert not sem_secao and not encaminhadas
     assert set(por_ancora) == {"CADE", "MEC", "MDIC"}, "CADE, MEC e MDIC vão para suas seções próprias"
-    suframa = next(n for n in por_ancora["MDIC"] if "SUFRAMA" in n["titulo"])
-    assert suframa["trecho"]["texto"].startswith("Art. 1º") and suframa["trecho"]["secao"] == "1"
+    suframa = next(n for n in por_ancora["MDIC"] if "Suframa" in n["titulo"])
+    assert suframa["titulo"] == "Portaria nº 2.772/2026 – Suframa", suframa["titulo"]
+    assert "trecho" not in suframa
     html = templates_radar.preencher(template.html, estrutura, "02.10.2026", por_ancora)
     resumo = "Aprova o projeto técnico-econômico industrial pleno"
-    posicao = html.index(resumo)
-    assert html.index("Trecho do ato (DOU, Seção 1, p. 34):", posicao) > posicao
-    sem_trecho = templates_radar._preencher_unidade("Título | Acesse a matéria Descrição", {"titulo": "T", "url": "", "resumo": "R"})
-    assert "Trecho do ato" not in sem_trecho and "Atos do grupo" not in sem_trecho, "notícia de outra fonte não muda"
+    assert resumo in html
+    assert "Trecho do ato" not in html
+    assert "font-size:8.0pt" not in html
+    sem_url = templates_radar._preencher_unidade("Título | Acesse a matéria Descrição", {"titulo": "T", "url": "", "resumo": "R"})
+    assert "Trecho do ato" not in sem_url and "Atos:" not in sem_url, "notícia de outra fonte não muda"
+    assert " | " not in sem_url and "Acesse a matéria" not in sem_url
     grupo = next(n for n in por_ancora["MEC"] if n.get("atos_do_grupo"))
     assert len(grupo["atos_do_grupo"]) == 3 and all(a["url"].startswith("https://www.in.gov.br/web/dou/-/") for a in grupo["atos_do_grupo"])
-    inicio = html.index("3 portarias conjuntas de mesmo teor")
-    lista = html.index("Atos do grupo (3):", inicio)
+    inicio = html.index("3 portarias conjuntas")
+    assert "de mesmo teor" not in grupo["titulo"]
+    lista = html.index("Atos: ", inicio)
+    assert " · " in html[lista:lista + 900]
+    assert "color:#7F7F7F;text-decoration:none" in html[lista:lista + 900]
     assert html.index('href="https://www.in.gov.br/web/dou/-/portaria-conjunta-n-219', lista) > lista
 
 

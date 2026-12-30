@@ -192,11 +192,16 @@ _MEDIDAS_ARREDONDADAS = (
     ("padding:14.2pt 14.2pt 14.2pt 14.2pt", "padding:15.0pt 15.0pt 15.0pt 15.0pt"),
     ("padding:5.65pt 5.65pt 5.65pt 5.65pt", "padding:6.0pt 6.0pt 6.0pt 6.0pt"),
     ("height:21.25pt", "height:21.0pt"),
+    ("height:22.7pt", "height:24.0pt"),
     ("height:24.1pt", "height:24.0pt"),
     ("height:28.5pt", "height:27.0pt"),
+    ("height:78.45pt", "height:78.0pt"),
     ("height:79.35pt", "height:78.0pt"),
     ("height:82.2pt", "height:81.0pt"),
 )
+
+# Quebra de linha órfã ao final de link no sumário (ex.: "diário oficial da união <br>").
+_BR_FINAL_LINK_SUMARIO = re.compile(r"\s*<br\s*/?>\s*(?=</span>\s*</b>\s*</a>)", re.I)
 
 # Bordas do rodapé na mesma cor do fundo (#152814). Não aparecem, mas no
 # clássico somam 1pt que gera fresta.
@@ -321,6 +326,7 @@ def ajustar_para_outlook_classico(html_corpo):
     for antes, depois in _MEDIDAS_ARREDONDADAS:
         html_corpo = html_corpo.replace(antes, depois)
     html_corpo = _BORDA_RODAPE.sub("", html_corpo)
+    html_corpo = _BR_FINAL_LINK_SUMARIO.sub("", html_corpo)
 
     if "v:shapes=" in html_corpo[html_corpo.find(_PERGUNTA_AVALIACAO) - 6000 :]:
         html_corpo = _botoes_em_tabela(html_corpo)
@@ -670,83 +676,145 @@ def _unidades_de_noticia(html_template, secao):
     )
 
 
-def _preencher_unidade(modelo, noticia):
-    """
-    Preenche uma cópia do parágrafo de notícia do template.
+_ESTILO_LINK_NOTICIA = (
+    'font-size:11.0pt;font-family:"Arial",sans-serif;'
+    "color:#7F7F7F;text-decoration:none"
+)
 
-    Só três trechos de texto são trocados. Todo o resto do parágrafo (estilos,
-    marcador da lista, quebras) vem intacto do template.
-    """
-    preenchido = modelo
+_RE_PLACEHOLDERS_UNIDADE = re.compile(
+    re.escape(_PLACEHOLDER_TITULO)
+    + r"|"
+    + re.escape(_PLACEHOLDER_LINK)
+    + r"(?:<b>\s*<br\s*/?>\s*</b>|<br\s*/?>)?"
+    + r"|"
+    + re.escape(_PLACEHOLDER_DESCRICAO)
+)
 
-    titulo = _escapar(noticia["titulo"])
-    preenchido = preenchido.replace(_PLACEHOLDER_TITULO, titulo + " | ", 1)
 
-    url = noticia.get("url") or ""
-    if url:
-        ancora = (
-            f'<a href="{_escapar(url)}" target="_blank" rel="noopener noreferrer">'
-            f"{_PLACEHOLDER_LINK}</a>"
-        )
-        preenchido = preenchido.replace(_PLACEHOLDER_LINK, ancora, 1)
-
-    preenchido = preenchido.replace(
-        _PLACEHOLDER_DESCRICAO, _escapar(noticia.get("resumo", "")) + _bloco_trecho(noticia) + _bloco_atos_do_grupo(noticia), 1
+def _link_noticia(url, texto):
+    """Monta link de notícia com estilo inline explícito no <a> e no <span> interno."""
+    return (
+        f'<a href="{_escapar(url)}" target="_blank" rel="noopener noreferrer" '
+        f"style='{_ESTILO_LINK_NOTICIA}'>"
+        f"<span style='{_ESTILO_LINK_NOTICIA}'>{_escapar(texto)}</span></a>"
     )
 
-    return preenchido
+
+def _ajustar_margens_paragrafo_noticia(paragrafo_html, ultimo=False):
+    """Garante margin-top:0cm inline e, no último item da seção, margin-bottom:0cm."""
+    abertura = re.match(r"<p\b[^>]*>", paragrafo_html)
+    if not abertura:
+        return paragrafo_html
+    tag = abertura.group(0)
+    nova = tag
+    if not re.search(r"(?<![-\w])margin-top\s*:", nova, re.I):
+        nova = re.sub(
+            r"style=(['\"])",
+            lambda m: f"style={m.group(1)}margin-top:0cm;",
+            nova,
+            count=1,
+        )
+    if ultimo:
+        atualizada = re.sub(
+            r"(?<![-\w])margin-bottom\s*:\s*[\d.]+(?:pt|cm|px)?",
+            "margin-bottom:0cm",
+            nova,
+            count=1,
+            flags=re.I,
+        )
+        if atualizada == nova:
+            atualizada = re.sub(
+                r"style=(['\"])",
+                lambda m: f"style={m.group(1)}margin-bottom:0cm;",
+                nova,
+                count=1,
+            )
+        nova = atualizada
+    if nova == tag:
+        return paragrafo_html
+    return nova + paragrafo_html[len(tag) :]
+
+
+def _preencher_unidade(modelo, noticia, ultimo=False):
+    """
+    Preenche uma cópia do parágrafo de notícia do template em passagem única.
+
+    Título, link e descrição são substituídos em uma única varredura (evita
+    colisão caso o texto de um campo contenha outro placeholder). Todo o resto
+    do parágrafo (estilos, marcador da lista, estrutura) vem do template.
+    """
+    titulo_txt = str(noticia.get("titulo") or "")
+    url = str(noticia.get("url") or "").strip()
+    resumo_txt = str(noticia.get("resumo") or "").strip()
+    bloco_grupo = _bloco_atos_do_grupo(noticia, tem_resumo=bool(resumo_txt))
+    corpo_descricao = (_escapar(resumo_txt) if resumo_txt else "") + bloco_grupo
+
+    def substituir(encontrado):
+        trecho = encontrado.group(0)
+        if trecho == _PLACEHOLDER_TITULO:
+            return _escapar(titulo_txt) + " | " if url else _escapar(titulo_txt)
+        if trecho.startswith(_PLACEHOLDER_LINK):
+            sufixo_br = trecho[len(_PLACEHOLDER_LINK) :]
+            link_html = _link_noticia(url, _PLACEHOLDER_LINK) if url else ""
+            if corpo_descricao:
+                return link_html + sufixo_br
+            return link_html
+        return corpo_descricao
+
+    preenchido = _RE_PLACEHOLDERS_UNIDADE.sub(substituir, modelo)
+    return _ajustar_margens_paragrafo_noticia(preenchido, ultimo=ultimo)
 
 
 def _bloco_trecho(noticia):
     """
-    O trecho do ato do DOU, em texto, logo abaixo do resumo (o modelo D da
-    demonstracao). Notícia sem trecho não muda.
+    O trecho do ato do DOU não é exibido no e-mail final (permanece apenas no
+    boletim.json para uso do portal de curadoria).
     """
-    trecho = noticia.get("trecho") or {}
-    texto = str(trecho.get("texto") or "").strip()
-    if not texto:
-        return ""
-    onde = f"DOU, Seção {trecho.get('secao')}" if trecho.get("secao") else "DOU"
-    if trecho.get("pagina"):
-        onde += f", p. {trecho['pagina']}"
-    quebra = "<br>" if str(noticia.get("resumo") or "").strip() else ""
-    return (
-        f"{quebra}<span style='font-size:8.0pt;font-family:\"Arial\",sans-serif;color:#404040'>"
-        f"<i>Trecho do ato ({_escapar(onde)}):</i> {_escapar(texto)}</span>"
-    )
+    return ""
 
 
-def _bloco_atos_do_grupo(noticia):
+def _bloco_atos_do_grupo(noticia, tem_resumo=False):
     """
-    A lista dos atos de um grupo do DOU (lote ou serie), com o link de cada um
-    e o que o distingue dos outros. Notícia que não é grupo não muda.
+    Lista inline dos atos de um grupo do DOU em Arial 11pt herdado do template,
+    com cada número linkado e separador ' · '. Notícia que não é grupo não muda.
     """
     atos = noticia.get("atos_do_grupo") or []
     if not atos:
         return ""
     partes = []
     for ato in atos:
-        rotulo = f"nº {ato['numero']}" if ato.get("numero") else str(ato.get("titulo") or "ato")[:60]
-        link = f'<a href="{_escapar(ato["url"])}" target="_blank" rel="noopener noreferrer">{_escapar(rotulo)}</a>' if ato.get("url") else _escapar(rotulo)
-        partes.append(link + (f" ({_escapar(ato['distintivo'])})" if ato.get("distintivo") else ""))
-    return (
-        f"<br><span style='font-size:8.0pt;font-family:\"Arial\",sans-serif;color:#404040'>"
-        f"<i>Atos do grupo ({len(atos)}):</i> " + "; ".join(partes) + "</span>"
-    )
+        numero = str(ato.get("numero") or "").strip()
+        rotulo = f"nº {numero}" if numero else str(ato.get("titulo") or "Ato").strip()[:60]
+        url_ato = str(ato.get("url") or "").strip()
+        item_html = _link_noticia(url_ato, rotulo) if url_ato else _escapar(rotulo)
+        distintivo = str(ato.get("distintivo") or "").strip()
+        if distintivo:
+            item_html += f" ({_escapar(distintivo)})"
+        partes.append(item_html)
+    quebra = "<br>" if tem_resumo else ""
+    return f"{quebra}Atos: " + " · ".join(partes)
 
 
 def _unidade_sem_noticias(modelo, mensagem):
     """
-    Monta, a partir do parágrafo de notícia do template, a linha usada quando
-    o Radar não tem nada no período.
-
-    Mantém o parágrafo e seus estilos; apenas escreve a mensagem no lugar do
-    título e remove os trechos do link e da descrição.
+    Linha usada quando o Radar não tem notícias no período: parágrafo limpo
+    em Arial 11pt preto, sem bullet, sem negrito e sem <br> órfão.
     """
-    resultado = modelo.replace(_PLACEHOLDER_TITULO, _escapar(mensagem), 1)
-    resultado = resultado.replace(_PLACEHOLDER_LINK, "", 1)
-    resultado = resultado.replace(_PLACEHOLDER_DESCRICAO, "", 1)
-    return resultado
+    if modelo.lstrip().startswith("<p"):
+        return (
+            "<p class=MsoNormal style='margin-top:0cm;margin-right:0cm;"
+            "margin-bottom:0cm;margin-left:0cm'>"
+            "<span style='font-size:11.0pt;font-family:\"Arial\",sans-serif;"
+            f"color:black'>{_escapar(mensagem)}<o:p></o:p></span></p>"
+        )
+
+    def substituir(encontrado):
+        trecho = encontrado.group(0)
+        if trecho == _PLACEHOLDER_TITULO:
+            return _escapar(mensagem)
+        return ""
+
+    return _RE_PLACEHOLDERS_UNIDADE.sub(substituir, modelo)
 
 
 _COR_PRETA = re.compile(r"color:(?:black|#000000|#000)\b")
@@ -840,7 +908,11 @@ def _corpo_preenchido(html_template, secao, noticias, mensagem_vazio=None):
         conteudo = _unidade_sem_noticias(modelo, mensagem_vazio)
     else:
         # Regra: duplicar a estrutura já existente e descartar as sobras.
-        conteudo = "".join(_preencher_unidade(modelo, item) for item in noticias)
+        ultimo_idx = len(noticias) - 1
+        conteudo = "".join(
+            _preencher_unidade(modelo, item, ultimo=(indice == ultimo_idx))
+            for indice, item in enumerate(noticias)
+        )
 
     antes = html_template[secao.inicio_corpo : unidades[0][0]]
     depois = html_template[unidades[-1][1] : secao.fim_corpo]
@@ -1172,11 +1244,12 @@ def conferir_eml(mensagem):
             "(somem no Outlook clássico); falta ajustar_para_outlook_classico"
         )
 
-    if "14.2pt" in conteudo:
-        problemas.append(
-            "o corpo ainda tem medidas quebradas (14.2pt), que geram linhas "
-            "brancas no Outlook clássico"
-        )
+    for medida in ("14.2pt", "22.7pt", "78.45pt"):
+        if medida in conteudo:
+            problemas.append(
+                f"o corpo ainda tem medidas quebradas ({medida}), que geram linhas "
+                "brancas no Outlook clássico"
+            )
 
     embutidos = {}
     for parte in mensagem.walk():

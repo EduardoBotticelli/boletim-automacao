@@ -1737,6 +1737,875 @@ def _chave_ordem_ato_grupo(ato, indice):
     return (2, 0, 0, indice)
 
 
+_SIGLAS_MAIUSCULAS = {
+    # Reguladores, ministérios, tribunais, conselhos e unidades (sem preposições/artigos de 2 letras)
+    "RDC", "CVM", "ANP", "MPA", "CFA", "ANTT", "ANTAQ", "ANEEL", "ANATEL",
+    "ANM", "ANPD", "ANA", "ANS", "ANAC", "ANCINE", "SUSEP", "PREVIC", "INPI",
+    "COAF", "BCB", "BACEN", "CMN", "CNPE", "CCEE", "ONS", "EPE", "MME", "MMA",
+    "MF", "MEC", "MDIC", "MAPA", "MCID", "MPOR", "MGI", "MTE", "MS", "MJSP",
+    "MPO", "MIDR", "MDA", "MCTI", "MPS", "MD", "MRE", "CGU", "AGU", "PGFN",
+    "PGF", "DPU", "RFB", "CARF", "CONFAZ", "COTEPE", "CADE", "SENACON", "STM",
+    "STF", "STJ", "TST", "TSE", "TRF", "TRT", "TJSP", "TJRJ", "TJMG", "TJMS",
+    "TJDFT", "TJRS", "TJPR", "TJBA", "CNJ", "CNMP", "TCU", "MPU", "MPF", "MPT",
+    "OAB", "CFC", "CFM", "CFF", "CONFEA", "CREA", "CAU", "CNE", "CES", "CEB",
+    "FNDE", "SERES", "SETEC", "SEB", "SECEX", "GECEX", "CAMEX", "COFIG", "CZPE",
+    "DNIT", "DREI", "BNDES", "CEF", "FGTS", "INSS", "SUS", "B3", "IRIB", "CN",
+    "CNR", "CCJC", "CCJ", "CRE", "CSP", "CAE", "CAS", "CD", "SG", "GM", "SUPAS",
+    "SUROC", "SGTES", "SAES", "SVSA", "SDA", "SPU", "SDIC", "SOF", "STN", "SIT",
+    "SPT", "SRT", "SPA", "SRE", "SNHN", "SEDEC", "CGAUT", "CGCCR", "CGIEE",
+    "CONJUR", "CDR", "ENAP", "UNIR", "IFMT", "IFTM", "CONAMA", "CNRH",
+    "CONTRAN", "CNSP", "CNPC", "IPHAN", "APEX", "CPPI", "CIF", "PPI", "DISIT",
+    "SRRF", "CNH", "MEI", "IBGE", "INEP",
+    # Tributos, siglas jurídicas e termos técnicos
+    "DOU", "IBS", "CBS", "ISS", "ICMS", "IPI", "IRPF", "IRPJ", "IRRF", "CSLL",
+    "PIS", "COFINS", "IOF", "ITCMD", "ITBI", "IPTU", "IPVA", "CNPJ", "CPF",
+    "CEP", "NUP", "SEI", "OEA", "GATT", "OCDE", "ONU", "EUA", "PL", "PLP",
+    "PEC", "MPV", "PDL", "PLN", "LC", "EC", "ADI", "ADC", "ADPF", "RE", "RESP",
+    "RG", "LTDA", "S/A", "SA", "EPP", "SPE", "FII", "FIDC", "FIP", "CRI", "CRA",
+    "ETF", "BDR", "IPO", "OPA", "M&A", "E&P", "ESG", "IA", "TI", "FAQ", "GRU",
+    "TAR", "PRODER", "VAAF", "VAAT", "VAAR", "LDO", "LOA", "LAI", "LDB", "CPC",
+    "CLT", "CTN", "CDC", "LGPD", "REIDI", "ZPE", "PAR", "PM", "CGOB", "SIN",
+    "TBF", "TR", "SMF", "NR", "UF", "DF", "RJ", "MG", "RS", "SC", "BA", "PE",
+    "CE", "RN", "PB", "RO", "AC", "RR",
+}
+
+_UFS_AMBIGUAS = {
+    "SE", "AL", "PA", "MA", "PI", "GO", "MT", "MS", "PR", "TO", "AP", "AM", "ES", "SP",
+}
+
+_SIGLAS_MIXED = {
+    "cras": "CRAs",
+    "cgobs": "CGOBs",
+    "ufs": "UFs",
+    "pcd": "PcD",
+    "e-mec": "e-MEC",
+    "s/a": "S/A",
+    "m&a": "M&A",
+    "e&p": "E&P",
+}
+
+_ACRONIMOS_NOME_PROPRIO = {
+    "anvisa": "Anvisa",
+    "ibama": "Ibama",
+    "icmbio": "ICMBio",
+    "inmetro": "Inmetro",
+    "incra": "Incra",
+    "funai": "Funai",
+    "suframa": "Suframa",
+    "capes": "Capes",
+    "inep": "Inep",
+    "fiocruz": "Fiocruz",
+    "embrapa": "Embrapa",
+    "petrobras": "Petrobras",
+    "eletrobras": "Eletrobras",
+    "conab": "Conab",
+    "sudam": "Sudam",
+    "sudene": "Sudene",
+    "sudeco": "Sudeco",
+    "cosit": "Cosit",
+    "coana": "Coana",
+    "corat": "Corat",
+    "coger": "Coger",
+    "fundeb": "Fundeb",
+    "fundef": "Fundef",
+    "fust": "Fust",
+    "prouni": "Prouni",
+    "fies": "Fies",
+    "sisu": "Sisu",
+    "enem": "Enem",
+    "mercosul": "Mercosul",
+    "pix": "Pix",
+    "proadi": "Proadi",
+    "serpro": "Serpro",
+    "dataprev": "Dataprev",
+    "telebras": "Telebras",
+    "correios": "Correios",
+    "sesu": "SESu",
+    "uniregistral": "UNIREGISTRAL",
+}
+
+_ROMANOS_SEMPRE = {
+    "ii", "iii", "iv", "vii", "viii", "ix", "xi", "xii", "xiii", "xiv",
+    "xv", "xvi", "xvii", "xviii", "xix", "xx", "xxi", "xxii", "xxiii", "xxiv", "xxv",
+}
+_ROMANOS_CONTEXTO = {"i", "v", "vi", "x", "l", "li"}
+_PREFIXOS_ROMANO = {
+    "anexo", "capitulo", "titulo", "secao", "parte", "livro", "tomo",
+    "volume", "inciso", "item", "artigo", "turma", "camara", "regiao",
+    "vara", "fase", "etapa", "bloco", "grupo", "nivel", "grau", "diretoria",
+}
+
+_PREPOSICOES_MINUSCULAS = {
+    "de", "da", "do", "das", "dos", "e", "em", "na", "no", "nas", "nos",
+    "para", "por", "pelo", "pela", "pelos", "pelas", "com", "sem", "sob",
+    "sobre", "a", "o", "as", "os", "ao", "aos", "à", "às", "ou", "um", "uma",
+    "entre", "até", "ate", "como", "que",
+}
+
+_PALAVRAS_PROPRIAS_TITULO = {
+    "brasil": "Brasil",
+    "brasilia": "Brasília",
+    "uniao": "União",
+    "estado": "Estado",
+    "estados": "Estados",
+    "municipio": "Município",
+    "municipios": "Municípios",
+    "distrito": "Distrito",
+    "federal": "Federal",
+    "tribunal": "Tribunal",
+    "justica": "Justiça",
+    "supremo": "Supremo",
+    "superior": "Superior",
+    "congresso": "Congresso",
+    "senado": "Senado",
+    "camara": "Câmara",
+    "deputados": "Deputados",
+    "receita": "Receita",
+    "banco": "Banco",
+    "central": "Central",
+    "ministerio": "Ministério",
+    "secretaria": "Secretaria",
+    "agencia": "Agência",
+    "conselho": "Conselho",
+    "comite": "Comitê",
+    "comissao": "Comissão",
+    "nacional": "Nacional",
+    "territorios": "Territórios",
+    "mato": "Mato",
+    "grosso": "Grosso",
+    "sul": "Sul",
+    "norte": "Norte",
+    "paulo": "Paulo",
+    "minas": "Minas",
+    "gerais": "Gerais",
+    "grande": "Grande",
+    "espirito": "Espírito",
+    "santo": "Santo",
+    "santa": "Santa",
+    "catarina": "Catarina",
+    "bahia": "Bahia",
+    "ceara": "Ceará",
+    "parana": "Paraná",
+    "pernambuco": "Pernambuco",
+    "goias": "Goiás",
+    "amazonas": "Amazonas",
+    "para": "Pará",
+    "maranhao": "Maranhão",
+    "piaui": "Piauí",
+    "rondonia": "Rondônia",
+    "roraima": "Roraima",
+    "amapa": "Amapá",
+    "tocantins": "Tocantins",
+    "acre": "Acre",
+    "alagoas": "Alagoas",
+    "sergipe": "Sergipe",
+    "paraiba": "Paraíba",
+}
+
+_ABREVIACOES_ORGAOS = {
+    "agencia nacional de vigilancia sanitaria": "Anvisa",
+    "anvisa": "Anvisa",
+    "ministerio da pesca e aquicultura": "MPA",
+    "conselho federal de administracao": "CFA",
+    "superior tribunal militar": "STM",
+    "agencia nacional do petroleo gas natural e biocombustiveis": "ANP",
+    "comissao de valores mobiliarios": "CVM",
+    "secretaria especial da receita federal do brasil": "RFB",
+    "superintendencia da zona franca de manaus": "Suframa",
+    "instituto nacional da propriedade industrial": "INPI",
+    "instituto brasileiro do meio ambiente e dos recursos naturais renovaveis": "Ibama",
+    "instituto chico mendes de conservacao da biodiversidade": "ICMBio",
+    "instituto nacional de colonizacao e reforma agraria": "Incra",
+    "instituto nacional de metrologia qualidade e tecnologia": "Inmetro",
+    "conselho administrativo de defesa economica": "CADE",
+    "conselho administrativo de recursos fiscais": "CARF",
+    "conselho nacional de educacao": "CNE",
+    "conselho nacional de politica fazendaria": "CONFAZ",
+    "camara de comercio exterior": "CAMEX",
+    "superintendencia de seguros privados": "SUSEP",
+    "secretaria de comercio exterior": "SECEX",
+    "secretaria de regulacao e supervisao da educacao superior": "SERES/MEC",
+    "secretaria de regulacao": "SERES/MEC",
+    "secretaria de educacao superior": "SESu/MEC",
+    "secretaria de educacao basica": "SEB/MEC",
+    "secretaria de educacao profissional e tecnologica": "SETEC/MEC",
+    "secretaria de defesa agropecuaria": "SDA/MAPA",
+    "secretaria de atencao especializada a saude": "SAES/MS",
+    "secretaria do patrimonio da uniao": "SPU/MGI",
+    "secretaria de orcamento federal": "SOF",
+    "secretaria de desenvolvimento industrial inovacao comercio e servicos": "SDIC/MDIC",
+    "secretaria de inspecao do trabalho": "SIT/MTE",
+    "secretaria de protecao ao trabalhador": "SPT/MTE",
+    "secretaria nacional de hidrovias e navegacao": "SNHN/MPOR",
+    "secretaria nacional de protecao e defesa civil": "SEDEC/MIDR",
+    "procuradoria geral da fazenda nacional": "PGFN",
+    "advocacia geral da uniao": "AGU",
+    "fundo nacional de desenvolvimento da educacao": "FNDE",
+    "fundacao escola nacional de administracao publica": "ENAP",
+    "fundacao universidade federal de rondonia": "UNIR",
+    "instituto federal de educacao ciencia e tecnologia de mato grosso": "IFMT",
+    "instituto federal de educacao ciencia e tecnologia do triangulo mineiro": "IFTM",
+    "atos do congresso nacional": "CN",
+    "agencia nacional de mineracao": "ANM",
+    "agencia nacional de energia eletrica": "ANEEL",
+    "agencia nacional de telecomunicacoes": "ANATEL",
+    "agencia nacional de transportes terrestres": "ANTT",
+    "agencia nacional de transportes aquaviarios": "ANTAQ",
+    "agencia nacional de protecao de dados": "ANPD",
+    "agencia nacional de aguas e saneamento basico": "ANA",
+    "agencia nacional de saude suplementar": "ANS",
+    "agencia nacional de aviacao civil": "ANAC",
+    "ministerio da educacao": "MEC",
+    "ministerio da fazenda": "MF",
+    "ministerio da saude": "MS",
+    "ministerio de minas e energia": "MME",
+    "ministerio do meio ambiente e mudanca do clima": "MMA",
+    "ministerio de portos e aeroportos": "MPOR",
+    "ministerio das cidades": "MCID",
+    "ministerio da agricultura e pecuaria": "MAPA",
+    "ministerio do desenvolvimento industria comercio e servicos": "MDIC",
+    "ministerio do trabalho e emprego": "MTE",
+    "ministerio da gestao e da inovacao em servicos publicos": "MGI",
+    "ministerio dos transportes": "MT",
+    "ministerio da justica": "MJSP",
+    "ministerio da justica e seguranca publica": "MJSP",
+    "casa civil": "Casa Civil",
+    "comando da marinha": "Marinha",
+    "conselho nacional das zonas de processamento de exportacao": "CZPE",
+    "comite interfederativo": "CIF",
+    "atos do poder legislativo": "",
+    "atos do poder executivo": "",
+    "presidencia da republica": "",
+    "area de administracao": "",
+}
+
+_TIPOS_ATO_DOU = (
+    (r"^resolu[çc][ãa]o\s+da\s+diretoria\s+colegiada(?:\s*[-–—]\s*rdc|\s+rdc)?\b", "Resolução RDC"),
+    (r"^resolu[çc][ãa]o\s*[-–—]\s*re\b", "Resolução RE"),
+    (r"^resolu[çc][ãa]o\s+conjunta\b", "Resolução Conjunta"),
+    (r"^resolu[çc][ãa]o\s+normativa\b", "Resolução Normativa"),
+    (r"^resolu[çc][ãa]o\s+regimental\b", "Resolução Regimental"),
+    (r"^resolu[çc][ãa]o\b", "Resolução"),
+    (r"^instru[çc][ãa]o\s+normativa\b", "Instrução Normativa"),
+    (r"^portaria\s+interministerial\b", "Portaria Interministerial"),
+    (r"^portaria\s+conjunta\b", "Portaria Conjunta"),
+    (r"^portaria\s+normativa\b", "Portaria Normativa"),
+    (r"^portaria\b", "Portaria"),
+    (r"^ato\s+declarat[óo]rio\s+executivo\b", "Ato Declaratório Executivo"),
+    (r"^atos\s+declarat[óo]rios\b", "Atos Declaratórios"),
+    (r"^ato\s+declarat[óo]rio\b", "Ato Declaratório"),
+    (r"^ato\s+normativo\b", "Ato Normativo"),
+    (r"^atos\b", "Atos"),
+    (r"^ato\b", "Ato"),
+    (r"^solu[çc][ãa]o\s+de\s+consulta\b", "Solução de Consulta"),
+    (r"^despacho\s+decis[óo]rio\b", "Despacho Decisório"),
+    (r"^despacho\b", "Despacho"),
+    (r"^decis[ãa]o\b", "Decisão"),
+    (r"^delibera[çc][ãa]o\b", "Deliberação"),
+    (r"^circular\b", "Circular"),
+    (r"^s[úu]mula\s+do\s+parecer\b", "Súmula do Parecer"),
+    (r"^s[úu]mula\s+de\s+pareceres\b", "Súmula de Pareceres"),
+    (r"^s[úu]mula\b", "Súmula"),
+    (r"^edital\b", "Edital"),
+    (r"^lei\s+complementar\b", "Lei Complementar"),
+    (r"^lei\b", "Lei"),
+    (r"^decreto\b", "Decreto"),
+    (r"^medida\s+provis[óo]ria\b", "Medida Provisória"),
+    (r"^ac[óo]rd[ãa]o\b", "Acórdão"),
+    (r"^aviso\b", "Aviso"),
+    (r"^retifica[çc][ãa]o\b", "Retificação"),
+)
+
+_DATA_EXTENSO_DOU_RE = re.compile(
+    r",?\s*\bde\s+\d{1,2}(?:[ºo°])?\s+de\s+"
+    r"(?:janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|"
+    r"setembro|outubro|novembro|dezembro)\s+de\s+(\d{4})\.?\b",
+    re.I,
+)
+_ANO_SOLTO_DATA_RE = re.compile(r",?\s*\bde\s+(20\d{2})\b", re.I)
+_NOTA_CONTINUACAO_EMAIL_RE = re.compile(
+    r"\s*\(\+\d+\s+(?:p[aá]ginas?|p[aá]gs?\.?|partes?)\s+de\s+continua[cç][ãa]o"
+    r"(?:\s+no\s+DOU)?[^)]*\)",
+    re.I,
+)
+_PREFIXO_EXEMPLO_GRUPO_RE = re.compile(
+    r"^\d+\s+atos\s+(?:com\s+o\s+mesmo\s+texto-base|do\s+mesmo\s+[óo]rg[ãa]o\s+e\s+tipo\s+nesta\s+edi[çc][ãa]o)"
+    r"\.?\s*(?:Exemplo(?:\s*\([^)]+\))?:\s*)?",
+    re.I,
+)
+_CAUDA_REMISSIVA_RE = re.compile(
+    r",?\s*(?:nos\s+termos\s+d[aeo]s?|com\s+fulcro\s+n[ao]s?|conforme|de\s+acordo\s+com|"
+    r"tendo\s+em\s+vista|previstos?|aprovad[oa]\s+pel[ao]|promulgad[oa]\s+pel[ao]|"
+    r"com\s+altera[çc][ãa]o\s+de\s+denomina[çc][ãa]o)\b[^.]*$",
+    re.I,
+)
+_VERBO_DISTINTIVO_RE = re.compile(
+    r"^(?:abre|aprova|altera|disp[õo]e|autoriza|nego|indefiro|defiro|institui|revoga|declara|determina|atualiza|estabelece|submete|homologa|extingue|expede)\b",
+    re.I,
+)
+_CARGO_ISOLADO_RE = re.compile(
+    r"^(?:superintendente|diretor|diretora|presidente|secret[áa]rio|secret[áa]ria|coordenador|gerente|ministro|ministra|relator|fase|recurso|acordo|edo|m[ée]tito\s+declaro)$",
+    re.I,
+)
+_PREAMBULO_TRUNCADO_GRUPO_RE = re.compile(
+    r"^(?:o|a)\s+(?:[A-ZÁÉÍÓÚÂÊÔÃÕÇ][^\s]*\s+){0,8}(?:coordenador|coordenadora|superintendente|diretor|secret[áa]ri[oa]|comit[êe]|conselho|ministro)\b",
+    re.I,
+)
+_SIGLAS_INTERMEDIARIAS_IGNORADAS = {"do", "da", "de", "dos", "das", "no", "na"}
+
+
+def _chave_orgao_norm(valor):
+    return re.sub(r"[^a-z0-9]+", " ", normalizar_texto(valor)).strip()
+
+
+def _normalizar_sigla_ou_token(token, apos_barra=False, palavra_anterior=""):
+    """Normaliza caixa de um único token alfabético preservando siglas, acrônimos-nome e romanos."""
+    if not token:
+        return token
+    low = token.lower()
+    norm = normalizar_texto(token)
+    if low in _SIGLAS_MIXED:
+        return _SIGLAS_MIXED[low]
+    if low in _ACRONIMOS_NOME_PROPRIO:
+        return _ACRONIMOS_NOME_PROPRIO[low]
+    if norm in _ROMANOS_SEMPRE:
+        return token.upper()
+    if norm in _ROMANOS_CONTEXTO and normalizar_texto(palavra_anterior) in _PREFIXOS_ROMANO:
+        return token.upper()
+    up = token.upper()
+    if up in _SIGLAS_MAIUSCULAS:
+        return up
+    if apos_barra and up in _UFS_AMBIGUAS:
+        return up
+    if norm in _PALAVRAS_PROPRIAS_TITULO and low not in _PREPOSICOES_MINUSCULAS:
+        return _PALAVRAS_PROPRIAS_TITULO[norm]
+    if low == "para" and apos_barra:
+        return "PA"
+    return low
+
+
+def _normalizar_sigla_composta(sigla_bruta):
+    """Normaliza uma sigla simples ou composta com barras/hífens (ex.: ANVISA -> Anvisa, CGCCR/SUSEP -> CGCCR/SUSEP)."""
+    bruto = texto_limpo(sigla_bruta).strip(" -–—/,.;:")
+    if not bruto:
+        return ""
+    partes = re.split(r"([/-])", bruto)
+    saida = []
+    apos_sep = False
+    for p in partes:
+        if p in ("/", "-"):
+            saida.append(p)
+            apos_sep = True
+            continue
+        low = p.lower()
+        up = p.upper()
+        if low in _ACRONIMOS_NOME_PROPRIO:
+            saida.append(_ACRONIMOS_NOME_PROPRIO[low])
+        elif low in _SIGLAS_MIXED:
+            saida.append(_SIGLAS_MIXED[low])
+        elif up in _SIGLAS_MAIUSCULAS or (apos_sep and up in _UFS_AMBIGUAS):
+            saida.append(up)
+        elif p.isupper() and len(p) <= 6 and p.isalpha():
+            saida.append(up)
+        else:
+            saida.append(p)
+        apos_sep = False
+    res = "".join(saida)
+    # Remove prefixo de gabinete ministerial (GM/MDIC -> MDIC, GM-MPOR -> MPOR) e sufixo /PR de autarquia.
+    res = re.sub(r"^GM[/-]", "", res, flags=re.I)
+    res = re.sub(r"/PR$", "", res, flags=re.I)
+    return res.strip(" /-")
+
+
+def _abreviar_orgao_dou(orgao_bruto):
+    """Converte nome por extenso do órgão em sigla/nome curto oficial."""
+    t = texto_limpo(orgao_bruto)
+    if not t:
+        return ""
+    chave = _chave_orgao_norm(t)
+    if chave in _ABREVIACOES_ORGAOS:
+        return _ABREVIACOES_ORGAOS[chave]
+    # Remove sufixo estadual específico se já mapeado no prefixo.
+    sem_estado = re.sub(r"\s+(?:do|da|de)\s+(?:estado\s+d[eo]\s+)?[a-záéíóúâêôãõç\s]+$", "", chave).strip()
+    if sem_estado and sem_estado in _ABREVIACOES_ORGAOS and len(sem_estado) > 18:
+        return _ABREVIACOES_ORGAOS[sem_estado]
+    if len(t) <= 12 and "/" not in t:
+        return _normalizar_sigla_composta(t)
+    return normalizar_titulo_caixa_alta(t) if _eh_titulo_caixa_alta(t) else t
+
+
+def _combinar_orgao_dou(sigla_titulo, orgao_parenteses, dou_orgao=""):
+    """Combina a sigla extraída do título com o órgão entre parênteses sem duplicação."""
+    sig = _normalizar_sigla_composta(sigla_titulo)
+    org = _abreviar_orgao_dou(orgao_parenteses)
+    if not org and dou_orgao:
+        niveis = [texto_limpo(n) for n in str(dou_orgao).split("/") if texto_limpo(n)]
+        if len(niveis) >= 2 and not normalizar_texto(niveis[1]).startswith(coleta_dou.GABINETES):
+            org = _abreviar_orgao_dou(niveis[1])
+        elif niveis:
+            org = _abreviar_orgao_dou(niveis[0])
+    if not sig:
+        return org
+    if not org:
+        return sig
+    sig_n = normalizar_texto(sig)
+    org_n = normalizar_texto(org)
+    if sig_n == org_n:
+        return org
+    if "/" in sig:
+        partes_sig = [normalizar_texto(x) for x in sig.split("/") if x]
+        if org_n in partes_sig:
+            return sig
+    if "/" in org:
+        partes_org = [normalizar_texto(x) for x in org.split("/") if x]
+        if sig_n in partes_org:
+            return org
+    if sig_n in ("rdc", "re"):
+        return org
+    if org_n in ("cn", "camex", "rfb", "ibama", "icmbio", "incra", "antt", "antaq", "aneel", "anatel", "cvm", "cade", "susep", "mec", "mdic", "mapa", "ms", "mgi", "mpor", "mf", "mme", "mma", "mte", "midr", "mcid", "agu", "pgfn", "anp", "anvisa", "inpi", "inmetro", "suframa"):
+        if "/" in sig:
+            return sig
+        return f"{sig}/{org}"
+    return sig
+
+
+def _eh_titulo_caixa_alta(titulo):
+    """Detecta títulos em caixa alta ignorando siglas conhecidas e acrônimos-nome."""
+    t = texto_limpo(titulo)
+    if not t:
+        return False
+    # Ignora eventual prefixo "Fonte — " da faixa Outras publicações quando não estiver em caixa alta.
+    if " — " in t:
+        esq, dir_ = t.split(" — ", 1)
+        if not esq.isupper():
+            t = dir_
+    tokens = re.findall(r"[A-Za-zÀ-ÿ]+", t)
+    nao_siglas = []
+    for tok in tokens:
+        if len(tok) < 2:
+            continue
+        low = tok.lower()
+        up = tok.upper()
+        if up in _SIGLAS_MAIUSCULAS or low in _ACRONIMOS_NOME_PROPRIO or low in _SIGLAS_MIXED:
+            continue
+        nao_siglas.append(tok)
+    if not nao_siglas:
+        return False
+    letras = [c for tok in nao_siglas for c in tok if c.isalpha()]
+    tem_palavra_alta = any(len(tok) >= 3 and tok.isupper() for tok in nao_siglas)
+    if tem_palavra_alta and letras and (sum(1 for c in letras if c.isupper()) / len(letras)) >= 0.70:
+        return True
+    return False
+
+
+def normalizar_titulo_caixa_alta(titulo):
+    """Converte título em caixa alta para caixa normal preservando siglas, acrônimos, romanos e nomes próprios."""
+    t = texto_limpo(titulo)
+    if not t:
+        return t
+    prefixo_fonte = ""
+    if " — " in t:
+        esq, dir_ = t.split(" — ", 1)
+        if not esq.isupper():
+            prefixo_fonte = esq + " — "
+            t = dir_
+
+    partes = re.split(r"(\s+|[.,:;!?()\[\]/–—-])", t)
+    resultado = []
+    inicio_frase = True
+    apos_barra = False
+    ultima_palavra = ""
+
+    for parte in partes:
+        if not parte:
+            continue
+        if re.fullmatch(r"\s+|[.,:;!?()\[\]/–—-]+", parte):
+            resultado.append(parte)
+            if any(sep in parte for sep in (".", ":", "!", "?", "–", "—")):
+                inicio_frase = True
+            apos_barra = "/" in parte or "-" in parte
+            continue
+
+        # Preserva tokens mistos específicos (e-MEC, S/A, códigos com dígito como 15.603, PL 2.380).
+        low = parte.lower()
+        if low in _SIGLAS_MIXED:
+            novo = _SIGLAS_MIXED[low]
+        elif any(ch.isdigit() for ch in parte):
+            novo = parte
+        else:
+            # Evita confundir "PARÁ" (estado) com preposição "para".
+            if parte.upper() == "PARÁ":
+                novo = "Pará"
+            elif low in _PREPOSICOES_MINUSCULAS and not inicio_frase:
+                novo = "PA" if (apos_barra and parte.upper() == "PA") else (
+                    parte.upper() if (apos_barra and parte.upper() in _UFS_AMBIGUAS) else low
+                )
+            elif apos_barra and parte.upper() in _UFS_AMBIGUAS:
+                novo = parte.upper()
+            else:
+                novo = _normalizar_sigla_ou_token(parte, apos_barra=apos_barra, palavra_anterior=ultima_palavra)
+                if inicio_frase and novo and novo[0].islower():
+                    novo = novo[0].upper() + novo[1:]
+
+        resultado.append(novo)
+        ultima_palavra = parte
+        inicio_frase = False
+        apos_barra = False
+
+    saida = "".join(resultado)
+    _ufs_re = r"(?:AC|AL|AM|AP|BA|CE|DF|ES|GO|MA|MG|MS|MT|PA|PB|PE|PI|PR|RJ|RN|RO|RR|RS|SC|SE|SP|TO)"
+    _substantivos_uf = {"municipio", "município", "estado", "unidade", "filial", "regional", "seccional", "campus"}
+    saida = re.sub(
+        r"\b([a-záéíóúâêôãõç]{2,})(/" + _ufs_re + r")\b",
+        lambda m: (
+            m.group(0)
+            if m.group(1).lower() in _substantivos_uf
+            else m.group(1)[0].upper() + m.group(1)[1:] + m.group(2)
+        ),
+        saida,
+    )
+    saida = re.sub(
+        r"\b(santa|santo|são|nova|novo|porto|belo|boa|bom|vila|campo|foz|ponta|ribeirão)\s+([A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóúâêôãõç]+/" + _ufs_re + r")\b",
+        lambda m: m.group(1)[0].upper() + m.group(1)[1:] + " " + m.group(2),
+        saida,
+        flags=re.I,
+    )
+    saida = re.sub(r"\brio de janeiro\b", "Rio de Janeiro", saida, flags=re.I)
+    saida = re.sub(r"\bs[ãa]o paulo\b", "São Paulo", saida, flags=re.I)
+    if prefixo_fonte:
+        return prefixo_fonte + saida
+    return saida
+
+
+def formatar_titulo_ato_dou(titulo_raw, item=None):
+    """Formata título de ato avulso do DOU/Destaques para '<Tipo> [nº X/AA] – <Órgão>'."""
+    item = item if isinstance(item, dict) else {}
+    dou = item.get("dou") if isinstance(item.get("dou"), dict) else {}
+    bruto = coleta_dou._normalizar_data_titulo_dou(
+        coleta_dou._remover_placeholders_modelo(texto_limpo(titulo_raw))
+    )
+    if not bruto:
+        return bruto
+
+    nucleo, orgao_par = _separar_titulo_orgao(bruto)
+    tem_marcador_dou = bool(
+        orgao_par
+        or re.search(r"\(p\.\s*\d+\)", bruto, re.I)
+        or re.search(r"\bn[ºo°]\s*\d|[A-Za-zÀ-ÿ]n[ºo°]\s*\d", bruto, re.I)
+        or re.search(r"^\d+\s+Port\.?\s*n[Aºo°]\s*\d", bruto, re.I)
+        or _DATA_EXTENSO_DOU_RE.search(bruto)
+        or _ANO_SOLTO_DATA_RE.search(bruto)
+        or _eh_titulo_caixa_alta(bruto)
+    )
+    if not tem_marcador_dou:
+        return bruto
+    # Remove "(p. 120)" residual de fallback técnico no e-mail.
+    if re.fullmatch(r"p\.\s*\d+", orgao_par, re.I):
+        orgao_par = ""
+    nucleo = re.sub(r"\s*\(p\.\s*\d+\)\s*", " ", nucleo, flags=re.I).strip()
+    # Corrige artefatos conhecidos do INLABS: "RESOLUÇÃONº" e "1 Port. nA 875 - Divulga os resu".
+    nucleo = re.sub(r"([A-Za-zÀ-ÿ])(n[ºo°]\s*\d)", r"\1 \2", nucleo, flags=re.I)
+    m_port_na = re.match(r"^\d+\s+Port\.?\s*n[Aºo°]\s*([\d.]+)(?:\s*-\s*.*)?$", nucleo, re.I)
+    if m_port_na:
+        ano_pub = str(item.get("data_publicacao") or "")[:4]
+        num_fmt = f"{m_port_na.group(1)}/{ano_pub}" if re.fullmatch(r"20\d{2}", ano_pub) else m_port_na.group(1)
+        org = _abreviar_orgao_dou(orgao_par)
+        return f"Portaria nº {num_fmt} – {org}" if org else f"Portaria nº {num_fmt}"
+
+    # Extrai e remove data por extenso.
+    ano = ""
+    m_dt = _DATA_EXTENSO_DOU_RE.search(nucleo)
+    if m_dt:
+        ano = m_dt.group(1)
+        nucleo = (nucleo[: m_dt.start()] + nucleo[m_dt.end() :]).strip()
+    else:
+        m_ano = _ANO_SOLTO_DATA_RE.search(nucleo)
+        if m_ano:
+            ano = m_ano.group(1)
+            nucleo = (nucleo[: m_ano.start()] + nucleo[m_ano.end() :]).strip()
+
+    # Remove sufixo " - CN" ou pontuação final residual.
+    sufixo_orgao = ""
+    m_suf = re.search(r"\s*[-–—]\s*([A-Z]{2,8})\s*$", nucleo)
+    if m_suf and m_suf.group(1) in _SIGLAS_MAIUSCULAS and m_suf.group(1) != "RE":
+        sufixo_orgao = m_suf.group(1)
+        nucleo = nucleo[: m_suf.start()].strip()
+    nucleo = nucleo.rstrip(".,;: -–—")
+
+    # Identifica o tipo do ato no início do núcleo.
+    tipo_fmt = ""
+    resto = nucleo
+    for padrao, rotulo in _TIPOS_ATO_DOU:
+        m_tipo = re.match(padrao, nucleo, re.I)
+        if m_tipo:
+            tipo_fmt = rotulo
+            resto = nucleo[m_tipo.end() :].strip(" ,;:-–—")
+            break
+    if not tipo_fmt:
+        # Fallback genérico para títulos DOU não listados.
+        res_base = normalizar_titulo_caixa_alta(nucleo) if _eh_titulo_caixa_alta(nucleo) else nucleo
+        org = _abreviar_orgao_dou(orgao_par)
+        return f"{res_base} – {org}" if org and normalizar_texto(org) not in normalizar_texto(res_base) else res_base
+
+    # Separa número e eventual sigla entre o tipo e "Nº" (ou após o número).
+    sigla_titulo = ""
+    numero_fmt = ""
+    m_num = re.search(r"\bn[ºo°]\s*([\d.]+(?:/20\d{2})?)(?:[-/]([A-Za-z0-9./-]+))?", resto, re.I)
+    if m_num:
+        antes_num = resto[: m_num.start()].strip(" ,;:-–—/")
+        num_bruto = m_num.group(1)
+        suf_num = (m_num.group(2) or "").strip("/")
+        if antes_num:
+            sigla_titulo = antes_num
+        if "/" in num_bruto:
+            numero_fmt = num_bruto
+        else:
+            ano_eff = ano or (str(item.get("data_publicacao") or "")[:4] if re.fullmatch(r"20\d{2}", str(item.get("data_publicacao") or "")[:4]) else "")
+            numero_fmt = f"{num_bruto}/{ano_eff}" if ano_eff else num_bruto
+        if suf_num:
+            partes_suf = [p for p in re.split(r"[/-]", suf_num) if p and p.lower() not in _SIGLAS_INTERMEDIARIAS_IGNORADAS]
+            if not sigla_titulo and partes_suf:
+                sigla_titulo = partes_suf[-1]
+            elif sigla_titulo and len(partes_suf) == 1 and normalizar_texto(partes_suf[0]) not in normalizar_texto(sigla_titulo):
+                sigla_titulo = f"{sigla_titulo}/{partes_suf[0]}"
+    else:
+        limpo_resto = resto.strip(" ,;:-–—/.")
+        if limpo_resto and re.fullmatch(r"[A-Za-zÀ-ÿ0-9/&-]+", limpo_resto):
+            sigla_titulo = limpo_resto
+        elif limpo_resto:
+            res_base = normalizar_titulo_caixa_alta(nucleo) if _eh_titulo_caixa_alta(nucleo) else nucleo
+            org = _abreviar_orgao_dou(orgao_par)
+            return f"{res_base} – {org}" if org and normalizar_texto(org) not in normalizar_texto(res_base) else res_base
+
+    if sufixo_orgao and not sigla_titulo:
+        sigla_titulo = sufixo_orgao
+
+    orgao_abrev = _combinar_orgao_dou(sigla_titulo, orgao_par, dou.get("orgao", ""))
+    # Limpa duplicações em Súmula/Parecer onde a sigla já é CNE/CES.
+    if tipo_fmt == "Súmula do Parecer" and sigla_titulo and "/" in sigla_titulo:
+        orgao_abrev = _normalizar_sigla_composta(sigla_titulo)
+
+    partes_tit = [tipo_fmt]
+    if numero_fmt:
+        partes_tit.append(f"nº {numero_fmt}")
+    base = " ".join(partes_tit)
+    return f"{base} – {orgao_abrev}" if orgao_abrev else base
+
+
+def _remover_notas_continuacao(texto):
+    if not texto:
+        return ""
+    return texto_limpo(_NOTA_CONTINUACAO_EMAIL_RE.sub("", str(texto)))
+
+
+def _limpar_reticencias_colchetes(texto):
+    """Remove '[...]' preservando frase completa ou encerrando de forma limpa."""
+    t = texto_limpo(texto)
+    if "[...]" not in t:
+        return t
+    if not t.endswith("[...]"):
+        return texto_limpo(t.replace("[...]", " "))
+    sem = re.sub(r"\s*\[\.\.\.\]\s*$", "", t).strip()
+    if not sem:
+        return ""
+    # Caso A: já termina em frase completa (não abreviação).
+    if sem.endswith((".", "!", "?")) and not _eh_ponto_abreviacao_dou(sem):
+        return sem
+    # Caso B: existe frase anterior completa com >= 45 caracteres.
+    pos = len(sem)
+    while True:
+        pos = sem.rfind(". ", 0, pos)
+        if pos < 45:
+            break
+        ate = sem[: pos + 1]
+        if not _eh_ponto_abreviacao_dou(ate) and not re.search(
+            r"\b(?:Processo|Interessad[oa]s?|Objeto|Assunto)\s*n?[ºo°:]?[^.]*\.$", ate
+        ):
+            return ate
+    # Caso C: frase única truncada; poda caudas remissivas e preposições soltas no final.
+    m_cauda = _CAUDA_REMISSIVA_RE.search(sem)
+    if m_cauda and m_cauda.start() >= 70:
+        sem = sem[: m_cauda.start()].rstrip(" ,;:-–—(")
+    sem = re.sub(r"(?:,\s*|\s+)OF\.?$", "", sem, flags=re.I).rstrip(" ,;:-–—(")
+    tokens = sem.split()
+    while tokens and (
+        normalizar_texto(tokens[-1].strip(".,;:()-–—")) in _PREPOSICOES_MINUSCULAS
+        or re.fullmatch(r"n[ºo°]\.?|ns?\.?|art\.?|arts\.?|inc\.?", tokens[-1].strip(".,;:()-–—"), re.I)
+        or re.fullmatch(r"n[ºo°]\.?", tokens[-1], re.I)
+    ):
+        tokens.pop()
+    sem = " ".join(tokens).rstrip(" ,;:-–—(")
+    if not sem:
+        return ""
+    if re.search(r"\bPartes?:\s", sem) and "," in sem:
+        return sem + "…"
+    return sem if sem.endswith((".", "!", "?")) else sem + "."
+
+
+def _limpar_resumo_email(resumo, titulo="", tem_grupo=False, eh_dou=False, trecho_fallback=""):
+    t = _remover_notas_continuacao(texto_limpo(resumo))
+    if eh_dou:
+        if tem_grupo:
+            t = _PREFIXO_EXEMPLO_GRUPO_RE.sub("", t).strip()
+            t = _limpar_resumo_dou(t, tem_grupo=True)
+            t = _PREFIXO_EXEMPLO_GRUPO_RE.sub("", t).strip()
+            if _PREAMBULO_TRUNCADO_GRUPO_RE.match(t) or _PREAMBULO_INICIO_DOU.match(t):
+                t = _remover_preambulo_inicio_dou(t, exigir_operativo=True)
+        else:
+            t = _limpar_resumo_dou(t, tem_grupo=False)
+            if (_PREAMBULO_TRUNCADO_GRUPO_RE.match(t) or _PREAMBULO_INICIO_DOU.match(t)):
+                subst = _remover_preambulo_inicio_dou(t, exigir_operativo=True)
+                if not subst:
+                    t = (
+                        _extrair_trecho_substantivo_dou(trecho_fallback, resumo="", tamanho=360)
+                        if trecho_fallback
+                        else ""
+                    )
+                elif subst != t:
+                    t = subst
+    t = _limpar_reticencias_colchetes(t)
+    # Se após poda de cauda remissiva sobrou apenas título de autoridade ("O SECRETÁRIO..., DO MINISTÉRIO..."), omite.
+    if eh_dou and _PREAMBULO_INICIO_DOU.match(t) and len(t) < 160 and not re.search(
+        r"\b(?:disp[õo]e|aprova|altera|institui|autoriza|resolve|decide|determina|revoga|declara|torna|estabelece|submete|homologa|defere|indefere|abre|prorroga|extingue|expede|habilita|atualiza)\b",
+        t,
+        re.I,
+    ):
+        t = ""
+    t = _remover_notas_continuacao(t)
+    if titulo and normalizar_texto(t) == normalizar_texto(titulo):
+        return ""
+    return texto_limpo(t)
+
+
+def formatar_parenteses_numeros_grupo(numeros):
+    """Formata lista de números de um grupo para o título: '(nº X e nº Y)' ou '(nº A a B)'."""
+    if not numeros or not all(str(n or "").strip() for n in numeros):
+        return ""
+    parsed = []
+    vistos = set()
+    for n in numeros:
+        s = str(n).strip()
+        if "/" in s:
+            num_p, ano_p = s.split("/", 1)
+            suf = "/" + ano_p.strip()
+        else:
+            num_p, suf = s, ""
+        digs = re.sub(r"\D", "", num_p)
+        if not digs:
+            return ""
+        chave = (suf, int(digs))
+        if chave not in vistos:
+            vistos.add(chave)
+            parsed.append((suf, int(digs), s))
+    if not parsed:
+        return ""
+    parsed.sort(key=lambda x: (x[0], x[1]))
+    if len(parsed) == 1:
+        return f" (nº {parsed[0][2]})"
+    if len(parsed) == 2:
+        return f" (nº {parsed[0][2]} e nº {parsed[1][2]})"
+    blocos = []
+    inicio = fim = parsed[0]
+    for item in parsed[1:]:
+        if item[0] == fim[0] and item[1] == fim[1] + 1:
+            fim = item
+        else:
+            blocos.append((inicio, fim))
+            inicio = fim = item
+    blocos.append((inicio, fim))
+    partes = []
+    for ini, fn in blocos:
+        if ini[1] == fn[1]:
+            partes.append(f"nº {ini[2]}")
+        elif fn[1] == ini[1] + 1:
+            partes.append(f"nº {ini[2]}")
+            partes.append(f"nº {fn[2]}")
+        else:
+            partes.append(f"nº {ini[2]} a {fn[2]}")
+    if len(partes) > 5:
+        return ""
+    texto = partes[0] if len(partes) == 1 else ", ".join(partes[:-1]) + f" e {partes[-1]}"
+    if len(texto) > 60:
+        return ""
+    return f" ({texto})"
+
+
+def extrair_assunto_grupo(resumo_limpo):
+    """Extrai sintagma curto e inequívoco de assunto a partir do resumo limpo do grupo."""
+    t = texto_limpo(resumo_limpo)
+    if not t:
+        return ""
+    padroes = (
+        (r"^abre\s+cr[ée]dito\s+suplementar\b", "de crédito suplementar"),
+        (r"^aprova\s+o\s+enquadramento[^.]*?\bREIDI\b", "de enquadramento no REIDI"),
+        (r"^atualizar\s+a\s+raz[ãa]o\s+social\b", "de atualização cadastral"),
+        (r"^aprova\s+o\s+projeto\s+t[ée]cnico-econ[ôo]mico\b", "de aprovação de projetos"),
+        (r"\bProadi-SUS\b", "do Proadi-SUS"),
+    )
+    for padrao, assunto in padroes:
+        if re.search(padrao, t, re.I):
+            return assunto
+    return ""
+
+
+def _formatar_titulo_grupo_dou(titulo_raw, membros_dict, resumo_limpo=""):
+    """Monta '<Órgão>: N <tipo_plural> [de <assunto>] [(nº X e nº Y)]' sem 'de mesmo teor'/'na mesma edição'."""
+    t = texto_limpo(titulo_raw)
+    t = re.sub(r",\s*n[ºo°]\s*[\d./,\sae-]+$", "", t, flags=re.I).rstrip()
+    t = re.sub(r"\s+(?:de\s+mesmo\s+teor|na\s+mesma\s+edi[çc][ãa]o)\s*$", "", t, flags=re.I).rstrip()
+    assunto = extrair_assunto_grupo(resumo_limpo)
+    parenteses = formatar_parenteses_numeros_grupo([a.get("numero", "") for a in membros_dict])
+    if assunto and assunto.lower() not in t.lower():
+        t = f"{t} {assunto}"
+    return f"{t}{parenteses}"
+
+
+def _rotulo_membro_grupo_email(tit_bruto, tipo_grupo="", dist_bruto="", indice=1):
+    """Normaliza rótulo de membro de grupo sem número para exibição limpa no e-mail."""
+    t = re.sub(r"\s*\(p\.\s*\d+\)\s*", " ", texto_limpo(tit_bruto), flags=re.I).strip()
+    t = coleta_dou._normalizar_data_titulo_dou(t)
+    # Continuação técnica tipo "PORTARIA GM-MDIC NA 380 - Orcame".
+    m_orc = re.search(r"\bNA\s+(\d+)\b", t, re.I)
+    if m_orc and "orcame" in t.lower():
+        return f"Anexo (nº {m_orc.group(1)})"
+    # "ANEXO I", "ANEXO II".
+    m_anexo = re.fullmatch(r"ANEXO\s+([IVXLC]+|\d+)", t, re.I)
+    if m_anexo:
+        return f"Anexo {m_anexo.group(1).upper()}"
+    # "Portaria Interministerial (p. 138)" com distintivo iniciando por romano ("V Cronograma").
+    m_rom_dist = re.match(r"^([IVX]+)\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ]", texto_limpo(dist_bruto))
+    if m_rom_dist and normalizar_texto(t) == normalizar_texto(tipo_grupo):
+        return f"Anexo {m_rom_dist.group(1).upper()}"
+    # Remove data por extenso de rótulos tipo "DESPACHO DE 28 DE DEZEMBRO DE 2026".
+    t_sem_data = _DATA_EXTENSO_DOU_RE.sub("", t).strip(" ,;:-–—")
+    if t_sem_data:
+        t = t_sem_data
+    if _eh_titulo_caixa_alta(t):
+        t = normalizar_titulo_caixa_alta(t)
+    if normalizar_texto(t) in ("despacho", "ato", "edital", "aviso", "extrato de ajuste", "portaria interministerial"):
+        return f"{t} {indice}"
+    return t or f"{tipo_grupo or 'Ato'} {indice}"
+
+
+def _distintivo_util_email(dist_limpo):
+    """Aceita apenas identificador formal completo ou nome curto completo, rejeitando truncamentos e verbos de ementa."""
+    d = texto_limpo(dist_limpo)
+    if not d:
+        return ""
+    for padrao in _IDENT_FORMAL_DISTINTIVO_RE:
+        if padrao.search(d):
+            return d
+    if re.match(r"^Rela[çc][ãa]o\s+n[ºo°]\s*\d+/\d{4}$", d, re.I):
+        return d
+    if len(d) < 4 or len(d) > 36:
+        return ""
+    if not (d[0].isupper() or d[0].isdigit()):
+        return ""
+    if _VERBO_DISTINTIVO_RE.match(d) or _CARGO_ISOLADO_RE.match(d):
+        return ""
+    return d
+
+
 def agrupar_por_secao(
     itens,
     slug,
@@ -1826,15 +2695,33 @@ def agrupar_por_secao(
         editado_resumo = bool(item.get("_resumo_editado_humano") or item.get("origem") == "manual")
         eh_dou_ou_destaque = _eh_item_dou(item) or normalizar_texto(item.get("fonte")).startswith("destaques do d")
 
+        resumo = texto_limpo(item.get("resumo"))
+        trecho_item = item.get("trecho_do_ato")
+        trecho_texto_fallback = (
+            texto_limpo(trecho_item.get("texto"))
+            if isinstance(trecho_item, dict) and not tem_grupo
+            else ""
+        )
+        if not editado_resumo:
+            resumo = _limpar_resumo_email(
+                resumo,
+                tem_grupo=tem_grupo,
+                eh_dou=eh_dou_ou_destaque,
+                trecho_fallback=trecho_texto_fallback,
+            )
+
         titulo = texto_limpo(item.get("titulo")) or "Sem título"
-        if eh_dou_ou_destaque and not editado_titulo:
-            titulo = coleta_dou._normalizar_data_titulo_dou(
-                coleta_dou._remover_placeholders_modelo(titulo)
-            ) or titulo
-            if tem_grupo:
-                faixa = coleta_dou.formatar_faixa_numeros([a.get("numero", "") for a in membros_dict])
-                titulo_sem_faixa = re.sub(r",\s*n[ºo°]\s*[\d./,\sae-]+$", "", titulo, flags=re.I).rstrip()
-                titulo = titulo_sem_faixa + faixa
+        if not editado_titulo:
+            if eh_dou_ou_destaque:
+                if tem_grupo:
+                    titulo = _formatar_titulo_grupo_dou(titulo, membros_dict, resumo_limpo=resumo)
+                else:
+                    titulo = formatar_titulo_ato_dou(titulo, item=item) or titulo
+            elif _eh_titulo_caixa_alta(titulo):
+                titulo = normalizar_titulo_caixa_alta(titulo)
+
+        if not editado_resumo and resumo and normalizar_texto(resumo) == normalizar_texto(titulo):
+            resumo = ""
 
         if generica:
             # A faixa genérica não diz de onde veio a notícia, então o nome da
@@ -1854,65 +2741,54 @@ def agrupar_por_secao(
                 }
             )
 
-        resumo = texto_limpo(item.get("resumo"))
-        if eh_dou_ou_destaque and not editado_resumo:
-            resumo = _limpar_resumo_dou(resumo, tem_grupo=tem_grupo)
-            dou_meta = item.get("dou")
-            if isinstance(dou_meta, dict) and dou_meta.get("partes_continuacao"):
-                resumo = _atualizar_nota_resumo_dou(resumo, dou_meta["partes_continuacao"], _pagina_ato_dou(item))
         noticia = {
             "titulo": titulo,
             "url": url_segura(item.get("url")),
             "resumo": resumo,
         }
-        trecho = item.get("trecho_do_ato")
-        if not tem_grupo and isinstance(trecho, dict):
-            texto_trecho = _extrair_trecho_substantivo_dou(
-                trecho.get("texto"),
-                resumo=resumo,
-                tamanho=280,
-            )
-            if texto_trecho and not _trecho_duplicado_dou(resumo, texto_trecho):
-                noticia["trecho"] = {
-                    "texto": texto_trecho,
-                    "secao": texto_limpo(trecho.get("secao")),
-                    "pagina": trecho.get("pagina") or "",
-                }
+        # 'Trecho do ato' não vai para o e-mail final (permanece apenas no boletim.json para o portal).
         if tem_grupo:
             # Grupo do DOU (lote ou serie): preserva todos os links individuais
-            # em ordem natural com rotulos legiveis, mantendo compactacao em lotes grandes.
+            # em ordem natural com rotulos legiveis e omite distintivos iguais ou truncados.
             membros_ordenados = [
                 ato for _, ato in sorted(enumerate(membros_dict), key=lambda par: _chave_ordem_ato_grupo(par[1], par[0]))
             ]
             muitos = len(membros_ordenados) > 6
             sem_numeros_e_genericos = bool(membros_ordenados) and all(
                 not texto_limpo(a.get("numero"))
-                and normalizar_texto(texto_limpo(a.get("titulo"))) in ("despacho", "ato", "edital", "aviso")
+                and normalizar_texto(texto_limpo(a.get("titulo"))) in ("despacho", "ato", "edital", "aviso", "extrato de ajuste")
                 for a in membros_ordenados
             )
             tipo_grupo = str((item.get("dou") or {}).get("tipo") or "") if isinstance(item.get("dou"), dict) else ""
             saida_grupo = []
-            for ato in membros_ordenados:
+            for idx_ato, ato in enumerate(membros_ordenados, 1):
                 num_limpo = texto_limpo(ato.get("numero"))
                 tit_bruto = texto_limpo(ato.get("titulo"))
                 pagina_ato = _pagina_ato_dou(ato)
                 tit_legivel = _rotulo_ato_grupo_dou(tit_bruto, tipo=tipo_grupo, pagina=pagina_ato)
                 dist_bruto = texto_limpo(ato.get("distintivo"))
-                nota_cont = texto_limpo(ato.get("_nota_continuacao_inline"))
                 if sem_numeros_e_genericos:
-                    ident = _extrair_identificador_despacho(dist_bruto)
-                    if ident:
-                        tit_legivel = f"{tit_legivel.capitalize() if tit_legivel.isupper() else tit_legivel} — {ident}"
-                        dist_final = nota_cont
+                    m_rel_id = re.search(r"\bRela[çc][ãa]o\s+n[ºo°]?\s*(\d+/\d{4})\b", dist_bruto, re.I)
+                    m_num_id = re.match(r"^n[ºo°]\s*(\d+/\d{4})\b", dist_bruto, re.I)
+                    if m_rel_id:
+                        ident = f"Relação nº {m_rel_id.group(1)}"
+                    elif m_num_id:
+                        ident = f"nº {m_num_id.group(1)}"
                     else:
-                        dist_final = (
-                            f"p. {pagina_ato}; {nota_cont}" if pagina_ato > 0 and nota_cont
-                            else (nota_cont or (f"p. {pagina_ato}" if pagina_ato > 0 and "(p." not in tit_legivel else ""))
-                        )
+                        ident = _extrair_identificador_despacho(dist_bruto)
+                    if ident:
+                        tit_base = tit_legivel.capitalize() if tit_legivel.isupper() else normalizar_titulo_caixa_alta(tit_legivel) if _eh_titulo_caixa_alta(tit_legivel) else tit_legivel
+                        tit_legivel = f"{tit_base} — {ident}"
+                    else:
+                        tit_legivel = _rotulo_membro_grupo_email(tit_legivel, tipo_grupo=tipo_grupo, dist_bruto=dist_bruto, indice=idx_ato)
+                    dist_final = ""
+                elif not num_limpo:
+                    tit_legivel = _rotulo_membro_grupo_email(tit_legivel, tipo_grupo=tipo_grupo, dist_bruto=dist_bruto, indice=idx_ato)
+                    dist_final = "" if muitos else _distintivo_util_email(_limpar_distintivo_bruto(dist_bruto, limite=45))
                 elif muitos:
-                    dist_final = nota_cont
+                    dist_final = ""
                 else:
-                    dist_final = _formatar_distintivo_dou(dist_bruto, numero=num_limpo, pagina=pagina_ato, nota_cont=nota_cont)
+                    dist_final = _distintivo_util_email(_limpar_distintivo_bruto(dist_bruto, limite=45))
                 saida_grupo.append(
                     {
                         "numero": num_limpo,
@@ -1921,6 +2797,11 @@ def agrupar_por_secao(
                         "distintivo": dist_final,
                     }
                 )
+            nao_vazios = [a["distintivo"] for a in saida_grupo if a["distintivo"]]
+            distintos = {normalizar_texto(d) for d in nao_vazios}
+            if nao_vazios and (len(distintos) < len(nao_vazios) or len(distintos) < len(saida_grupo) / 2):
+                for a in saida_grupo:
+                    a["distintivo"] = ""
             noticia["atos_do_grupo"] = saida_grupo
         por_ancora[secao.ancora].append(noticia)
 
