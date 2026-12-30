@@ -18,7 +18,7 @@ Consulta Pública: De 24/12/2026 a 07/01/2027
 Objetivo: Obter subsídios e informações adicionais sobre a minuta de resolução que altera a minuta revisora da Resolução ANP nº 903, de 2022, e as Resoluções ANP nº 907, de 2022, nº 828, de 2020, nº 944, de 2023, e nº 950, de 2023, sem prejuízo da análise das contribuições da Consulta e Audiência Públicas nº 15/2026.
 
 Consulta Pública: 24/12/2026 a 22/01/2027
-Audiência Pública: Dia 03 /02/ 2027
+Audiência Pública: Dia 03/02/2027
 
 [Consulta e Audiência Públicas nº 33/2026](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-33-2026)
 

@@ -1,6 +1,40 @@
 id="content-core">
 
-[INPI orienta usuários sobre pagamento da GRU nos sistemas ia-Marcas e e-Marcas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-orienta-usuarios-sobre-pagamento-da-gru-nos-sistemas-ia-marcas-e-e-marcas)
+[INPI inicia nova fase do Trâmite Prioritário de Marcas em janeiro de 2027](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-inicia-nova-fase-do-tramite-prioritario-de-marcas-em-janeiro-de-2027)
+
+tags:
+
+[Trâmite prioritário](https://www.gov.br/inpi/@@search?SearchableText=Trâmite%20prioritário)
+
+[Marcas](https://www.gov.br/inpi/@@search?SearchableText=Marcas)
+
+publicado
+
+29/12/2026
+
+14h31
+
+Notícia
+
+[INPI concede a IP Pombos (PE) para o produto abacaxi](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-reconhece-indicacao-geografica-para-abacaxi-de-pombos-pe)
+
+tags:
+
+[Indicação Geográfica](https://www.gov.br/inpi/@@search?SearchableText=Indicação%20Geográfica)
+
+[Indicação de Procedência](https://www.gov.br/inpi/@@search?SearchableText=Indicação%20de%20Procedência)
+
+[Pernambuco](https://www.gov.br/inpi/@@search?SearchableText=Pernambuco)
+
+publicado
+
+29/12/2026
+
+15h34
+
+Notícia
+
+[INPI orienta usuários sobre diferenças entre os sistemas ia-Marcas e e-Marcas](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-orienta-usuarios-sobre-pagamento-da-gru-nos-sistemas-ia-marcas-e-e-marcas)
 
 tags:
 
@@ -445,36 +479,6 @@ publicado
 01/12/2026
 
 12h55
-
-Notícia
-
-[INPI lança Política de Linguagem Simples, Manual e Guia Prático](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-lanca-politica-de-linguagem-simples-manual-e-guia-pratico)
-
-tags:
-
-[linguagem simples no INPI](https://www.gov.br/inpi/@@search?SearchableText=linguagem%20simples%20no%20INPI)
-
-publicado
-
-07/12/2026
-
-17h35
-
-Notícia
-
-[INPI divulga Radar Tecnológico sobre fluxo de depósitos de ativos de PI entre Brasil e Uruguai](https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-radar-tecnologico-sobre-fluxo-de-depositos-de-ativos-de-pi-entre-brasil-e-uruguai)
-
-tags:
-
-[Propriedade Intelectual](https://www.gov.br/inpi/@@search?SearchableText=Propriedade%20Intelectual)
-
-[Estudo](https://www.gov.br/inpi/@@search?SearchableText=Estudo)
-
-publicado
-
-01/12/2026
-
-11h42
 
 Notícia
 

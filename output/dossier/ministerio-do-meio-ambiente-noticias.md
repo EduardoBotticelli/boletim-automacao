@@ -49,6 +49,15 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+MANCHAS DE ÓLEO
+
+[Governos Federal e do Estado do Rio Grande do Norte articulam plano de ação para o óleo nas praias; litoral norte potiguar tem novos registros](https://www.gov.br/mma/pt-br/noticias/governos-federal-e-do-estado-do-rio-grande-do-norte-articulam-plano-de-acao-para-o-oleo-nas-praias-litoral-norte-potiguar-tem-novos-registros)
+
+29/12/2026
+
+-
+Praia de Muriú, em Ceará-Mirim, registra a maior cobertura de óleo na areia, entre 11% e 50%. Na maior parte dos trechos atingidos, os vestígios cobrem menos de 1%. Pernambuco segue sem novos registros.
+
 COMBATE AOS INCÊNDIOS FLORESTAIS
 
 [Congresso aprova regulamentação da profissão de brigadista florestal; texto vai à sanção](https://www.gov.br/mma/pt-br/noticias/congresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao)
@@ -309,15 +318,6 @@ MANCHAS DE ÓLEO
 
 -
 Sobrevoo de 276 quilômetros no litoral paraibano e buscas da Marinha não identificaram novas manchas nas áreas inspecionadas. Monitoramento e limpeza das praias continuam durante o fim de semana
-
-TERRITÓRIOS DA FLORESTA
-
-[Programa Territórios da Floresta avança com publicação de novos editais no Diário Oficial da União](https://www.gov.br/mma/pt-br/noticias/programa-territorios-da-floresta-avanca-com-publicacao-de-novos-editais-no-diario-oficial-da-uniao)
-
-19/12/2026
-
--
-Publicações fortalecem o reconhecimento dos territórios tradicionais e avançam na destinação de florestas públicas federais às comunidades
 
 «
 Anterior

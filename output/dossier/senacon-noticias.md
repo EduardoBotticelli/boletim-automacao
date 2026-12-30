@@ -2,6 +2,60 @@ id="content-core">
 
 CONSUMIDOR
 
+[Vai viajar nas férias? Senacon orienta consumidores sobre direitos e cuidados antes e durante a viagem](https://www.gov.br/mj/pt-br/assuntos/noticias/vai-viajar-nas-ferias-senacon-orienta-consumidores-sobre-direitos-e-cuidados-antes-e-durante-a-viagem-1)
+
+Informações sobre preços, regras de cancelamento, cumprimento da oferta e guarda de comprovantes estão entre as recomendações para evitar transtornos durante o período de férias
+
+tags:
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[FÉRIAS](https://www.gov.br/mj/@@search?SearchableText=FÉRIAS)
+
+[VIAGENS](https://www.gov.br/mj/@@search?SearchableText=VIAGENS)
+
+[TURISMO](https://www.gov.br/mj/@@search?SearchableText=TURISMO)
+
+[HOSPEDAGEM](https://www.gov.br/mj/@@search?SearchableText=HOSPEDAGEM)
+
+[TRANSPORTE AÉREO](https://www.gov.br/mj/@@search?SearchableText=TRANSPORTE%20AÉREO)
+
+publicado
+
+29/12/2026
+
+19h18
+
+Notícia
+
+CONSUMIDOR
+
+[FDD já destinou mais de R$ 1,3 bilhão a projetos de proteção de direitos difusos e coletivos](https://www.gov.br/mj/pt-br/assuntos/noticias/fdd-ja-destinou-mais-de-r-1-3-bilhao-a-projetos-de-protecao-de-direitos-difusos-e-coletivos)
+
+Recursos provenientes principalmente de multas, condenações e acordos são aplicados em iniciativas de meio ambiente, defesa do consumidor, patrimônio cultural, concorrência e outros direitos coletivos
+
+tags:
+
+[FDD](https://www.gov.br/mj/@@search?SearchableText=%20FDD)
+
+[DIREITOS DIFUSOS](https://www.gov.br/mj/@@search?SearchableText=DIREITOS%20DIFUSOS)
+
+[DIREITOS COLETIVOS](https://www.gov.br/mj/@@search?SearchableText=DIREITOS%20COLETIVOS)
+
+[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
+
+[POLÍTICAS PÚBLICAS](https://www.gov.br/mj/@@search?SearchableText=POLÍTICAS%20PÚBLICAS)
+
+publicado
+
+29/12/2026
+
+18h08
+
+Notícia
+
+CONSUMIDOR
+
 [Senacon determina retirada de 2,4 mil anúncios de produtos com indícios de irregularidades em sete plataformas](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-determina-retirada-de-2-4-mil-anuncios-de-produtos-com-indicios-de-irregularidades-em-sete-plataformas)
 
 Ofertas incluem equipamentos de telecomunicações não homologados e produtos sem regularização sanitária. As empresas têm 48 horas para cumprir a determinação, sob pena de R$ 100 mil por dia
@@ -663,54 +717,6 @@ publicado
 09/11/2026
 
 11h13
-
-Notícia
-
-CONSUMIDOR
-
-[Senacon defende proteção dos consumidores diante dos danos provocados pelas bets em audiência no STF](https://www.gov.br/mj/pt-br/assuntos/noticias/morishita-defende-protecao-dos-consumidores-diante-dos-danos-provocados-pelas-bets-em-audiencia-no-stf)
-
-Secretário Nacional do Consumidor, Ricardo Morishita, destacou os riscos da atividade e o papel do Código de Defesa do Consumidor; Senacon também atua para coibir a divulgação de apostas nas redes sociais
-
-tags:
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)
-
-[BETS](https://www.gov.br/mj/@@search?SearchableText=BETS)
-
-[STF](https://www.gov.br/mj/@@search?SearchableText=STF)
-
-publicado
-
-05/11/2026
-
-12h49
-
-Notícia
-
-CONSUMIDOR
-
-[Operação Carga Pesada soma 157 ações de fiscalização e monitoramento de combustíveis](https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-carga-pesada-soma-157-acoes-de-fiscalizacao-e-monitoramento-de-combustiveis)
-
-Balanço da Senacon reúne fiscalizações e notificações realizadas em outubro e aponta 937 postos com aumento de preços na amostra analisada
-
-tags:
-
-[SENACON](https://www.gov.br/mj/@@search?SearchableText=SENACON)
-
-[CONSUMIDOR](https://www.gov.br/mj/@@search?SearchableText=CONSUMIDOR)
-
-[COMBUSTÍVEIS](https://www.gov.br/mj/@@search?SearchableText=COMBUSTÍVEIS)
-
-[OPERAÇÃO CARGA PESADA](https://www.gov.br/mj/@@search?SearchableText=OPERAÇÃO%20CARGA%20PESADA)
-
-publicado
-
-29/10/2026
-
-21h11
 
 Notícia
 

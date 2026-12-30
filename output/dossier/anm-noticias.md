@@ -1,5 +1,29 @@
 id="content-core">
 
+[Agência nomeia mais 18 técnicos e avança na recomposição do quadro de pessoal](https://www.gov.br/anm/pt-br/assuntos/noticias/agencia-nomeia-mais-18-tecnicos-e-avanca-na-recomposicao-do-quadro-de-pessoal)
+
+Entre 2025 e 2026, a ANM recebeu 266 novos servidores e prepara o ingresso de mais profissionais para o primeiro trimestre de 2027
+
+tags:
+
+[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
+
+[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
+
+[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
+
+[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
+
+[Distrito Federal](https://www.gov.br/anm/@@search?SearchableText=Distrito%20Federal)
+
+publicado
+
+29/12/2026
+
+11h31
+
+Notícia
+
 [Prazo para envio de contribuições é suspenso por indisponibilidade do Brasil Participativo](https://www.gov.br/anm/pt-br/assuntos/noticias/prazo-para-envio-de-contribuicoes-e-suspenso-por-indisponibilidade-do-brasil-participativo)
 
 Novas datas serão informadas tão logo acesso à plataforma usada em Processos de Participação e Controle Social (PPCSs) do Governo Federal seja restabelecido
@@ -707,28 +731,6 @@ publicado
 07/12/2026
 
 10h23
-
-Notícia
-
-[Transformação digital na mineração conquista Prêmio Revelação 2026](https://www.gov.br/anm/pt-br/assuntos/noticias/transformacao-digital-na-mineracao-conquista-premio-revelacao-2026)
-
-Secretaria de Governo Digital premiou a Agência Nacional de Mineração durante fórum em Brasília.
-
-tags:
-
-[Noticias_](https://www.gov.br/anm/@@search?SearchableText=Noticias_)
-
-[Mineração](https://www.gov.br/anm/@@search?SearchableText=Mineração)
-
-[Agência Nacional de Mineração](https://www.gov.br/anm/@@search?SearchableText=Agência%20Nacional%20de%20Mineração)
-
-[ANM](https://www.gov.br/anm/@@search?SearchableText=ANM)
-
-publicado
-
-04/12/2026
-
-16h38
 
 Notícia
 

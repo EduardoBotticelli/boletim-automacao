@@ -64,6 +64,31 @@ Produtos/Publicações da EPE
 
 Filtrar
 
+[EPE atualiza dados do Financiamento para a Transição Energética](https://www.epe.gov.br/pt/imprensa/noticias/epe-atualiza-dados-do-financiamento-para-a-transicao-energetica)
+
+29/12/2026 -
+Em 2025, a EPE lançou uma ferramenta pioneira, que consolida em uma única plataforma dados de financiamento da transição energética de instituições brasileiras. No ciclo de atualização dos dados de 2026, a empresa atualizou a base de dados InvesTE e realizou uma análise executiva em um Fact Sheet.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Economia de Energia](https://www.epe.gov.br/pt/imprensa/noticias/area-12)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
+[Nota de Pesar - Engenheiro Altino Ventura Filho](https://www.epe.gov.br/pt/imprensa/noticias/nota-de-pesar-engenheiro-altino-ventura-filho)
+
+29/12/2026 -
+É com profundo pesar que a Empresa de Pesquisa Energética (EPE) comunica o falecimento do engenheiro Altino Ventura Filho, uma das grandes referências do planejamento energético nacional e ex-integrante do Conselho de Administração da EPE, no período de 2008 a 2016, tendo também exercido a presidência do colegiado.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+
+[EPE publica Fact Sheet sobre Energia Geotérmica](https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-fact-sheet-sobre-energia-geotermica)
+
+29/12/2026 -
+O documento apresenta os fundamentos técnicos e geológicos da energia geotérmica, as tecnologias de aproveitamento e suas possibilidades de aplicação, destacando o papel dessa fonte renovável na diversificação da matriz energética, na descarbonização dos usos finais de energia e no fortalecimento da segurança energética.
+
+[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
+[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
+[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
+
 [EPE anuncia início do cadastramento da 1ª Chamada Pública da PNAST](https://www.epe.gov.br/pt/imprensa/noticias/epe-anuncia-inicio-do-cadastramento-da-1-chamada-publica-da-pnast)
 
 28/12/2026 -
@@ -119,31 +144,6 @@ A EPE publica a Sistemática e o cronograma da 1ª Chamada Pública da Política
 
 22/12/2026 -
 ​A EPE publicou o caderno Impactos Socioeconômicos dos Cenários de Demanda de Etanol via Matriz Insumo Produto: 2027 – 2036. Segundo o estudo, o aumento da demanda por etanol combustível pode gerar entre 512 mil e 1,4 milhão de empregos diretos e indiretos em 2036, nos cenários baixo e alto, respectivamente. No mesmo ano, o acréscimo na atividade econômica pode variar de R$ 45 bilhões a R$ 133 bilhões, considerando a cadeia produtiva dos biocombustíveis e os setores ligados a ela, direta ou indiretamente.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[Estudo da EPE aponta oferta potencial de 4,5 bilhões de litros de SAF no Brasil em 2037](https://www.epe.gov.br/pt/imprensa/noticias/estudo-da-epe-aponta-oferta-potencial-de-4-5-bilhoes-de-litros-de-saf-no-brasil-em-2037)
-
-22/12/2026 -
-A Empresa de Pesquisa Energética (EPE) publicou a edição de 2026 do caderno Combustíveis Sustentáveis de Aviação e Diesel Verde no Brasil. O estudo analisa o panorama da produção de combustível sustentável de aviação (SAF) e de diesel verde, as políticas públicas nacionais e os acordos internacionais vigentes, e estima a oferta e a demanda desses biocombustíveis no País até 2037. O​s projetos de SAF anunciados no Brasil somam cerca de 4,5 bilhões de litros em 2037, em diferentes estágios de desenvolvimento.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-[Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)
-[Produtos/Publicações da EPE](https://www.epe.gov.br/pt/imprensa/noticias/area-1)
-
-[EPE alcança nível de excelência em governança no 8º ciclo do IG-Sest](https://www.epe.gov.br/pt/imprensa/noticias/epe-alcanca-nivel-de-excelencia-em-governanca-no-8-ciclo-do-ig-sest)
-
-22/12/2026 -
-A Empresa de Pesquisa Energética (EPE) alcançou 86,16 pontos no 8º ciclo do Indicador de Governança das Estatais (IG-Sest), avaliação conduzida pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI), por meio da Secretaria de Coordenação e Governança das Empresas Estatais (Sest). Com esse resultado, a EPE foi classificada na faixa de Excelência, o mais alto nível de maturidade da avaliação.
-
-[Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
-
-[Estudo da EPE aponta oferta de etanol entre 46,0 e 58,6 bilhões de litros em 2036](https://www.epe.gov.br/pt/imprensa/noticias/estudo-da-epe-aponta-oferta-de-etanol-entre-46-0-e-58-6-bilhoes-de-litros-em-2036)
-
-21/12/2026 -
-A EPE publicou a décima primeira edição da Nota Técnica Cenários de Oferta de Etanol e Demanda do Ciclo Otto. Segundo o estudo, a oferta de etanol no Brasil poderá chegar a valores entre 46,0 bilhões e 58,6 bilhões de litros em 2036, nos cenários de crescimento baixo e alto, respectivamente. O etanol de milho deve representar entre 40% e 44% da oferta total ao final do período. Os investimentos estimados em novos projetos e ampliações de usinas variam de R$ 26,8 bilhões a R$ 52,4 bilhões, conforme o cenário.
 
 [Comunicação e Imprensa (Clipping)](https://www.epe.gov.br/pt/imprensa/noticias/area-9)
 [Petróleo, Gás Natural e Biocombustíveis](https://www.epe.gov.br/pt/imprensa/noticias/area-4)

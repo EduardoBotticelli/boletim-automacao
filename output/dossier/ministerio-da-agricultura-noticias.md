@@ -49,6 +49,12 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+NOTA CONJUNTA MAPA/MRE
+
+[Acionamento da Lei de Reciprocidade Econômica em relação à União Europeia](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-)
+
+29/12/2026
+
 PGPM
 
 [Mapa publica preços mínimos da uva industrial e do suco de uva integral tinto a granel para a safra 2027](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-publica-precos-minimos-da-uva-industrial-e-do-suco-de-uva-integral-tinto-a-granel-para-a-safra-2027)
@@ -440,19 +446,6 @@ BALANÇA COMERCIAL
 
 -
 Com US$ 15,4 bilhões em vendas externas no mês, setor registra crescimento de 16,3% em relação a novembro de 2025 e alcança maior valor da série histórica para o período
-
-NOTA CONJUNTA MAPA/MRE
-
-[Abertura de mercado agropecuário para o Brasil no Equador, Filipinas e Marrocos](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-equador-filipinas-e-marrocos)
-
-15/12/2026
-
--
-Com estes anúncios, o agronegócio brasileiro alcança 736 aberturas de mercado desde o início de 2023
-
-Tags:
-
-[Abertura de mercados](https://www.gov.br/agricultura/pt-br/@@search?SearchableText=Abertura%20de%20mercados)
 
 «
 Anterior

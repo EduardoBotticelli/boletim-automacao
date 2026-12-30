@@ -49,6 +49,42 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+REFORMA TRIBUTÁRIA
+
+[Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs)
+
+29/12/2026
+
+-
+Empresas certificadas no Programa OEA, com patrimônio líquido igual ou superior a R$ 1 milhão, serão consideradas habilitadas automaticamente até 31 de março de 2027
+
+Tags:
+
+[REFORMA TRIBUTÁRIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REFORMA%20TRIBUT%C3%81RIA)
+
+[RECEITA FEDERAL](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RECEITA%20FEDERAL%20)
+
+[IBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IBS%20)
+
+[CBS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CBS)
+
+REMESSA CONFORME
+
+[Ministério da Fazenda divulga primeira avaliação dos efeitos econômicos da tributação de remessas internacionais](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais)
+
+29/12/2026
+
+-
+Relatório apresenta dados sobre comércio eletrônico, arrecadação e emprego e será debatido com entidades representativas em fevereiro de 2027
+
+Tags:
+
+[RELATORIO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=RELATORIO)
+
+[TRIBUTAÇÃO SIMPLIFICADA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRIBUTA%C3%87%C3%83O%20SIMPLIFICADA)
+
+[REMESSAS INTERNACIONAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=REMESSAS%20INTERNACIONAIS)
+
 VENCIMENTO
 
 [PGFN alerta para prazo de pagamento de boletos de arrecadação na última semana do ano](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-alerta-para-prazo-de-pagamento-de-boletos-de-arrecadacao-na-ultima-semana-do-ano)
@@ -555,44 +591,6 @@ Tags:
 
 [TRIBUTOS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRIBUTOS)
 
-ENTES FEDERATIVOS
-
-[Tesouro lança nova versão do Raio-X das Empresas dos Estados com dados inéditos sobre diversidade e inclusão](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-lanca-nova-versao-do-raio-x-das-empresas-dos-estados-com-dados-ineditos-sobre-diversidade-e-inclusao)
-
-16/12/2026
-
--
-Portal ganha visualizações mais dinâmicas e passa a divulgar informações sobre gênero, raça, pessoas com deficiência e participação em cargos de liderança nas empresas estatais estaduais e distritais
-
-Tags:
-
-[SICONFI](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=SICONFI)
-
-[EMPRESAS ESTATAIS](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=EMPRESAS%20ESTATAIS)
-
-[FORÇA DE TRABALHO](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=FOR%C3%87A%20DE%20TRABALHO)
-
-[TRANSPARÊNCIA PÚBLICA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=TRANSPAR%C3%8ANCIA%20P%C3%9ABLICA)
-
-PREMIAÇÃO
-
-[Prêmio de Excelência em Governança Regulatória e Sancionatória prorroga prazo para envio de trabalhos até 22 de janeiro de 2027](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/premio-de-excelencia-em-governanca-regulatoria-e-sancionatoria-prorroga-prazo-para-envio-de-trabalhos-ate-22-de-janeiro-de-2027)
-
-16/12/2026
-
--
-Os três primeiros colocados receberão prêmios em dinheiro e certificado institucional e divulgação nos sites do CRSFN, CRSNSP e IASP
-
-Tags:
-
-[PRÊMIO DE EXCELÊNCIA](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=PR%C3%8AMIO%20DE%20EXCEL%C3%8ANCIA)
-
-[CRSFN](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CRSFN)
-
-[CRSNSP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=CRSNSP%20)
-
-[IASP](https://www.gov.br/fazenda/pt-br/@@search?SearchableText=IASP)
-
 «
 Anterior
 
@@ -612,7 +610,7 @@ Anterior
 
 ...
 
-[88](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=2610)
+[89](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=2640)
 
 [Próximo »](https://www.gov.br/fazenda/pt-br/assuntos/noticias?b_start:int=30)
 

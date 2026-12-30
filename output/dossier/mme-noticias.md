@@ -49,6 +49,24 @@ Viagens e Turismo
 Limpar
 Aplicar
 
+EFICIÊNCIA ENERGÉTICA
+
+[MME abre consulta pública para reduzir o consumo de energia de refrigeradores comerciais](https://www.gov.br/mme/pt-br/assuntos/noticias/mme-abre-consulta-publica-para-reduzir-o-consumo-de-energia-de-refrigeradores-comerciais)
+
+29/12/2026
+
+-
+Proposta prevê padrões mínimos de eficiência energética para refrigeradores utilizados em supermercados, padarias e sorveterias, com potencial de reduzir a conta de luz desses estabelecimentos
+
+ENERGIA E MINERAÇÃO
+
+[Alexandre Silveira publica livro com balanço de quatro anos de gestão à frente do Ministério de Minas e Energia](https://www.gov.br/mme/pt-br/assuntos/noticias/alexandre-silveira-publica-livro-com-balanco-de-quatro-anos-de-gestao-a-frente-do-ministerio-de-minas-e-energia)
+
+29/12/2026
+
+-
+Livro "A Revolução Brasileira em Energia e Mineração" tem 380 páginas e está disponível também em PDF e em hotsite no portal do órgão
+
 Energia, Minerais e Combustíveis
 
 [MME prorroga consulta pública sobre flexibilidade operativa do Sistema Interligado Nacional](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-prorroga-consulta-publica-sobre-flexibilidade-operativa-do-sistema-interligado-nacional)
@@ -300,24 +318,6 @@ Energia, Minerais e Combustíveis
 
 -
 Encontro abordou novas tecnologias, revisão metodológica e medidas regulatórias para fortalecer a infraestrutura elétrica brasileira
-
-Energia, Minerais e Combustíveis
-
-[MME apoia cooperação para integração energética no Mercosul](https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-apoia-cooperacao-para-integracao-energetica-no-mercosul)
-
-07/12/2026
-
--
-Estudos apresentados durante encontro no Uruguai apontam que a ampliação da integração regional pode gerar benefícios econômicos de até US$ 4,5 bilhões até 2035
-
-Energia, Minerais e Combustíveis
-
-[MME e BNDES lançam edital de R$ 100 mi para climatização e eficiência energética de escolas públicas da Bacia do Rio Doce](https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-e-bndes-lancam-edital-de-r-100-mi-para-climatizacao-e-eficiencia-energetica-de-escolas-publicas-da-bacia-do-rio-doce)
-
-07/12/2026
-
--
-Com recursos do Fundo Rio Doce, iniciativa integra o novo acordo firmado em 2024 e vai contemplar pelo menos 3 mil salas de aula de escolas públicas municipais de Minas Gerais e Espírito Santo
 
 «
 Anterior

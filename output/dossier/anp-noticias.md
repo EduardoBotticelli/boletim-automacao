@@ -51,6 +51,15 @@ Aplicar
 
 Energia, Minerais e Combustíveis
 
+[Retrospectiva 2026: ANP destaca suas principais medidas](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/retrospectiva-2026-anp-destaca-suas-principais-medidas)
+
+29/12/2026
+
+-
+Agência avançou na agenda do gás natural e na dos biocombustíveis e trabalhou pela garantia dos direitos do consumidor de combustíveis
+
+Energia, Minerais e Combustíveis
+
 [ANP aprova planos de fiscalização do setor regulado para 2027](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-planos-de-fiscalizacao-do-setor-regulado-para-2027)
 
 28/12/2026
@@ -282,15 +291,6 @@ Energia, Minerais e Combustíveis
 
 -
 Inscrições para starups interessadas estão abertas até 29/1/2027
-
-Energia, Minerais e Combustíveis
-
-[Biometano: Plataforma CGOB entra em operação](https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/biometano-plataforma-cgob-entra-em-operacao)
-
-11/12/2026
-
--
-Sistema permite que os Certificados de Garantia de Origem de Biometano comecem a ser emitidos
 
 «
 Anterior
