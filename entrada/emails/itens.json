@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T07:01:16-03:00",
+  "atualizado_em": "2026-12-30T17:02:19-03:00",
   "itens": [
     {
       "fonte": "Portal da Reforma Tributária",
@@ -4512,6 +4512,14 @@
       "data": "2026-12-29",
       "descricao": "O documento auxiliar da nota fiscal eletrônica foi modificado para apresentar os dados referentes aos novos encargos e ao tributo seletivo.",
       "disponibilizado_em": "2026-12-29T17:04:50-03:00"
+    },
+    {
+      "fonte": "Portal da Reforma Tributária",
+      "titulo": "Conformidade",
+      "url": "https://us.list-manage.com/6Ck6ty5aa7r?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
+      "data": "2026-12-30",
+      "descricao": "Por meio de ato conjunto da Receita Federal e do Comitê Gestor do IBS, a validade das disposições relativas a 2026 do Programa Nacional de Conformidade Tributária foi prorrogada até 28 de fevereiro de 2027. A alteração decorre do deslocamento do marco inicial de cobrança dos novos impostos para 1º de março de 2027, fundamentado em decisão judicial referendada pelo Supremo Tribunal Federal.",
+      "disponibilizado_em": "2026-12-30T17:02:19-03:00"
     }
   ]
 }
