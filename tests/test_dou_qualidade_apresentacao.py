@@ -851,31 +851,34 @@ class TesteDouQualidadeApresentacao(unittest.TestCase):
         cne_n = next(n for n in noticias if "Conselho Nacional de Educação" in n["titulo"])
         self.assertTrue(cne_n["titulo"].startswith("Conselho Nacional de Educação: 2 súmulas"), cne_n["titulo"])
         self.assertEqual(len(cne_n["atos_do_grupo"]), 2)
-        s480_n = next(a for a in cne_n["atos_do_grupo"] if "480/2026" in a["titulo"])
-        self.assertIn("+45 págs. de continuação, págs. 83–127", s480_n["distintivo"])
-        self.assertNotIn("9 10 11 12", s480_n["distintivo"])
+        for sub_cne in cne_n["atos_do_grupo"]:
+            self.assertNotIn("Capes-format", sub_cne["titulo"])
+            self.assertNotIn("págs. de continuação", sub_cne["distintivo"])
+            self.assertNotIn("9 10 11 12", sub_cne["distintivo"])
 
         self.assertFalse(any("INCOM_" in t for t in por_tit))
-        anpd_n = next(n for n in noticias if "CD/ANPD Nº 37" in n["titulo"])
-        self.assertIn("(+1 página de continuação no DOU, p. 197)", anpd_n["resumo"])
+        anpd_n = next(n for n in noticias if "CD/ANPD" in n["titulo"])
+        self.assertEqual(anpd_n["titulo"], "Resolução nº 37/2026 – CD/ANPD")
+        self.assertNotIn("de continuação no DOU", anpd_n["resumo"])
 
         mec_n = next(n for n in noticias if "Ministério da Educação: 2 despachos" in n["titulo"])
         self.assertEqual([a["distintivo"] for a in mec_n["atos_do_grupo"]], ["01158/2026/CONJUR-MEC/CGU/AGU", "01169/2026/CONJUR-MEC/CGU/AGU"])
 
-        inpi_n = next(n for n in noticias if "PORTARIA GM/MDIC Nº 370" in n["titulo"])
-        self.assertIn("DE 21 DE DEZEMBRO DE 2026", inpi_n["titulo"])
+        inpi_n = next(n for n in noticias if "370/2026" in n["titulo"])
+        self.assertEqual(inpi_n["titulo"], "Portaria nº 370/2026 – MDIC")
         self.assertNotIn("digite aqui", inpi_n["resumo"].lower())
-        self.assertNotIn("digite aqui", (inpi_n.get("trecho") or {}).get("texto", "").lower())
+        self.assertNotIn("trecho", inpi_n)
 
         anvisa_n = next(n for n in noticias if "1.052" in n["titulo"])
-        self.assertIn("(+4 páginas de continuação no DOU, págs. 299–304)", anvisa_n["resumo"])
+        self.assertEqual(anvisa_n["titulo"], "Resolução RDC nº 1.052/2026 – Anvisa")
+        self.assertNotIn("de continuação no DOU", anvisa_n["resumo"])
 
         inmetro_n = next(n for n in noticias if "Inmetro:" in n["titulo"])
-        self.assertTrue(inmetro_n["titulo"].endswith(", nº 759 e 781 a 783"), inmetro_n["titulo"])
+        self.assertTrue(inmetro_n["titulo"].endswith("(nº 759 e nº 781 a 783)"), inmetro_n["titulo"])
 
-        self.assertIn("Portaria (p. 120) (Secretaria de Orçamento Federal)", por_tit)
+        self.assertIn("Portaria – SOF", por_tit)
         rendered = tr.preencher(tpl.html, estrutura, "22.12.2026", por_ancora)
-        for proibido in ("Capes-format", "INCOM_", "SOF_formatado", "Digite aqui", "9 76/2026 que", "+13 páginas"):
+        for proibido in ("Capes-format", "INCOM_", "SOF_formatado", "Digite aqui", "9 76/2026 que", "+13 páginas", "Trecho do ato", "de continuação no DOU", "font-size:8.0pt"):
             self.assertNotIn(proibido, rendered)
 
     def test_12_secao_email_fallback_para_dou_em_outros_radares(self):
