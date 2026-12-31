@@ -251,6 +251,7 @@
     "fonte": "Kollemata | Decretos",
     "categoria": "Registros e Cartórios",
     "url": "https://sinoreg-es.org.br/decretos/",
+    "wp_api_url": "https://sinoreg-es.org.br/wp-json/wp/v2/posts-diversos?categorias-diversas=32",
     "ativo": true,
     "coleta": "wordpress"
   },
