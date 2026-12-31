@@ -1,470 +1,6 @@
 {
-  "atualizado_em": "2026-12-30T17:04:30-03:00",
+  "atualizado_em": "2026-12-31T17:01:31-03:00",
   "itens": [
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Créditos de PIS/Cofins",
-      "url": "https://mailchi.mp/reformatributaria/crditos-de-piscofins-na-cbs-entenda-como-utilizar-saldos-acumulados-1337734?e=08f264a7e5",
-      "data": "2026-12-14",
-      "descricao": "A Receita Federal emitiu diretrizes para o aproveitamento de saldos credores de PIS/Pasep e Cofins na dedução de valores devidos da CBS, criando o PUC e liberando APIs para apuração assistida.",
-      "disponibilizado_em": "2026-12-15T07:02:44-03:00"
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "DFe",
-      "url": "https://us.list-manage.com/ApG9XO9Bwgg?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
-      "data": "2026-12-14",
-      "descricao": "Fisco e Comitê Gestor do IBS oficializaram diretrizes para a emissão e o tratamento de 18 modelos de documentos fiscais eletrônicos atrelados à transição tributária.",
-      "disponibilizado_em": "2026-12-15T07:02:44-03:00"
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "DFe",
-      "url": "https://us.list-manage.com/JU08x2dh0zP?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
-      "data": "2026-12-14",
-      "descricao": "A Receita Federal e o Comitê Gestor do IBS divulgaram o ato conjunto número 12 de 2026, normatizando a emissão e os procedimentos para dezoito documentos fiscais eletrônicos no âmbito da nova tributação sobre o consumo, abrangendo mercadorias, serviços, transportes, energia, importações e transações imobiliárias.",
-      "disponibilizado_em": "2026-12-15T07:04:48-03:00"
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Prontidão para a CBS",
-      "url": "https://us.list-manage.com/17AMkrPpRQ3?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
-      "data": "2026-12-14",
-      "descricao": "Levantamento realizado pela ROIT com setenta grandes corporações revela que oitenta e três por cento dos entrevistados consideram-se preparados ou parcialmente preparados para a implementação da CBS a partir de primeiro de janeiro de 2027.",
-      "disponibilizado_em": "2026-12-15T07:04:48-03:00"
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "IPI e Seletivo",
-      "url": "https://us.list-manage.com/18nEdlGxWuK?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
-      "data": "2026-12-14",
-      "descricao": "O Congresso promulgou a Emenda Constitucional 143, derivada da PEC 26 de 2026, mantendo a incidência do IPI sobre produtos sujeitos ao Imposto Seletivo até a entrada em vigor das alíquotas do novo tributo.",
-      "disponibilizado_em": "2026-12-15T07:04:48-03:00"
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Cide-Digital",
-      "url": "https://us.list-manage.com/eYwcm_DRZYA?e=0a40fae0de&c2id=bb20ff287878a704e11b9390d296567a",
-      "data": "2026-12-14",
-      "descricao": "A Uber informou que a Cide-Digital, aprovada pelo Congresso, eleva em quarenta e cinco por cento a carga tributária efetiva da companhia no território nacional, elevando o impacto total para noventa e cinco por cento quando combinada com as mudanças da reforma tributária.",
-      "disponibilizado_em": "2026-12-15T07:04:48-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "Revisão tarifária da Light",
-      "url": "https://us.list-manage.com/16Ri4GakgVt?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Agência Nacional de Energia Elétrica publicou aviso sobre audiência pública abordando a proposta de revisão tarifária periódica da concessionária, com vigência programada a partir de 22 de março de 2027 e sessão presencial agendada para 22 de janeiro de 2027, às 14h30, na cidade do Rio de Janeiro.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "Angra",
-      "url": "https://us.list-manage.com/XnIqPCLHjLC?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Agência Nacional de Energia Elétrica editou resolução normativa disciplinando o rateio referente aos custos e à geração energética das instalações nucleares Angra 1 e 2.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "Comercialização de energia",
-      "url": "https://us.list-manage.com/13wAXJ_3y91?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Agência Nacional de Energia Elétrica aprovou norma definindo diretrizes para o acompanhamento prudencial dos agentes junto à Câmara de Comercialização de Energia Elétrica, criando um processo sancionador específico e modificando três regulamentos anteriores da autarquia.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "PCH Rio de Pedras",
-      "url": "https://us.list-manage.com/g9fMIccqtZ3?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Agência Nacional de Energia Elétrica emitiu despacho sugerindo ao Ministério de Minas e Energia a rejeição do pleito de extensão da outorga da Pequena Central Hidrelétrica Rio de Pedras, de 9,28 MW, situada no município mineiro de Itabirito e cuja titularidade foi repassada a um consórcio empresarial.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "Leilão de transmissão",
-      "url": "https://us.list-manage.com/10iX9mjqLgp?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Agência Nacional de Energia Elétrica oficializou a habilitação dos consórcios e empresas vencedores dos oito blocos do Leilão de Transmissão 4/2026, contemplando seis companhias diferentes.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "Importação de gás",
-      "url": "https://us.list-manage.com/HwyZcmmbWYw?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis concedeu aval para que uma empresa traga ao país até 20 milhões de metros cúbicos diários do insumo vindos da Bolívia e da Argentina, com entrega estipulada para três municípios localizados no Mato Grosso do Sul, Mato Grosso e Rio Grande do Sul.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "GNL",
-      "url": "https://us.list-manage.com/n74gnOmNaKz?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis autorizou o envio ao exterior de volumes excedentes de gás natural liquefeito no mercado à vista por parte de uma companhia.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "Cessão de campos",
-      "url": "https://us.list-manage.com/Lm2NMQLE8lu?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis comunicou a anuência à transição de participações em blocos petrolíferos entre duas empresas, condicionando a eficácia do negócio à entrega e validação de salvaguardas financeiras para o encerramento das atividades em dois campos.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "Oferta Permanente",
-      "url": "https://us.list-manage.com/gr1plEDQmfI?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis chamou uma companhia para declarar interesse na aquisição da proposta vencedora relativa a um bloco específico no âmbito de licitação de concessão, após a desqualificação da primeira colocada, acompanhado de retificação no calendário do certame.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "Frente de Consumidores cobra de Lula redução da tarifa de Itaipu, que influencia a conta de luz",
-      "url": "https://us.list-manage.com/VlL3jriLMlQ?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "Uma associação do setor postulou junto ao Poder Executivo federal uma cotação menor para a energia da usina binacional, estipulando o valor pretendido abaixo da metade da média praticada no triênio anterior.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "ANEEL vota tarifa provisória de Itaipu sem acordo entre Brasil e Paraguai",
-      "url": "https://us.list-manage.com/EKgcRD9QVkP?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "O órgão regulador do setor elétrico incluiu na pauta de deliberação a discussão sobre os valores tarifários da usina para o ano de 2027, em meio à ausência de consenso diplomático bilateral sobre os parâmetros operacionais.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "Neoenergia é alvo de questionamentos por atrasos após vencer lotes em leilão de transmissão",
-      "url": "https://us.list-manage.com/17nf6lBddiC?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A concessionária passou a ser cobrada institucionalmente devido a morosidades na execução de empreendimentos arrematados em certames públicos do setor elétrico, tendo respondido estar pronta para avançar em novos aportes na área.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "Francesa TotalEnergies aumenta participação na Casa dos Ventos para 49%",
-      "url": "https://us.list-manage.com/g60R88PN40t?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A corporação estrangeira de energia ampliou sua fatia acionária em uma empresa nacional especializada em fontes renováveis, elevando seus aportes financeiros no negócio sem divulgação pública dos valores envolvidos.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "ISA Energia: Projetos arrematados em leilões desde 2019 gerarão receita anual de R$ 1,3 bi",
-      "url": "https://us.list-manage.com/RH_fcOvY0zr?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A empresa de transmissão informou ter aportado bilhões em quase duas dezenas de empreendimentos desde o final da última década, destacando que tem conseguido entregar os ativos operacionais com antecipação média superior a dez meses frente aos cronogramas fixados pela agência reguladora.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "Mudança gera incerteza jurídica para óleo e gás",
-      "url": "https://us.list-manage.com/10undeK8Yr6?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "O Ministério do Trabalho publicou regulamentação normatizando preceitos de transição e modelos especiais aplicáveis à cadeia produtiva de hidrocarbonetos, gerando debates regulatórios no segmento.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "iNFRA Energia",
-      "titulo": "Vice de estatal baiana e diretor do MME entram na corrida pela ANM",
-      "url": "https://us.list-manage.com/7kDIg1nlTd4?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "Dois nomes ligados a órgãos públicos estaduais e federais da área mineral e energética passaram a articular movimentações políticas visando ocupar postos de direção na agência reguladora de mineração.",
-      "disponibilizado_em": "2026-12-15T08:01:53-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Tomada de subsídios sobre infraestrutura aquaviária",
-      "url": "https://us.list-manage.com/10oF2kiLzxp?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A ANTAQ publicou o aviso de tomada de subsídios para receber contribuições sobre um relatório preliminar de impacto regulatório voltado à prestação de serviços concedidos de exploração de infraestrutura aquaviária, com prazo final estipulado até as 23h59 de 29 de janeiro.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Aditivo em autorização de navegação internacional",
-      "url": "https://us.list-manage.com/Sx9mAgZRTy0?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A ANTAQ aprovou o termo aditivo à autorização da empresa Navegação Santa Helena para inserir a embarcação Pampo na frota destinada à travessia internacional entre Santa Helena, no Brasil, e Puerto Indio, no Paraguai.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Programas de trabalho estaduais para aplicação de recursos da Cide",
-      "url": "https://us.list-manage.com/BNWJYTYzYAJ?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Secretaria Nacional de Transporte Rodoviário publicou os programas de trabalho planejados pelos estados e pelo Distrito Federal para o exercício de 2027, detalhando o uso dos recursos da Cide Combustíveis atribuídos a cada ente.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Renovação de certificação de Pontos de Parada e Apoio",
-      "url": "https://us.list-manage.com/Iun2IRjQqyl?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "O Ministério dos Transportes renovou a certificação oficial de dez locais voltados ao descanso de motoristas nas rodovias na categoria de Pontos de Parada e Apoio.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Permanência excepcional na operação da Rota do Pequi",
-      "url": "https://us.list-manage.com/spG2_xiBMxl?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A ANTT autorizou a permanência temporária da atual controladora da concessionária Concebra na gestão da Rota do Pequi após o dia 16 de dezembro, estendendo o prazo até a conclusão da troca de controle acionário, além de aprovar termo aditivo ao contrato com base em autocomposição do TCU.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Revisão contratual da Estrada de Ferro Vitória a Minas",
-      "url": "https://us.list-manage.com/1A2CiIHS_vG?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A ANTT aprovou a revisão do contrato da EFVM, determinando um acréscimo de R$ 1,16 milhão na outorga e concedendo prazo de até dois anos para o estudo de novos investimentos em substituição aos suprimidos.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Revisão contratual da Estrada de Ferro Carajás",
-      "url": "https://us.list-manage.com/8yQH01mA3Lt?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A ANTT aprovou a revisão do contrato da EFC com acréscimo de R$ 133,7 mil na outorga, prorrogando por um ano o prazo anterior de estudos e estipulando até dois anos para a análise de investimentos substitutos.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Transferência de controle societário de concessionárias rodoviárias",
-      "url": "https://us.list-manage.com/bkVBYvlKUga?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A ANTT conferiu anuência prévia para a transferência do controle societário indireto de seis concessões rodoviárias pertencentes ao grupo Motiva em favor do Banco Bradesco BBI, abrangendo os trechos RioSP, PRVias, Fernão Dias, Via Costeira, ViaSul e Pantanal.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Prorrogação de termo de compromisso para obras no Aeroporto de Americana",
-      "url": "https://us.list-manage.com/XYD2yLe1Blc?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Secretaria Nacional de Aviação Civil estendeu por 365 dias, até 13 de dezembro de 2027, a validade do termo de compromisso destinado a intervenções estruturais no aeroporto localizado em Americana, no estado de São Paulo.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Atualização monetária de regulamentos tributários pelo IPCA",
-      "url": "https://us.list-manage.com/Kyn1w_vw06s?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Receita Federal e o Comitê Gestor do IBS editaram ato conjunto para estabelecer a utilização do IPCA na atualização monetária de valores estipulados nas normas regulamentares da CBS e do IBS.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Abertura de crédito suplementar para rodovias e hidrovias",
-      "url": "https://us.list-manage.com/DsalrK4kzTi?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "O Ministério do Planejamento e Orçamento abriu um crédito suplementar no valor de R$ 200 milhões, direcionados para o financiamento de infraestrutura rodoviária e hidroviária.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Anuência prévia para concessão do Aeroporto de Maricá",
-      "url": "https://us.list-manage.com/ga9xEn5VQKw?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Secretaria Nacional de Aviação Civil emitiu anuência prévia para que o município fluminense de Maricá realize a concessão da exploração do aeroporto local, que se encontra delegado à administração municipal.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Ajuste em planos de outorga para transferência de trecho da BR-101 em Santa Catarina",
-      "url": "https://us.list-manage.com/I9ijD_wQjoj?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "O Ministério dos Transportes alterou os planos de outorga das concessionárias Autopista Litoral Sul e Via Costeira para viabilizar a transferência de um segmento da BR-101 catarinense entre os quilômetros 177,79 e 244,680, excluindo o trecho de um contrato e incluindo-o no outro.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Nova periodicidade para divulgação de dados de transporte de resíduos",
-      "url": "https://us.list-manage.com/yT8mpgUKJOg?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "O Ministério do Meio Ambiente e Mudança do Clima regulamentou os prazos e a periodicidade para a disponibilização pública das informações referentes ao módulo do Manifesto de Transporte de Resíduos, vinculado ao Sistema Nacional de Informações sobre a Gestão de Resíduos Sólidos.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Ministérios divergem sobre consulta a indígenas na dragagem de hidrovias",
-      "url": "https://us.list-manage.com/1CCpZdBeV8T?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A área técnica de uma das pastas governamentais posicionou-se no sentido de que as intervenções fluviais destinadas a assegurar a navegabilidade não geram modificações estruturais em territórios indígenas, gerando divergência entre órgãos do governo.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Reajuste de tarifas em operadora do Porto de Santos devido a custos e tributos",
-      "url": "https://us.list-manage.com/123qrWEn8f8?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A empresa Deicmar comunicou a aplicação de um reajuste de 15,6% nos serviços prestados no Porto de Santos, justificando a medida com base na nova legislação trabalhista, nas mudanças tributárias, nos preços do petróleo e no contexto econômico geral.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Negociação de empréstimo bilionário entre Gol e o governo federal",
-      "url": "https://us.list-manage.com/6Q2bUi9EOxc?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A companhia aérea Gol conduz negociações para obter um empréstimo de pelo menos R$ 2 bilhões junto a instâncias governamentais, como tentativa de afastar o risco de novos processos de recuperação judicial ou extrajudicial.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Flexibilização de regras para combustível sustentável de aviação no Reino Unido",
-      "url": "https://us.list-manage.com/7pnHhZTArCB?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "O governo britânico atendeu a pleitos de empresas aéreas e atenuou as exigências regulatórias aplicáveis ao uso de combustíveis sustentáveis na aviação, mantendo contudo as metas de alcançar 10% de participação em 2030 e 22% em 2040.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Retomada de operações da companhia aérea da Somália após trinta e cinco anos",
-      "url": "https://us.list-manage.com/4Hef9PvyK2x?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Somali Airlines realizou um voo inaugural em direção ao Quênia, marcando o restabelecimento de suas atividades comerciais após um hiato de 35 anos decorrente do conflito civil que paralisou a empresa fundada em 1964.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Manutenção de serviços de saneamento pela Copasa em município mineiro",
-      "url": "https://us.list-manage.com/5AfUF35vIkP?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "A Copasa declarou que permanece prestando os serviços públicos de saneamento básico na cidade mineira de Andradas, fundamentando sua atuação no cumprimento rigoroso da legislação vigente e de determinações emanadas pelo Poder Judiciário, mesmo após a realização de leilão voltado à renovação da concessão.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Agência iNFRA",
-      "titulo": "Declaração sobre prazos para melhorias na privatização da Sabesp",
-      "url": "https://us.list-manage.com/7woR8rnBhV5?e=2b8c68de97&c2id=315ffaedabf6aefa6dd1e8fbb3d12428",
-      "data": "2026-12-15",
-      "descricao": "O governador paulista solicitou compreensão quanto aos prazos para a percepção dos reflexos práticos da desestatização da Sabesp, reiterando o compromisso de atingir a universalização dos serviços de saneamento no estado até o ano de 2029.",
-      "disponibilizado_em": "2026-12-15T08:03:33-03:00"
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Bancos ganham contas próprias para IBS e CBS",
-      "url": "https://us.list-manage.com/5sQeoyveQt5?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
-      "data": "2026-12-15",
-      "descricao": "O Banco Central expediu a Instrução Normativa BCB nº 790, determinando a inclusão de rubricas específicas no sistema contábil das entidades financeiras destinadas à escrituração do IBS e da CBS a vigorar no ano de 2027.",
-      "disponibilizado_em": "2026-12-15T17:02:06-03:00"
-    },
-    {
-      "fonte": "Portal da Reforma Tributária",
-      "titulo": "Quem fica com a margem da CBS",
-      "url": "https://us.list-manage.com/LZ_iYP8LFSs?e=08f264a7e5&c2id=6fd7c314da357fd81b791f68c8fedaac",
-      "data": "2026-12-15",
-      "descricao": "A Lei Complementar 214 determina a reavaliação das taxas do IBS e da CBS no período de 2029 até 2033 com base na receita obtida. Durante debate na plataforma, o representante da Secretaria de Finanças de Curitiba, Vitor Puppi, apontou que o mecanismo de ajuste da CBS pode resultar em maior arrecadação para o governo federal.",
-      "disponibilizado_em": "2026-12-15T17:02:06-03:00"
-    },
-    {
-      "fonte": "Tributário.com",
-      "titulo": "Receita Federal disponibiliza novas APIs para apuração assistida e emissão de DARF da CBS",
-      "url": "https://info.tributario.com.br/gh/cl/MYaI66bpMxmPPVFOLtFQvyEhaQ5DH-f8R-X1jyfI_TNEkJTUEVt70fd3r6EmcWIgXknG8VQUvdMzUl8Tav395H_nuGp7PJOvRPSlETAuhobF9FzxM94UaHkHr1rB0Y6Lodq0oj1XVteLWXhvOY5QY9Zz-4eMpH7bvdtzyUMrdV73c6TV6d7kkTw6mDIH5WxRaSM6WCYrhddONn3NAi-NYFbScx_zShOju9-cO4qh4w",
-      "data": "2026-12-15",
-      "descricao": "O órgão lançou ferramentas digitais voltadas ao suporte na apuração e na geração de documento de arrecadação do tributo.",
-      "disponibilizado_em": "2026-12-15T17:02:57-03:00"
-    },
-    {
-      "fonte": "Tributário.com",
-      "titulo": "CONFAZ revisa procedimentos para correção de NF-e no ato da entrega",
-      "url": "https://info.tributario.com.br/gm/c/McFZIo60PxBzOkJQfHVD3-2MzO8ZL_jL2FRpNTAEDL1rdpmwsVaHNY41920uJ22u5nYKb7ZYkJHh7HgBAWDuhFzdRC-sYC5_aUltATx5H8U3ZO1rVIjmEnZtOuHVZW_I3B0-r2dMHfk-o5quT9oCy4RHn-osThwZtg2Aq_uYNJ9gZOEQTywG-zPb254rQhQ1nw3b95Cfq0D-wa3_VO8VrQ",
-      "data": "2026-12-15",
-      "descricao": "O conselho modificou as regras referentes à regularização de notas fiscais eletrônicas durante a fase de entrega.",
-      "disponibilizado_em": "2026-12-15T17:02:57-03:00"
-    },
-    {
-      "fonte": "Tributário.com",
-      "titulo": "Governo da Bahia encerra prazo para adesão ao edital de transação tributária do ICMS em 18 de dezembro",
-      "url": "https://info.tributario.com.br/gp/cl/MTX9gM0MRkQ2BNQfTPWwyjIH56ggjiq1WLGlPTs3E8HmvtJ3N9UqoycqITF9yrF3OdiVkNYpD8rHd6Z4L2l6kn8oAB0nBZh9ViXqtpVpu5gIrNNK69pZ75Fz5mci8_faZSkUEjXWzAn41QFC-zu3_EvcqedejRGI_jBGeP0-WSD0MRT1bITirJIKYn8xKwK0SXcqbCqq5_dmoc_523fFTvtEKnhRMlm3spEP3DN5VdaNiqg",
-      "data": "2026-12-15",
-      "descricao": "A administração estadual fixou a data limite de 18 de dezembro para que contribuintes ingressem no programa de acordo fiscal relacionado ao imposto.",
-      "disponibilizado_em": "2026-12-15T17:02:57-03:00"
-    },
-    {
-      "fonte": "Tributário.com",
-      "titulo": "A CNS aciona o STF para exigir cumprimento de noventena na cobrança da CBS em 2027",
-      "url": "https://info.tributario.com.br/gw/c/MQhPoR15YUqjCj2EmH7_wnnFu3bKosVwODG1npRUfk25Up674q5FnzwFOxSUFGUsg-muirVOBVN8o_TtXaUQmDT3sUp6A5jWm6j219mrG2u00fUnvFmkBil6Q0PWDaikMn4Q6GHmZmfSGIXMrsf-vnQIDQzmLWt9zMSe47DK46oDHpR9dfTQPrOhhSrM3xY2ocXnGosfvH411XlWfQwkzUrjaHfeCkDjmcuIEik",
-      "data": "2026-12-15",
-      "descricao": "A entidade protocolou ação no Supremo Tribunal Federal pleiteando a observância do prazo nonagesimal para a exigência do tributo federal no ano de 2027.",
-      "disponibilizado_em": "2026-12-15T17:02:57-03:00"
-    },
-    {
-      "fonte": "Tributário.com",
-      "titulo": "TCU valida modelo de cálculo para a alíquota de referência da CBS em 2028",
-      "url": "https://info.tributario.com.br/gm/c/MQX2zz4-UPJlin0Xrkt6Fn7l2pSRLzCG5uJI3Y5CuVLOkaSTMkhb9SnFViliqBDmc6ko2Jyat6pe0n8GpW-HsPxdqHqtBagKePqPWFMbur_jjcGbv3yeclbPdlZ4vW2rnJX57z6mqesNOiqoa4tJRyq_6gs5SOLCpb4JUN5odLuvMjtZT_m3OEi2T6gcAQZHtwMNBfXQJOs2WLYwjT1n8-wxYcST8QfM",
-      "data": "2026-12-15",
-      "descricao": "A corte de contas aprovou a metodologia utilizada para apurar o percentual referencial do imposto aplicável a partir de 2028.",
-      "disponibilizado_em": "2026-12-15T17:02:57-03:00"
-    },
-    {
-      "fonte": "Tributário.com",
-      "titulo": "Comitê Gestor da NFS-e atualiza especificações do DANFSe e cria modelo especial para locações e condomínios",
-      "url": "https://info.tributario.com.br/gp/cl/MYqmRKU8bOJXiRJf_wMeW_B5SpkErA6DUg0kAr_J-9I1E41uN0jVGQDnDtTBtOyR1gReXJfosKWo0WLhxWa8TFdhVjMMzx4wETNJKIDjXjruf4zO6w7LSLLg-WJXzBrpotB1puC7NDJpyjmR0L8Ap1RandY6l6vslICmcCI9C6qgRZEgp33_c-5QcuheWLS0pfFliyKR8V4S_rcRHhmCT0jG3JuCN5W6lHai7q9ly4HvYOfQ",
-      "data": "2026-12-15",
-      "descricao": "O colegiado modificou os padrões do documento auxiliar e instituiu um formato direcionado a condomínios e atividades de locação.",
-      "disponibilizado_em": "2026-12-15T17:02:57-03:00"
-    },
-    {
-      "fonte": "Tributário.com",
-      "titulo": "Receita Federal fechará ambiente beta da CBS em dezembro para preparar entrada em produção",
-      "url": "https://info.tributario.com.br/gp/cl/MWrYEWXwOrLvFsJsH7QOfMyTFIcT0bpIGbSReOVqNzbSpSVUBops59Rhr-Gt0kB42_IoCtrL1fgt1G63oO4On7Ckuwx6E-Vd8kmZ6JiyJprjUB9zhgpDJwur1O2d_4ZELAeMzjsUDyHCha89-LAQ12MOABCjHOmzHmRTdB2xT6YLykrd9AoVDkBeVlW_NF3IQYtgnW4HzuYH2-TDYflclYSoUhpTISNuGrtWuSg",
-      "data": "2026-12-15",
-      "descricao": "O órgão encerrará a fase de testes da plataforma no mês de dezembro com o objetivo de viabilizar a implantação definitiva do sistema.",
-      "disponibilizado_em": "2026-12-15T17:02:57-03:00"
-    },
-    {
-      "fonte": "Tributário.com",
-      "titulo": "STJ veda crédito de PIS e Cofins sobre insumos adquiridos sob alíquota zero",
-      "url": "https://info.tributario.com.br/gk/c/MWQ2pIxgUxA-T0hqtDBLJGC606HGL0Y5vwNO6B26V9BDfhGOrEGvrxZaiw35tF8KZaIThZSitSdIgrHRbo79aMgXTre-IdZG11cfPkJXIikviOS_xlhrf4LJO5S1JfV_FzO2LCXvEL95DbIyqjOimddID2TzpaAXHxL1-ecv7zZs41wDzT8IAzU9GXgdbgpKV9z5QcbqSgxhtTFlfbMvBlYkjDNpHQ",
-      "data": "2026-12-15",
-      "descricao": "O tribunal superior proibiu o aproveitamento de créditos das contribuições na hipótese de aquisição de matérias-primas e insumos tributados a zero.",
-      "disponibilizado_em": "2026-12-15T17:02:57-03:00"
-    },
-    {
-      "fonte": "IRIB",
-      "titulo": "Parceria entre IRIB e JUSPREV oferece PLANJUS aos associados",
-      "url": "https://us.list-manage.com/X7zeWJ_i7tI?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=oz9gqi6dNscgnmwHuPb1kvCu4J7tKmBcYivb6JxiMFbNhR0pMWyJGVkv1dph",
-      "data": "2026-12-15",
-      "descricao": "O Instituto de Registro Imobiliário do Brasil (IRIB) firmou convênio com a Previdência Associativa do Ministério Público e da Justiça Brasileira (JUSPREV), permitindo que associados, cônjuges e dependentes ingressem no Plano de Benefícios Previdenciários (PLANJUS), com benefícios como dedução de até 12% na base de cálculo do Imposto de Renda.",
-      "disponibilizado_em": "2026-12-15T17:04:44-03:00"
-    },
-    {
-      "fonte": "IRIB",
-      "titulo": "IRIB e UNIREGISTRAL estabelecem parceria com descontos em cursos",
-      "url": "https://us.list-manage.com/KM7wdo8QuoI?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=-9UBulT8ggHgOI7ZL9KeCzOJscDi1N1A4X4Zzs4wulHk-CYO65xuO1V53PaI",
-      "data": "2026-12-15",
-      "descricao": "O IRIB e a Universidade do Registro de Imóveis (UNIREGISTRAL) celebraram acordo que concede aos associados do Instituto um desconto de 30% em todos os cursos livres oferecidos pela instituição de ensino, mediante utilização de cupom específico.",
-      "disponibilizado_em": "2026-12-15T17:04:44-03:00"
-    },
-    {
-      "fonte": "IRIB",
-      "titulo": "Abertura de inscrições para Mestrado e Doutorado na UNISC",
-      "url": "https://us.list-manage.com/10htUNqRNSg?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=TrQPr_BGmNC2P_WKjxpeXYaunS9-vG-ilykZHPGsGAUrbcxos1nDv2XH9h7A",
-      "data": "2026-12-15",
-      "descricao": "A Universidade de Santa Cruz do Sul (UNISC) disponibilizou inscrições complementares para cursos de pós-graduação stricto sensu, voltadas a convênios com o IRIB, a ENNOR e a ENORE-RS. O prazo para envio de documentação encerra-se em 14/12/2026.",
-      "disponibilizado_em": "2026-12-15T17:04:44-03:00"
-    },
-    {
-      "fonte": "IRIB",
-      "titulo": "TJMG decide sobre usucapião em parcelamento irregular do solo",
-      "url": "https://us.list-manage.com/QXZ12Br64pA?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=DT_UJ5BPKlQ7JPR-PTdRS3bETaIQQPu51mE_w3HF-vEDtcE2cELv-J6l5OeP",
-      "data": "2026-12-15",
-      "descricao": "A 2ª Câmara Cível do Tribunal de Justiça de Minas Gerais definiu que a irregularidade urbanística de um parcelamento não impede o reconhecimento da usucapião extraordinária, nem condiciona a expedição de mandado para registro da sentença à regularização administrativa prévia do imóvel.",
-      "disponibilizado_em": "2026-12-15T17:04:44-03:00"
-    },
-    {
-      "fonte": "IRIB",
-      "titulo": "IRIB Responde sobre comprovação de ITCMD em Formal de Partilha",
-      "url": "https://us.list-manage.com/Wz565OjZ1bq?e=dde6556ccf&c2id=c10fdb2620e825096ce2294c374a59aa&m=oxfwUxhfo7252RJKBcRD5cv6jFQVrzun1r969VSA6VO9Lo1RhXxg0U51kwed",
-      "data": "2026-12-15",
-      "descricao": "O serviço de orientação do IRIB esclarece dúvidas sobre a possibilidade de dispensar a apresentação de guias e comprovantes de pagamento do ITCMD em casos de Formal de Partilha quando o sistema indica a situação como 'pago'.",
-      "disponibilizado_em": "2026-12-15T17:04:44-03:00"
-    },
     {
       "fonte": "Portal da Reforma Tributária",
       "titulo": "Receita e Comitê Gestor publicam ato sobre IPCA",
@@ -4600,6 +4136,46 @@
       "data": "2026-12-30",
       "descricao": "A secretaria da fazenda sergipana finaliza hoje o período para contribuintes se inscreverem no plano estadual de regularização fiscal.",
       "disponibilizado_em": "2026-12-30T17:04:30-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Seguro-garantia na execução fiscal: Os limites do poder de cobrança da Fazenda Pública e a controvérsia submetida ao tema 1.263 do STJ.",
+      "url": "https://info.tributario.com.br/gh/c/Mfx8D-4r0aRGcuV3qwZmyc5ekZz7iEElvVAB5E5Cor0CbmSrBpYS1wjpSyYmnow2lcl9J21D0YVKAci64oylam1DSQqOhUj-A3iE4UDi2yOCQjosXlMWCcxiry0c0jylzZ9BSzdIbKJxtgASAcPBxstvRHmDdRu5XJxFF5VuB0dDkwLnERX3aayv5xsYSSyKd0qePrITE8l-P-gX_ekmnwHyxN8sbuisS3WYnX9IoS1D9McUkEes_AW_8hEO",
+      "data": "2026-12-31",
+      "descricao": "Discussão judicial analisada pelo Superior Tribunal de Justiça no tema 1.263 aborda os limites da cobrança estatal em execuções fiscais utilizando garantia por apólice.",
+      "disponibilizado_em": "2026-12-31T17:01:31-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "Grandes empresas intensificam revisão operacional e contratual para transição da reforma tributária",
+      "url": "https://info.tributario.com.br/gp/c/MbjPcaHdajp--TBtt79x1LLMdkXHI8qbCWNxFuXfmWTcGqt2Uq7dJN7ye83aWBszdBeIa6OMpOXdE0q1jIniLFxjQNwLc-UEGKLvl5HhqtlN2RgOQVRrc_JtdSlFMhLbz2yLp9_TrcaLMQDQGJGN3EaHAsLjhZpq8tXUvUndBpndrGjakyUMP5J2N6l-tEUrpwfVYrt62QV2OexFNSWRF5Ug4KFmCrZ_SMiC__eR1po",
+      "data": "2026-12-31",
+      "descricao": "Companhias de grande porte promovem alterações em contratos e em suas operações para se adaptarem às mudanças do sistema de exágio fiscal.",
+      "disponibilizado_em": "2026-12-31T17:01:31-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "A reforma tributária introduz a cobrança da CBS em 2027 com alíquota de referência e regras de não cumulatividade",
+      "url": "https://info.tributario.com.br/gp/cl/MVu0CGTH9SsLGDcwr1vNZUTy-W_UwwEmLnWpci1dbp3mx8szmJmr5IXltvK8Gw6U3cj6CsnQtoy7RhUIK9mrclAw3FuA5s7Z9R5xfPq60oT3LByrEia0tBTmLy0PqSYoXFaDU35mqmASKbXA89Pdz5hJGvvpyY9NR05T7viha3NillXWBRvJzRWoljeMtvzWOOctF_GcB7fWcuqu-xE-8gQVkXsWCfF8r4k0tlENk-fLXwZDROy6AxJj",
+      "data": "2026-12-31",
+      "descricao": "A partir de 2027, o novo modelo tributário institui a Contribuição sobre Bens e Serviços com diretrizes próprias de não cumulatividade e parâmetro percentual definido.",
+      "disponibilizado_em": "2026-12-31T17:01:31-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "A Anvisa atualiza o tratamento administrativo para importações de bagagem desacompanhada no Siscomex",
+      "url": "https://info.tributario.com.br/gk/c/MdwZEmK4ewUcMv15VYmcN5QfpIHnmLsXs87Q2KRHF2LAKHZDxDkYWyQURyoOuikvAIUDwwzY5U_Wi4P5vf8IvJWDTbjBPpVnERu0hF6x696Z2rF47WxcbRJzeob2UFMEyNZmPkZ7iDa0k29Vl3a75J35a-H5WkQGun2XqmSUa3vpSZpqci0DeRcm01hH_8qXuE7vYk7gjgP6FcCxKdjHoAap8k_APwSbdJzLTO17r84S7YxI",
+      "data": "2026-12-31",
+      "descricao": "A Agência Nacional de Vigilância Sanitária modificou os procedimentos burocráticos aplicados à entrada de pertences sem acompanhamento de passageiros registrados no sistema de comércio exterior.",
+      "disponibilizado_em": "2026-12-31T17:01:31-03:00"
+    },
+    {
+      "fonte": "Tributário.com",
+      "titulo": "O início da cobrança da CBS e do IBS em 2027 enfrenta riscos de contencioso e indefinições regulatórias",
+      "url": "https://info.tributario.com.br/gm/c/MTZfDltD1NT2IxzQUbJ_2Phoe9JYgJA6SU1ogRQcV3Ps5_bS0_aKwCJ9iYNGE9Up3AftJ3lEqZzsWJtDS-LZuSHJm5uTHQ-eUDtoBJDmp6cLragquZ_hcs7lvKY_UFy9YNP9l34pHcjJEfRxe5VMd5AMAm_8gb926u3Zh6b32irCQuW8a6mgFEeGM3_fCJEWWlj166ft6QU9Bml8ODIIibQ8XV-ZTKtZBfeam18EVux9wLfAhQ",
+      "data": "2026-12-31",
+      "descricao": "A implantação dos novos tributos federais, estaduais e municipais prevista para o ano de 2027 apresenta ameaças de litígios jurídicos e lacunas nas normas.",
+      "disponibilizado_em": "2026-12-31T17:01:31-03:00"
     }
   ]
 }
