@@ -1777,6 +1777,395 @@ def marcar_envio(publicacoes, inicio, fim, futuras=False):
     return publicacoes
 
 
+IRIB_WP_POSTS_URL = "https://www.irib.org.br/wp-json/wp/v2/posts"
+_HOSTS_RECONCILIAR_IRIB = (
+    "list-manage.com",
+    "mailchi.mp",
+    "checkpoint.com",
+    "tinyurl.com",
+    "irib.org.br",
+)
+_URLS_IGNORAR_IRIB = (
+    "campaign-archive.com",
+    "list-manage.com/unsubscribe",
+    "list-manage.com/profile",
+    "list-manage.com/about",
+    "eepurl.com",
+    "mailchi.mp",
+    "mailto:",
+) + DOMINIOS_RUIDO
+_STOPWORDS_IRIB = {
+    "a", "as", "o", "os", "de", "da", "do", "das", "dos", "e", "em", "na", "no",
+    "nas", "nos", "para", "por", "com", "sem", "sobre", "que", "se", "ao", "aos",
+    "um", "uma", "n", "pelo", "pela", "pelos", "pelas", "entre", "ate", "ja",
+    "esta", "sao", "foi", "ser", "seu", "sua", "mais", "como", "irib",
+}
+_ROTULOS_CTA_IRIB = ("saiba mais", "leia a integra", "veja a integra", "acesse o boletim")
+_SECOES_CABECALHO_IRIB = {
+    "artigos", "jurisprudencia", "irib responde", "noticias", "boletim kollgen",
+}
+
+
+def _url_artigo_irib_valida(href):
+    """Filtra links estruturais/utilitários do Mailchimp e a home vazia do IRIB."""
+    u = html.unescape(str(href or "")).strip()
+    if not u.lower().startswith(("http://", "https://")):
+        return ""
+    low = u.lower()
+    if any(s in low for s in _URLS_IGNORAR_IRIB):
+        return ""
+    p = urlparse(u)
+    host = p.netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
+    if host == "irib.org.br" and not p.path.strip("/") and not p.query:
+        return ""
+    return _canonicalizar_url_feed(u)
+
+
+class _ParserEmailIRIB(HTMLParser):
+    """Agrupa células mcnTextContent/mcnButtonContent por tabela de bloco do Mailchimp."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.blocos = []
+        self._bloco_stack = []
+        self._cell = None
+        self._cell_depth = 0
+        self._in_bold = 0
+        self._href = None
+        self._a_text = []
+        self._a_has_img = False
+
+    def handle_starttag(self, tag, attrs):
+        t = tag.lower()
+        ad = {k.lower(): (v or "") for k, v in attrs}
+        cls = ad.get("class", "")
+        if t == "table" and ("mcnTextBlock" in cls or "mcnButtonBlock" in cls):
+            bloco = {
+                "tipo": "button" if "mcnButtonBlock" in cls else "text",
+                "celulas": [],
+                "depth": 1,
+            }
+            self._bloco_stack.append(bloco)
+            return
+        if self._bloco_stack and t == "table":
+            self._bloco_stack[-1]["depth"] += 1
+
+        if t == "td" and ("mcnTextContent" in cls or "mcnButtonContent" in cls):
+            self._cell = {
+                "tipo": "button" if "mcnButtonContent" in cls else "text",
+                "linhas": [],
+                "cur_linha": [],
+                "cur_bold": [],
+                "titulo_bold": "",
+                "titulo_bloqueado": False,
+                "links": [],
+            }
+            self._cell_depth = 1
+            return
+        if self._cell is not None:
+            if t == "td":
+                self._cell_depth += 1
+            elif t in ("strong", "b", "h1", "h2", "h3", "h4"):
+                self._in_bold += 1
+            elif t == "a":
+                self._href = ad.get("href", "")
+                self._a_text = []
+                self._a_has_img = False
+            elif t == "img" and self._href is not None:
+                self._a_has_img = True
+            elif t in ("br", "p", "div", "li", "tr"):
+                self._flush_line()
+
+    def _flush_line(self):
+        if self._cell is None:
+            return
+        txt = " ".join("".join(self._cell["cur_linha"]).split())
+        btxt = " ".join("".join(self._cell["cur_bold"]).split())
+        if txt:
+            if not self._cell["titulo_bold"] and not self._cell["titulo_bloqueado"]:
+                if btxt and txt.startswith(btxt[:15]) and len(btxt) >= max(8, int(len(txt) * 0.7)):
+                    self._cell["titulo_bold"] = btxt
+                else:
+                    self._cell["titulo_bloqueado"] = True
+            self._cell["linhas"].append(txt)
+        self._cell["cur_linha"] = []
+        self._cell["cur_bold"] = []
+
+    def handle_data(self, data):
+        if self._cell is None:
+            return
+        self._cell["cur_linha"].append(data)
+        if self._in_bold > 0:
+            self._cell["cur_bold"].append(data)
+        if self._href is not None:
+            self._a_text.append(data)
+
+    def handle_endtag(self, tag):
+        t = tag.lower()
+        if self._cell is not None:
+            if t in ("strong", "b", "h1", "h2", "h3", "h4") and self._in_bold > 0:
+                self._in_bold -= 1
+            elif t == "a" and self._href is not None:
+                u = _url_artigo_irib_valida(self._href)
+                atxt = " ".join("".join(self._a_text).split())
+                if u:
+                    self._cell["links"].append({"url": u, "texto": atxt, "img": self._a_has_img})
+                self._href = None
+                self._a_text = []
+                self._a_has_img = False
+            elif t in ("p", "div", "li", "tr"):
+                self._flush_line()
+            elif t == "td":
+                self._cell_depth -= 1
+                if self._cell_depth <= 0:
+                    self._flush_line()
+                    if self._bloco_stack:
+                        self._bloco_stack[-1]["celulas"].append(self._cell)
+                    self._cell = None
+        if self._bloco_stack and t == "table":
+            self._bloco_stack[-1]["depth"] -= 1
+            if self._bloco_stack[-1]["depth"] <= 0:
+                self.blocos.append(self._bloco_stack.pop())
+
+
+def extrair_itens_email_irib(html_texto):
+    """
+    Extrai notícias do HTML Mailchimp do Boletim do IRIB preservando o
+    pareamento exato título × URL em blocos de 1 e 2 colunas e em botões
+    só-imagem (sem texto âncora).
+    """
+    parser = _ParserEmailIRIB()
+    parser.feed(str(html_texto or ""))
+    parser.close()
+
+    def _eh_cta_cell(celula):
+        if not celula["links"]:
+            return False
+        texto_total = " ".join(celula["linhas"]).strip()
+        if not texto_total and any(link["img"] for link in celula["links"]):
+            return True
+        if celula["tipo"] == "button":
+            return True
+        low = sem_acento(texto_total).lower()
+        return len(celula["links"]) == 1 and any(low.startswith(r) for r in _ROTULOS_CTA_IRIB)
+
+    itens = []
+    pendentes = []
+
+    for bloco in parser.blocos:
+        cels = bloco["celulas"]
+        if not cels:
+            continue
+        if all(_eh_cta_cell(c) for c in cels):
+            if pendentes and len(pendentes) == len(cels):
+                for cp, cl in zip(pendentes, cels):
+                    cp["url"] = cl["links"][-1]["url"]
+                    itens.append(cp)
+                pendentes = []
+            elif len(pendentes) == 1 and len(cels) == 1:
+                pendentes[0]["url"] = cels[0]["links"][-1]["url"]
+                itens.append(pendentes[0])
+                pendentes = []
+            continue
+
+        for cp in pendentes:
+            if cp.get("url"):
+                itens.append(cp)
+        pendentes = []
+
+        novos_pend = []
+        for celula in cels:
+            tit = celula["titulo_bold"].strip()
+            linhas = celula["linhas"]
+            if len(linhas) == 1 and tit and sem_acento(tit).lower().strip(" :") in _SECOES_CABECALHO_IRIB:
+                continue
+            if not tit:
+                continue
+            resto = [linha for linha in linhas if linha != tit]
+            desc = " ".join(resto).strip()
+            cta_links = [
+                link["url"]
+                for link in celula["links"]
+                if link["img"] or any(r in sem_acento(link["texto"]).lower() for r in _ROTULOS_CTA_IRIB)
+            ]
+            inline_url = cta_links[-1] if cta_links else (celula["links"][-1]["url"] if len(celula["links"]) == 1 else "")
+            novos_pend.append({"titulo": tit, "descricao": desc[:400], "url": inline_url})
+        pendentes = novos_pend
+
+    for cp in pendentes:
+        if cp.get("url"):
+            itens.append(cp)
+    return [item for item in itens if item.get("url")]
+
+
+def _precisa_reconciliar_url_irib(url):
+    texto = str(url or "").strip()
+    if not texto:
+        return True
+    host = urlparse(texto).netloc.lower()
+    return any(alvo in host for alvo in _HOSTS_RECONCILIAR_IRIB)
+
+
+def _tokens_irib(texto):
+    limpo = sem_acento(_limpar_texto_feed(texto or "", limite=0)).lower()
+    limpo = re.sub(r"(\d)\.(\d{3})\b", r"\1\2", limpo)
+    return {w for w in re.findall(r"[a-z0-9]{2,}", limpo) if w not in _STOPWORDS_IRIB}
+
+
+def _pontuar_post_irib(item, post):
+    pt_txt = _limpar_texto_feed((post.get("title") or {}).get("rendered", ""), limite=0)
+    pe_txt = _limpar_texto_feed((post.get("excerpt") or {}).get("rendered", ""), limite=0)
+    pc_txt = _limpar_texto_feed((post.get("content") or {}).get("rendered", ""), limite=0)[:1200]
+    link = str(post.get("link") or "")
+    slug_txt = urlparse(link).path.strip("/").replace("-", " ")
+
+    t_it = _tokens_irib(item.get("titulo", ""))
+    d_it = _tokens_irib(item.get("descricao", ""))
+    all_it = t_it | d_it
+
+    t_p = _tokens_irib(pt_txt) | _tokens_irib(slug_txt)
+    body_p = t_p | _tokens_irib(pe_txt) | _tokens_irib(pc_txt)
+    if not t_it or not body_p:
+        return 0.0, 0.0, 0.0
+
+    rec_tit_in_pt = len(t_it & t_p) / len(t_it)
+    rec_tit_in_body = len(t_it & body_p) / len(t_it)
+    rec_all_in_body = len(all_it & body_p) / max(1, len(all_it))
+    jacc_tit = len(t_it & t_p) / max(1, len(t_it | t_p))
+
+    dt_item = str(item.get("data") or "")[:10]
+    dt_post = str(post.get("date") or "")[:10]
+    bonus_dt = 0.0
+    if dt_item and dt_post:
+        if dt_post == dt_item:
+            bonus_dt = 0.25
+        elif dt_post < dt_item:
+            bonus_dt = 0.10
+        else:
+            bonus_dt = -0.30
+
+    score = 2.0 * rec_tit_in_pt + 1.2 * rec_tit_in_body + 1.5 * rec_all_in_body + 0.8 * jacc_tit + bonus_dt
+    return score, rec_tit_in_body, rec_all_in_body
+
+
+def _chave_post_irib(post):
+    pid = post.get("id")
+    if pid is not None and str(pid).strip():
+        return f"id:{pid}"
+    return f"link:{str(post.get('link') or '').strip().lower()}"
+
+
+def reconciliar_itens_irib(cliente, publicacoes, posts_precarregados=None):
+    """
+    Reconcilia URLs trocadas/deslocadas do IRIB (ex.: links list-manage.com
+    originados pelo extrator do e-mail) com os artigos oficiais na API pública
+    WordPress de www.irib.org.br. Em qualquer falha de rede/API, preserva os
+    itens originais sem levantar exceção.
+    """
+    alvos = [
+        item for item in (publicacoes or [])
+        if isinstance(item, dict) and item.get("titulo") and _precisa_reconciliar_url_irib(item.get("url"))
+    ]
+    if not alvos:
+        return 0
+
+    catalogo = {}
+    if posts_precarregados is not None:
+        for post in posts_precarregados:
+            if isinstance(post, dict) and post.get("link"):
+                catalogo[_chave_post_irib(post)] = post
+    elif cliente is not None:
+        datas_validas = []
+        for item in alvos:
+            ds = str(item.get("data") or "")[:10]
+            try:
+                datas_validas.append(datetime.date.fromisoformat(ds))
+            except ValueError:
+                continue
+        min_dt = (min(datas_validas) - datetime.timedelta(days=7)) if datas_validas else (datetime.date.today() - datetime.timedelta(days=14))
+        url_janela = (
+            f"{IRIB_WP_POSTS_URL}?per_page=100"
+            f"&_fields=id,date,link,title,excerpt,content&after={min_dt.isoformat()}T00:00:00"
+        )
+        try:
+            reg = cliente.baixar(url_janela, aceitar="application/json")
+            if not isinstance(reg, dict) or reg.get("status") != 200:
+                return 0
+            lote = json.loads(reg.get("texto") or "[]")
+            if not isinstance(lote, list):
+                return 0
+            for post in lote:
+                if isinstance(post, dict) and post.get("link"):
+                    catalogo[_chave_post_irib(post)] = post
+        except Exception:
+            return 0
+    else:
+        return 0
+
+    cache_buscas = {}
+
+    def _buscar_wp(termo):
+        chave_q = " ".join(str(termo or "").split()).strip()
+        if not chave_q or chave_q in cache_buscas or cliente is None or posts_precarregados is not None:
+            return
+        cache_buscas[chave_q] = True
+        url_busca = (
+            f"{IRIB_WP_POSTS_URL}?per_page=10"
+            f"&_fields=id,date,link,title,excerpt,content&search={quote(chave_q)}"
+        )
+        try:
+            reg = cliente.baixar(url_busca, aceitar="application/json")
+            if not isinstance(reg, dict) or reg.get("status") != 200:
+                return
+            lote = json.loads(reg.get("texto") or "[]")
+            if not isinstance(lote, list):
+                return
+            for post in lote:
+                if isinstance(post, dict) and post.get("link"):
+                    catalogo[_chave_post_irib(post)] = post
+        except Exception:
+            return
+
+    def _melhor(item):
+        melhor_post = None
+        melhor_tupla = (0.0, 0.0, 0.0)
+        for post in catalogo.values():
+            tupla = _pontuar_post_irib(item, post)
+            if tupla[0] > melhor_tupla[0]:
+                melhor_tupla = tupla
+                melhor_post = post
+        return melhor_post, melhor_tupla
+
+    alterados = 0
+    for item in alvos:
+        melhor_post, (score, rec_tit, rec_all) = _melhor(item)
+        if score < 2.4 and posts_precarregados is None and cliente is not None:
+            t_words = [
+                w for w in re.findall(r"[A-Za-zÀ-ÿ0-9./-]{3,}", item.get("titulo", ""))
+                if sem_acento(w).lower() not in _STOPWORDS_IRIB
+            ]
+            if t_words:
+                _buscar_wp(" ".join(t_words[:5]))
+                melhor_post, (score, rec_tit, rec_all) = _melhor(item)
+        if score < 2.4 and posts_precarregados is None and cliente is not None:
+            d_words = re.findall(
+                r"\b(?:[A-Z]{3,}|\d+[.,]\d+|\d{4,})\b",
+                f"{item.get('titulo', '')} {item.get('descricao', '')}",
+            )
+            if d_words:
+                _buscar_wp(" ".join(d_words[:4]))
+                melhor_post, (score, rec_tit, rec_all) = _melhor(item)
+
+        if melhor_post is not None and score >= 2.0 and (rec_tit >= 0.35 or rec_all >= 0.35):
+            nova_url = _canonicalizar_url_feed(melhor_post.get("link") or "", url_base="https://www.irib.org.br")
+            if nova_url and nova_url != str(item.get("url") or "").strip():
+                item["url"] = nova_url
+                alterados += 1
+    return alterados
+
+
 def coleta_email(cliente, fonte, inicio, fim, contexto_email=None):
     """Lê do arquivo compartilhado os itens da fonte e avalia janela normal e atraso elegível."""
     try:
@@ -1845,6 +2234,52 @@ def coleta_email(cliente, fonte, inicio, fim, contexto_email=None):
         ultima_coleta_em=ctx.get("ultima_coleta_em"),
         historico=ctx.get("historico"),
     )
+
+    if nome == "IRIB":
+        candidatos = [
+            p for p in publicacoes
+            if not p.get("suprimida_ja_publicada")
+            and (p.get("na_janela") or p.get("elegivel_atrasada") or not p.get("data"))
+        ]
+        urls_originais = {id(p): str(p.get("url") or "") for p in candidatos}
+        reconciliados = reconciliar_itens_irib(cliente, candidatos)
+        if reconciliados:
+            hist_bruto = ctx.get("historico")
+            hist_itens = hist_bruto.get("itens", hist_bruto) if isinstance(hist_bruto, dict) else {}
+            if isinstance(hist_itens, dict) and hist_itens:
+                titulos_lote_por_url = {}
+                for pub in publicacoes:
+                    ch_u_pub = controle_newsletters.chave_url(nome, pub.get("url"))
+                    if ch_u_pub and controle_newsletters.normalizar_url(pub.get("url")):
+                        titulos_lote_por_url.setdefault(ch_u_pub, set()).add(
+                            controle_newsletters.normalizar_texto(pub.get("titulo"))
+                        )
+                titulos_hist_por_url = controle_newsletters._contagem_urls_historico(hist_itens)
+                hist_por_url = controle_newsletters._indice_url_historico(hist_itens)
+                for pub in candidatos:
+                    if str(pub.get("url") or "") == urls_originais[id(pub)]:
+                        continue
+                    ch_item = controle_newsletters.chave_item(nome, pub.get("url"), pub.get("titulo"))
+                    ch_u = controle_newsletters.chave_url(nome, pub.get("url"))
+                    url_compartilhada = (
+                        len(titulos_lote_por_url.get(ch_u, set())) > 1
+                        or len(titulos_hist_por_url.get(ch_u, set())) > 1
+                    )
+                    reg_ant = hist_itens.get(ch_item)
+                    if reg_ant is None and not url_compartilhada and ch_u in hist_por_url:
+                        reg_ant = hist_por_url[ch_u]
+                    estado_ant = str(reg_ant.get("estado") or "") if isinstance(reg_ant, dict) else ""
+                    if estado_ant in controle_newsletters.ESTADOS_PUBLICADOS:
+                        if pub.get("na_janela") and resumo_newsletters["janela_normal"] > 0:
+                            resumo_newsletters["janela_normal"] -= 1
+                        elif pub.get("elegivel_atrasada") and resumo_newsletters["atrasadas_elegiveis"] > 0:
+                            resumo_newsletters["atrasadas_elegiveis"] -= 1
+                        resumo_newsletters["suprimidas_ja_publicadas"] += 1
+                        pub["suprimida_ja_publicada"] = True
+                        pub["enviar"] = False
+                        pub["estado_historico_anterior"] = estado_ant
+                        pub["motivo_elegibilidade"] = f"suprimida_{estado_ant}"
+
     return {
         "publicacoes": publicacoes,
         "listadas": len(publicacoes),
@@ -2372,6 +2807,29 @@ def _limpar_texto_feed(valor, limite=400):
     return _cortar_ementa(texto, limite) if limite else texto
 
 
+_RE_PREFIXO_AUDIO_SENADO = re.compile(r"^\s*[ÁAáa]udio\s*:\s*")
+
+
+def _normalizar_titulo_feed_senado(titulo, url_item="", url_base=""):
+    """
+    Remove o prefixo editorial 'Áudio: ' injetado pelo feed unificado do Senado
+    (todasnoticias/RSS) nas notas da Rádio Senado (/noticias/audios/...),
+    preservando o título real exibido na página oficial.
+    """
+    texto = str(titulo or "").strip()
+    if not texto:
+        return ""
+    alvos = f"{url_item or ''} {url_base or ''}".lower()
+    if "senado.leg.br" not in alvos:
+        return texto
+    sem_prefixo = _RE_PREFIXO_AUDIO_SENADO.sub("", texto, count=1).strip()
+    if not sem_prefixo or sem_prefixo == texto:
+        return texto
+    if sem_prefixo[0].islower():
+        sem_prefixo = sem_prefixo[0].upper() + sem_prefixo[1:]
+    return sem_prefixo
+
+
 def ler_feed_rss(xml_texto, url_base=""):
     """
     Le feed RSS 2.0 ou Atom preservando titulo original, URL canonica e data
@@ -2443,6 +2901,7 @@ def ler_feed_rss(xml_texto, url_base=""):
                 descricao = _limpar_texto_feed(txt, limite=400)
 
         url_final = _canonicalizar_url_feed(url or link_atom_fallback or url_guid, url_base=url_base)
+        titulo = _normalizar_titulo_feed_senado(titulo, url_item=url_final, url_base=url_base)
         campo_data = data_pub_txt or (data_updated_txt if eh_atom else "")
         dt, hora = _parse_data_feed(campo_data)
         data_iso = dt.isoformat() if dt else ""
