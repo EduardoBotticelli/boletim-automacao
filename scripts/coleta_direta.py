@@ -638,6 +638,111 @@ def publicacoes_da_listagem(texto, base, inicio, fim, minimo_titulo=15, indice_d
     return publicacoes
 
 
+class _LeitorJetListing(HTMLParser):
+    """Extrai cards de listagens Elementor + JetEngine (.jet-listing-grid__item)."""
+
+    def __init__(self, base):
+        super().__init__(convert_charrefs=True)
+        self.base = base
+        self.cards = []
+        self._prof_card = 0
+        self._ignorar_tag = 0
+        self._links_card = []
+        self._textos_card = []
+        self._href_atual = ""
+        self._partes_link = []
+
+    def handle_starttag(self, tag, attrs):
+        atributos = dict(attrs)
+        classes = set((atributos.get("class") or "").split())
+        if tag in ("script", "style") and self._prof_card > 0:
+            self._ignorar_tag += 1
+            return
+        if tag == "div":
+            if self._prof_card == 0 and "jet-listing-grid__item" in classes:
+                self._prof_card = 1
+                self._links_card = []
+                self._textos_card = []
+                self._href_atual = ""
+                self._partes_link = []
+                return
+            if self._prof_card > 0:
+                self._prof_card += 1
+        if self._prof_card > 0 and tag == "a" and atributos.get("href"):
+            href = atributos["href"].strip()
+            if href and not href.lower().startswith("javascript:"):
+                self._href_atual = urljoin(self.base, href)
+                self._partes_link = []
+
+    def handle_data(self, data):
+        if self._prof_card <= 0 or self._ignorar_tag > 0:
+            return
+        if self._href_atual:
+            self._partes_link.append(data)
+        self._textos_card.append(data)
+
+    def handle_endtag(self, tag):
+        if self._prof_card <= 0:
+            return
+        if tag in ("script", "style") and self._ignorar_tag > 0:
+            self._ignorar_tag -= 1
+            return
+        if tag == "a" and self._href_atual:
+            texto = " ".join("".join(self._partes_link).split())
+            self._links_card.append((self._href_atual, texto))
+            self._href_atual = ""
+            self._partes_link = []
+        elif tag == "div":
+            self._prof_card -= 1
+            if self._prof_card == 0:
+                texto_card = " ".join("".join(self._textos_card).split())
+                self.cards.append((self._links_card, texto_card))
+                self._links_card = []
+                self._textos_card = []
+
+
+def publicacoes_jet_listing(html_texto, base, inicio, fim):
+    """Extrai publicações de cards .jet-listing-grid__item sem vazar links de rodapé."""
+    leitor = _LeitorJetListing(base)
+    leitor.feed(html_texto or "")
+    leitor.close()
+    publicacoes, vistos = [], set()
+    for links, texto_card in leitor.cards:
+        validos = [(u, t) for u, t in links if parece_publicacao(u, base)]
+        if not validos:
+            continue
+        url_item = validos[0][0]
+        chave = url_item.split("#")[0].rstrip("/").lower()
+        if not chave or chave in vistos:
+            continue
+        data_item = None
+        textos = []
+        for u, t in validos:
+            if u.split("#")[0].rstrip("/").lower() != chave or not t:
+                continue
+            ds = datas_em(t)
+            if ds and len(t) <= 12 and data_item is None:
+                data_item = ds[0]
+            elif t not in textos:
+                textos.append(t)
+        titulo = textos[0] if textos else ""
+        if not titulo:
+            continue
+        descricao = " ".join(textos[1:]) if len(textos) > 1 else ""
+        if data_item is None:
+            data_item = escolher_data_publicacao(texto_card, titulo)
+        vistos.add(chave)
+        publicacoes.append({
+            "titulo": titulo[:200],
+            "url": url_item,
+            "data": data_item.isoformat() if data_item else "",
+            "hora": "",
+            "descricao": descricao[:300],
+            "na_janela": bool(data_item and inicio <= data_item <= fim),
+        })
+    return publicacoes
+
+
 # ---------------------------------------------------------------------------
 # Feeds e JSON
 # ---------------------------------------------------------------------------
@@ -1139,7 +1244,14 @@ def listagem_html(cliente, fonte, inicio, fim, max_paginas=4):
     categoria, motivo = detectar_falha_conteudo(texto, url=base)
     if categoria == "erro_conteudo_origem":
         raise FalhaColeta(motivo, tipo="erro_conteudo_origem", pular_firecrawl=True)
-    publicacoes = publicacoes_da_listagem(texto, base, inicio, fim, indice_documentos=eh_indice)
+    usou_jet_listing = False
+    if "jet-listing-grid__item" in (registro["texto"] or ""):
+        pubs_jet = publicacoes_jet_listing(registro["texto"], base, inicio, fim)
+        if pubs_jet:
+            publicacoes = pubs_jet
+            usou_jet_listing = True
+    if not usou_jet_listing:
+        publicacoes = publicacoes_da_listagem(texto, base, inicio, fim, indice_documentos=eh_indice)
     if fonte.get("padrao_link"):
         publicacoes = [p for p in publicacoes if fonte["padrao_link"] in p["url"]]
     publicacoes = _sem_navegacao(publicacoes)
@@ -1204,6 +1316,8 @@ def listagem_html(cliente, fonte, inicio, fim, max_paginas=4):
         "texto": "\n\n".join(textos),
         "paginacao_incompleta": paginacao_incompleta,
     }
+    if usou_jet_listing:
+        saida["jet_listing"] = True
     if paginacao_incompleta:
         saida["aviso"] = f"Paginação HTML potencialmente incompleta ({len(publicacoes)} item(ns) ainda dentro da janela)."
     return saida
@@ -1698,37 +1812,65 @@ def pagina_do_ano(cliente, fonte, inicio, fim):
 
 
 def wordpress(cliente, fonte, inicio, fim, per_page=50, max_paginas=5):
-    """A listagem da fonte mais as postagens do site na janela, pela API."""
+    """A listagem da fonte mais as postagens do endpoint WordPress configurado na janela."""
     listagem = listagem_html(cliente, fonte, inicio, fim)
     p = urlparse(fonte["url"])
+    wp_api_url = (fonte.get("wp_api_url") or "").strip()
+    if wp_api_url:
+        endpoint, _, query_fixa = wp_api_url.partition("?")
+        filtro_extra = f"&{query_fixa}" if query_fixa else ""
+    elif listagem.get("jet_listing"):
+        endpoint = ""
+        filtro_extra = ""
+    else:
+        endpoint = f"{p.scheme}://{p.netloc}/wp-json/wp/v2/posts"
+        filtro_extra = ""
+
     postagens = []
     paginacao_incompleta = False
     datas = []
-    for pagina in range(1, max_paginas + 1):
-        extra = f"&page={pagina}" if pagina > 1 else ""
-        api = (
-            f"{p.scheme}://{p.netloc}/wp-json/wp/v2/posts?per_page={per_page}{extra}"
-            f"&_fields=date,link,title,excerpt&after={inicio.isoformat()}T00:00:00"
-        )
-        reg = cliente.baixar(api, aceitar="application/json")
-        if pagina > 1 and reg["status"] in (400, 404):
-            break
-        dados = _json(_exigir(reg, "API do WordPress"), "API do WordPress")
-        lote = itens_json_generico(dados if isinstance(dados, list) else [], inicio, fim)
-        postagens.extend(lote)
-        datas = [x["data"] for x in lote if x.get("data")]
-        if len(lote) < per_page or not datas or min(datas) < inicio.isoformat():
-            break
-    else:
-        if datas and min(datas) >= inicio.isoformat():
-            paginacao_incompleta = True
+    if endpoint:
+        for pagina in range(1, max_paginas + 1):
+            extra = f"&page={pagina}" if pagina > 1 else ""
+            api = (
+                f"{endpoint}?per_page={per_page}{extra}{filtro_extra}"
+                f"&_fields=date,link,title,excerpt&after={inicio.isoformat()}T00:00:00"
+            )
+            reg = cliente.baixar(api, aceitar="application/json")
+            if pagina > 1 and reg["status"] in (400, 404):
+                break
+            dados = _json(_exigir(reg, "API do WordPress"), "API do WordPress")
+            lote = itens_json_generico(dados if isinstance(dados, list) else [], inicio, fim)
+            postagens.extend(lote)
+            datas = [x["data"] for x in lote if x.get("data")]
+            if len(lote) < per_page or not datas or min(datas) < inicio.isoformat():
+                break
+        else:
+            if datas and min(datas) >= inicio.isoformat():
+                paginacao_incompleta = True
 
-    combinadas, vistos = [], set()
-    for item in listagem["publicacoes"] + postagens:
-        chave = (item.get("url") or "").split("#")[0].rstrip("/").lower() or item.get("titulo", "").lower()
-        if chave and chave not in vistos:
-            vistos.add(chave)
-            combinadas.append(item)
+    combinadas, por_chave = [], {}
+    for origem_lista, lista in (("html", listagem["publicacoes"]), ("api", postagens)):
+        for item in lista:
+            chave = (item.get("url") or "").split("#")[0].rstrip("/").lower() or item.get("titulo", "").lower()
+            if not chave:
+                continue
+            if chave not in por_chave:
+                copia = dict(item)
+                por_chave[chave] = copia
+                combinadas.append(copia)
+                continue
+            existente = por_chave[chave]
+            if not existente.get("descricao") and item.get("descricao"):
+                existente["descricao"] = item["descricao"]
+            if not existente.get("hora") and item.get("hora"):
+                existente["hora"] = item["hora"]
+            if origem_lista == "api" and not existente.get("na_janela") and item.get("na_janela"):
+                data_api = data_de_campo(item.get("data"))
+                data_html = data_de_campo(existente.get("data"))
+                if data_api and (not data_html or abs((data_api - data_html).days) <= 30):
+                    existente["data"] = data_api.isoformat()
+                    existente["na_janela"] = True
     return {
         "publicacoes": combinadas,
         "listadas": len(combinadas),
